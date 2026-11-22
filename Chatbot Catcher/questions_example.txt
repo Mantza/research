@@ -1,0 +1,4 @@
+# one question per line; lines starting with # are ignored
+what is the weather in rome today
+latest news on the rome metro strike
+is it true that the colosseum is closed this week
