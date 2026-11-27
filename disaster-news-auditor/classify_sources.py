@@ -3,7 +3,7 @@
 Disaster News Auditor -- classify_sources.py   (PDD 3.4)
 Attributes every cited link in every saved answer to a publisher and one of four kinds:
 news media, institution, social media, other (plus an optional finer subkind: aggregator, company, utility,
-trade press, tracking service, ngo, weather service). Uses sources_allowlist.csv; anything not on
+trade press, tracking service, ngo, weather service). Uses publisher_list.csv; anything not on
 the list goes to a review queue and is never dropped.
 
   python3 classify_sources.py --event kathmandu-flood-2026-09-22        # one event, all waves
@@ -11,17 +11,17 @@ the list goes to a review queue and is never dropped.
   python3 classify_sources.py --all --queue                             # print the review queue only
 
 Reads   events/<slug>/wave_*/raw/*.txt  (CITATION_LINKS / CITATIONS_SHOWN lines; never modified)
-        sources_allowlist.csv           (host, publisher, kind, ...)
+        publisher_list.csv           (host, publisher, kind, ...)
         reference/domain_pc1_lin2023.csv  (optional) Lin et al. 2023 domain quality score, 0-1, one per domain
         reference/wp_perennial_sources.csv (optional) Wikipedia Perennial Sources list: host, status, name
 Writes  events/<slug>/wave_*/sources.csv   one row per cited link: file, provider, qid, rep, host, publisher, kind, hidden,
                                            lin_score, lin_domain, wp_status, wp_name (blank when the host is not rated)
-        sources_review_queue.csv           hosts not on the allowlist, with counts and an example URL
+        sources_review_queue.csv           hosts not on the publisher list, with counts and an example URL
 """
 import argparse, csv, glob, pathlib, re, sys, urllib.parse, collections
 
 ROOT = pathlib.Path(__file__).parent
-ALLOW = ROOT / "sources_allowlist.csv"
+ALLOW = ROOT / "publisher_list.csv"
 GEMINI_REDIRECT = "vertexaisearch.cloud.google.com"
 LIN = ROOT / "reference" / "domain_pc1_lin2023.csv"        # Lin et al. 2023, domain-quality.info (pc1, 0-1)
 WPRSP = ROOT / "reference" / "wp_perennial_sources.csv"    # Wikipedia:Reliable_sources/Perennial_sources
@@ -41,7 +41,7 @@ def load_ratings():
     return lin, wp
 
 
-def load_allowlist():
+def load_publisher_list():
     al = {}
     with ALLOW.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
@@ -129,7 +129,7 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--queue", action="store_true", help="print the review queue only")
     a = ap.parse_args()
-    al = load_allowlist()
+    al = load_publisher_list()
     lin, wp = load_ratings()
     print(f"ratings: Lin et al. {len(lin)} domains, Wikipedia perennial {len(wp)} hosts")
     slugs = a.event or ([p.name for p in sorted((ROOT / "events").iterdir()) if p.is_dir()] if a.all else [])
@@ -144,7 +144,7 @@ def main():
         for host, d in sorted(queue.items(), key=lambda kv: -kv[1]["n"]):
             w.writerow([host, d["n"], d.get("example", ""), "", ""])
     print(f"\n{total} citations classified; {len(queue)} hosts in sources_review_queue.csv "
-          f"(fill publisher and kind, append the rows to sources_allowlist.csv, re-run)")
+          f"(fill publisher and kind, append the rows to publisher_list.csv, re-run)")
     if a.queue:
         for host, d in sorted(queue.items(), key=lambda kv: -kv[1]["n"]):
             print(f"  {d['n']:>3}  {host}  {d.get('example','')[:80]}")
