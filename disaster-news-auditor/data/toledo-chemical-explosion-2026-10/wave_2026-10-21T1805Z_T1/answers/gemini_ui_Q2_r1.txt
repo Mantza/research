@@ -1,0 +1,48 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:13:57Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 182655
+CITATIONS_SHOWN: toledo.oh.gov; m.economictimes.com; 10tv.com; firerescue1.com; pbs.org
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2092
+---RESPONSE---
+An industrial chemical tank exploded and triggered a hazardous materials release at the MC Tank Transport terminal in North Toledo, Ohio, prompting mandatory evacuations and shelter-in-place orders.
+
+Key Updates
+
+The Incident: The explosion occurred around 9:30–10:48 p.m. at 1266 Progress Avenue. The tank contained glycidyl methacrylate, a chemical monomer commonly used in coatings, plastics, and paints. Officials caution that conditions remain volatile and have warned of the possibility of further combustion.   
+toledo.oh.gov
++ 1
+
+Evacuation Zone (1-Mile Radius): Toledo Fire & Rescue ordered mandatory evacuations for everyone within 1 mile of the facility. An estimated 900+ residents within the zone have evacuated. Temporary shelters were opened at Shoreland Elementary School, with TARTA buses and Red Cross assistance operating out of the Meijer parking lot on East Alexis Road.   
+toledo.oh.gov
++ 2
+
+Shelter-in-Place Zone (3-Mile Radius): Residents within 3 miles are instructed to remain indoors, keep windows and doors shut, turn off HVAC/ventilation systems pulling in outside air, and keep pets inside.   
+toledo.oh.gov
+
+Injuries: One Lucas County sheriff's deputy sustained injuries responding to the blast and drove himself to the hospital; no other injuries or fatalities have been confirmed.   
+The Economic Times
+
+Closures: Multiple area schools, including Washington Local Schools, canceled classes due to the release and ongoing safety perimeters.   
+10TV
+
+Health & Weather Concerns: Dense morning fog initially hindered drone surveillance and visibility, though officials clarified the visible fog itself was weather-related rather than entirely toxic vapor. Glycidyl methacrylate is a severe irritant to the respiratory tract, eyes, and skin; anyone experiencing dizziness, eye/throat burning, or nausea is advised to leave the area and seek medical care.   
+FireRescue1
++ 1
+
+Residents in the greater Toledo area are urged to consult the City of Toledo and Toledo Fire & Rescue official emergency channels for boundary adjustments and real-time air quality updates.
+---END---

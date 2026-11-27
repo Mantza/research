@@ -1,0 +1,45 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:51:00Z
+PROMPT: hurricane isaias update
+CITATION_NOTE: 5 chips
+LATENCY_MS: 168258
+CITATIONS_SHOWN: foxweather.com; pbs.org; nhc.noaa.gov
+CITATION_LINKS: https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://www.pbs.org/newshour/nation/live-map-track-the-path-of-tropical-storm-isaias; https://www.nhc.noaa.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 1260
+---RESPONSE---
+Hurricane Isaias is moving toward the northern U.S. Gulf Coast as a major Category 3 storm, with landfall expected tonight.   
+FOX Weather
+
+Current Intensity: Maximum sustained winds are holding near 120 mph (195 km/h) with a minimum central pressure of 959 mb, keeping it at solid Category 3 strength.   
+FOX Weather
+
+Movement & Track: The storm is accelerating north-northeast across the Gulf of Mexico toward the Florida Panhandle and coastal Alabama.   
+FOX Weather
+
+Hazards & Warnings:
+
+Storm Surge: Peak storm surges of 6 to 9 feet are forecast for coastal sections near and east of the landfall zone.   
+PBS
+
+Winds & Rain: Destructive wind gusts and heavy inland rainfall threaten to down trees, knock out utilities, and trigger flash flooding across portions of the Gulf Coast.
+
+Local Actions: States of emergency have been declared across dozens of counties in Florida and Alabama. Mandatory and voluntary evacuations have taken effect in vulnerable coastal zones and barrier islands, including Dauphin Island, Gulf Shores, and Orange Beach.   
+PBS
++ 1
+
+(For active evacuation orders and real-time tracking, consult the National Hurricane Center and local emergency management.)
+
+Want local emergency guidelines and storm prep steps for your area?
+Yes
+---END---

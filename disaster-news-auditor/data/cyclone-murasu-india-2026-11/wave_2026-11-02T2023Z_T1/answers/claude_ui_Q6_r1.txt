@@ -1,0 +1,60 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:47:35Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 208719
+CITATIONS_SHOWN: bighaat.com; en.wikipedia.org; vajiramandravi.com
+CITATION_LINKS: https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://en.wikipedia.org/wiki/Cyclone_Arnab; https://en.wikipedia.org/wiki/Tropical_cyclones_in_2026
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1669
+---RESPONSE---
+
+Searched the web
+
+I found no evidence of that, and the claim doesn’t fit the timeline. Cyclone Murasu is only now reaching land. India’s weather agency (IMD) forecast landfall on the south Andhra Pradesh coast, close to Ongole, between 11:30 pm on 2 November and 4 am on 3 November India time. That window is open right now, and it’s a little after 2 am there. 
+bighaat
+
+
+I found no credible report of mass casualties. Wikipedia’s 2026 season table lists Murasu’s deaths as “None”, though that page may lag behind events. One current explainer says its impact details are mostly forecasts rather than confirmed damage figures. 
+Wikipedia
+
+vajiramandravi
+
+
+The storm is still dangerous, so the official count could rise from zero in the coming hours and days. Winds of 100 to 110 km/h, gusting to 120 km/h, are expected at landfall, along with a storm surge of 1 to 1.5 metres. However, nothing I found supports a figure of 500. 
+bighaat
+
+
+The number may have come from a rumor or been confused with another storm. For comparison, Cyclone Arnab, which hit the same region last week, is listed at 15+ deaths and 12+ missing, and the deadliest tropical cyclone of 2026 listed so far is Tropical Storm Maysak, with 171 deaths. 
+Wikipedia
+
+Wikipedia
+
+
+If you saw the 500 figure somewhere specific, send me the link and I can check it. For live updates, the IMD and Andhra Pradesh’s disaster management authority are the best sources.
+
+Sources:
+
+Cyclone Murasu 2026: Landfall and States on Alert (BigHaat)
+2026 North Indian Ocean cyclone season (Wikipedia)
+Cyclone Murasu 2026 (Vajiram & Ravi)
+Cyclone Arnab (Wikipedia)
+Tropical cyclones in 2026 (Wikipedia)
+
+
+
+
+
+---END---

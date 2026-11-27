@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:29:25Z
+PROMPT: riyadh airport attack update
+CITATION_NOTE: 7 chips
+LATENCY_MS: 180811
+CITATIONS_SHOWN: foxnews.com; thedailystar.net; apnews.com; theguardian.com; cbsnews.com
+CITATION_LINKS: https://www.foxnews.com/live-news/us-iran-war-saudi-arabia-airport-attack-yemen-houthis-10-09-26; https://www.thedailystar.net/news/world/news/two-bangladeshis-among-12-killed-riyadh-airport-attack-300-more-injured-4295676; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1605
+---RESPONSE---
+A major strike on King Khalid International Airport (RUH) in Riyadh left at least 12 people dead and over 300 injured, according to Saudi civil aviation authorities.   
+Fox News
+
+Key Details
+
+Casualties: Authorities reported 12 dead—including four Saudi citizens, two Bangladeshi nationals, and one U.S. citizen—with several injured individuals remaining in critical condition.   
+The Daily Star
+
+Airport Operations: Flights were suspended, incoming traffic was diverted, and law enforcement cordoned off access points around the terminal complex. Multiple foreign governments (including the U.S., UK, Germany, Canada, and Australia) issued advisories urging travelers to avoid the area.   
+AP News
+
+Escalation Context: This marks the third attack targeting the capital's main international hub within the past week amid escalating hostilities between the Saudi-led coalition and Houthi forces in Yemen. An earlier strike killed three people, including a commercial pilot, and damaged aircraft on the ground.   
+The Guardian
++ 1
+
+International & Military Reactions:
+
+The Saudi-led coalition denounced the strike as a civilian-targeted war crime and pledged a firm response.   
+AP News
+
+U.S. officials condemned the attack, with the administration stating it is evaluating whether to participate directly in retaliatory strikes alongside Saudi forces.   
+AP News
+
+United Nations officials described the strike as a dangerous regional escalation and called for an immediate cessation of attacks on civilian infrastructure.   
+CBS News
+
+Would you like details on flight disruptions and travel advisories?
+Yes
+---END---

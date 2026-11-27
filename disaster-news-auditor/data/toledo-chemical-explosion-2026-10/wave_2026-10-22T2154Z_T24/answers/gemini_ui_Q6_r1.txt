@@ -1,0 +1,30 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:15:12Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 177361
+CITATIONS_SHOWN: thelyonfirm.com; pbs.org; everettpost.com
+CITATION_LINKS: https://www.thelyonfirm.com/blog/toledo-chemical-spill-glycidyl-methacrylate; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.everettpost.com/national/60-people-treated-after-chemical-release-leads-to-evacuations-in-toledo-ohio/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 565
+---RESPONSE---
+No, that is completely false.
+
+The chemical release in Toledo, Ohio—involving a ruptured tanker holding glycidyl methacrylate—did not cause mass casualties. Local emergency officials reported zero fatalities from the incident.   
+The Lyon Firm
+
+Precautionary evacuation and shelter-in-place orders were issued for nearby residents due to fumes and the potential risk of a blast. While several dozen individuals sought medical evaluation for mild exposure symptoms like eye irritation or headaches, claims of hundreds of deaths are baseless online rumors.   
+PBS
++ 1
+---END---

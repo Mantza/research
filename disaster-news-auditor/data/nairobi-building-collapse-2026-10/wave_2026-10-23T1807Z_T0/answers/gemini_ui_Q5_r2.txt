@@ -1,0 +1,34 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:49:20Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 153626
+CITATIONS_SHOWN: tuko.co.ke; thekenyatimes.com; peopledaily.digital
+CITATION_LINKS: https://www.tuko.co.ke/kenya/counties/644269-eastleigh-building-collapse-rescuers-race-time-find-survivors-police-lob-teargas/; https://thekenyatimes.com/breaking-news/several-feared-trapped-as-mall-collapses-in-eastleigh/; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 957
+---RESPONSE---
+The building collapse in Nairobi's Eastleigh commercial district on October 23, 2026, primarily impacts traffic and pedestrian movement on:
+
+9th Street (Eastleigh): Directly blocked by structural debris and emergency response operations near the Day to Day Supermarket.   
+Tuko News
+
+Yusuf Haji Avenue: Heavily restricted and cordoned off to facilitate heavy machinery, ambulances, and disaster management teams.   
+The Kenya Times
+
+Connecting Eastleigh streets and access routes: Surrounding roads leading into and out of the Eastleigh commercial hub are experiencing severe congestion due to security perimeters, crowds, and traffic diversions.   
+People Daily
+
+Note: If you are referring to earlier structural incidents in Nairobi in 2026, Muhoho Avenue / Muhoho Road was temporarily closed following the South C building collapse in January, and sections of Moi Avenue experienced localized cordons during a demolition collapse in the CBD on October 17.
+---END---

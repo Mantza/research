@@ -1,0 +1,56 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:14:04Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 100698
+CITATIONS_SHOWN: apnews.com; eastleighvoice.co.ke
+CITATION_LINKS: https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328?utm_source=chatgpt.com; https://eastleighvoice.co.ke/live/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://beta.nation.co.ke/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://eastleighvoice.co.ke/live/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://citizen.digital/article/photos-rescue-operations-continue-at-eastleigh-building-collapse-site-n392646; https://origin-zh9p7m-www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://www.yoopya.com/news/africa/kenya-nairobi-eastleigh-building-collapse; https://www.the-star.co.ke/news/2026-10-24-seven-missing-after-eastleigh-building-collapse
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1548
+---RESPONSE---
+Nairobi building collapse: Damage and latest updates
+
+Updated October 24, 2026
+
+A multi-storey building under construction collapsed on Friday, October 23, 2026, along 9th Street in Eastleigh, Nairobi, causing extensive destruction and leaving several people missing.
+
+6
+Damage and casualties
+
+Structural damage: The building collapsed almost completely, with concrete floors piled on top of each other.
+
+Missing people: Authorities initially reported seven missing. The Kenya Red Cross subsequently recorded 31 missing-person reports, which were still being verified.
+
+Injuries: Injured survivors have been taken to hospital, including a man rescued more than 24 hours after the collapse.
+
+Businesses affected: Eleven shops reportedly occupied the ground floor and basement. Nearby businesses also suffered disruption and losses.
+
+Nearby buildings: Authorities warned of a possible secondary collapse because the wreckage was leaning against an adjacent structure.
+
+No confirmed final death toll or financial damage estimate was available in the latest reports reviewed. 
+AP News
++3
+
+What caused the collapse?
+
+The exact cause remains under investigation. Officials have raised concerns about building approvals, structural safety and construction oversight, but responsibility has not yet been established. 
+Daily Nation
++1
+
+For more information, see the AP photo gallery of the destruction or live rescue updates.
+
+Would you like to see more photos and videos of the building damage, or the latest updates on deaths, injuries and missing people?
+---END---

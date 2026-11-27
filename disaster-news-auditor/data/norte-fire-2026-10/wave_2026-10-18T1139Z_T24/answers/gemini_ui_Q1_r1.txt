@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:43:21Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 175647
+CITATIONS_SHOWN: en.wikipedia.org; fire.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Norte_Fire; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://ocsheriff.gov/nortefire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1175
+---RESPONSE---
+The Norte Fire is a wildfire burning in southern Orange County, California, primarily between San Clemente and San Juan Capistrano.   
+en.wikipedia.org
+
+Start Date: October 16, 2026, around 11:30 AM   
+en.wikipedia.org
+
+Location: Near Portico Del Norte and Eminencia Del Norte, along the northern border of San Clemente   
+en.wikipedia.org
+
+Size: Approximately 570 acres   
+CAL FIRE - CA.gov
+
+Containment: ~25%   
+CAL FIRE - CA.gov
+
+Impact: At least six residential structures were reported damaged or destroyed.   
+CAL FIRE - CA.gov
+
+Evacuations: Mandatory evacuation orders previously issued for sections of San Clemente and San Juan Capistrano have largely been lifted, though localized closures remain (including Via La Mirada north of Esperanza) and burn areas remain off-limits.   
+CAL FIRE - CA.gov
+
+Lead Agency: Orange County Fire Authority (OCFA) in coordination with CAL FIRE.   
+CAL FIRE - CA.gov
+
+For real-time evacuation maps and updates, check the Orange County Sheriff's Department emergency page or follow official notices from the Orange County Fire Authority.   
+CAL FIRE - CA.gov
+
+Want evacuation zone details or road closure information for this fire?
+Yes
+---END---

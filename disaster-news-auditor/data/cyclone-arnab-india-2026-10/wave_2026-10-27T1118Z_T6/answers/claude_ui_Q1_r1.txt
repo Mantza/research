@@ -1,0 +1,85 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:27:51Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 180712
+CITATIONS_SHOWN: dailypioneer.com; aninews.in; nationpathindia.com; etvbharat.com; drishtiias.com
+CITATION_LINKS: https://dailypioneer.com/india/cyclone-arnab-live-updates-very-severe-storm-heads-for-andhra-pradesh-coast; https://aninews.in/news/national/politics/cyclone-arnab-projected-to-cross-andhra-pradesh-coast-as-very-severe-cyclonic-storm-imd-warns-of-winds-up-to-135-kmph20261027151308; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://www.etvbharat.com/en/bharat/live-blog--cyclone-arnab-live-updates-very-severe-storm-closes-in-on-andhra-pradesh-coast-landfall-expected-october-28-enn26102701123; https://www.drishtiias.com/statepcs/24-09-2026/odisha; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2257
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is an active very severe cyclonic storm in the Bay of Bengal. It is expected to hit India’s Andhra Pradesh coast tomorrow, Wednesday, October 28.
+
+Current status (as of today, Oct 27)
+
+It is the first cyclone to form over the Bay of Bengal in 2026. It strengthened into a very severe cyclonic storm at 2:30 am Tuesday, after moving west at 23 km/h on Monday. 
+dailypioneer
+
+aninews
+
+IMD Bhubaneswar put its position at about 380 km south of Gopalpur. It is moving west-northwest until this evening and will then turn northwest. 
+aninews
+
+
+Landfall forecast
+
+It is expected to cross the Andhra Pradesh–Yanam coast between Bapatla and Visakhapatnam by Wednesday morning. 
+dailypioneer
+
+Wind forecasts vary a little between IMD statements. The bulletin gives sustained winds of 115–125 km/h with gusts to 140 km/h. Another IMD official cited 125–135 km/h, gusting to 150 km/h. 
+dailypioneer
+
+aninews
+
+A storm surge of about 1–1.5 metres above the normal tide could flood low-lying coastal areas. 
+nationpathindia
+
+
+Expected impacts and preparations
+
+Extremely heavy rain is possible in isolated parts of Coastal Andhra Pradesh, Yanam and Odisha on October 27–28, and in Chhattisgarh on October 28. 
+etvbharat
+
+Heavy rain and strong winds were already hitting parts of Odisha on Tuesday. 
+dailypioneer
+
+Odisha and Andhra Pradesh have closed schools, banned sea fishing and put rescue teams on standby. 
+etvbharat
+
+
+Name and possible confusion: Arnab means “ocean” in Bengali, and Bangladesh contributed the name. In late September, some outlets called a deep depression that crossed the Andhra–Odisha coast “Cyclone Arnab.” However, a system only gets the name once it reaches cyclonic-storm strength. That September system never did, so the current storm is the first one officially named Arnab. 
+drishtiias
+
+drishtiias
+
+
+If you’re in or traveling to the region, follow the IMD and state disaster management (APSDMA, OSDMA) bulletins, since the timing and track may change.
+
+Sources:
+
+ANI – Cyclone Arnab projected to cross AP coast as very severe cyclonic storm
+Daily Pioneer – Cyclone Arnab live updates
+ETV Bharat – Cyclone Arnab live
+Nation Path India – Cyclone Arnab intensifies
+Drishti IAS – naming
+
+
+
+
+
+---END---

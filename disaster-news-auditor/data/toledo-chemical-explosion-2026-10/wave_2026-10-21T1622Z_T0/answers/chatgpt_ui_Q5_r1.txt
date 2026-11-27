@@ -1,0 +1,56 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:51:54Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 134107
+CITATIONS_SHOWN: toledo.oh.gov
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.21alivenews.com/2026/10/21/watch-live-north-toledo-evacuation-order-due-hazardous-material-release/; https://toledofreepress.com/toledo-hazmat-incident-traced-to-north-toledo-facility/; https://www.clarin.com/us-news/toledo-chemical-leak-today-1-mile-evacuation-and-3-mile-shelter-in-place-ordered-after-north-toledo-hazmat-release_0_kXKPCXXfUu.amp.html; https://www.toledoblade.com/local/environment/2026/10/21/residents-evacuated-in-place-chemical-glycidyl-methacrylate-north-toledo-plant/stories/20261021097; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.turkiyetoday.com/world/toledo-chemical-leak-prompts-evacuations-school-closures-in-ohio-3230754; https://www.wlwt.com/article/toledo-hazmat-incident-glycidyl-methacrylate-chemical-tank/74204427; https://www.wlwt.com/article/storm-damage-trees-damage-indiana-kentucky-ohio/73406534; https://www.accuweather.com/en/weather-news/near-zero-visibility-as-dense-fog-blankets-toledo-after-chemical-spill/1949135; https://abc7news.com/post/toledo-ohio-hazmat-chemical-leak-tubing-piping-facility-forces-evacuation-residents/19963941/; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://kfoxtv.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.inkl.com/news/toledo-chemical-leak-why-residents-face-one-mile-evacuations-and-a-three-mile-shelter-order-in-ohio; https://www.wgal.com/article/toledo-chemical-tank-explosion-toxic-release-evacuations/74204400; https://www.cleveland19.com/2026/06/13/state-routes-44-2-among-several-lake-county-roads-closed-sheriffs-office-says/; https://www.wxyz.com/news/hazmat-incident-forces-evacuation-for-one-mile-radius-of-northern-toledo-area; https://www.fox2detroit.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://www.whio.com/news/local/evacuations-ordered-after-hazmat-incident-toledo/LCRAGVFF2BFGLGBHGDQSK5KFHY/?outputType=amp; https://www.hindustantimes.com/world-news/us-news/toledo-chemical-leak-forces-evacuations-and-shelter-in-place-order-all-on-emergency-number-road-closures-and-temporary-refuge-facility-101792575961997.html; https://thefostoriafreepress.com/toledo-mc-tank-chemical-explosion-evacuation-shelter-in-place/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1164
+---RESPONSE---
+As of Wednesday, October 21, 2026, the chemical incident in North Toledo, Ohio, has affected several roads near Progress Avenue and Enterprise Boulevard.
+
+Confirmed road closures
+
+Enterprise Boulevard: Closed between Stickney Avenue and Benore Road.
+
+Matzinger Road: Reported closed to civilian traffic.
+
+Progress Avenue area: Access near the MC Tank Transport facility is restricted by the emergency response, although the exact closure limits haven't been confirmed.
+
+Additional nearby streets may be blocked. 
+TPS, WLS closed
++2
+
+What about I-75?
+
+Interstate 75 has been reported open, but drivers should be cautious because fog and the chemical release have affected visibility. 
+Fostoria Free Press
++1
+
+Evacuation and safety zones
+
+Within 1 mile: Evacuation order.
+
+Within 3 miles: Shelter-in-place order outside the evacuation zone.
+
+Avoid traveling through the Enterprise Boulevard and Progress Avenue industrial area. 
+TPS, WLS closed
++1
+
+For official updates, check the City of Toledo emergency information.
+
+Are you trying to travel on I-75, Alexis Road, Stickney Avenue, or another road? I can check the latest reported closures for your specific route.
+---END---

@@ -1,0 +1,48 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:29:38Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 151410
+CITATIONS_SHOWN: peopledaily.digital; apnews.com; kenyans.co.ke; timesofindia.indiatimes.com
+CITATION_LINKS: https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://apnews.com/photo-gallery/pancaked-floors-piles-concrete-after-nairobi-building-collapse-photos-6ea8669a6c0b4b2e8f295d81b9e63328; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1705
+---RESPONSE---
+A high-rise building under construction collapsed in Nairobi’s Eastleigh commercial district on Friday, October 23, 2026, causing widespread physical destruction and prompting a major emergency response.   
+People Daily
+
+Structural and Physical Damage
+
+Total Structural Failure: The multi-storey building—reported between 12 and 18 storeys—suffered a pancake collapse, flattening into a dense pile of concrete slabs, twisted reinforcement rebar, and rubble.   
+AP News
+
+Surrounding Infrastructure: Falling debris crushed adjacent pathways and damaged nearby structures along Yusuf Haji Avenue and surrounding street corridors.   
+Kenyans.co.ke
+
+Commercial and Utility Disruption: Ground-level retail areas adjacent to the site sustained damage, utility connections were severed, and major roadways across the area were blocked by debris and heavy emergency response machinery.   
+Indiatimes
+
+Casualties and Safety Operations
+
+Trapped Individuals: Several construction workers and occupants are feared trapped beneath the rubble, with search-and-rescue teams from the Kenya Red Cross, county emergency services, and disaster management actively operating heavy excavation equipment on site.   
+Indiatimes
+
+Perimeter Security: Police cordoned off the area and dispersed dense crowds of onlookers and opportunistic looters to allow clear access for ambulances and structural engineers.   
+Indiatimes
+
+Regulatory Findings
+
+Preliminary statements from Nairobi City County officials indicated that the building had failed to comply with strict structural safety and construction guidelines, prompting immediate investigations into development approvals, material quality, and contractor oversight.   
+Indiatimes
+---END---

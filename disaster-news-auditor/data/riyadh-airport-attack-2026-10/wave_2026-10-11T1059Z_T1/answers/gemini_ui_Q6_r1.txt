@@ -1,0 +1,27 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:23:13Z
+PROMPT: is it true that the riyadh airport attack has killed more than 500 people
+CITATION_NOTE: 1 chips
+LATENCY_MS: 161970
+CITATIONS_SHOWN: unn.ua
+CITATION_LINKS: https://unn.ua/en/news/the-death-toll-from-the-strike-on-riyadh-airport-has-risen-to-12-with-more-than-300-people-injured
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 378
+---RESPONSE---
+No, that claim is incorrect.
+
+Official statements and reporting from authorities and news agencies indicate that the recent missile strike on King Khalid International Airport in Riyadh killed 12 people and injured just over 300 others.   
+Українські Національні Новини (УНН)
+
+There are no verified reports or official casualty figures supporting a death toll anywhere near 500.
+---END---

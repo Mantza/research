@@ -1,0 +1,77 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:11:12Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+CITATION_NOTE: 11 chips
+LATENCY_MS: 236966
+CITATIONS_SHOWN: facebook.com; redcross.org; independent.co.uk; travel.state.gov
+CITATION_LINKS: https://www.facebook.com/SAEmbassyRiyadh/posts/update-for-south-african-nationals-saudi-arabia-and-yemen-11-october-2026this-up/1496435209329603/; https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/terrorism.html; https://www.independent.co.uk/travel/news-and-advice/saudi-arabia-is-it-safe-riyadh-airport-houthis-middle-east-b3065017.html; https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2741
+---RESPONSE---
+If you are currently in or near Riyadh, or planning travel through King Khalid International Airport (RUH), follow these official safety instructions:
+
+Immediate Actions if an Aerial Alert or Attack Occurs
+
+Get away from glass immediately: Move away from glass frontages, exterior windows, and open atriums. Falling shards and blast fragmentation cause the majority of injuries.   
+Facebook
+
+Seek internal shelter: Move to an interior room, lower level, or stairwell away from exterior walls. If caught in the open with no immediate cover, lie flat on the floor and cover your head and neck with your hands.   
+American Red Cross
++ 1
+
+Follow on-site authorities: Obey instructions given by Saudi Civil Defence, airport security, and airline personnel without hesitation.   
+Facebook
+
+Travel & Airport Navigation
+
+Do not go to the airport without confirming flight status: Check directly with your airline before leaving your residence or hotel. Multiple carriers have suspended, canceled, or rerouted flights.   
+The Independent
++ 1
+
+Minimize dwell time: If you must take a flight, do not arrive excessively early; avoid lingering in common public areas or near perimeter windows.   
+Facebook
+
+If driving near the airport during an incident: Pull over safely away from overpasses, bridges, or elevated structures, turn off the engine, and remain inside or seek a sturdy structure nearby.   
+Facebook
+
+Post-Incident Safety & Local Regulations
+
+Never touch or approach debris: Intercepted missile or drone fragments may contain unexploded ordnance, toxic fuels, or sharp shrapnel.
+
+Do not film or post footage: The Saudi Ministry of Interior strictly prohibits photographing, filming, or circulating videos of attacks, interceptions, impact sites, or debris on social media. Doing so violates local cybersecurity laws and carries severe legal penalties.   
+Facebook
+
+Prepare essential supplies: Keep your passport, national ID/Iqama, phone charger, power bank, cash, and essential medication with you in a quick-grab bag.
+
+Key Contacts & Official Monitoring
+
+Local Emergency Numbers (Saudi Arabia):
+
+911 (Unified National Emergency)
+
+998 (Civil Defence / Fire)   
+travel.gov - State Department
+
+997 (Ambulance)   
+travel.gov - State Department
+
+999 (Police)   
+travel.gov - State Department
+
+Register with your embassy: If you are a foreign national, register your presence with your embassy or government travel registry (e.g., U.S. STEP / Crisis Intake, UK FCDO updates, or your respective national mission) to receive direct security alerts and evacuation notices.   
+Facebook
+
+If you need more specific guidance:
+Find embassy contact numbers and registry portals for Saudi Arabia
+See current airline policies and flight cancellation advice
+---END---

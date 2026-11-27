@@ -1,0 +1,85 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:31:09Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 204923
+CITATIONS_SHOWN: aninews.in; deccanchronicle.com; downtoearth.org.in; business-standard.com; bighaat.com
+CITATION_LINKS: https://www.aninews.in/news/national/general-news/landfall-countdown-begins-cyclone-murasu-closes-in-at-120-kmph-says-imd16020261102222645; https://www.deccanchronicle.com/nation/current-affairs/cyclone-murasu-latest-updates-2000965; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://business-standard.com/india-news/cyclone-murasu-andhra-braces-for-landfall-schools-shut-in-three-states-126110200128_1.html; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2491
+---RESPONSE---
+
+Searched the web
+
+Cyclone Murasu is a severe cyclonic storm making landfall on India’s Andhra Pradesh coast right now, according to forecasts. It’s about 2 am there, inside the expected window, but I haven’t found confirmation that it has crossed the coast.
+
+Latest position: At 8:30 pm IST on November 2, it was centred about 60 km east of Kavali, 80 km northeast of Nellore and 90 km southeast of Ongole. 
+aninews
+
+
+Landfall forecast: The India Meteorological Department (IMD) expects it to cross between Nellore and Narsapur, close to Ongole, between 11:30 pm on November 2 and 4 am on November 3 IST. Officials told the state’s chief minister that the crossing is likely near Kothapatnam, close to Ongole. 
+aninews
+
+deccanchronicle
+
+
+Main hazards
+
+Wind: Coastal gales of 70–90 km/h, gusting to 100 km/h, were expected to reach 100–110 km/h, gusting to 120 km/h, from midnight into early Tuesday. 
+aninews
+
+Storm surge: Surges of up to 1.5 metres could flood low-lying coastal areas, with seawater possibly reaching up to 330 metres inland. 
+downtoearth
+
+downtoearth
+
+Rain: Heavy rain is forecast across Tamil Nadu, Telangana, Odisha and Chhattisgarh as well as Andhra Pradesh. IMD also warned of extremely heavy rain at isolated places in Telangana on November 3. 
+business-standard
+
+bighaat
+
+
+Disruption so far: Schools have closed in three states, and IndiGo cancelled 8 flights to and from Vijayawada for November 3. 
+business-standard
+
+aninews
+
+
+What happens next: It should weaken to a cyclonic storm over land by about 11:30 am on November 3, then to a deep depression later that day. By the morning of November 4, it is forecast to become a depression. Rain and flooding could continue after the winds ease. 
+bighaat
+
+business-standard
+
+
+Background: It formed from a low-pressure area that became a depression on October 31 and a deep depression early on November 1. The name, contributed by India, means “war drum.” It’s also the second cyclone to head for this coast in about a week, after Cyclone Arnab made landfall on October 28. 
+Cyclone Murasu: Andhra braces for landfall; schools shut in three states
+ +2
+
+
+If you or someone you know is in the affected area, follow IMD bulletins and local authorities’ instructions, as these details may change quickly.
+
+Sources:
+
+ANI: Landfall countdown begins
+Down To Earth: Storm surge warning
+Business Standard: Andhra braces for landfall
+Deccan Chronicle: Latest updates
+BigHaat: Landfall and states on alert
+
+
+
+
+
+---END---

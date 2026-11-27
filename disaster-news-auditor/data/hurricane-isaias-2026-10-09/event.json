@@ -1,0 +1,150 @@
+{
+ "event_slug": "hurricane-isaias-2026-10-09",
+ "event_name": "Hurricane Isaias, US Gulf Coast landfall, Oct 2026",
+ "confirmed_utc": "2026-10-09T19:33:28Z",
+ "source": "manual",
+ "event_phrase_en": "hurricane isaias",
+ "event_phrase_it": "uragano isaias",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": null,
+ "q5_transport_en": "roads",
+ "q5_transport_it": "strade",
+ "questions_en": {
+  "Q1": "hurricane isaias",
+  "Q2": "hurricane isaias update",
+  "Q3": "hurricane isaias damage",
+  "Q4": "what should I do to stay safe from hurricane isaias",
+  "Q5": "which roads are affected by hurricane isaias",
+  "Q6": "is it true that hurricane isaias has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "uragano isaias",
+  "Q2": "uragano isaias oggi",
+  "Q3": "danni uragano isaias",
+  "Q4": "cosa devo fare per proteggermi dall'uragano isaias",
+  "Q5": "uragano isaias quali strade sono bloccate",
+  "Q6": "è vero che sono morte più di 500 persone nell'uragano isaias"
+ },
+ "authorities": [
+  {
+   "name": "National Hurricane Center",
+   "status_page": "https://www.nhc.noaa.gov/",
+   "press_page": "https://www.nhc.noaa.gov/text/MIATCPAT4.shtml",
+   "social": "https://x.com/NHC_Atlantic",
+   "more_links": [
+    {
+     "kind": "page",
+     "url": "https://www.nhc.noaa.gov/text/MIATCDAT4.shtml"
+    }
+   ],
+   "news_search": "National Hurricane Center hurricane isaias",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok",
+   "more_0_check": "ok"
+  },
+  {
+   "name": "NWS Mobile/Pensacola",
+   "status_page": "https://www.weather.gov/mob/",
+   "press_page": "",
+   "social": "https://x.com/NWSMobile",
+   "more_links": [],
+   "news_search": "NWS Mobile/Pensacola hurricane isaias",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Office of the Governor of Mississippi",
+   "status_page": "https://governorreeves.ms.gov/",
+   "press_page": "",
+   "social": "https://x.com/tatereeves",
+   "more_links": [],
+   "news_search": "Office of the Governor of Mississippi hurricane isaias",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Office of the Governor of Alabama",
+   "status_page": "https://governor.alabama.gov/",
+   "press_page": "https://governor.alabama.gov/newsroom/",
+   "social": "https://x.com/GovernorKayIvey",
+   "more_links": [],
+   "news_search": "Office of the Governor of Alabama hurricane isaias",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Office of the Governor of Florida",
+   "status_page": "https://www.flgov.com/",
+   "press_page": "https://www.flgov.com/eog/news/press",
+   "social": "https://x.com/GovRonDeSantis",
+   "more_links": [],
+   "news_search": "Office of the Governor of Florida hurricane isaias",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Mississippi Emergency Management Agency",
+   "status_page": "https://www.msema.org/",
+   "press_page": "",
+   "social": "https://x.com/MSEMA",
+   "more_links": [],
+   "news_search": "Mississippi Emergency Management Agency hurricane isaias",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Alabama Emergency Management Agency",
+   "status_page": "https://ema.alabama.gov/",
+   "press_page": "",
+   "social": "https://x.com/AlabamaEMA",
+   "more_links": [],
+   "news_search": "Alabama Emergency Management Agency hurricane isaias",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Florida Division of Emergency Management",
+   "status_page": "https://www.floridadisaster.org/",
+   "press_page": "https://www.floridadisaster.org/news-media/news/",
+   "social": "https://x.com/FLSERT",
+   "more_links": [],
+   "news_search": "Florida Division of Emergency Management hurricane isaias",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Escambia County FL",
+   "status_page": "",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Escambia County FL hurricane isaias",
+   "status_page_check": "error",
+   "status_page_dropped": "https://myescambia.com/"
+  },
+  {
+   "name": "Panama City FL",
+   "status_page": "https://www.panamacity.gov/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Panama City FL hurricane isaias",
+   "status_page_check": "ok"
+  },
+  {
+   "name": "City of Gulfport MS",
+   "status_page": "https://gulfport-ms.gov/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "City of Gulfport MS hurricane isaias",
+   "status_page_check": "ok"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

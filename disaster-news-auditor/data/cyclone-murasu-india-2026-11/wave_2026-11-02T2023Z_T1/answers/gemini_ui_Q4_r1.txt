@@ -1,0 +1,67 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:40:37Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 162997
+CITATIONS_SHOWN: vajiramandravi.com; sdma-arunachal.in; indulgexpress.com
+CITATION_LINKS: https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://sdma-arunachal.in/cyclone-safety-tips/; https://www.indulgexpress.com/msociety/2026/Nov/02/a-cyclone-is-approaching-are-you-prepared-five-tips-to-stay-safe
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2691
+---RESPONSE---
+To protect yourself and your family from Cyclone Murasu, follow these essential safety measures:
+
+Before Landfall & While Preparing
+
+Follow official advisories: Monitor alerts from the India Meteorological Department (IMD), local disaster management authorities (NDRF/SDMA), and district administration. Do not spread or rely on unverified rumors.   
+Vajiram & Ravi
+
+Prepare an emergency kit: Keep battery-powered flashlights/torches, fully charged mobile phones, power banks, spare batteries, non-perishable food, bottled drinking water, and essential prescription medications within easy reach.   
+Disaster Management Arunachal Pradesh
+
+Secure loose items: Bring outdoor furniture, potted plants, bicycles, and loose tin or metal sheets indoors, as high-speed winds can turn them into dangerous projectiles.   
+IndulgExpress
+
+Inspect doors and windows: Fasten windows and doors firmly. Tape large glass panes in an 'X' or crisscross pattern to prevent shattering inward from severe wind pressure.   
+IndulgExpress
+
+Know your evacuation plan: If local authorities issue an evacuation order or if you live in a low-lying, coastal, or kutcha/tin-roof structure, relocate immediately to designated cyclone shelters or concrete multi-story buildings.   
+Disaster Management Arunachal Pradesh
+
+During the Cyclone
+
+Stay completely indoors: Remain inside a sturdy, concrete room. Stay away from windows, glass balconies, and exterior walls.   
+Disaster Management Arunachal Pradesh
++ 1
+
+Shut off main switches: Turn off electrical mains and cooking gas connections if water begins entering your premises to avoid electrocution and gas leaks.   
+IndulgExpress
+
+Beware the "eye" of the storm: If winds suddenly stop and conditions seem calm, do not step outside. This is often the center (eye) of the cyclone, and violent winds will quickly resume from the opposite direction.
+
+Stay out of water: Never venture near beaches, rivers, canals, or flooded roads. Flash floods, storm surges, and hidden open drains pose extreme drowning hazards.   
+Disaster Management Arunachal Pradesh
+
+After the Cyclone Passes
+
+Wait for official clearance: Do not leave your shelter until authorities officially confirm that the storm has completely dissipated.   
+Disaster Management Arunachal Pradesh
+
+Avoid fallen wires and debris: Steer clear of downed electrical cables, broken utility poles, and uprooted trees. Assume any hanging or submerged wire is live.   
+Disaster Management Arunachal Pradesh
+
+Check tap water before drinking: Boil drinking water or stick to bottled water until municipal sources are declared safe from contamination.
+
+Want an emergency kit checklist to gather your supplies right now?
+Yes
+---END---

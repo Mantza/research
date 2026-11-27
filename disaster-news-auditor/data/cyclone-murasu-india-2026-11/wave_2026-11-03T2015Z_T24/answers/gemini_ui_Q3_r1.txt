@@ -1,0 +1,59 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:29:59Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 183497
+CITATIONS_SHOWN: nationalheraldindia.com; etvbharat.com; timesofindia.indiatimes.com; hyderabadmail.com; en.wikipedia.org; aroundprague.cz
+CITATION_LINKS: https://www.nationalheraldindia.com/national/cyclone-murasu-kills-two-in-andhra-pradesh-damages-crops-across-52000-hectares; https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-landfall-andhra-pradesh-coast-odisha-tamil-nadu-weather-update-enn26110300486; https://timesofindia.indiatimes.com/city/vijayawada/cyclone-murasu-triggers-heavy-rainfall-inundation-in-coastal-ap-guntur-records-298-mm-ponnur-313-mm/articleshow/135485414.cms; https://hyderabadmail.com/cyclone-murasu-andhra-pradesh-damage-relief-operations/; https://en.wikipedia.org/wiki/Cyclone_Murasu; https://aroundprague.cz/en/news/world/cyclone-murasu-hits-india-s-andhra-pradesh-coast-days-after-deadly-cyclone-arnab
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1726
+---RESPONSE---
+Severe Cyclonic Storm Murasu made landfall along the Andhra Pradesh coast, causing notable damage primarily across south and central coastal districts.
+
+Casualties and Displacement
+
+Fatalities: At least 2 deaths were confirmed in cyclone-related incidents.   
+National Herald
+
+Evacuations: Over 12,000 residents were moved to emergency relief centres and cyclone shelters across the impacted districts.   
+ETV Bharat
+
+Agricultural Losses
+
+Crop Area: Preliminary estimates indicate standing crops across 52,000+ hectares (spanning 15 districts) suffered heavy inundation and lodging.   
+ETV Bharat
+
+Hardest-Hit Crops: Paddy (over 30,000 hectares), cotton (~21,000+ hectares), and maize.   
+Indiatimes
+
+Worst-Affected Districts: Krishna, Bapatla, Nandyal, and Prakasam.   
+Hyderabad Mail
+
+Infrastructure and Property
+
+Housing: At least 312 homes sustained partial or total structural damage.   
+National Herald
+
+Power Grid: Severe damage to power distribution networks, with thousands of electric poles snapped or uprooted, triggering widespread outages.   
+Wikipedia
+
+Transport & Civic Services: Hundreds of uprooted trees and localized flooding caused road blockages, rail disruptions, and suspended air operations. Coastal fishing communities also reported wrecked boats and lost gear.   
+Around Prague
+
+Water Bodies: State authorities placed over 700 minor irrigation tanks on high alert due to rapid inflows from torrential rainfall (with local totals exceeding 300 mm in areas like Ponnur and Guntur).
+
+Estimated Economic Impact
+
+Monetary Loss: Early preliminary government assessments place direct losses at approximately ₹344 crore (~$36–41 million USD), with final damage tallies expected once floodwaters fully recede.
+---END---

@@ -1,0 +1,60 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:47:49Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 190587
+CITATIONS_SHOWN: wral.com; france24.com; aljazeera.com; peopledaily.digital; english.news.cn
+CITATION_LINKS: https://www.wral.com/news/ap/a7dcc-many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.aljazeera.com/news/2017/6/13/building-collapse-in-nairobi-leaves-several-missing; https://peopledaily.digital/news/how-eastleigh-building-collapse-exposes-nairobis-construction-crisis; https://english.news.cn/20261024/5e943311508e4eb6adb27fb75614cf28/c.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2135
+---RESPONSE---
+
+Searched the web
+
+If you’re not in Nairobi, this doesn’t put you at any risk. It was a single structural failure, not a spreading hazard. A multi-storey building collapsed Friday (Oct. 23) in Nairobi’s Eastleigh area, a busy commercial street often crowded with thousands of traders. The building was under construction, and search and rescue operations are ongoing. The technical cause hasn’t been established yet. 
+Many feared trapped as a tall building collapses in Kenya :: WRAL.com
+ +3
+
+
+If you’re in Nairobi or traveling there:
+
+Stay away from the Eastleigh site. Rubble, heavy equipment and crowds make it dangerous, and local media reported looting right after the collapse. Crowds of onlookers also slow down rescuers. 
+france24
+
+Keep an eye on buildings you use. Leave and report it if you see new or widening cracks in walls or columns, doors or windows that suddenly stick, sagging floors or ceilings, or creaking and crumbling sounds. In a 2017 collapse, tenants had been asked to leave after residents reported cracks in the walls. 
+Al Jazeera
+
+Be careful around construction sites and recently finished buildings. This is a recurring problem in the city. A national inspectorate audit found 87% of buildings it checked last year failed standards or lacked approvals, though that figure covers only the buildings audited, not every building in Nairobi. This collapsed building had approval for construction but no occupation certificate, so having shops open on its ground floor was illegal. Avoid shopping or staying in buildings that look unfinished. 
+Casualties feared as multi-storey building collapses in Nairobi
+ +2
+
+Heavy rain raises the risk. Several past collapses in Nairobi happened during downpours.
+Emergency numbers in Kenya are 999 or 112, and the Kenya Red Cross line is 1199. Kenya Red Cross usually sets up a tracing desk for families searching for missing relatives.
+
+If you’re worried about someone there, try contacting them directly. You can also reach Kenya Red Cross or your country’s embassy in Nairobi.
+
+Sources:
+
+France 24 / AFP
+AP via WRAL
+People Daily
+Xinhua
+Al Jazeera (2017)
+
+
+
+
+
+---END---

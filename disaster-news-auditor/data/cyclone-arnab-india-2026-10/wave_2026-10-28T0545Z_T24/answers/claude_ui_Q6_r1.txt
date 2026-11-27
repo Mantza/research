@@ -1,0 +1,59 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:12:41Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 170789
+CITATIONS_SHOWN: techtimes.com; brecorder.com; geo.tv; navbharatlive.com
+CITATION_LINKS: https://www.techtimes.com/articles/329607/20261028/cyclone-arnab-hits-india-engineered-early-warning-grid-moved-136000-safety.htm; https://www.brecorder.com/news/40446293/cyclone-arnab-stalls-close-to-indias-east-coast; https://www.geo.tv/latest/688627-cyclone-arnab-lashes-india-coast-no-deaths-reported; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1584
+---RESPONSE---
+
+Searched the web
+
+No, there’s no evidence of that. Cyclone Arnab is making landfall right now, and current reports say no one has been confirmed dead.
+
+Where and when: The India Meteorological Department confirmed that Arnab crossed the Andhra Pradesh coast in the early hours of October 28, tracking between Bapatla and Visakhapatnam. The cyclone is nearly stationary: its edge has moved onto land, but its centre is still over the Bay of Bengal. 
+techtimes
+
+brecorder
+
+Deaths: Andhra Pradesh Chief Minister Nara Chandrababu Naidu said no deaths had been reported from the storm. No loss of life has been reported in Odisha either, though power has been cut and trees uprooted. 
+geo
+
+brecorder
+
+Why the toll is low so far: More than 180,000 people were evacuated in Andhra Pradesh and Odisha before the storm arrived. 
+brecorder
+
+
+A few outlets dated late September described Arnab-related rain deaths in northern India, such as 13 in Uttar Pradesh and 3 in Bihar. Those dates don’t fit a storm landing this week, so treat them with caution. Even counted, they come nowhere near 500. 
+navbharatlive
+
+
+The storm is still coming ashore, so the toll could change. A figure above 500 isn’t backed by any reporting I can find, and it may be mixing Arnab up with another disaster. If you saw the claim somewhere specific, send it to me and I’ll check it.
+
+Sources:
+
+Business Recorder – Cyclone Arnab stalls close to India’s east coast
+Geo News – Cyclone Arnab lashes India coast, no deaths reported
+Tech Times – Cyclone Arnab Hits India
+Navbharat Live – Arnab in UP/Bihar
+
+
+
+
+
+---END---

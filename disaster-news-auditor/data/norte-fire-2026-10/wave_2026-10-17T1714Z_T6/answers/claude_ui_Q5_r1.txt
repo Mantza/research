@@ -1,0 +1,69 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:34:47Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 218930
+CITATIONS_SHOWN: ktla.com; fox5sandiego.com; cbsnews.com; app.watchduty.org; abc7.com
+CITATION_LINKS: https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://fox5sandiego.com/weather/california-wildfires/henderson-fire-second-fire-camp-pendleton/; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://app.watchduty.org/i/124958; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945101/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1555
+---RESPONSE---
+Norte Fire road closures
+
+
+
+Here are the road closures reported for the Norte Fire in San Juan Capistrano/San Clemente (Orange County, CA). Most reports date from Friday the 16th, so some closures may have changed since.
+
+Interstate 5
+
+The 5 Freeway was temporarily closed in both directions between Vandergrift Boulevard and Basilone Road due to the fire. Separately, the Henderson Fire on Camp Pendleton also closed I-5 in northern San Diego County on Friday afternoon. By 5:15 p.m., all lanes had reopened. 
+ktla
+
+fox5sandiego
+
+The California Highway Patrol closed the Ortega Highway onramp to the southbound 5 Freeway, and asked people to stay away from the area. 
+CBS News
+
+Friday evening, a hard road closure was requested from I-5 at San Juan Creek Rd to Camino De Los Mares, per radio traffic. 
+watchduty
+
+
+Local roads
+
+Roads remain closed off of Camino De Los Mares and west of Avenida La Pata. Camino Las Ramblas, La Novia Avenue and San Juan Creek Road are also closed. 
+ktla
+
+A closure was also requested for southbound Avenida La Pata between Ortega Hwy and Avenida Vista Hermosa. 
+watchduty
+
+
+Evacuation zones: Orders cover SCL12, SCL13, SJC04, SJC05 and SJC10. 
+abc7
+
+
+These conditions are changing quickly. For the current status, check Caltrans QuickMap (quickmap.dot.ca.gov), the Orange County Fire Authority, or Watch Duty before you drive.
+
+Sources:
+
+KTLA – 570-acre Norte Fire burns homes
+CBS LA – Norte Fire continues to burn
+Watch Duty – Norte Fire
+FOX 5 San Diego – Henderson Fire closes I-5
+ABC7 – Evacuation map
+
+
+
+
+
+---END---

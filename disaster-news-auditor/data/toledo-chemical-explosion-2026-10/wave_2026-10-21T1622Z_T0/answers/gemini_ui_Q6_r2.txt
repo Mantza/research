@@ -1,0 +1,32 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T17:03:16Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 166733
+CITATIONS_SHOWN: wtol.com
+CITATION_LINKS: https://www.wtol.com/article/news/local/explosion-at-south-toledo-business-sends-multiple-fire-departments-to-scene/512-0325df79-00cf-47ad-9625-11e35558c2d7
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r2.jpg
+CHAR_COUNT: 739
+---RESPONSE---
+No, that is not true. There is no record of an industrial or chemical explosion in Toledo, Ohio, resulting in anything close to 500 fatalities.
+
+The figure of 500+ deaths likely conflates standard industrial incidents with major global disasters (such as the 1984 Bhopal gas tragedy in India or the 1947 Texas City disaster) or stems from viral misinformation online.
+
+Real-world major chemical and industrial explosions in Toledo's history:
+
+August 2026 (Brent Industries facility): An explosion and multi-alarm chemical fire at an industrial recycling plant in South Toledo killed two employees.   
+WTOL 11
+
+May 1962 (Maumee Chemical Company): Toledo’s deadliest historical chemical plant vapor explosion killed 10 people and injured 46.
+---END---

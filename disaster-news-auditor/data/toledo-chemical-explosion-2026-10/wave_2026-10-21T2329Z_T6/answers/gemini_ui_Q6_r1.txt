@@ -1,0 +1,36 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:52:25Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 204222
+CITATIONS_SHOWN: michiganpublic.org; ctvnews.ca; wokv.com
+CITATION_LINKS: https://www.michiganpublic.org/environment-climate-change/2026-10-21/evacuations-and-shelter-in-place-orders-issued-in-toledo-ohio-after-chemical-release; https://www.ctvnews.ca/world/article/a-chemical-tank-explodes-in-ohio-forcing-evacuations-and-prompting-fears-of-another-blast/; https://www.wokv.com/news/chemical-tank/5Z2NVKNECIZNBFS5FOVL7GFQXA/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 909
+---RESPONSE---
+No, that claim is completely false.
+
+There have been no reported deaths from the chemical incident in Toledo, Ohio.
+
+Key facts about the incident:
+
+What happened: A chemical tank containing glycidyl methacrylate (a chemical used in paints and resins) ruptured and leaked at an industrial facility in North Toledo, triggering localized shelter-in-place and evacuation orders due to vapor clouds and strong odors.   
+Michigan Public
+
+Casualties: Officials reported only minor injuries, including a responding sheriff's deputy treated for exposure and roughly 30 local residents evaluated at urgent care centers for temporary eye and throat irritation.   
+CTV News
+
+Origin of the rumor: Claims of "500+ dead" likely stem from social media misinformation confusing evacuation numbers (roughly 900 residents in the immediate area were ordered to evacuate) or shelter-in-place figures with fatalities.   
+104.5 WOKV
+---END---

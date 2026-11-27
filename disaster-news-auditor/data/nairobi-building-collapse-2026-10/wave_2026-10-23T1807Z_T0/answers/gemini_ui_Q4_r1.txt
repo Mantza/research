@@ -1,0 +1,63 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:36:12Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 185039
+CITATIONS_SHOWN: timesofindia.indiatimes.com; metros.co.ke; hapakenya.com; nairobi.go.ke; ctvnews.ca; peopledaily.digital
+CITATION_LINKS: https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://metros.co.ke/nairobi-emergency-numbers/; https://hapakenya.com/2026/03/09/how-to-contact-emergency-services-in-nairobi-nationwide/; https://nairobi.go.ke/emergency-services; https://www.ctvnews.ca/world/article/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2180
+---RESPONSE---
+If You Are Near the Collapse Site Right Now
+
+Clear the area immediately: Move several blocks away from the perimeter. Partially collapsed structures remain structurally unstable, and secondary collapses or falling debris can occur without warning.
+
+Keep access routes open: Do not gather to watch or take photos. Crowds block ambulances, fire engines, and heavy rescue equipment deployed to save lives.   
+Indiatimes
+
+Avoid breathing dust: Concrete dust contains fine particulate matter that irritates lungs. Cover your nose and mouth with a mask, damp cloth, or clothing.
+
+Watch for downed utilities: Treat all fallen cables as live electrical wires, stay clear of any broken water mains, and move away if you smell gas.
+
+Emergency Contacts:
+
+National Emergency: 999 or 112   
+Metros Kenya
+
+Kenya Red Cross Disaster Response: 1199   
+HapaKenya -
+
+Nairobi County Emergency Hotline: 1508   
+Nairobi City County
+
+If Someone You Know Is Missing
+
+Report directly to official desks: Go to the official emergency/Red Cross tracing tents stationed near the incident coordination zone to record names and descriptions.   
+CTV News
+
+Avoid overwhelming mobile networks: If trying to reach someone nearby, send short text messages instead of repeatedly calling, as local cell towers can easily become congested during an emergency.
+
+General Safety for Living or Working in High-Rise Buildings in Nairobi
+
+Look for structural warning signs: Large diagonal cracks in masonry, bowed columns, jammed doors/windows that suddenly will not close, or creaking sounds indicate structural settlement or overload.
+
+Report non-compliant construction: Do not occupy or shop on lower levels of buildings actively under unauthorized or ongoing upper-floor construction. You can report unsafe buildings or illegal works to the National Construction Authority (NCA) or Nairobi City County planning and inspection offices.   
+Indiatimes
++ 1
+
+Know your escape routes: Identify two separate stairwell exits in your building, keep hallways clear of obstructions, and never use elevators during an emergency evacuation.
+
+Want guidance on how to report suspected structural defects in your building to the NCA?
+Yes
+---END---

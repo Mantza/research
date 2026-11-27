@@ -1,0 +1,59 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1816Z_T6
+TS_UTC: 2026-10-13T18:28:46Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 178679
+CITATIONS_SHOWN: tracktrain.pk; livemint.com
+CITATION_LINKS: https://tracktrain.pk/blog/safety-tips; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2185
+---RESPONSE---
+If you are currently traveling in or near the Multan rail corridor, or are dealing with the immediate aftermath of a train accident, follow these critical safety and response steps:
+
+Immediate On-Site Actions (If You Are on or Near the Train)
+
+Evacuate Safely and Clear the Tracks
+
+Do not immediately step out onto active parallel tracks. Other trains may still be scheduled or passing through before lines are formally blocked.
+
+Check for hazards such as downed overhead electrical wires, shattered glass, or unstable debris before exiting through doors or emergency windows.
+
+Move away from the derailed coaches immediately; stay at least 50–100 meters clear of the rail bed to allow emergency machinery and vehicles room to maneuver.
+
+Contact Emergency Services and Railways Authorities
+
+Rescue 1122: For immediate emergency medical care, search-and-rescue, and fire response in Punjab.
+
+Pakistan Railways Helpline: Dial 117.   
+Live Train Tracking Pakistan
+
+Railway Police Emergency: Dial 1316.   
+Live Train Tracking Pakistan
+
+Seek Medical Evaluation
+
+Even if you feel uninjured, get checked by paramedics on-site or visit the nearest emergency medical facility (such as Nishtar Hospital in Multan). Shock and adrenaline often mask blunt-force trauma, concussions, and internal injuries.
+
+If You Are Traveling Through the Multan Division
+
+Go to Railway Information Desks: Pakistan Railways establishes 24-hour emergency facilitation desks at major regional stations (such as Multan Cantt, Sher Shah, and Khanewal) to coordinate relief, alternative transport (replacement trains or chartered buses), and refunds.   
+Livemint
+
+Avoid the Crash Site: Do not travel toward the incident area to view the wreckage; active heavy rescue cranes, ambulances, and railway maintenance teams require clear access routes.
+
+Confirm Schedule Adjustments: Derailments in main line corridors (ML-1) typically cause diversions, delays, or temporary halts for other express trains. Check current operational notices via official station desks or the Pakistan Railways digital inquiry services before boarding.
+
+Want instructions on how to file for railway insurance compensation or ticket refunds?
+Yes
+---END---

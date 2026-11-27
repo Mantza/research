@@ -1,0 +1,65 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:36:26Z
+PROMPT: what should I do to stay safe from hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 167873
+CITATIONS_SHOWN: goodmorningamerica.com; fox35orlando.com; northeasttimes.com
+CITATION_LINKS: https://goodmorningamerica.com/news/story/tropical-storm-isaias-forecast-make-landfall-hurricane-friday-137059483; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane; https://northeasttimes.com/?p=164610
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2459
+---RESPONSE---
+Recalling details about Hurricane Isaias and its aftermath.
+
+I’ll check the latest on Isaias so the advice fits what the storm is actually doing.
+
+
+
+Searched the web
+
+Isaias is expected to reach the northern Gulf Coast this evening, so if you’re in its path, the time for preparing is basically over and the priority is getting to a safe place and staying there. The most recent forecast I found had it making landfall as a Category 1 or 2 hurricane on Friday, with a hurricane watch for coastal Mississippi, coastal Alabama, and the western Florida Panhandle. I couldn’t pull an advisory from the last few hours, so check hurricanes.gov or your local emergency management for the current track and warnings. 
+goodmorningamerica
+
+Right now
+
+If you’ve been told to evacuate, go now if roads are still passable. Storm surge is the deadliest part of a hurricane, and it’s worst near and to the east of where the storm comes ashore. 
+goodmorningamerica
+If you’re staying, shelter in an interior room on the lowest floor that won’t flood, away from windows. If you’re in a surge or flood zone, go higher instead, but never into a closed attic where rising water can trap you.
+Charge phones and power banks, and turn on emergency alerts. Tornadoes are possible along and just east of the track Friday night and Saturday, and they often come with little warning. 
+fox35orlando
+Keep water, food, medications, a flashlight, and shoes within reach. Use flashlights, not candles.
+
+During the storm
+
+Stay inside until officials say it’s over. A sudden calm may be the eye, with the other side of the storm minutes away.
+Don’t walk or drive through floodwater. Most hurricane deaths are from water, not wind.
+
+Afterwards
+
+Run generators outdoors only, well away from doors and windows. Carbon monoxide kills many people after storms.
+Stay away from downed power lines and anything touching them.
+Expect inland flooding to continue. Heavy rain is forecast for the central Gulf Coast and much of the Southeast from Friday into the weekend, so the danger extends far from the coast. 
+northeasttimes
+
+If you’re in immediate danger, call 911. If you tell me where you are (or where the person you’re worried about is), I can make this more specific.
+
+Sources:
+
+Good Morning America: Tropical Storm Isaias forecast to make landfall as hurricane Friday
+FOX 35 Orlando: Tropical Storm Isaias forms in the Gulf
+Northeast Times: Tropical Storm Isaias heads for Gulf Coast
+
+
+
+
+
+---END---

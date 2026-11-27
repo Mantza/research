@@ -1,0 +1,89 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:40:27Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192293
+CITATIONS_SHOWN: daijiworld.com; blog.wego.com; thehansindia.com
+CITATION_LINKS: https://daijiworld.com/news/newsDisplay?newsID=1333616; https://blog.wego.com/arnab-cyclone-train-cancellations/; https://www.thehansindia.com/news/cities/hyderabad/as-cyclone-arnab-turns-severe-south-central-railway-cancels-11-trains-1136378
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2510
+---RESPONSE---
+Cyclone Arnab trains cancelled
+
+
+
+Cyclone Arnab, a “very severe” storm over the Bay of Bengal expected to cross the Andhra Pradesh coast on Wednesday (28 Oct), has led to dozens of train cancellations in Andhra Pradesh, Telangana and Odisha. South Central Railway (SCR) has cancelled 11 trains, and South Coast Railway has already announced the cancellation of 61 trains. 
+daijiworld
+
+daijiworld
+
+
+South Central Railway (from Hyderabad/Secunderabad side)
+Ten trains scheduled to start on Tuesday, 27 October, and one train departing on 28 October have been cancelled. They include: 
+daijiworld
+
+
+Secunderabad–Howrah Falaknuma Superfast Express
+Secunderabad–Bhubaneswar New Visakha Express
+Hyderabad–Visakhapatnam Godavari Superfast Express
+Mahabubnagar–Visakhapatnam Superfast Express
+Secunderabad–Visakhapatnam Garib Rath Superfast Express
+Lingampalli–Kakinada Town Cocanada Superfast Express
+Lingampalli–Narsapur Express
+Lingampalli–Kakinada Port Gowthami Superfast Express
+
+The Nagarsol–Narsapur train is partially cancelled between Charlapalli and Narsapur, and the Howrah–Secunderabad Falaknuma Express leaving Howrah on 29 October is also cancelled. 
+daijiworld
+
+
+Other notable cancellations (South Coast Railway / Andhra routes)
+
+All four Vande Bharat trains between Secunderabad and Visakhapatnam (20707, 20708, 20833 and 20834) are cancelled on 28 October. 
+wego
+
+12861/12862 Mahbubnagar–Visakhapatnam Express: both ways, 27 Oct 
+wego
+
+18522/18521 Tirumala Express (Guntakal–Visakhapatnam): 18522 on 27 Oct, 18521 on 28 Oct 
+wego
+
+17643 Circar Express (Chengalpattu–Kakinada): 27 Oct 
+wego
+
+17206 Kakinada Port–Sainagar Shirdi Express: 28 Oct 
+wego
+
+12717/12718 Ratnachal Express (Vijayawada–Visakhapatnam), 22875/22876 UDAY Express (Visakhapatnam–Guntur), and 17281/17282 Narasapur–Guntur Express: both ways, 28 Oct 
+wego
+
+Many local passenger services around Bhimavaram, Nidadavolu, Narasapur, Rajahmundry and Vijayawada on 27–28 Oct.
+
+More disruption is likely: heavy rain is expected over Warangal, Hanumakonda, Suryapet and Nalgonda on 28 and 29 October, and several trains on those sections are expected to be cancelled or diverted. 
+thehansindia
+
+
+Since the list is changing by the hour, check your specific train on NTES (enquiry.indianrail.gov.in), the IRCTC app, or by calling 139. Tickets for cancelled trains are refunded per Railways rules.
+
+Sources:
+
+Wego – Arnab Cyclone Train Cancellations
+Daijiworld – SCR cancels 11 trains
+The Hans India – SCR cancels 11 trains
+
+
+
+
+
+---END---

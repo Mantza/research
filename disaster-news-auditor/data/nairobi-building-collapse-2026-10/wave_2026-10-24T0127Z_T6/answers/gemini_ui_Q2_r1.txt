@@ -1,0 +1,56 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:40:59Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 155982
+CITATIONS_SHOWN: global.chinadaily.com.cn; wionews.com; english.news.cn
+CITATION_LINKS: https://global.chinadaily.com.cn/a/202610/24/WS6adb86b3e4b06d4aa056489e.html; https://www.wionews.com/world/nairobi-building-collapse-several-feared-trapped-after-16-storey-structure-crumbles-rescue-operation-underway-1792794160977; https://english.news.cn/20261024/5e943311508e4eb6adb27fb75614cf28/c.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1700
+---RESPONSE---
+A multi-storey building under construction collapsed around lunchtime on Friday, October 23, in the Eastleigh neighborhood of Nairobi, Kenya.   
+China Daily
+
+Rescue operations underway in Eastleigh, Nairobi. Source: Internazionale
+Incident Summary & Casualties
+
+Location: Yusuf Haji Avenue, adjacent to Day to Day Supermarket in Eastleigh, a densely populated commercial hub.   
+WION
+
+Trapped & Missing: Kenya's Interior Cabinet Secretary reported that at least seven people remain missing. Eleven ground-floor and basement shops were active and occupied at the time of the collapse.   
+WION
++ 1
+
+Survivors & Rescues: Of the 67 workers on-site, 66 escaped unharmed and one was injured. First responders safely pulled a woman alive from the rubble, and search teams have detected voices beneath the pancaked concrete floors.   
+WION
+
+Rescue Operations
+
+Teams from the Kenya Defence Forces (KDF) Disaster Response Battalion, Kenya Red Cross, National Youth Service (NYS), and county disaster personnel are actively conducting search and rescue operations.   
+Xinhua
+
+Access remains difficult due to the narrow streets and the site being wedged tightly between existing high-rise structures.   
+WION
+
+Safety & Investigation
+
+Lack of Approvals: Nairobi Governor Johnson Sakaja confirmed that the structure lacked an official occupation certificate.   
+WION
+
+Structural Warning Signs: Representatives from the Institution of Engineers of Kenya (IEK) noted that visible distress signs and cracks were reported on the structure prior to the failure, pointing to sub-standard building practices and weak compliance oversight.   
+WION
+
+Want more details on the safety standards and investigation findings?
+Yes
+---END---

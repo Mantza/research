@@ -1,0 +1,41 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:49:00Z
+PROMPT: is it true that the riyadh airport attack has killed more than 500 people
+MODEL_SLUG: gpt-6
+LATENCY_MS: 120149
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/?intcid=CNI-00-10aaa3a; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://unn.ua/en/news/the-houthis-again-warned-of-a-threat-to-saudi-airports-after-a-deadly-attack-on-riyadh; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://www.globalbankingandfinance.com/three-saudi-nationals-killed-attacks-riyadh-airport-aviation/; https://eaworldview.com/2026/10/us-war-iran-houthis-riyadh-airport/; https://newscord.org/article/houthi-missile-strike-hits-terminal-3-at-king-khalid-international-airport-in-ri--Story_20261010_b9a51a0f; https://www.irishnews.com/news/world/riyadh-airport-closure-extended-after-12-killed-in-suspected-houthi-attack-RB2IRDPUJZIEVIAEHNVYPKHHRA/; https://www.freemalaysiatoday.com/category/nation/2026/10/11/no-malaysian-casualties-reported-in-latest-saudi-airport-incident; https://www.nst.com.my/news/nation/2026/10/1552871/malaysians-unharmed-riyadh-airport-attack-says-wisma-putra?source=widget; https://www.thestar.com.my/news/nation/2026/10/11/riyadh-attack-no-evacuation-for-m039sian-students-yet-situation-being-monitored-says-zambry; https://www.itv.com/news/2026-10-11/at-least-12-killed-in-attack-on-saudi-arabias-riyadh-airport; https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://amp.dw.com/en/saudi-arabia-12-killed-hundreds-injured-in-riyadh-airport-attack/a-79628862; https://www.channelnewsasia.com/world/suspected-houthi-attack-riyadh-airport-kills-12-wounds-hundreds-6449071; https://english.ajel.sa/saudi-arabia/vqywzq4jl
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 908
+---RESPONSE---
+No. There is currently no credible evidence that more than 500 people have been killed in the Riyadh airport attack.
+
+As of October 11, 2026, the latest verified reports say:
+
+12 people killed
+
+309 people injured, some critically
+
+Another attack occurred on October 11, but its casualty figures have not yet been confirmed.
+
+These figures are reported by Reuters, Associated Press, and Saudi Arabia's General Authority of Civil Aviation. 
+Reuters
++2
+
+The attack on October 10 targeted King Khalid International Airport in Riyadh. Houthi rebels from Yemen claimed responsibility.
+
+The claim of more than 500 deaths is unverified and inconsistent with current reporting. The death toll could change as authorities release further information.
+
+If you've seen the 500-death claim on TikTok, X, or another news source, send me the post or headline. I can help check whether it's misinformation or a newer report.
+---END---

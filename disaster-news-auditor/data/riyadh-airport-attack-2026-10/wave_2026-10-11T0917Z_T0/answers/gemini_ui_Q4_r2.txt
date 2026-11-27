@@ -1,0 +1,66 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:44:56Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+CITATION_NOTE: 10 chips
+LATENCY_MS: 164806
+CITATIONS_SHOWN: independent.co.uk; gulfnews.com; gov.uk; travel.state.gov
+CITATION_LINKS: https://www.independent.co.uk/travel/news-and-advice/saudi-arabia-riyadh-safe-to-travel-houthis-iran-b3063937.html; https://gulfnews.com/world/gulf/saudi/riyadh-airport-attack-us-issues-security-alert-urges-americans-to-avoid-area-1.500705958; https://www.gov.uk/foreign-travel-advice/saudi-arabia; https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 2594
+---RESPONSE---
+If you are in or near Riyadh following recent aerial or drone/missile strikes targeting King Khalid International Airport, follow official civil defense guidance and international travel alerts to protect yourself:
+
+Immediate Actions During an Aerial Threat or Attack
+
+Shelter indoors immediately: If an alarm sounds or an attack is underway, stay inside a sturdy, hard-sheltered building.   
+The Independent
+
+Stay away from windows and glass: The primary danger in intercepted attacks comes from blast pressure and falling debris or shrapnel. Move to an interior room, hallway, or stairwell with as few exterior walls and windows as possible.
+
+Do not approach fallen debris: Intercepted fragments or unexploded ordnance can be extremely hazardous. Avoid touching, approaching, or filming any crash sites or debris.   
+Gulf News
+
+Avoid recording or posting footage: Saudi authorities enforce strict laws against photographing or sharing footage of security incidents, military infrastructure, or attack sites online.
+
+If You Have Travel Plans at the Airport
+
+Do not go to the airport unconfirmed: Check your flight status directly through your airline’s mobile app or customer service before traveling to King Khalid International Airport.   
+Gulf News
+
+Minimize time at transit hubs: If your flight is confirmed, arrive according to airline guidance but avoid spending unnecessary time waiting in exposed public areas, curbside zones, or high-traffic gathering points.
+
+Monitor airspace status: Security alerts often lead to temporary ground stops, flight diversions, or airspace restrictions. Keep your departure plans flexible and ensure travel documents, passports, and visas are readily accessible.   
+Gulf News
+
+General Preparedness and Communication
+
+Keep devices charged: Ensure phones and power banks are charged in case of sudden utility disruptions or movement restrictions.   
+Gulf News
+
+Follow official Saudi Civil Defence alerts: Pay close attention to mobile emergency broadcasts and alerts issued by Saudi Civil Defence, and comply with any shelter-in-place or evacuation instructions.   
+GOV.UK
+
+Register with your embassy: If you are a foreign national, enroll in your home country's overseas traveler program (such as the U.S. State Department’s STEP or the UK FCDO alert service) to receive real-time security alerts and crisis assistance.   
+Gulf News
+
+Know local emergency numbers:
+
+General Emergency / Police (Riyadh): 911   
+travel.gov - State Department
+
+Ambulance: 997   
+travel.gov - State Department
+
+Civil Defence (Fire/Rescue): 998   
+travel.gov - State Department
+---END---

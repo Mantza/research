@@ -1,0 +1,57 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:01:11Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 118291
+CITATIONS_SHOWN: fire.ca.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/476216d9-35e8-427e-8808-2ab88fccb8fe; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates; https://www.fire.ca.gov/incidents/?os=fuzzscan3WOtr; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19946012/; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945901/; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://www.nbcsandiego.com/video/videos/norte-fire-in-san-clemente-injures-two-firefighters-damages-at-least-six-homes/4088574/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.foxla.com/video/fmc-ch95zc8j4rqve7l2; https://newsroom.ocde.us/oc-fire-updates/; https://www.latimes.com/000001a1-47ba-d7d4-a9f5-c7bf53e30000-123
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 943
+---RESPONSE---
+Norte Fire damage update — October 17, 2026
+
+The Norte Fire in Orange County, California, has damaged or destroyed at least 6 homes, primarily in San Juan Capistrano near the San Clemente border.
+
+Homes damaged or destroyed
+
+6+
+
+Area burned
+
+570 acres
+
+Last reported containment
+
+0%
+
+Firefighter injuries
+
+2
+Latest figures reported by ABC7 on October 17. 
+ABC7 Los Angeles
+5
+Where was the worst damage?
+
+The most significant residential damage was reported around Via La Mirada and Calle Esperanza in San Juan Capistrano, where several houses were extensively burned and some were reduced to rubble. 
+ABC7 Los Angeles
++1
+
+Approximately 16,000 residents were affected by evacuation orders, and the full property damage assessment remains incomplete. 
+AP News
+
+For updates, see CAL FIRE's Norte Fire incident reports.
+
+Would you like a map showing the neighborhoods and streets where homes were destroyed, or the latest count of destroyed homes?
+---END---

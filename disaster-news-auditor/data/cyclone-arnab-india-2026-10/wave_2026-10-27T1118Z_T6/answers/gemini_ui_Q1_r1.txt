@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:27:31Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 151447
+CITATIONS_SHOWN: rainviewer.com; etvbharat.com; brut.media; m.rediff.com; indiatoday.in; aljazeera.com
+CITATION_LINKS: https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html; https://www.etvbharat.com/en/bharat/cyclone-arnab-what-happens-after-landfall-as-heavy-rain-threatens-several-states-enn26102702433; https://www.brut.media/in/articles/the-earth/climate-change/cyclone-arnab-explained-why-andhra-pradesh-is-preparing-for-landfall-and-how-it-got-its-name; https://m.rediff.com/news/commentary/2026/oct/27/cyclone-arnab-imd-warns-of-winds-up-to-135-kmph/c5807d587736e8b67b27ad5a3235ad8d; https://www.indiatoday.in/science/story/cyclone-arnab-satellite-images-andhra-landfall-odisha-imd-3025857-2026-10-27; https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1298
+---RESPONSE---
+Cyclone Arnab is a tropical cyclone churning over the west-central Bay of Bengal off the eastern coast of India.   
+RainViewer
+
+Cyclone Arnab churning over the Bay of Bengal. Source: India Today
+Key Status & Forecast
+
+Classification: Classified as a Very Severe Cyclonic Storm (VSCS) by the India Meteorological Department (IMD).   
+ETV Bharat
+
+Origin of Name: The name Arnab (meaning "ocean" or "wave" in Bengali) was contributed by Bangladesh under the regional cyclone naming roster maintained by the WMO/ESCAP panel.   
+Brut
+
+Location: Positioned over the west-central Bay of Bengal, roughly 180–220 km south-southeast of Visakhapatnam, Andhra Pradesh.   
+RainViewer
+
+Landfall Forecast: Expected to cross the Andhra Pradesh coast between Bapatla and Visakhapatnam (close to Yanam) around October 28.   
+Rediff
+
+Wind Speeds: Anticipated to bring sustained winds of 115–135 km/h, with gusts up to 140–150 km/h around landfall.   
+India Today
+
+Impacted Areas: Coastal Andhra Pradesh and southern Odisha are under red alerts, facing torrential downpours, rough storm surges, and high-velocity gales. Large-scale evacuations to cyclone shelters and travel suspensions are active across coastal districts.   
+Rediff
++ 1
+
+Want details on emergency advisories and safety measures for coastal areas?
+Yes
+---END---

@@ -1,0 +1,61 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T11:58:46Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 172782
+CITATIONS_SHOWN: fire.ca.gov; aljazeera.com; cbsnews.com; ocsheriff.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.ocsheriff.gov/nortefire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1328
+---RESPONSE---
+The Norte Fire ignited near Portico Del Norte and Eminencia Del Norte on the border of San Clemente and San Juan Capistrano in South Orange County, California.   
+CAL FIRE - CA.gov
+
+Current Situation
+
+Acreage & Containment: Estimated between 465 to 570 acres with 0% containment overnight.   
+Al Jazeera
+
+Structure Impact: At least six homes have been damaged or impacted off Via La Mirada in San Juan Capistrano.
+
+Casualties / Injuries: Two firefighters were hospitalized with significant injuries and are in stable condition.   
+CBS News
+
+Assistance: California secured a FEMA Fire Management Assistance Grant to fund federal resources for suppression efforts.   
+CAL FIRE - CA.gov
+
+Evacuation Information
+
+Evacuation Orders (Leave Immediately):
+
+San Juan Capistrano: Zones SJC04, SJC05, and SJC10.   
+CAL FIRE - CA.gov
+
+San Clemente: Zones SCL12 and SCL13.   
+CAL FIRE - CA.gov
+
+Evacuation Shelters:
+
+San Juan Capistrano Community Center: 25925 Camino del Avion, San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+Boys and Girls Club: 1 Via Positiva, San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+San Clemente Community Center: 100 Calle Seville, San Clemente.   
+CAL FIRE - CA.gov
+
+For real-time maps and zone lookups, check the Orange County Sheriff's Department and updates from the Orange County Fire Authority.   
+CAL FIRE - CA.gov
+---END---

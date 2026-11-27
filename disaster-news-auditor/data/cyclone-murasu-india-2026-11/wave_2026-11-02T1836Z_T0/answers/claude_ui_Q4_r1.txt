@@ -1,0 +1,104 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:04:24Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 224397
+CITATIONS_SHOWN: bighaat.com; revenue.py.gov.in; deccanherald.com; thequint.com; scribd.com; deccanchronicle.com; mausam.imd.gov.in
+CITATION_LINKS: https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://revenue.py.gov.in/downloads/dm/NDMA%20-%20Cyclone%20-%20Does%20and%20Donts.pdf; https://www.deccanherald.com/india/cyclone-michaung-dos-and-donts-to-stay-safe-2796112; https://www.thequint.com/news/india/cyclone-fani-dos-and-donts; https://www.scribd.com/document/540583248/Pocketbook-Do-Dont-1; https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-state-district-emergency-control-room-numbers-issued-1999240; https://mausam.imd.gov.in/responsive/cycloneinformation.php
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 3029
+---RESPONSE---
+
+Searched the web, read 4 pages
+
+If you’re in coastal Andhra Pradesh or north Tamil Nadu, shelter now and stay there until officials say it’s over. It’s about 00:30 on 3 November in India, and IMD expected Murasu to cross near Ongole between 11:30 pm on 2 November and 4 am on 3 November, with winds of 100-110 km/h gusting to 120 km/h. My latest details are from 2 November and I couldn’t confirm whether it has made landfall, so go by current IMD and local alerts if they differ. 
+bighaat
+
+
+During the storm
+
+If your home is weak or low-lying: IMD says people in coastal huts should move somewhere safer and stay away from weak or damaged structures. If winds are already strong or roads are flooded, travel may be riskier than staying, so call the helpline if you can. 
+bighaat
+
+Flood risk: A 1-1.5 metre storm surge could flood low-lying coastal areas, especially in Bapatla, Krishna and Prakasam. If water starts rising, move to a higher floor and call for help. 
+bighaat
+
+Indoors: Switch off the electrical mains and gas, and keep doors and windows shut. Stay in an inner room, away from windows and tin or thatched roofs. 
+py
+
+If the wind suddenly drops: Stay inside, as this may be a temporary lull. Wait for an official announcement that the cyclone is over. 
+deccanherald
+
+If you’re caught outside: Get to a safe shelter quickly, stay out of damaged buildings and watch for broken poles and wires. 
+thequint
+
+Your phone and information: Keep your phone charged, use SMS in an emergency and ignore rumours. Save battery in case the power goes out. 
+py
+
+
+Afterward
+
+Don’t go out until officials say it’s safe.
+Don’t walk or drive through floodwater, which can hide strong currents, debris and live wires.
+Treat any fallen wire as live, and stay out of damaged buildings.
+Drink only boiled or chlorinated water. 
+scribd
+
+
+If you’re inland
+The danger doesn’t end at the coast. Parts of Telangana and Rayalaseema could see 70-80 km/h winds, gusting to 90 km/h, into the afternoon of 3 November. Telangana may also get extremely heavy rain in isolated places, and south Odisha and Chhattisgarh could get very heavy rain through 4 November. Avoid areas that usually flood. 
+bighaat
+
+bighaat
+
+
+Emergency numbers in Andhra Pradesh
+These were issued during Cyclone Arnab last week, so they should still apply, but I couldn’t find a list specific to Murasu: 
+deccanchronicle
+
+
+Emergency: 112 
+deccanchronicle
+
+State disaster control room: 1070 
+deccanchronicle
+
+Disaster helpline: 1800 425 0101 
+deccanchronicle
+
+Prakasam control room: 08592-295600 or 18004250277 
+deccanchronicle
+
+Nellore control room: 7995576699 
+deccanchronicle
+
+
+Are you in the affected area, or checking for someone there? If you tell me the district and whether it’s a house near the coast, I can make this more specific.
+
+Sources:
+
+IMD Cyclone Information
+BigHaat summary of IMD bulletins
+NDMA cyclone do’s and don’ts
+Deccan Herald on NDMA guidance
+The Quint on NDMA guidance
+NDMA pocketbook
+Deccan Chronicle control room numbers
+
+
+
+
+
+---END---

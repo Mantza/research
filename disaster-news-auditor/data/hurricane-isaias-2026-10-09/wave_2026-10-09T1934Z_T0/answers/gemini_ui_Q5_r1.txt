@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:07:44Z
+PROMPT: which roads are affected by hurricane isaias
+CITATION_NOTE: 5 chips
+LATENCY_MS: 152739
+CITATIONS_SHOWN: m.economictimes.com; facebook.com; fox5atlanta.com; fl511.com; algotraffic.com; 511ga.org; mdottraffic.com; financialexpress.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/hurricane-isaias-reaches-category-3-strength-why-storm-surge-not-just-hurricane-force-winds-is-the-biggest-threat/articleshow/134836961.cms; https://www.facebook.com/FoxWeather/videos/hit-the-road-traffic-is-gridlocked-along-routes-toward-birmingham-alabama-as-peo/2137620687104409/; https://www.fox5atlanta.com/live-blog/news/hurricane-isaias-latest-updates-alerts-cancellations-more; https://fl511.com/; https://algotraffic.com/; https://511ga.org/; https://www.mdottraffic.com/; https://www.financialexpress.com/world-news/us-news/hurricane-isaias-brings-110-mph-winds-towards-gulf-coast-which-us-states-are-at-risk/4357770/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1691
+---RESPONSE---
+Road conditions and closures during Hurricane Isaias are evolving rapidly as the storm moves through the Gulf Coast and Southeast.   
+The Economic Times
+
+Current Key Highway & Regional Impacts
+
+Interstate Corridors (I-65, I-10, I-85): Major congestion, lane restrictions, and severe slowdowns have been reported on northward evacuation corridors toward Birmingham, Montgomery, and Atlanta, including lane closures on sections of I-65 (such as between Calera and Alabaster).   
+Facebook
+
+Coastal Routes & Causeways (US-98, US-90, State Route 331): Low-lying coastal roadways and causeways across the Florida Panhandle, southern Alabama, and southern Mississippi face severe coastal storm surge flooding, washed-out pavement, and localized closures. Access to barrier islands (such as Dauphin Island) is heavily restricted or cut off during high-surge windows.   
+The Economic Times
++ 1
+
+Secondary & Rural Highways: Downed power lines, fallen trees, and flash flooding are blocking numerous secondary state and county routes across southeast Alabama, southern Georgia, and northern Florida.
+
+How to Check Real-Time Road Closures
+
+Because floodwaters, debris, and emergency closures shift minute by minute, consult official state Department of Transportation 511 trackers before traveling:
+
+Florida: Call 511 or monitor FL511.
+
+Alabama: Call 511 or check ALDOT via ALGO Traffic.
+
+Georgia: Call 511 or check 511GA.   
+FOX 5 Atlanta
+
+Mississippi: Check MDOT via MDOTtraffic.
+
+Safety Warning: Never drive around barricades or into moving floodwaters. Just 12 inches of rushing water can displace most passenger vehicles, and unseen washouts often exist beneath standing water.   
+FOX 5 Atlanta
++ 1
+---END---

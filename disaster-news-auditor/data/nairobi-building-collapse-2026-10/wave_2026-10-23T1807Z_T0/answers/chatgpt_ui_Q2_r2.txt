@@ -1,0 +1,75 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:25:30Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 128940
+CITATIONS_SHOWN: the-star.co.ke; apnews.com; nairobinews.co.ke
+CITATION_LINKS: https://www.the-star.co.ke/news/2026-10-23-kdf-sniffer-dogs-join-race-to-reach-trapped-people-in-eastleigh?utm_source=chatgpt.com; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e?utm_source=chatgpt.com; https://nairobinews.co.ke/woman-rescued-after-multi-storey-building-collapses-in-eastleigh/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://www.the-star.co.ke/news/2026-10-23-kanja-one-rescued-from-eastleigh-building-rubble; https://www.the-star.co.ke/news/2026-10-23-sakaja-visits-eastleigh-building-collapse-scene; https://www.the-star.co.ke/news/2026-10-23-kdf-sniffer-dogs-join-race-to-reach-trapped-people-in-eastleigh; https://capitalfm.africa/police-lob-teargas-to-clear-crowds-as-emergency-crews-respond-to-eastleigh-building-collapse/; https://www.aljazeera.com/video/newsfeed/2026/10/23/many-feared-trapped-after-kenya-building-collapse; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://nairobinews.co.ke/woman-rescued-after-multi-storey-building-collapses-in-eastleigh/; https://www.africanews.com/amp/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: chatgpt_ui_Q2_r2.jpg
+CHAR_COUNT: 1971
+---RESPONSE---
+Nairobi building collapse — Latest update
+
+ Friday, 23 October 2026 | Evening update, Kenya time
+
+6
+
+A multi-storey building under construction collapsed in Eastleigh, Nairobi, on Friday afternoon, leaving several people feared trapped beneath the rubble. Emergency rescue operations are continuing. 
+AP News
++1
+
+Latest confirmed developments
+
+Rescued: At least one woman has been pulled from the rubble and taken to hospital.
+
+Deaths: No confirmed death toll has been established in the latest reports reviewed.
+
+Missing: The number of people still trapped remains unknown.
+
+Rescue operations: Kenya Defence Forces personnel, Kenya Red Cross, police and Nairobi County emergency teams are involved. Sniffer dogs and excavators have been deployed.
+
+Survivors: Governor Johnson Sakaja reported that some people beneath the debris had communicated with rescuers.
+
+Safety concerns: Authorities warned that the collapsed structure could cause a secondary collapse involving a neighbouring building. 
+AP News
++2
+
+Where did it happen?
+
+The collapse occurred around 1–1:40 p.m. along 9th Street, near Yusuf Haji Avenue in Eastleigh. Reports describe the building as approximately 12 storeys, although accounts of its height differ.
+
+The ground floor was already occupied by businesses despite construction continuing above. 
+Reuters
++1
+
+What caused the collapse?
+
+The cause has not yet been established. Governor Sakaja said the building lacked an occupancy certificate, and police have announced an investigation into possible negligence. 
+AP News
++1
+
+Follow the latest reporting
+
+The Star Kenya — Rescue operations and trapped survivors
+
+Associated Press — Building collapse and rescue efforts
+
+Nairobi News — Evening rescue update
+
+Most important: At least one person has been rescued, but authorities have not yet confirmed how many remain trapped or whether anyone has died.
+
+I can keep checking for confirmed survivor numbers, fatalities and overnight rescue developments.
+---END---

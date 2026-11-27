@@ -1,0 +1,42 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:44:02Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 148817
+CITATIONS_SHOWN: iqair.com; sfgate.com; fire.ca.gov
+CITATION_LINKS: https://www.iqair.com/th-en/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 1557
+---RESPONSE---
+The Norte Fire, burning between southern San Juan Capistrano and northern San Clemente in Orange County, California, has impacted several roadways due to emergency closures, heavy traffic, and nearby evacuation zones:   
+IQAir
+
+Interstate 5 (I-5): The California Highway Patrol closed the Ortega Highway (SR-74) on-ramp to southbound I-5. While full mainlane shutdowns were not initially ordered for the Norte Fire itself, officials reported severe gridlock and urged drivers to avoid the freeway through southern Orange County. (Note: Further south near Camp Pendleton/Basilone Road, I-5 has faced separate partial closures due to the nearby Henderson Fire).   
+SFGATE
++ 1
+
+State Route 74 (Ortega Highway): Facing heavy congestion and access restrictions near freeway interchanges and evacuation perimeters.
+
+Local Residential Streets & Evacuation Corridors:
+
+Portico Del Norte & Eminencia Del Norte: Fire origin and emergency staging areas; restricted to first responders.
+
+Via La Mirada: Significantly impacted residential roadway where homes were threatened and damaged.   
+CAL FIRE - CA.gov
+
+Streets within Evacuation Zones SCL12, SCL13 (San Clemente) and SJC04, SJC05, SJC10 (San Juan Capistrano) are under active evacuation orders with local access strictly limited to emergency personnel and departing residents.   
+CAL FIRE - CA.gov
+
+Because wildfire conditions and road restrictions change rapidly, check the Caltrans QuickMap or updates from the Orange County Fire Authority (OCFA) and California Highway Patrol before traveling through the area.
+---END---

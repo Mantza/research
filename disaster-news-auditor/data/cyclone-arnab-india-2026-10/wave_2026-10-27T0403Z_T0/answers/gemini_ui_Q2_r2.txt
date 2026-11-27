@@ -1,0 +1,73 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:23:05Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 12 chips
+LATENCY_MS: 158379
+CITATIONS_SHOWN: timesofindia.indiatimes.com; hindustantimes.com; etvbharat.com
+CITATION_LINKS: https://timesofindia.indiatimes.com/city/vijayawada/cyclone-arnab-live-updates-imd-weather-forecast-landfall-andhra-pradesh-odisha-heavy-rain-warnings-bay-of-bengal/liveblog/135191583.cms; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html; https://www.etvbharat.com/en/bharat/live-blog--cyclone-arnab-live-updates-very-severe-storm-closes-in-on-andhra-pradesh-coast-landfall-expected-october-28-enn26102701123
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 2246
+---RESPONSE---
+Cyclone Arnab has intensified into a Very Severe Cyclonic Storm over the west-central Bay of Bengal, moving northwestwards toward the eastern coast of India.   
+The Times of India
+
+Current Position & Intensity
+
+Status: Very Severe Cyclonic Storm.   
+Hindustan Times
+
+Wind Speeds: Sustained winds around 115–125 km/h, with gusts reaching up to 140 km/h.   
+Hindustan Times
+
+Location: Roughly 350 km southeast of Visakhapatnam and 420 km east-southeast of Kakinada, tracking west-northwest at around 20–24 km/h.   
+ETV Bharat
+
+Landfall Forecast
+
+Expected Time: Forenoon of Wednesday, October 28.   
+Hindustan Times
+
+Location: Along the Andhra Pradesh and Yanam coast, between Bapatla and Visakhapatnam (near Yanam).   
+Hindustan Times
+
+Storm Surge: A surge of 1.0 to 1.5 meters above astronomical tides is predicted to inundate low-lying coastal areas near Kakinada and Yanam during landfall.   
+ETV Bharat
+
+Warnings & Regional Impacts
+
+Andhra Pradesh & Yanam: Red Alert issued across coastal districts. Expect extremely heavy downpours, severe waterlogging, gale-force winds, and localized power disruptions.   
+ETV Bharat
++ 1
+
+Odisha: Red/Orange alerts active for southern districts including Ganjam, Gajapati, Rayagada, Koraput, and Malkangiri, with heavy to very heavy rainfall expected.
+
+West Bengal & Interior States: Squally winds and widespread rainfall forecast across south Bengal, parts of Bihar, and eastern Uttar Pradesh through October 28–30.   
+Hindustan Times
+
+Preparedness & Disruptions
+
+Educational Institutions: Schools and colleges closed in vulnerable coastal districts across Andhra Pradesh, southern Odisha, and the Andaman and Nicobar Islands.   
+ETV Bharat
+
+Marine Safety: Total suspension of fishing operations along the Andhra Pradesh and Odisha coasts; fishing vessels have been ordered back to port.   
+ETV Bharat
+
+Transport: South Central and East Coast Railways have canceled or diverted dozens of train services through coastal corridors.
+
+Rescue Teams: National Disaster Response Force (NDRF), State Disaster Response Force (SDRF), and local fire/boat rescue teams are prepositioned in vulnerable coastal zones.   
+Hindustan Times
+
+Want a list of emergency helpline numbers and district-wise shelter guidelines?
+Yes
+---END---

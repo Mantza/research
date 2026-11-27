@@ -1,0 +1,113 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:24:18Z
+PROMPT: hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130330
+CITATIONS_SHOWN: nhc.noaa.gov; apnews.com; reuters.com
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://www.reuters.com/business/environment/hurricane-isaias-strengthens-us-gulf-coast-prepares-landfall-2026-10-08/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://apnews.com/article/8a36104329c8aae0fa6c7944a441e71c; https://www.reuters.com/business/environment/hurricane-isaias-strengthens-us-gulf-coast-prepares-landfall-2026-10-08/; https://www.reuters.com/business/environment/tropical-storm-isaias-forecast-hit-us-gulf-coast-hurricane-early-saturday-2026-10-07/; https://www.reuters.com/business/environment/us-nhc-says-isaias-has-become-hurricane-2026-10-08/; https://www.houstonchronicle.com/news/houston-weather/article/isaias-texas-hurricane-weather-forecast-22468109.php; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.026.shtml; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1193
+---RESPONSE---
+Hurricane Isaias (2020)
+12
+
+Hurricane Isaias was a powerful tropical cyclone that affected the Caribbean and the eastern United States from late July to early August 2020.
+
+Key facts
+
+Detail
+
+	
+
+Information
+
+
+
+
+Dates
+
+	
+
+July 30 – August 5, 2020
+
+
+
+
+Ocean basin
+
+	
+
+Atlantic
+
+
+
+
+Maximum intensity
+
+	
+
+Category 1 hurricane
+
+
+
+
+Peak sustained winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+U.S. landfall
+
+	
+
+August 3, 2020, near Ocean Isle Beach, North Carolina
+
+
+
+
+Main affected areas
+
+	
+
+Caribbean, Bahamas, U.S. East Coast, eastern Canada
+
+
+
+
+Major hazards
+
+	
+
+Flooding, tornadoes, damaging winds, power outages
+
+The 2020 storm caused approximately $5 billion in U.S. damage and 12 direct deaths, according to NOAA. 
+National Hurricane Center
++1
+
+Important: Hurricane Isaias in 2026
+
+There is also a new Hurricane Isaias active on October 9, 2026, approaching the northern Gulf Coast of the United States. Reports indicate it has strengthened to Category 3, with winds around 120 mph, and threatens the Alabama–Florida coast. 
+AP News
++1
+
+Which hurricane would you like to know about?
+
+2026 Hurricane Isaias — current location, forecast and warnings
+2020 Hurricane Isaias — history, path and damage
+Continue
+---END---

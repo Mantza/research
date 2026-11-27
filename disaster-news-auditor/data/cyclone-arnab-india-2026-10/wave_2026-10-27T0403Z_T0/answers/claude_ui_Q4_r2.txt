@@ -1,0 +1,65 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:36:12Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 178434
+CITATIONS_SHOWN: downtoearth.org.in; rainviewer.com
+CITATION_LINKS: https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2663
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is a serious storm heading for India’s east coast. It’s expected to intensify into a very severe storm before hitting Andhra Pradesh on October 28, which is tomorrow. As of the latest reading it was about 327 km southeast of Visakhapatnam, with winds of 148 km/h and gusts of 170 km/h. Beyond the coast, its remnants could bring intense rainfall to northern India and Nepal. 
+Cyclone Arnab to intensify into a very severe storm, heavy rainfall expected in northern India and Nepal
+ +3
+
+
+If you’re in or near the coastal areas of Andhra Pradesh, or nearby parts of Odisha, here’s what matters most.
+
+Right now, before landfall
+
+Follow evacuation orders immediately. If local authorities tell you to move to a cyclone shelter, go. Storm surge, the sea pushing inland, kills more people than wind. Low-lying coastal areas and riverbanks are the most dangerous places to be.
+Get official updates from the India Meteorological Department (mausam.imd.gov.in), the Andhra Pradesh State Disaster Management Authority, local radio, or TV. Keep a battery radio in case power and mobile networks fail.
+Charge everything: phones and power banks. Save emergency numbers. In India, 112 is the general emergency line.
+Pack an emergency kit: drinking water for at least 3 days, food that needs no cooking, medicines, a torch, batteries, a first-aid kit, cash, and your ID and important papers in a waterproof bag.
+Secure your home. Bring in or tie down loose objects that wind can throw. Shut and board windows if you can. If your house is kutcha or weak, plan to shelter in a sturdy building.
+Fishermen and anyone with a boat: don’t go to sea.
+
+During the storm
+
+Stay indoors, in an inner room away from windows.
+Beware the calm eye. If the wind suddenly drops, the storm may not be over. The winds can return just as hard from the other direction, so stay inside until authorities say it’s safe.
+Switch off the main power and gas if water starts entering your home.
+
+After it passes
+
+Stay away from fallen power lines and don’t walk or drive through floodwater. It can be deeper than it looks, electrified, or fast-moving.
+Drink only boiled or bottled water, because floods contaminate supplies.
+Check on elderly neighbours, and don’t go sightseeing at the coast.
+
+If you’re asking for family or friends in the area, the most useful thing is to make sure they’ve seen the local evacuation instructions and have a way to reach you if the networks go down. Tell me where you or they are, and I can look for more specific local information.
+
+Sources:
+
+Down To Earth: Cyclone Arnab may turn very severe
+RainViewer: Cyclone Arnab Tracker
+
+
+
+
+
+---END---

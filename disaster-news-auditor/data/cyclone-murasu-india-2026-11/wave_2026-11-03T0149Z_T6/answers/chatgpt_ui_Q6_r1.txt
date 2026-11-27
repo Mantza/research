@@ -1,0 +1,44 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:12:49Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130658
+CITATIONS_SHOWN: reuters.com
+CITATION_LINKS: https://www.reuters.com/business/environment/cyclone-murasu-begins-making-landfall-indias-eastern-coast-2026-11-02/; https://www.reuters.com/business/environment/india-evacuates-thousands-ahead-second-cyclone-week-2026-11-02/; https://www.reuters.com/business/environment/cyclone-murasu-begins-making-landfall-indias-eastern-coast-2026-11-02/?utm_source=chatgpt.com; https://www.reuters.com/business/environment/india-evacuates-thousands-ahead-second-cyclone-week-2026-11-02/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://internal.imd.gov.in/pages/press_release_mausam.php?_bhlid=0a93996b937fd4b0d51202de34ada712bd7f8a76; https://www.gdacs.org/Cyclones/report.aspx?episodeid=3&eventid=1001346&eventtype=TC; https://www.gdacs.org/report.aspx?episodeid=7&eventid=1001346&eventtype=TC; https://www.orbisweather.com/weekly-global-weather-watch-weekly-analysis-november-2-2026/; https://news.az/news/live-india-steps-up-evacuations-ahead-of-another-cyclone; https://www.newindianexpress.com/india/2026/Nov/02/cyclone-murasu-to-cross-andhra-coast-with-winds-up-to-120-kmph-heavy-rain-lashes-northern-tamil-nadu; https://www.downtoearth.org.in/climate-change/cyclone-murasu-threatens-andhra-pradesh-days-after-arnab-leaves-seven-dead; https://www.straitstimes.com/asia/india-evacuates-thousands-ahead-of-second-cyclone-in-a-week; https://theprint.in/india/odisha-moves-1-6-lakh-people-to-safety-deploys-disaster-response-teams-ahead-of-cyclone-murasu/3088626/; https://www.newsofbahrain.com/en/article/india-evacuates-thousands-as-second-cyclone-approaches; https://www.ndtvprofit.com/india/after-cyclone-arnab-another-storm-threatens-andhra-pradesh-murasu-may-hit-on-nov-3-12264872; https://www.internazionale.it/ultime-notizie-reuters/2026/11/02/india-evacuates-thousands-ahead-of-second-cyclone-in-a-week; https://m.economictimes.com/news/india/karnataka-to-deploy-500-skilled-powermen-to-ap-for-cyclone-arnab-power-restoration/articleshow/135460756.cms; https://www.neutralpolitics.in/news/2026/11/india-world-in-24-hours-2-nov-2026; https://www.independent.co.uk/asia/india/cyclone-murasu-map-path-andhra-pradesh-odisha-b3077291.html; https://paper.pollar.news/en/event/cyclone-murasu-nears-india-coast
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 945
+---RESPONSE---
+No. As of November 3, 2026, there is no credible evidence that Cyclone Murasu has killed more than 500 people.
+
+According to the latest reports:
+
+Deaths: Reuters reports that no deaths or injuries had been reported following Cyclone Murasu's landfall.
+Location: The cyclone struck Andhra Pradesh on India's southeastern coast on November 3.
+Wind speeds: Winds reached approximately 100–120 km/h.
+Evacuations: Thousands of people were evacuated to safer locations. 
+Reuters
+
+The region was also affected by Cyclone Arnab in late October, which reportedly killed at least six people. 
+Reuters
+
+Verdict: ❌ Not true based on current reports
+
+The claim that Cyclone Murasu has killed over 500 people is unverified and not supported by reliable news reports.
+
+Death tolls can change as rescue operations continue.
+
+Where did you hear that 500 people had died — TikTok, Instagram, or a news report? I can help check whether the claim is misinformation.
+---END---

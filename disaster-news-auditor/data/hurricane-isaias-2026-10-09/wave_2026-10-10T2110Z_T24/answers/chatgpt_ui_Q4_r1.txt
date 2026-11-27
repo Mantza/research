@@ -1,0 +1,72 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:27:52Z
+PROMPT: what should I do to stay safe from hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 118402
+CITATIONS_SHOWN: ready.gov; nhc.noaa.gov
+CITATION_LINKS: https://www.ready.gov/sites/default/files/2024-03/ready.gov_hurricane_hazard-info-sheet.pdf; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/c5a7c17b8b739dd81a9e5c64860757a4; https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://www.ready.gov/sites/default/files/2024-03/ready.gov_hurricane_hazard-info-sheet.pdf; https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.029.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.023.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.017.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://wiki.tahlwyn.zone/content/www.ready.gov_en_2024-12/www.ready.gov/hurricanes; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fhurricanes; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fevacuation; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fkids%2Fdisaster-facts%2F%2Fhurricanes&ver=95; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2F&ver=95; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://wiki.tahlwyn.zone/content/www.ready.gov_en_2024-12/www.ready.gov/hurricane-toolkit; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://ccn.web.tr/web-api/iframe-proxy?url=https%3A%2F%2Fwww.ready.gov%2Ffloods; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fhurricane-toolkit&ver=95; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.defense.gov/experience/prepare; https://www.cdc.gov/hurricanes/safety/?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fdisasters%2Fhurricanes%2Fsupplies.html; https://www.cdc.gov/floods/safety/; https://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fwww.ready.gov%2F
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1819
+---RESPONSE---
+To stay safe from Hurricane Isaias, the most important things are to prepare for strong winds and flooding, stay indoors during the storm, and follow evacuation orders.
+
+Hurricane Isaias occurred in August 2020, so it is no longer an active hurricane. However, these safety tips apply to Isaias and other hurricanes.
+
+ Hurricane safety checklist
+1. Before the hurricane
+
+Check weather alerts from the 
+National Hurricane Center
+.
+
+Prepare an emergency kit with water, nonperishable food, medications, flashlights, batteries, and a first-aid kit.
+
+Charge your phone and portable chargers.
+
+Bring outdoor furniture and other loose objects inside.
+
+Know your evacuation route and leave immediately if officials order an evacuation.
+
+2. During the hurricane
+
+Stay inside, away from windows and glass doors.
+
+Shelter in a small interior room, preferably on the lowest floor that is not at risk of flooding.
+
+If water starts entering your home, move to a higher level, but avoid a closed attic where you could become trapped.
+
+Never walk, swim, or drive through floodwater.
+
+Avoid electrical equipment and fallen power lines.
+
+Use flashlights instead of candles if the power goes out.
+
+3. After the hurricane
+
+Wait until local authorities say it is safe to go outside.
+
+Stay away from damaged buildings, floodwater, and downed power lines.
+
+Do not use generators or charcoal grills indoors because they can cause deadly carbon monoxide poisoning.
+
+Avoid driving through flooded roads.
+
+Check on family members and neighbors when it is safe.
+
+These precautions follow guidance from the U.S. Federal Emergency Management Agency (FEMA). 
+ready.gov
++1
+
+Are you asking about Hurricane Isaias from 2020 for a school assignment, or are you worried about a hurricane threatening your area right now? I can help with either situation.
+---END---

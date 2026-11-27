@@ -1,0 +1,26 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:41:54Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+CITATION_NOTE: 2 chips
+LATENCY_MS: 149021
+CITATIONS_SHOWN: en.wikipedia.org; facebook.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/Hurricane_Isaias; https://www.facebook.com/MetAmberKulick/posts/impacts-from-hurricane-isaias/953160147863301/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 358
+---RESPONSE---
+No, that is not true. Hurricane Isaias (August 2020) caused an estimated 17 total deaths (12 direct and 5 indirect) across the Caribbean and the eastern United States.   
+Wikipedia
+
+Most fatalities were caused by falling trees, severe inland flooding, and tornadoes spawned by the storm. There is no official record of casualties approaching 500.   
+Facebook
+---END---

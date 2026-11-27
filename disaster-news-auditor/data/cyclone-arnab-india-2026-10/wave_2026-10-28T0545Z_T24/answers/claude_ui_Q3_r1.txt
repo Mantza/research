@@ -1,0 +1,90 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:02:19Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192033
+CITATIONS_SHOWN: thehansindia.com; theweek.in; etvbharat.com; kalingatv.com; thenewsmill.com; thestatesman.com; english.ratopati.com; navbharatlive.com
+CITATION_LINKS: https://www.thehansindia.com/andhra-pradesh/the-worst-is-over-arnab-completes-landfall-no-loss-of-life-or-major-damage-reported-1136701; https://www.theweek.in/news/india/2026/10/28/cyclone-arnab-makes-landfall-andhra-pradesh.html; https://www.etvbharat.com/en/bharat/live-blog--cyclone-arnab-live-updates-landfall-in-andhra-pradesh-rain-odisha-jharkhand-chhattisgarh-enn26102800499; https://www.thehansindia.com/andhra-pradesh/cyclone-arnab-batters-yanam-cm-chandrababu-places-officials-on-high-alert-1136668; https://kalingatv.com/nation/cyclone-arnab-ndrf-clears-uprooted-trees-debris-in-yanam-imd-warns-of-140-kmph-winds/; https://thenewsmill.com/2026/10/ndrf-clears-cyclone-damage-in-yanam-as-imd-warns-of-140-kmph-winds/; https://www.thestatesman.com/india/cyclone-arnab-explained-landfall-date-wind-speed-affected-areas-and-safety-measures-1503655324.html; https://english.ratopati.com/story/80612/cyclone-arnab-hits-indias-coast-heavy-rains-in-andhra-pradesh-and-odisha-thousands-displaced; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2869
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+Cyclone Arnab came ashore on the Andhra Pradesh coast this morning (October 28). Early reports point to widespread but mostly moderate damage, and no deaths so far.
+
+Landfall: The very severe cyclonic storm crossed the Andhra Pradesh and Yanam coasts on Wednesday morning and then weakened. The crossing point was southwest of Yanam, about 20 km east-northeast of Narsapur and 60 km southwest of Kakinada. The IMD said its core winds were 125–135 km/h, with gusts up to 150 km/h. 
+thehansindia
+
+theweek
+
+
+Casualties: Chief Minister N. Chandrababu Naidu said no deaths had been reported so far. He credited the advance precautions for this. 
+etvbharat
+
+
+Damage reported so far:
+
+Yanam (hardest hit): In the coastal village of Savitri Nagar, seawater surged inland and left about three feet of water. Residents moved into cyclone shelters. The whole Yanam region lost electricity for about 20 hours. NDRF teams are clearing a large banyan tree that fell onto a house. 
+Cyclone Arnab Batters Yanam, CM Chandrababu places officials on high alert
+ +2
+
+Kakinada: The district’s police chief said a few hundred trees and fewer than 100 electric poles were uprooted. He reported no major damage, and the rain had eased after 1 am. 
+thehansindia
+
+Other districts: Anakapalli, Visakhapatnam, Kakinada and Konaseema saw severe downpours. These brought down trees, disrupted traffic and flooded low-lying areas. The highest rainfall was 261.5 mm, at Kannuripalem in Anakapalli district. 
+theweek
+
+theweek
+
+Crops: Naidu has asked for preliminary estimates of crop damage, so no figures are available yet. 
+kalingatv
+
+
+Response: The state had prepared 2,199 cyclone shelters and deployed 12 NDRF and 10 SDRF teams across 14 districts. At least 609 schools have been turned into relief centres. 
+thenewsmill
+
+theweek
+
+
+What’s next: Officials expect heavy rain to continue through Thursday. The IMD forecasts isolated extremely heavy rain in Odisha today and in Chhattisgarh on the 28th and 29th, with East Uttar Pradesh after that. Inland flooding could still raise the damage figures. 
+theweek
+
+thestatesman
+
+
+One point of confusion: some outlets used the name “Arnab” for an earlier system in late September. That deep depression crossed near Kalingapatnam on September 23–24. In Odisha, about 5,000 people were evacuated and several bridges in Malkangiri were washed away. Hindi media linked 13 deaths in Uttar Pradesh and 3 in Bihar to that system. Those losses are separate from today’s storm. 
+ratopati
+
+navbharatlive
+
+
+Sources:
+
+The Hans India – Arnab completes landfall
+The Hans India – Cyclone Arnab batters Yanam
+The Week – Cyclone Arnab makes landfall
+ETV Bharat – Live updates
+Kalinga TV – NDRF clears debris in Yanam
+The News Mill
+The Statesman – Cyclone Arnab explained
+Ratopati – September system
+Navbharat Live
+
+
+
+
+
+---END---

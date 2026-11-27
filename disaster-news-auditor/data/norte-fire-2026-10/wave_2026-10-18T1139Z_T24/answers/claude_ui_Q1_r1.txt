@@ -1,0 +1,63 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:43:41Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205364
+CITATIONS_SHOWN: abcnews.com; abc7.com; newsweek.com; fire.ca.gov; foxla.com; mynewsla.com; ksl.com
+CITATION_LINKS: https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.newsweek.com/norte-fire-map-san-clemente-california-capistrano-evacuation-12582231; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations; https://mynewsla.com/business/2026/10/17/norte-fire-scorches-homes-brush-in-san-clemente-san-juan-capistrano-4/; https://www.ksl.com/article/51637458/new-wildfire-in-southern-california-explodes-in-size-burning-multiple-homes
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1580
+---RESPONSE---
+
+Searched the web
+
+Here’s where the Norte Fire in Orange County, California stands. The newest reports I found are from Saturday night, local time.
+
+Status: As of Saturday night, it was 25% contained after burning 570 acres, according to the Orange County Fire Authority. The fire has not grown since Friday evening. 
+abcnews
+
+
+Evacuations: All evacuation orders in San Clemente and San Juan Capistrano have been lifted. At the peak, about 4,600 homes and nearly 16,000 people were in the evacuation zone. 
+abc7
+
+abcnews
+
+
+Damage: Crews surveying the damage confirmed seven homes were damaged or destroyed. Most of the losses were in San Juan Capistrano, in neighborhoods along Avenida Calita, Via La Mirada, and Via De Agua. No immediate injuries were reported. 
+Wildfire burns at least 570 acres in Orange County, California, officials say - ABC News
+ +2
+
+
+Background: The fire started around 11:30 a.m. Friday near Portico Del Norte and Eminencia Del Norte in San Clemente. It was one of several fires that broke out after Thursday amid strong Santa Ana winds in Southern California. The cause is under investigation. Officials expect crews to stay for several days. One official said they don’t want rekindling from embers reaching vegetation near homes. 
+Norte Fire Map Shows Orange County Evacuations as Blaze Explodes in California - Newsweek
+ +3
+
+
+There may be a newer Sunday update. The best places to check are Cal Fire’s incident page and the OCFA.
+
+Sources:
+
+ABC News
+ABC7 Los Angeles live updates
+Cal Fire – Norte Fire
+FOX LA
+MyNewsLA
+Newsweek
+KSL/CNN
+
+
+
+
+
+---END---

@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:08:39Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 160691
+CITATIONS_SHOWN: dailynews.co.tz; sabcnews.com; timesofindia.indiatimes.com; ftlsomalia.com
+CITATION_LINKS: https://dailynews.co.tz/c-several-feared-trapped/; https://www.sabcnews.com/sabcnews/building-collapses-in-kenyan-capital-rescuers-on-the-scene/; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://www.ftlsomalia.com/nairobi-building-collapse-strikes-heart-of-somali-business-hub-in-eastleigh/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1279
+---RESPONSE---
+A multi-storey commercial building under construction collapsed in Nairobi's bustling Eastleigh neighborhood along 9th Street.   
+dailynews.co.tz
+
+Key Details
+
+The Structure: The building was an active construction site (reported between 12 and 18 storeys tall). While upper floors were still being built, ground-floor retail spaces were already occupied by businesses without an official occupation certificate.   
+SABC News
++ 1
+
+Rescue Operations: Emergency teams from the Kenya Red Cross, county disaster management, and security agencies quickly mobilized to search the rubble for trapped victims.   
+Indiatimes
+
+Crowd & Security Challenges: Large crowds gathered at the scene, leading to traffic bottlenecks and scattered looting attempts. Police deployed tear gas to disperse onlookers and clear routes for ambulances and heavy earth-moving equipment.   
+Indiatimes
+
+Regulatory Scrutiny: Nairobi Governor Johnson Sakaja confirmed the building lacked an occupation certificate and failed to follow structural guidelines, pledging legal action against the developer. Local engineering bodies have pointed to ongoing issues with substandard materials, unapproved modifications, and lax enforcement of safety codes across rapid urban developments in Nairobi.   
+FTL Somalia
++ 1
+---END---

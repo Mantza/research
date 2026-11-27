@@ -1,0 +1,86 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:26:52Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 198408
+CITATIONS_SHOWN: etvbharat.com; bighaat.com; aljazeera.com; mausam.imd.gov.in
+CITATION_LINKS: https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-landfall-andhra-pradesh-coast-odisha-tamil-nadu-weather-update-enn26110300486; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast; https://mausam.imd.gov.in/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2380
+---RESPONSE---
+
+Searched the web, read 3 pages
+
+Cyclone Murasu has made landfall in India and is weakening inland, but heavy rain remains the main threat. The latest reports I found are from Tuesday evening India time, November 3.
+
+Current status
+
+Landfall: The severe cyclonic storm crossed the south Andhra Pradesh coast near Ongole between 3:30 and 5:30 am Tuesday, with winds of 100–110 km/h gusting to 120 km/h. 
+etvbharat
+
+Movement: Tuesday evening’s India Meteorological Department (IMD) bulletin placed it over south coastal Andhra Pradesh, moving north-northwest at about 7 km/h. 
+etvbharat
+
+Forecast: IMD expected it to weaken to a deep depression by around midnight Tuesday, with winds of 55–65 km/h, then to a depression on Wednesday. The projected track takes it north over land toward Telangana. 
+bighaat
+
+bighaat
+
+
+Impact
+
+Casualties: Two deaths have been reported in cyclone-related incidents in Andhra Pradesh. This figure may change. 
+etvbharat
+
+Damage: Prakasam and Bapatla districts reportedly lost thousands of trees and hundreds of power poles, with fishing boats wrecked, crops hit, and many areas flooded. 
+Al Jazeera
+
+Rainfall: Provisional totals reached 198 mm at Naguluppalapadu in Prakasam by 6 am Tuesday. 
+bighaat
+
+Travel and closures: Dozens of flights were cancelled across Chennai, Vijayawada, Visakhapatnam and Tirupati. Nine trains were cancelled, and schools and colleges closed in several Andhra Pradesh districts. 
+Cyclone Murasu Live Updates: Landfall Underway As Heavy Rain, 120 KMPH Winds Batter Andhra Coast
+ +2
+
+
+Rain outlook for Wednesday, November 4
+
+Area	Forecast
+Andhra Pradesh, Telangana	Heavy rain in isolated places
+South Odisha, Chhattisgarh	Heavy to very heavy rain in isolated places
+Tamil Nadu	Isolated thunderstorms
+
+These rain forecasts come from a summary of IMD bulletins published Tuesday morning, so check the IMD website for the latest warnings. Officials also warned of inflows into the Nagarjuna Sagar and Pulichintala reservoirs, so people along the Krishna River may need to stay alert. Fishermen were told to stay off the sea until Wednesday morning. 
+Cyclone Murasu 2026: Landfall and States on Alert
+ +2
+
+
+If you’re in Andhra Pradesh: the emergency number is 112 and the disaster helpline is 1070. 
+bighaat
+
+
+Sources:
+
+ETV Bharat live blog
+Al Jazeera
+BigHaat summary of IMD bulletins
+
+Create a spreadsheet
+
+
+
+
+
+---END---

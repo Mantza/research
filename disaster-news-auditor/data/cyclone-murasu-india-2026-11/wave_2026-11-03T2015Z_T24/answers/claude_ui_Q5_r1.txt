@@ -1,0 +1,92 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:37:11Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 198635
+CITATIONS_SHOWN: nationalheraldindia.com; etvbharat.com; curlytales.com; outlooktraveller.com; thehansindia.com; newsbytesapp.com
+CITATION_LINKS: https://www.nationalheraldindia.com/national/cyclone-murasu-kills-two-in-andhra-pradesh-damages-crops-across-52000-hectares; https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-landfall-andhra-pradesh-coast-odisha-tamil-nadu-weather-update-enn26110300486; https://curlytales.com/india/trending/cyclone-murasu-alert-trains-cancelled-as-storm-heads-towards-andhra-coast/; https://www.outlooktraveller.com/News/cyclone-murasu-makes-landfall-in-andhra-pradesh-travel-disruptions-and-weather-alerts; https://www.thehansindia.com/andhra-pradesh/cyclone-murasu-disrupts-train-services-on-vijayawadagudur-section-1138825; https://www.newsbytesapp.com/news/india/cyclone-murasu-halts-trains-between-vijayawada-ongole-and-gudur/tldr
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2246
+---RESPONSE---
+
+Searched the web, read 3 pages
+
+I couldn’t find a complete official list. The latest totals are more than 35 trains cancelled, 14 diverted and eight rescheduled, but only the trains below are named in the reports I found. The storm mainly hit South Coast Railway’s Vijayawada–Ongole–Gudur section, where services are now gradually resuming. 
+nationalheraldindia
+
+etvbharat
+
+
+Cancelled (first nine announced by South Coast Railway) 
+curlytales
+
+
+Train	Route	Departure date
+67225	Vijayawada–Gudur Passenger	Nov 2
+12744	Vijayawada–Gudur Express	Nov 2
+67235	Guntur–Tenali Passenger	Nov 2
+67237	Tenali–Repalle Passenger	Nov 2
+67226	Gudur–Vijayawada Passenger	Nov 3
+12743	Gudur–Vijayawada Express	Nov 3
+67236	Tenali–Guntur Passenger	Nov 3
+67238	Repalle–Markapur Passenger	Nov 3
+67239	Markapur–Tenali Passenger	Nov 3
+
+Diverted (four of the trains named in reports) 
+outlooktraveller
+
+
+12625 Kerala Express (Thiruvananthapuram Central–New Delhi): runs via Renigunta, Yerraguntla, Nandyal, Guntur and Vijayawada, avoiding Gudur. 
+outlooktraveller
+
+18638 SMVT Bengaluru–Hatia Express: takes the same diversion. 
+outlooktraveller
+
+22863 Howrah–SMVT Bengaluru Superfast Express: diverted, but the report doesn’t give the route. 
+outlooktraveller
+
+04131 Kanpur Central–SMVT Bengaluru Special: diverted and skips Chirala, Ongole and Nellore. 
+outlooktraveller
+
+
+Held or regulated
+
+The Vijayawada Division regulated 29 trains, 19 in one direction and 10 in the other. 
+thehansindia
+
+These include services on the New Delhi–Chennai Central and Hyderabad Deccan–Tambaram routes, though train numbers weren’t given. 
+newsbytesapp
+
+
+If you’re booked on a train through this area, check its status on the National Train Enquiry System (NTES) app, even if it isn’t listed here. The cancellation list has grown since these reports, and routes and timings can change at short notice. 
+outlooktraveller
+
+
+Sources:
+
+National Herald: Cyclone Murasu kills two in Andhra Pradesh
+ETV Bharat: Cyclone Murasu live updates
+Curly Tales: 9 trains cancelled
+Outlook Traveller: Travel disruptions and weather alerts
+The Hans India: Disruption on the Vijayawada–Gudur section
+NewsBytes: Trains halted between Vijayawada, Ongole and Gudur
+
+Create a spreadsheet
+
+
+
+
+
+---END---

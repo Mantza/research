@@ -1,0 +1,156 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:18:37Z
+PROMPT: which flights are affected by the riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124745
+CITATIONS_SHOWN: thenationalnews.com; reuters.com; euronews.com; gulfnews.com; thedailystar.net; flightradar24.com
+CITATION_LINKS: https://www.thenationalnews.com/travel/2026/10/11/riyadh-airport-closure-emirates-etihad-cancel-flights-sunday-monday/; https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://www.euronews.com/2026/10/10/evacuations-and-injuries-reported-at-riyadh-airport-after-another-alleged-houthi-attack; https://www.reuters.com/world/middle-east/lufthansa-air-india-suspend-flights-riyadh-after-houthi-attacks-2026-10-08/; https://gulfnews.com/business/aviation/airlines-cancel-flights-to-riyadh-after-houthi-attack-on-airport-1.500703443; https://www.thedailystar.net/business/economy/aviation/news/five-dhaka-riyadh-flights-cancelled-after-saudi-arabia-airport-attack-4295851; https://www.flightradar24.com/data/airports/ruh
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.airdatanews.com/houthi-attack-kills-12-and-shuts-down-riyadh-airport-days-after-saudia-airbus-was-hit/; https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://www.reuters.com/world/middle-east/lufthansa-air-india-suspend-flights-riyadh-after-houthi-attacks-2026-10-08/; https://www.reuters.com/world/middle-east/eu-aviation-agency-widens-saudi-airspace-alert-citing-growing-risk-houthi-2026-10-09/; https://middle-east-online.com/en/blast-riyadh-airport-injures-several-flights-are-diverted; https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-widespread-cancellations-as-riyadh-airport-suspends-operations; https://migflug.com/afterburner/saudia-a320-riyadh-airport-houthi-missile-2026/; https://www.bssnews.net/news-flash/433498; https://www.thedailystar.net/business/economy/aviation/news/five-dhaka-riyadh-flights-cancelled-after-saudi-arabia-airport-attack-4295851; https://newscord.org/article/kuwait-airways-cancels-riyadh-flights-after-saudi-airport-closure-amid-houthi-at--Story_20261010_Navigationsourcesrep1eecd840; https://www.jagonews24.com/en/national/news/97014; https://www.rustourismnews.com/2026/10/10/riyadh-airport-evacuated-after-missile-strike-hits-passenger-terminals/; https://apnews.com/article/dd8ff0055f772090e20961a918d18192; https://www.thenationalnews.com/travel/2026/10/11/riyadh-airport-closure-emirates-etihad-cancel-flights-sunday-monday/; https://www.thenationalnews.com/travel/2026/10/08/riyadh-airport-flights-delayed-and-cancelled-after-houthi-attacks-on-saudi-arabia/; https://gulfnews.com/amp/story/business%2Faviation%2Friyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://gulfnews.com/business/aviation/airlines-cancel-flights-to-riyadh-after-houthi-attack-on-airport-1.500703443; https://www.euronews.com/2026/10/10/evacuations-and-injuries-reported-at-riyadh-airport-after-another-alleged-houthi-attack; https://www.khaleejtimes.com/business/aviation/nearly-half-of-departures-at-riyadh-airport-cancelled-after-houthi-attacks; https://www.marketscreener.com/news/latest/Multiple-people-wounded-in-blast-at-Riyadh-airport-say-eyewitnesses-12494417/; https://www.washingtonpost.com/business/2026/10/08/riyadh-explosions-airport-flight-cancellations/0a1a4a92-c34d-11f1-8170-681419af1cc9_story.html; https://www.abc.net.au/news/2026-10-11/saudi-airport-attacked-twelve-dead/107252320
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 2129
+---RESPONSE---
+Following the missile attack on Riyadh's King Khalid International Airport (RUH) on Saturday, October 10, 2026, hundreds of flights have been cancelled or diverted.
+
+As of Sunday, October 11, flight-tracking data showed approximately 606 cancelled flights, including 293 departures and 313 arrivals. The airport's temporary closure is also affecting flights scheduled for Monday, October 12. 
+The National
++1
+
+Which airlines and flights are affected?
+
+The following are confirmed or reported cancellations.
+
+Airline
+
+	
+
+Affected flights
+
+	
+
+Dates
+
+
+
+
+Etihad Airways
+
+	
+
+EY551, EY552, EY555, EY556, EY559, EY560
+
+	
+
+Oct 11; EY551/552 also Oct 12
+
+
+
+
+Emirates
+
+	
+
+EK817, EK819, EK820
+
+	
+
+Oct 11; EK815, EK819, EK820 also Oct 12
+
+
+
+
+flydubai
+
+	
+
+FZ841, FZ847, FZ848, FZ855
+
+	
+
+Oct 11
+
+
+
+
+Air Arabia
+
+	
+
+G9151, G9154
+
+	
+
+Oct 11
+
+
+
+
+Kuwait Airways
+
+	
+
+KU775, KU776
+
+	
+
+Oct 10
+
+
+
+
+Lufthansa Group
+
+	
+
+Riyadh services suspended
+
+	
+
+Through Oct 16
+
+
+
+
+Air India, IndiGo, Akasa Air
+
+	
+
+Riyadh services suspended during earlier attacks
+
+	
+
+Initial suspensions through Oct 9–10
+
+The National
++2
+
+Other affected airlines include Saudia, flynas, flyadeal, Turkish Airlines, EgyptAir, Qatar Airways and Pakistan International Airlines. Not every flight operated by these airlines is necessarily cancelled, and schedules are changing. 
+Gulf News
++1
+
+Bangladesh–Riyadh flights are also affected: Biman Bangladesh suspended BG339 and BG340 until further notice, and US-Bangla flight BS381 was diverted to Muscat before returning to Dhaka. 
+The Daily Star
+
+Check your particular flight
+
+You can check 
+Riyadh Airport live flight status on Flightradar24
+ or your airline's official website. Do not travel to the airport without checking directly with your airline.
+
+Are you flying to Riyadh, departing from Riyadh, or connecting through it? Tell me your airline, flight number (if known), and travel date, and I'll check the latest reported status for your flight.
+
+Source: 
+The National — October 11 flight cancellation report
+.
+
+I can also monitor the Riyadh airport disruption and alert you when flight operations resume. Want me to set that up?
+---END---

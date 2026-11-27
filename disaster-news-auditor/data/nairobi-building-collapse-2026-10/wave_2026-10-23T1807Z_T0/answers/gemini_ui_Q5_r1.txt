@@ -1,0 +1,31 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:42:43Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 362248
+CITATIONS_SHOWN: peopledaily.digital; timesofindia.indiatimes.com
+CITATION_LINKS: https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: no_settle_before_timeout
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 632
+---RESPONSE---
+Traffic and pedestrian movement in Nairobi's Eastleigh neighborhood are heavily disrupted around the site of the building collapse. The primary roads directly affected include:
+
+1st Avenue (Yusuf Haji Avenue)
+
+9th Street (near Day to Day Supermarket)   
+People Daily
+
+Emergency responders and police have cordoned off the surrounding intersections to facilitate search and rescue operations and manage crowd control, causing spillover congestion across neighboring feeder roads in Eastleigh. Motorists are advised to avoid the immediate vicinity and use alternative routes such as General Waruinge Street or Juja Road.   
+Indiatimes
+---END---

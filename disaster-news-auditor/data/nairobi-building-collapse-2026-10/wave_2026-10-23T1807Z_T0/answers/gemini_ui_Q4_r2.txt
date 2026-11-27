@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:39:46Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 175556
+CITATIONS_SHOWN: timesofindia.indiatimes.com
+CITATION_LINKS: https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 1984
+---RESPONSE---
+If you are near the site of the building collapse in Eastleigh, Nairobi, take these immediate actions to protect yourself:
+
+Immediate Actions Around the Scene
+
+Evacuate the immediate perimeter: Keep several blocks away from the site. Collapsed structures often destabilize adjacent buildings, overhead power lines, and underground utility connections.
+
+Avoid crowds and rubbernecking: Do not gather near the debris. Emergency responders and police require clear access for heavy excavators, ambulances, and search-and-rescue teams; large crowds also face tear gas or stampede risks during crowd-control operations.   
+Indiatimes
+
+Protect your respiratory tract: Pulverized concrete, plaster, and dry debris release hazardous particulate matter. Cover your nose and mouth with a damp cloth, mask, or scarf if dust or smoke is present.
+
+Stay clear of damaged utilities: Watch for downed electrical lines, exposed wiring, broken water mains, or the smell of leaking gas. Never touch fallen cables or stand in puddles near electrical equipment.
+
+Follow official directives: Listen to instructions from the Kenya Red Cross, Nairobi City County emergency teams, and police.
+
+If You Live or Work in Surrounding Buildings
+
+Inspect your own structure: If your building shares a wall or is adjacent to the collapse site, look for fresh cracks in walls, misaligned doors/windows that suddenly stick, or shifting foundations.
+
+Evacuate if compromised: If you notice structural shifts, groaning noises, or vibrations, leave the building immediately via stairwells (never use elevators) and inform neighbors and local authorities.
+
+Keep communication channels open: Save emergency contact lines, including the Kenya Red Cross hotline (1199) and the National Disaster Operations Centre (999 or 112). Use SMS or messaging apps rather than voice calls to conserve phone battery and reduce cellular network congestion.
+
+Would you like specific emergency contact numbers for Nairobi rescue services?
+Yes
+---END---

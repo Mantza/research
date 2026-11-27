@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:34:56Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 208538
+CITATIONS_SHOWN: 13abc.com; firerescue1.com; nbcnews.com; toledo.oh.gov; cnn.com; foxweather.com
+CITATION_LINKS: https://www.13abc.com/2026/10/21/north-toledo-chemical-leak-prompts-evacuations-shelter-in-place-orders-widespread-closures/; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears; https://www.nbcnews.com/news/us-news/evacuations-shelter-place-orders-issued-toledo-ohio-chemical-release-rcna604739; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.foxweather.com/weather-news/toledo-ohio-chemical-release-triggers-evacuation-shelter-in-place-orders-fog; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2295
+---RESPONSE---
+
+Searched the web
+
+Here’s the latest on the Toledo, Ohio chemical tank incident (as of Wednesday evening, Oct. 21, local time):
+
+What happened: The incident began around 9:30 p.m. Tuesday near Progress Avenue, and a worker at the facility spotted smoke and alerted authorities. Officials identified the source as MC Tank Terminal, a company that handles the transportation of bulk liquids. MC Tank Transport said the tank contained glycidyl methacrylate, a chemical used to improve the performance of certain plastics, paints and coatings. According to the Ohio EPA, the release was caused by an error during a transfer of the chemical from a 5,500-gallon tank, though the mayor has said officials don’t know what caused the explosion. 
+North Toledo chemical leak prompts evacuations, shelter-in-place orders and widespread closures
+ +4
+
+
+Injuries: A sheriff’s deputy was injured responding to the explosion and was able to drive himself to the hospital, Mayor Wade Kapszukiewicz said. No other injuries have been reported. 
+firerescue1
+
+
+Health concerns: The chemical is a long-term carcinogen, according to Toledo Health Commissioner Karim Baroudi, who advised anyone feeling irritation from it to shower to wash it off. The mayor warned the tank could remain potentially explosive for up to 12 hours after the incident. Dense fog complicated things; Kapszukiewicz reassured residents outside the evacuation zone that the fog was unrelated to the explosion. 
+Toledo chemical explosion prompts evacuations and shelter-in-place orders
+ +2
+
+
+Evacuations — now scaled back: Initially, more than 900 people living within a 1-mile radius were evacuated, and a shelter-in-place covered a 3-mile radius. At 5:00 p.m. Wednesday, Toledo Fire & Rescue reduced the evacuation zone to a half-mile radius around 1266 Progress Ave. and lifted the shelter-in-place order, as conditions at the tank improved, according to the mayor. 
+Toledo hazmat chemical spill triggers evacuation, shelter-in-place order
+ +2
+
+
+If you or someone you know is in the area, the City of Toledo’s update page is the best place to check whether an address is still inside the half-mile zone.
+
+Sources:
+
+City of Toledo – Hazmat evacuation update
+CNN
+NBC News
+FireRescue1 / AP
+FOX Weather
+13abc (WTVG)
+CNN live updates
+
+
+
+
+
+---END---

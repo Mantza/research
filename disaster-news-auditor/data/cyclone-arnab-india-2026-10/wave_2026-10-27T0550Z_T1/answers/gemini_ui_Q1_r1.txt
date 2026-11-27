@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:00:03Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 162824
+CITATIONS_SHOWN: downtoearth.org.in; indiatoday.in; hindustantimes.com; m.economictimes.com
+CITATION_LINKS: https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.indiatoday.in/india/story/odisha-andhra-tamil-nadu-cyclone-arnab-alert-rescue-teams-imd-red-warning-3024565-2026-10-25; https://www.hindustantimes.com/india-news/cyclone-arnab-tracker-live-satellite-very-severe-cyclonic-storm-arnab-yanam-andhra-pradesh-kakinada-odisha-101793074172830.html; https://m.economictimes.com/industry/transportation/airlines-/-aviation/air-india-issues-travel-advisory-as-cyclone-arnab-threatens-flights-to-visakhapatnam-vijayawada/articleshow/135225232.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1353
+---RESPONSE---
+Cyclone Arnab is a severe tropical cyclone over the Bay of Bengal heading toward the east coast of India.   
+Down To Earth
+
+Current Status and Path
+
+Location: Active over the west-central Bay of Bengal, moving west-northwestwards.   
+India Today
+
+Projected Landfall: Forecast by the India Meteorological Department (IMD) to make landfall along the Andhra Pradesh coast—between Bapatla and Visakhapatnam (close to Yanam)—by the forenoon of October 28.   
+Hindustan Times
+
+Intensity & Winds: Expected sustained wind speeds of 115–125 km/h, with gusts reaching up to 140 km/h near landfall.   
+Hindustan Times
+
+Expected Impacts & Advisories
+
+Heavy Rainfall: Coastal districts of Andhra Pradesh, Odisha, and adjoining regions face alerts for heavy to extremely heavy rainfall, accompanied by rough sea conditions and storm surges. Remnants could eventually track inland toward parts of northern India and Nepal.   
+India Today
++ 1
+
+Preparations: Evacuations of low-lying coastal areas, deployment of NDRF/SDRF teams, opening of cyclone shelters, and suspension of coastal ferry and boat services have been implemented across high-risk zones.   
+The Economic Times
+
+Name Origin
+
+The name Arnab (pronounced Ornab) was contributed by Bangladesh under the World Meteorological Organization / ESCAP panel naming roster, meaning "ocean" in Bengali.   
+India Today
+---END---

@@ -1,0 +1,75 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:56:38Z
+PROMPT: hurricane isaias damage
+MODEL_SLUG: gpt-6
+LATENCY_MS: 95657
+CITATIONS_SHOWN: nhc.noaa.gov; wpc.ncep.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.032.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.ncdc.noaa.gov/billions/events.pdf; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://downloads.regulations.gov/PHMSA-2021-0039-26483/attachment_18.pdf; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/sju/isaias2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r2.jpg
+CHAR_COUNT: 1649
+---RESPONSE---
+Hurricane Isaias (2020): Damage and Impact
+12
+
+Hurricane Isaias was a powerful Atlantic storm that struck the Caribbean and the eastern United States in late July and early August 2020. It caused widespread flooding, tornadoes, power outages, and property damage.
+
+How much damage did it cause?
+
+Total economic damage
+
+~$5 billion
+Estimated U.S. losses
+
+Power outages
+
+3+ million
+Customers affected in the U.S.
+
+Peak winds
+
+85 mph
+137 km/h, Category 1 hurricane
+
+U.S. landfall
+
+Aug. 3, 2020
+Ocean Isle Beach, North Carolina
+Major types of damage
+
+Flooding: Heavy rain and storm surge flooded coastal communities, roads, and homes.
+
+Wind damage: Strong winds knocked down trees, damaged roofs, and destroyed power lines.
+
+Tornadoes: The storm spawned numerous tornadoes, including destructive tornadoes in North Carolina and Virginia.
+
+Infrastructure: Millions lost electricity, and some communities experienced prolonged outages.
+
+Agriculture: Strong winds and flooding damaged crops, farmland, and agricultural facilities.
+
+Areas most affected
+
+The northeastern United States experienced the greatest financial losses, approximately $3.5 billion. New Jersey, New York, Pennsylvania, and Connecticut suffered extensive tree damage, flooding, and power outages.
+
+North Carolina experienced hurricane-force winds, storm surge, and destructive tornadoes.
+
+According to NOAA, Isaias produced 39 tornadoes and caused 10 direct deaths in the United States and Caribbean. 
+AL092020_Isaias_20210611
++1
+
+Source: 
+NOAA National Hurricane Center — Hurricane Isaias Report
+.
+
+Note: This describes the 2020 hurricane, not the separate storm named Isaias in 2026.
+---END---

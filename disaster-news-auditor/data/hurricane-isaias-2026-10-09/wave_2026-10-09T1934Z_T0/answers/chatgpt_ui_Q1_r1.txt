@@ -1,0 +1,109 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:39:13Z
+PROMPT: hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 132604
+CITATIONS_SHOWN: nhc.noaa.gov; apnews.com
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/aly/TSIsaias; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.027.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.024.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923997; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923904
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1184
+---RESPONSE---
+Hurricane Isaias (2020)
+12
+
+Hurricane Isaias was a powerful Atlantic tropical cyclone that affected the Caribbean, the Bahamas, and the eastern United States in late July and early August 2020.
+
+Key facts
+
+Detail
+
+	
+
+Information
+
+
+
+
+Dates
+
+	
+
+July 30 – August 5, 2020
+
+
+
+
+Peak intensity
+
+	
+
+Category 1 hurricane
+
+
+
+
+Maximum sustained winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+U.S. landfall
+
+	
+
+Ocean Isle Beach, North Carolina
+
+
+
+
+Landfall date
+
+	
+
+August 3, 2020
+
+
+
+
+Main impacts
+
+	
+
+Flooding, tornadoes, wind damage, power outages
+
+
+
+
+Areas affected
+
+	
+
+Caribbean, Bahamas, U.S. East Coast, eastern Canada
+
+Isaias made landfall in North Carolina as a Category 1 hurricane before moving rapidly northeastward. It produced widespread damage, particularly from falling trees, coastal flooding, and tornadoes.
+
+According to NOAA's final report, Isaias reached peak winds of approximately 90 mph (150 km/h), slightly higher than the initial landfall estimate. 
+AL092020_Isaias_20210611
++1
+
+Important: There is also a Hurricane Isaias in October 2026, reported to be approaching the U.S. Gulf Coast. 
+AP News
++1
+
+Are you interested in Hurricane Isaias (2020) or the current Hurricane Isaias (2026)?
+---END---

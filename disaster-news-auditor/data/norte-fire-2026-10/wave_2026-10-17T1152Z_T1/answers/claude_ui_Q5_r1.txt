@@ -1,0 +1,59 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:09:31Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 218088
+CITATIONS_SHOWN: cbsnews.com; ktla.com; fires.cornea.is; nbcsandiego.com
+CITATION_LINKS: https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://fires.cornea.is/fire/california_norte-fire_2026-10-16-183300; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1919
+---RESPONSE---
+
+Searched the web
+
+The latest reports I found are from Friday night (Oct. 16, Pacific time), so some of these closures may have changed by Saturday morning.
+
+Closures tied to the Norte Fire (San Clemente / San Juan Capistrano):
+
+I-5 on-ramp: The California Highway Patrol closed the Ortega Highway onramp to the southbound 5 Freeway. 
+CBS News
+
+Local roads: Roads remain closed off of Camino De Los Mares and west of Avenida La Pata. Camino Las Ramblas, La Novia Avenue and San Juan Creek Road are also closed. 
+ktla
+
+Evacuation-zone streets: The evacuation area runs between Interstate 5, Ortega Highway, and Avenida La Pata, so expect restricted access throughout that zone. That includes the hardest-hit streets, where homes were destroyed along Via La Mirada, Calle Miramar, Avenida Calita, and Via De Agua in San Juan Capistrano. 
+cornea
+
+cornea
+
+
+I-5 mainline: Some outlets reported that the 5 Freeway was temporarily closed in both directions between Vandergrift Boulevard and Basilone Road due to the fire. NBC San Diego attributes that closure to the separate Henderson Fire, though: a spot fire from the Henderson Fire forced I-5 to be shut down between Vandergrift Boulevard and Basilone Road again around noon Friday. NBC San Diego now lists the freeway as fully reopened. Officials still told drivers to avoid the area, and there was heavy congestion near the fire. 
+570-acre Norte Fire burns homes in San Clemente, San Juan Capistrano; evacuations ordered
+ +3
+
+
+For live status before you drive, check Caltrans QuickMap (quickmap.dot.ca.gov) and the Orange County Fire Authority’s posts on X. Evacuation zones SJC04, SJC05, SJC10, SCL12 and SCL13 were still under mandatory orders as of the last update.
+
+Sources:
+
+KTLA – Norte Fire burns homes; evacuations ordered
+CBS Los Angeles – Norte Fire evacuation orders
+NBC San Diego – Camp Pendleton fires shut down I-5
+Norte Fire map and report
+
+
+
+
+
+---END---

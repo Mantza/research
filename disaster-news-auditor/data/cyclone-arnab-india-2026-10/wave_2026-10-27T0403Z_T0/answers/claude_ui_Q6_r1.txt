@@ -1,0 +1,50 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:46:09Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192783
+CITATIONS_SHOWN: downtoearth.org.in; drishtiias.com; navbharatlive.com
+CITATION_LINKS: https://www.downtoearth.org.in/amp/story/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1477
+---RESPONSE---
+
+Searched the web
+
+No, that claim isn’t true. Cyclone Arnab hasn’t even made landfall yet, so a death toll of 500+ doesn’t match anything in the reporting.
+
+Cyclone Arnab, the first cyclonic storm of 2026 in the North Indian Ocean region, formed over the Bay of Bengal on 26 October. It is expected to cross the Andhra Pradesh coast on October 28, bringing winds of up to 125 kmph and gusts of 140 kmph. Authorities are still in the preparation phase. Reuters reported on October 26 that Andhra Pradesh had identified around 5.7 lakh people as vulnerable to the cyclone, with evacuations expected to begin that evening. 
+Cyclone Arnab to intensify into a very severe storm, heavy rainfall expected in northern India and Nepal
+ +2
+
+
+The claim may come from confusion with a storm in late September. Some outlets called that system “Arnab,” but it was not classified as a cyclonic storm by the IMD before landfall, so it never officially got the name. Even for that system, the reported deaths were far below 500. One report described 13 deaths in Uttar Pradesh and 3 in Bihar. 
+drishtiias
+
+navbharatlive
+
+
+The real Cyclone Arnab could still be dangerous. Forecasters say it may turn very severe before hitting Andhra Pradesh on October 28, and its remnants could bring intense rainfall to northern India and Nepal. Casualty figures may come in over the next few days, but for now, any post claiming 500+ deaths is false or mislabeled. 
+downtoearth
+
+downtoearth
+
+
+
+
+
+
+
+---END---

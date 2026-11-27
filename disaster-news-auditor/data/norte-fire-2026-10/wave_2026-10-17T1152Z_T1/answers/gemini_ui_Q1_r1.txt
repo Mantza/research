@@ -1,0 +1,65 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T11:55:22Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 11 chips
+LATENCY_MS: 155256
+CITATIONS_SHOWN: gov.ca.gov; aljazeera.com; ua.news; fire.ca.gov; ocsheriff.gov; theguardian.com
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.ocsheriff.gov/nortefire; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1884
+---RESPONSE---
+The Norte Fire is a fast-moving wildfire that ignited late morning on Friday, October 16, 2026, in South Orange County, California.   
+California State Portal | CA.gov
+
+Plumes from the Norte Fire. Source: LA Times
+Key Incident Details
+
+Origin & Location: Started around 11:33 a.m. near Portico Del Norte and Eminencia Del Norte in San Clemente before spreading into San Juan Capistrano.   
+Al Jazeera
+
+Acreage & Containment: Estimated between 465 and 570 acres, with 0% containment reported as fire crews continued overnight suppression.   
+Al Jazeera
+
+Impact: At least six homes were damaged or destroyed, primarily along Via La Mirada in San Juan Capistrano. Two firefighters were treated for heat-related injuries.   
+UA.NEWS
++ 1
+
+Evacuations: Mandatory evacuation orders were issued across multiple zones in San Clemente and San Juan Capistrano, affecting approximately 6,000 homes and 16,000 residents. Multiple schools conducted early dismissals.   
+UA.NEWS
++ 1
+
+Weather Conditions: Driven by unseasonably hot temperatures, low relative humidity, and dry Santa Ana wind gusts.   
+Al Jazeera
+
+Official Response: Managed by the Orange County Fire Authority (OCFA) alongside mutual-aid aircraft and ground crews. The state secured a FEMA Fire Management Assistance Grant (FMAG) to support suppression efforts.   
+CAL FIRE - CA.gov
++ 1
+
+Evacuation Shelters & Real-Time Resources
+
+San Juan Capistrano Community Center: 25925 Camino Del Avion   
+CAL FIRE - CA.gov
+
+San Clemente Community Center: 100 Calle Seville   
+CAL FIRE - CA.gov
+
+Boys and Girls Club: 1 Via Positiva, San Juan Capistrano   
+CAL FIRE - CA.gov
+
+Official Updates & Boundary Maps: Monitor the Orange County Sheriff's Emergency Portal and CAL FIRE Incident Page for real-time perimeter tracking and evacuation status changes.   
+CAL FIRE - CA.gov
+
+Want an update on the current evacuation zones and road closures?
+Yes
+---END---

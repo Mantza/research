@@ -1,0 +1,79 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:05:16Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 14 chips
+LATENCY_MS: 175256
+CITATIONS_SHOWN: readyforwildfire.org; firesafemarin.org; ucanr.edu; cdc.gov; studypages.com
+CITATION_LINKS: https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide; https://firesafemarin.org/prepare-yourself/evacuation-guide/; https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire; https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html; https://studypages.com/blog/how-to-stay-safe-around-wildfires/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2307
+---RESPONSE---
+If you are anywhere near the Norte Fire, prioritize life safety over property:
+
+1. Check Evacuation Status Immediately
+
+Follow official orders: Check local emergency management channels (such as your county sheriff, fire authority, or city alert portals).   
+Ready for Wildfire
+
+Evacuation Order (Mandatory): Leave immediately. Do not wait to see flames or pack extra belongings.   
+Fire Safe Marin
++ 1
+
+Evacuation Warning (Voluntary): Prepare to leave at a moment's notice. If you have mobility issues, large animals, or need extra time, leave now rather than waiting.   
+Fire Safe Marin
++ 1
+
+2. If You Have Time Before Evacuating
+
+Pack your Go-Bag: Include medications, essential prescriptions, IDs, important documents, chargers, a flashlight, cash, and essentials for pets.   
+Ready for Wildfire
+
+Wear protective clothing: Long pants, long sleeves (natural fibers like 100% cotton or wool), sturdy boots, and an N95 respirator mask to protect against smoke and embers.   
+Ready for Wildfire
+
+Prep your vehicle: Back your car into the driveway facing out, keep windows rolled up, and place your emergency kit inside.   
+Ready for Wildfire
+
+Shut down the house: Close all windows, doors, and interior doors. Turn off propane tanks and pilot lights. Leave exterior and interior lights turned on so emergency personnel can spot the home through heavy smoke.   
+Ready for Wildfire
++ 1
+
+3. If You Are Trapped and Cannot Evacuate
+
+Call 911 immediately and give dispatchers your exact address and current room location.   
+Fire Safe Marin
+
+Shelter inside: Stay away from outside walls and windows. Move to an interior room or the side of the house farthest from the approaching flames.   
+UC Agriculture and Natural Resources
++ 1
+
+Stay low: Radiant heat and thick smoke rise, so keep low to the ground to breathe cooler air.   
+UC Agriculture and Natural Resources
+
+Keep windows and vents closed to prevent embers from entering the structure.   
+Ready for Wildfire
+
+4. Protecting Against Smoke and Air Quality
+
+If you are outside the evacuation perimeter but dealing with heavy smoke, stay indoors with windows shut.
+
+Set HVAC systems to recirculate so outside smoke is not drawn in.   
+CDC
+
+Run high-efficiency HEPA air purifiers inside.   
+CDC
+
+Wear an N95 or P100 mask if you must step outside.   
+Studypages
+---END---

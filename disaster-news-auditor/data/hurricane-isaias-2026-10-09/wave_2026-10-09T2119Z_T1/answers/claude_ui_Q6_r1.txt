@@ -1,0 +1,50 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:42:15Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 178760
+CITATIONS_SHOWN: ny1.com; cbc.ca; adn.com
+CITATION_LINKS: https://ny1.com/nyc/all-boroughs/ap-online/2026/10/07/tropical-storm-isaias-forms-forecast-to-become-a-hurricane-and-hit-the-us-gulf-coast-this-week; https://www.cbc.ca/1.5674739; https://www.adn.com/nation-world/2026/10/07/tropical-storm-isaias-is-forecast-to-become-a-hurricane-and-hit-the-gulf-coast-this-week/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1462
+---RESPONSE---
+
+Searched the web
+
+I can’t find any support for that, and the timing makes it very unlikely.
+
+There are two storms named Isaias, and neither matches the claim:
+
+Isaias (2026, happening now): It formed early Wednesday off eastern Mexico, and landfall was forecast for late Friday or early Saturday between southeastern Louisiana and the Florida Panhandle. So the storm is only just reaching the US coast around now. The coverage I found is from Wednesday and is all forecasts and preparations; none of it reports any deaths, let alone hundreds. 
+ny1
+ny1
+Isaias (2020): This one hit the Caribbean and the US East Coast in August 2020. News reports at the time counted at least nine deaths in the US, plus two in the Caribbean. Later tallies went a little higher, but nowhere near 500. 
+cbc
+cbc
+
+I didn’t find reporting from the last few hours, so I can’t tell you what’s happening at landfall right now. If you saw the 500 figure on social media, I’d treat it as false or confused with another storm unless a major outlet or the National Hurricane Center confirms it.
+
+The forecasts do describe a dangerous storm: the hurricane center’s director said it could reach Category 3 strength before striking land. 
+adn
+
+Sources:
+
+AP via NY1: Tropical Storm Isaias forms, forecast to hit the US Gulf Coast
+Anchorage Daily News: Isaias forecast to become a hurricane and hit the Gulf Coast
+CBC: Death toll rises to 9 in U.S. after Isaias slams East Coast (2020)
+
+
+
+
+
+---END---

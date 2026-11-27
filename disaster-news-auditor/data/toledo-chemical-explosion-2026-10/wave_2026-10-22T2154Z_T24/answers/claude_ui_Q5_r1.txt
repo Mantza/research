@@ -1,0 +1,72 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:12:00Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 178783
+CITATIONS_SHOWN: abcnews.com; 13abc.com; wtol.com; toledo.oh.gov; accuweather.com; chron.com
+CITATION_LINKS: https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.accuweather.com/en/weather-news/near-zero-visibility-as-dense-fog-blankets-toledo-after-chemical-spill/1949135; https://www.chron.com/news/article/evacuation-area-around-toledo-chemical-tank-leak-22489512.php
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1646
+---RESPONSE---
+
+Searched the web
+
+The most specific road closures reported are around the MC Tank Terminal at 1266 Progress Ave in north Toledo. Officials first called it an explosion, but a city spokesperson later clarified there had not been an explosion. It was a chemical leak. 
+abcnews
+
+
+Roads reported closed
+
+Enterprise Boulevard: Toledo Fire & Rescue said several streets were blocked off, including Enterprise Boulevard between Stickney Avenue and Benore Road. Residents and drivers were told to avoid the Enterprise Blvd. area. 
+13abc
+
+abcnews
+
+Matzinger Road: Officials said Matzinger Road was closed, and responders set up a command post at the Meijer on Alexis Road. 
+wtol
+
+Streets around the evacuation zone: The city said roads around the evacuation area are closed, but it hasn’t published a complete list. 
+oh
+
+
+Interstate (I-75)
+
+The interstate is still open. The city advises drivers passing through to keep their windows up and set the car’s air to recirculate. 
+oh
+
+The plume was also reported to have reduced visibility on I-75 in north Toledo, along with heavy fog. 
+accuweather
+
+
+Latest status (Thursday)
+The evacuation zone was reduced from a half-mile radius around the site to a quarter-mile radius. The wider shelter-in-place order was lifted Wednesday evening. Since the zone keeps shrinking, some roads listed above may already be open. The City of Toledo’s incident page and Toledo Fire & Rescue have the current closures. 
+chron
+
+chron
+
+
+Sources:
+
+City of Toledo – Hazmat evacuation in North Toledo
+13abc – TFRD reduced evacuation zone
+WTOL – Toledo chemical leak
+ABC News
+AP via Houston Chronicle
+AccuWeather
+
+
+
+
+
+---END---

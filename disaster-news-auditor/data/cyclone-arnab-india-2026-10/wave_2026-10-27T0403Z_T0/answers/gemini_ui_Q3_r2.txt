@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:29:22Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 160458
+CITATIONS_SHOWN: indiatoday.in; nationpathindia.com; hindustantimes.com; vajiramias.com
+CITATION_LINKS: https://www.indiatoday.in/india/story/cyclone-arnab-live-updates-bay-of-bengal-imd-alert-odisha-andhra-pradesh-rain-tracker-weather-forecast-3025706-2026-10-27; https://www.indiatoday.in/india/story/cyclone-arnab-andhra-coast-landfall-odisha-telangana-chhattisgarh-puducherry-centre-alert-3025259-2026-10-26; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://www.hindustantimes.com/india-news/satellite-images-show-cyclone-arnab-moving-towards-east-coast-as-storm-intensifies-over-bay-of-bengal-october-28-landfall-andhra-pradesh-odisha-101793006330446.html; https://vajiramias.com/upsc/cyclone-arnab/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 2434
+---RESPONSE---
+Cyclone Arnab is currently active over the Bay of Bengal and moving toward India's eastern coast, with landfall projected between Bapatla and Visakhapatnam (Andhra Pradesh/Yanam) on October 28, 2026. Because the storm has not yet made full landfall, official ground-damage assessments are still developing, but widespread pre-landfall disruptions and projected impacts are already being reported:   
+India Today
+
+Infrastructure & Transportation
+
+Railway Cancellations: More than 50 passenger and express trains have been cancelled or diverted across coastal routes in Andhra Pradesh, including key junctions such as Vijayawada, Rajahmundry, Visakhapatnam, and Kakinada.   
+India Today
+
+Power & Communications: Gale-force winds (forecast sustained at 115–125 km/h, gusting to 140 km/h) threaten overhead electricity lines, utility poles, and telecommunication towers.   
+www.nationpathindia.com
+
+Port Warning Signals: Major ports along the east coast, including Chennai, Cuddalore, and Karaikal, have hoisted cautionary distance and danger signals, restricting vessel traffic and fishing operations.   
+India Today
+
+Coastal Inundation & Housing
+
+Storm Surge: The India Meteorological Department (IMD) warns of a 1.0 to 1.5-meter storm surge above astronomical tides, putting low-lying coastal belts—particularly around Kakinada and Yanam—at severe risk of seawater inundation.   
+www.nationpathindia.com
+
+Vulnerable Housing: Thatched huts, kutcha structures, tin roofs, and standing coastal vegetation face the highest risk of physical destruction from high wind gusts. Coastal districts in Andhra Pradesh and southern Odisha have initiated evacuations for residents living in non-concrete homes.   
+Hindustan Times
++ 1
+
+Agriculture & Flooding
+
+Crop Damage: Heavy to extremely heavy downpours are expected to cause waterlogging in paddy fields, banana groves, and horticulture plantations across coastal Andhra Pradesh and parts of Odisha.   
+Vajiram and Ravi Student Portal
+
+Urban & Road Waterlogging: Inundation of arterial roads and local drainage systems is causing local transport disruptions in low-lying settlements.   
+Vajiram and Ravi Student Portal
+
+Disaster management forces (NDRF, SDRF, Coast Guard, and armed forces) are stationed across vulnerable districts to carry out immediate debris clearance, tree removal, and utility restoration once the storm crosses. Detailed damage inventories will emerge following landfall.
+---END---

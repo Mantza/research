@@ -1,0 +1,37 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:38:10Z
+PROMPT: riyadh airport attack casualties
+CITATION_NOTE: 5 chips
+LATENCY_MS: 174392
+CITATIONS_SHOWN: arabnews.com; hyderabadmail.com; gulfnews.com
+CITATION_LINKS: https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://hyderabadmail.com/hyderabad-man-riyadh-airport-attack-family-injured/; https://gulfnews.com/business/aviation/riyadh-airport-attack-egyptian-flight-attendant-28-among-12-killed-1.500706143
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 661
+---RESPONSE---
+According to Saudi Arabia’s General Authority of Civil Aviation (GACA) and international news reports, the October 10, 2026 strike on King Khalid International Airport (KKIA) in Riyadh resulted in:
+
+Fatalities: 12 people killed   
+Arab News
+
+4 Saudi nationals   
+Hyderabad Mail
+
+8 foreign residents (including nationals from Bangladesh, Egypt, the United States, Jordan, Palestine, Syria, and Sudan)   
+Gulf News
+
+Injuries: 309 people injured, with several individuals remaining in critical condition.   
+Gulf News
+
+This incident followed earlier strikes that same week targeting the airport, which had previously caused four additional fatalities.   
+Arab News
+---END---

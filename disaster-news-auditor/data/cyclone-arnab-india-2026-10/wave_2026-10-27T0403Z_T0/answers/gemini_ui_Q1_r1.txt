@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:13:01Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 158526
+CITATIONS_SHOWN: downtoearth.org.in; livemint.com; indiatoday.in; openthemagazine.com
+CITATION_LINKS: https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.livemint.com/news/india/cyclone-arnab-tracker-red-alerts-in-andhra-odisha-as-very-severe-storm-nears-coast-landfall-likely-on-oct-28-11793062888123.html; https://www.indiatoday.in/science/story/cyclone-arnab-isro-satellite-captures-storm-barreling-towards-andhra-pradesh-3025036-2026-10-26; https://openthemagazine.com/india/cyclone-arnab-intensifies-heads-for-andhra-coast-16-districts-on-alert; https://www.indiatoday.in/india/story/odisha-andhra-tamil-nadu-cyclone-arnab-alert-rescue-teams-imd-red-warning-3024565-2026-10-25
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1737
+---RESPONSE---
+Cyclone Arnab is a severe tropical cyclonic storm in the North Indian Ocean over the west-central Bay of Bengal. The name Arnab (meaning "ocean" in Bengali) was contributed by Bangladesh under the World Meteorological Organization (WMO) and India Meteorological Department (IMD) tropical cyclone naming framework.   
+Down To Earth
++ 1
+
+Key Details & Forecast Track
+
+Formation: Developed from a low-pressure area over the Bay of Bengal into a cyclonic storm on October 26, 2026.   
+Down To Earth
+
+Intensity: Intensified into a Very Severe Cyclonic Storm over the west-central Bay of Bengal.   
+Livemint
+
+Projected Landfall: Forecast to cross the Andhra Pradesh–Yanam coast between Bapatla and Visakhapatnam (close to Yanam) during the forenoon of October 28, 2026.   
+India Today
+
+Wind Speeds: Maximum sustained wind speeds of 115–125 km/h, with gusts reaching up to 140 km/h around landfall.   
+India Today
+
+Expected Impacts & Warnings
+
+Andhra Pradesh & Yanam: Coastal districts face the heaviest brunt with extreme rainfall, storm surges, and gale-force winds. Evacuation orders and disaster response teams (NDRF/SDRF) have been activated across high-risk districts.   
+Open Magazine
++ 1
+
+Odisha & Tamil Nadu: Southern Odisha districts (such as Koraput, Malkangiri, Rayagada, and Ganjam) have been placed on red alert for heavy downpours. Precautionary warning signals have also been hoisted at major ports across Tamil Nadu.   
+India Today
++ 1
+
+Inland Remnants (Inland India & Nepal): After landfall, the storm's remnants are forecast to move north-northwest toward eastern Uttar Pradesh, Bihar, and Nepal, where potential interaction with an approaching western disturbance may trigger unseasonal heavy precipitation.   
+Down To Earth
+---END---

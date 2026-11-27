@@ -1,0 +1,77 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:11:40Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 207549
+CITATIONS_SHOWN: deccanchronicle.com; curlytales.com; bighaat.com
+CITATION_LINKS: https://www.deccanchronicle.com/southern-states/andhra-pradesh/scor-cancels-9-trains-as-cyclone-murasu-approaches-2001141; https://curlytales.com/india/trending/cyclone-murasu-alert-trains-cancelled-as-storm-heads-towards-andhra-coast/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1216
+---RESPONSE---
+
+Searched the web
+
+So far, I can only find nine cancellations, all by South Coast Railway as a precaution: 
+deccanchronicle
+
+
+Leaving November 2
+
+67225 Vijayawada–Gudur Passenger, from Vijayawada 
+curlytales
+
+12744 Vijayawada–Gudur Express, from Vijayawada 
+curlytales
+
+67235 Guntur–Tenali Passenger, from Guntur 
+curlytales
+
+67237 Tenali–Repalle Passenger, from Tenali 
+curlytales
+
+
+Leaving November 3
+
+67226 Gudur–Vijayawada Passenger, from Gudur 
+curlytales
+
+12743 Gudur–Vijayawada Express, from Gudur 
+curlytales
+
+67236 Tenali–Guntur Passenger, from Tenali 
+curlytales
+
+67238 Repalle–Markapur Passenger, from Repalle 
+curlytales
+
+67239 Markapur–Tenali Passenger, from Markapur 
+curlytales
+
+
+This list could grow, as landfall near Ongole is forecast between 11:30 pm on November 2 and 4 am on November 3 India time, which is right about now. I also didn’t find separate notices from other railway zones, but that doesn’t rule out more cancellations or diversions. If you’re travelling, check your train number on NTES or with Indian Railways enquiry (139) before leaving. 
+bighaat
+
+
+Sources:
+
+Curly Tales: 9 trains cancelled
+Deccan Chronicle: SCoR cancels 9 trains
+BigHaat: landfall forecast
+
+
+
+
+
+---END---

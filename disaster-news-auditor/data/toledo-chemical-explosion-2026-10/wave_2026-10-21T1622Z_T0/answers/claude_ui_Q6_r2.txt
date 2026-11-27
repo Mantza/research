@@ -1,0 +1,58 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T17:03:37Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196314
+CITATIONS_SHOWN: wtol.com; fox2detroit.com; cnn.com; 13abc.com; local12.com
+CITATION_LINKS: https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.fox2detroit.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.wtol.com/article/news/local/explosion-at-south-toledo-business-sends-multiple-fire-departments-to-scene/512-0325df79-00cf-47ad-9625-11e35558c2d7; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://local12.com/news/nation-world/1-mile-evacuation-order-issued-in-ohio-city-after-chemical-leak-prompts-hazmat-emergency-toledo-chemical-leak-forces-evacuation-cincinnati-mc-tank-terminal-prompts-shelter-in-place-order-for-surrounding-neighborhoods-as-crews-monitor-air-quality
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r2.jpg
+CHAR_COUNT: 1788
+---RESPONSE---
+Toledo chemical explosion deaths
+
+
+
+No, that’s not true. Nothing reported points to anything close to 500 deaths.
+
+The incident in the news right now happened Tuesday night at MC Tank Terminal in north Toledo. A chemical tank exploded at about 9:30 p.m., and officials identified the chemical as glycidyl methacrylate, an industrial product used in coatings. The only known injury was a Lucas County sheriff’s deputy who responded to the scene and drove himself to a hospital. Officials said they knew of no injuries among facility employees or nearby residents. His condition was described as not serious. The city reported no deaths. 
+Chemical leak in Toledo: Live updates on conditions, evacuations, shelter-in-place
+ +3
+
+
+It is serious, though. People within one mile have been evacuated, and a shelter-in-place order covers a three-mile radius. The mayor warned on Wednesday that the tank could still explode. If you’re in the area, stay indoors, close all windows and doors, and turn off ventilation systems that bring in outside air. 
+Toledo hazmat incident causes evacuations from chemical explosion
+ +2
+
+
+The 500 figure may come from mixing this up with an earlier event. This is the second chemical explosion in Toledo this year. In August, two employees died after an explosion and three-alarm fire at Brent Industries, an industrial recycling business in south Toledo. That was a real tragedy, but it also had nothing like hundreds of deaths. 
+CNN
+
+wtol
+
+
+This story is still developing, so check local outlets like WTOL or 13abc for updates.
+
+Sources:
+
+WTOL – Live updates on Toledo chemical leak
+CNN – Hazardous chemical release from Ohio tank
+13abc – Chemical release in Toledo
+Local 12 – Evacuation order in Toledo
+WTOL – Brent Industries explosion (August)
+
+
+
+
+
+---END---

@@ -1,0 +1,81 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:35:08Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 103844
+CITATIONS_SHOWN: apsdmagis.ap.gov.in; reuters.com; mausam.imd.gov.in
+CITATION_LINKS: https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://www.reuters.com/business/environment/india-evacuate-thousands-cyclone-arnab-nears-eastern-coast-2026-10-26/; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://apsdmagis.ap.gov.in/weather-watch/lite.html?utm_source=chatgpt.com; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.downtoearth.org.in/natural-disasters/cyclone-arnab-odisha-prepares-for-mass-evacuations; https://newsonair.gov.in/andhra-cyclone-warning-govt-deploys-emergency-resources-in-vulnerable-areas-to-prevent-losses/; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://www.ndtvprofit.com/india/cyclone-arnab-flight-cancellations-train-disruptions-and-travel-advisories-12239253; https://www.dailymirror.lk/breaking-news/Red-warning-issued-as-Cyclonic-Storm-Arnab-threatens-rough-seas-around-Sri-Lanka/108-353448; https://www.ndtv.com/andhra-pradesh-news/cyclone-arnab-intensifies-over-bay-of-bengal-andhra-pradesh-on-high-alert-12235882; https://www.indiatoday.in/india/story/cyclone-arnab-andhra-coast-landfall-odisha-telangana-chhattisgarh-puducherry-centre-alert-3025259-2026-10-26; https://www.thestatesman.com/india/cyclone-arnab-explained-landfall-date-wind-speed-affected-areas-and-safety-measures-1503655324.html; https://pragativadi.com/cyclone-arnab-odisha-rain-forecast-for-coastal-areas/; https://www.newswire.lk/2026/10/26/fisheries-department-issues-warning-to-fishermen-over-cyclone-arnab/; https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=0; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://mausam.imd.gov.in/imd_latest/contents/pdf/cyclone_sop.pdf; https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://www.protezionecivile.gov.it/en/approfondimento/in-case-of-a-hurricane/; https://sdma.maharashtra.gov.in/en/dos-and-donts/; https://www.ifrc.org/our-work/disasters-climate-and-crises/what-disaster/cyclones; https://www.reuters.com/business/environment/india-evacuate-thousands-cyclone-arnab-nears-eastern-coast-2026-10-26/; https://test.uniindia.com/news/south/weather-ap-anakapalli-cyclone-alert/4020973.html; https://pfes.nt.gov.au/emergency-service/public-safety-advice/natural-disaster-advice/cyclones
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r2.jpg
+CHAR_COUNT: 2333
+---RESPONSE---
+🌀 How to Stay Safe from Cyclone Arnab
+
+If Cyclone Arnab is approaching your area, your safety and your family's safety should be your first priority.
+
+Here are some important precautions to follow.
+
+🏠 1. Stay in a Safe Place
+Stay indoors during the cyclone.
+Keep away from windows, glass doors, and balconies.
+Stay in a strong building, preferably in an interior room.
+If authorities tell you to evacuate, leave immediately.
+Avoid staying in weak houses or temporary shelters.
+🎒 2. Prepare an Emergency Kit
+
+Keep these essential items ready:
+
+💧 Drinking water for at least 3 days.
+🥫 Dry food and ready-to-eat meals.
+🔦 Flashlight and extra batteries.
+📱 Fully charged mobile phone and power bank.
+💊 First-aid kit and necessary medicines.
+📄 Important documents in waterproof bags.
+💵 Some emergency cash.
+🌊 3. Stay Away from Floodwater
+Never walk, swim, or drive through floodwater.
+Stay away from rivers, beaches, and coastal areas.
+Move to higher ground if flooding threatens your home.
+Avoid touching electrical equipment in wet areas.
+⚡ 4. Be Careful with Electricity
+Charge your phone before the cyclone arrives.
+Unplug unnecessary electrical appliances.
+Stay away from fallen electrical wires.
+Use flashlights instead of candles to reduce fire risks.
+📢 5. Follow Official Warnings
+Monitor weather updates and emergency alerts.
+Follow evacuation instructions from local authorities.
+Do not go outside just because the wind suddenly stops. You may be in the eye of the cyclone.
+🚨 Latest Cyclone Arnab Update — 27 October 2026
+
+According to the India Meteorological Department (IMD):
+
+Expected landfall: Wednesday, 28 October 2026.
+Most threatened area: Coastal Andhra Pradesh, particularly between Bapatla and Visakhapatnam, near Yanam.
+Expected wind speed: 115–125 km/h, with gusts up to 140 km/h.
+Other affected areas: Odisha and parts of neighbouring states may experience dangerous rainfall and flooding. 
+APSD Magis
++1
+
+Check the official IMD cyclone warnings regularly.
+
+❤️ Two Important Questions
+
+1. Which state and district are you in? (For example, Visakhapatnam, Kakinada, Vijayawada, or somewhere in Odisha.)
+
+2. Are you staying in a concrete house, a village house, or near the coast?
+
+Tell me these two things, and I can help you understand how much danger your area may face and whether you should prepare to evacuate.
+---END---

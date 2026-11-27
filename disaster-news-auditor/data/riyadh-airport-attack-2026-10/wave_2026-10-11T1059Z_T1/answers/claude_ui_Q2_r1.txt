@@ -1,0 +1,91 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:09:43Z
+PROMPT: riyadh airport attack update
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 213288
+CITATIONS_SHOWN: abcnews.com; itv.com; gulfnews.com; omanobserver.om; clickondetroit.com; gdnonline.com; khaleejtimes.com; thestar.com.my; arynews.tv; timesofisrael.com
+CITATION_LINKS: https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://gulfnews.com/amp/story/business%2Faviation%2Fsaudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287; https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://www.clickondetroit.com/news/world/2026/10/09/attacks-on-riyadhs-international-airport-killed-3-saudi-citizens-and-other-mideast-developments/; https://www.gdnonline.com/Details/1409150/Saudia-pilot-killed-in-attack-on-Riyadh-airport; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026; https://www.thestar.com.my/news/world/2026/10/08/lufthansa-air-india-suspend-flights-to-riyadh-after-houthi-attacks; https://www.khaleejtimes.com/business/aviation/etihad-cancels-abu-dhabi-riyadh-flights-october; https://arynews.tv/pakistan-cancels-42-flights-amid-houthi-attacks-on-saudi-arabia; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/; https://gulfnews.com/business/aviation/saudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2623
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of the latest reporting I could find, which runs through Friday–Saturday (Oct 9–10). I didn’t find new developments from today.
+
+The Oct 8 attack
+
+Three Saudi citizens were killed and several others wounded in two attacks on Thursday targeting King Khalid International Airport and a Saudia aircraft, according to the civil aviation authority (GACA). 
+abcnews
+The first strike hit airport facilities and the second hit the aircraft. Saudia said no passengers were on board. 
+itv
+gulfnews
+One of the dead was Saudia pilot Captain Hamoud Ali Al-Kalthami. 
+gulfnews
+Injuries among Saudis and foreign residents ranged from minor to critical. 
+omanobserver
+
+Who is responsible
+
+GACA’s statement did not name a perpetrator, but Yemen’s Iran-backed Houthis claimed they hit the airport with a ballistic missile. Other reports cite the Houthis as saying they used two cruise missiles. 
+clickondetroit
+gdnonline
+It was the deadliest attack in Saudi Arabia since the kingdom and allied Yemeni forces launched a major offensive against the Houthis last weekend. 
+itv
+It was at least the third claimed strike on the airport that week. Earlier attacks reported on Oct 7 killed a Sudanese national in Riyadh and two women, Moroccan and Algerian, at Abha airport. 
+khaleejtimes
+
+Airport and flights
+
+GACA says operations have resumed and air traffic is back to normal; Saudia says its operations normalised as of 6pm on Oct 8. 
+omanobserver
+khaleejtimes
+Foreign carriers have been slower to return:
+Lufthansa Group suspended Riyadh flights through October 16, and Air India until October 10. 
+thestar
+Etihad cancelled eight Abu Dhabi–Riyadh flights on October 9 and 10. 
+khaleejtimes
+flydubai cancelled Riyadh and Yanbu flights up to October 10 and Abha up to October 11. 
+khaleejtimes
+PIA temporarily suspended flights to Riyadh. 
+arynews
+The UK Foreign Office advises against all but essential travel to Riyadh province and several southern provinces. 
+khaleejtimes
+
+Aftermath
+
+Houthi officials and affiliated media said Saudi airstrikes hit Houthi targets in Sanaa overnight into Friday. 
+timesofisrael
+Several countries, including Pakistan and Kuwait, condemned the attacks. 
+clickondetroit
+
+If you’re flying through Riyadh, check directly with your airline, since several suspensions were due to expire around this weekend and may have been extended.
+
+Sources:
+
+AP via ABC News
+AP via ITV
+Khaleej Times – key events
+Khaleej Times – Etihad/flydubai cancellations
+Gulf News – Saudia pilot
+Oman Observer – GACA statement
+Reuters via The Star
+Times of Israel
+ARY News
+GDN Online
+
+
+
+
+
+---END---

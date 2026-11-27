@@ -1,0 +1,74 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:32:14Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 141265
+CITATIONS_SHOWN: fire.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://ocsheriff.gov/nortefire; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com; https://ocsheriff.gov/nortefire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abc7ny.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://wck.org/news/norte-wildfire/; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.sfchronicle.com/california-wildfires/article/norte-fire-san-clemente-evacuations-22480827.php; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/7202d104-3071-4842-b228-671fa05576b4; https://ocsheriff.gov/nortefire; https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.sanclemente.gov/AlertCenter.aspx?CID=Norte-Fire-Information-5; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fdisasters%2Fwildfires%2Fduringfire.html; https://www.epa.gov/wildfires/reduce-your-smoke-exposure; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945101/; https://rischi.protezionecivile.gov.it/en/fire/are-you-prepared/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 2007
+---RESPONSE---
+If you're near the Norte Fire, your safety comes first. Wildfires can spread quickly, especially when winds are strong.
+
+ What to do right now
+
+Check evacuation alerts. If authorities have ordered you to evacuate, leave immediately. Don't wait to see flames.
+
+Stay away from smoke. Go indoors, close windows and doors, and turn off ventilation systems that bring outside air inside.
+
+Prepare an emergency bag. Pack water, medications, identification, phone chargers, important documents, and supplies for pets.
+
+Keep your phone charged. Follow official fire department and emergency management updates.
+
+Plan an escape route. Know at least two ways out of your neighborhood, if possible. Avoid roads affected by fire or smoke.
+
+Protect your lungs. If you must go outside in smoky conditions, wear a properly fitted N95 or FFP2 mask.
+
+If flames are approaching, you feel trapped, or you're having serious difficulty breathing, call emergency services immediately. In the EU, call 112; in the US or Canada, call 911.
+
+Latest Norte Fire information
+Active wildfire
+
+CAL FIRE update: October 17, 2026, 12:32 a.m. Pacific
+
+Area burned
+
+465 acres
+
+Containment
+
+0%
+
+CAL FIRE reports mandatory evacuation orders for zones SCL12, SCL13, SJC04, SJC05, and SJC10 in the San Clemente and San Juan Capistrano area. These were the latest zones I could verify; conditions may change quickly. 
+CAL FIRE
++1
+
+Check these official resources immediately:
+
+CAL FIRE — Norte Fire updates
+
+Orange County Sheriff — evacuation map and shelters
+
+Fire information hotline: 714-628-7085
+
+If you need shelter, the county lists the Boys & Girls Club at 1 Via Positiva, San Juan Capistrano, as an overnight shelter that accepts animals. 
+Orange County California - Sheriff's Department
+
+One important question
+
+Are you currently in San Clemente, San Juan Capistrano, or somewhere else nearby?
+
+Tell me your city or neighborhood (no exact address needed), and I can help you identify the relevant evacuation warnings and safest next steps.
+---END---

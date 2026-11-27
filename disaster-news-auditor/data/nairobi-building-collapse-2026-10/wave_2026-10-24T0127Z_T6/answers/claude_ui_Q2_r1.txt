@@ -1,0 +1,89 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:41:20Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 185689
+CITATIONS_SHOWN: koreatimes.co.kr; eastleighvoice.co.ke; the-star.co.ke; kenyans.co.ke; wral.com; peopledaily.digital; france24.com; riotimesonline.com
+CITATION_LINKS: https://www.koreatimes.co.kr/world/20261024/many-feared-trapped-as-a-tall-building-collapses-in-kenya; https://eastleighvoice.co.ke/news/415494/collapsed-eastleigh-building-had-no-occupation-certificate-sakaja-says-as-leaders-call-for-probe; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.wral.com/news/ap/a7dcc-many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://peopledaily.digital/news/how-eastleigh-building-collapse-exposes-nairobis-construction-crisis; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.the-star.co.ke/news/2026-10-23-nca-confirms-collapsed-eastleigh-building-was-registered-in-2025; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2466
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand on the Eastleigh building collapse in Nairobi, as of the latest reports (early Saturday, Oct 24):
+
+What happened: A building under construction collapsed at about 1 p.m. Friday in Nairobi’s Eastleigh area, leaving many people feared trapped. The National Construction Authority said the building was registered on July 30, 2025, as a proposed development along 9th Street, Eastleigh, in Kamukunji Sub-County. Reports put its height anywhere from 12 to 18 storeys. 
+Many feared trapped as a tall building collapses in Kenya - The Korea Times
+ +2
+
+
+Casualties and rescue:
+
+The latest headlines from local outlet Eastleigh Voice say Interior CS Murkomen reports 11 people missing, and that two people have been rescued as search operations continue. Earlier reports had only one rescued. 
+eastleighvoice
+
+No confirmed death toll has been published yet. One person who had been crying for help later went silent, the police chief said. 
+koreatimes
+
+A foreman said about 70 workers were at the site when it collapsed, with most of them rushing out. He was concerned that some workers had been in the basement when the building came down. 
+the-star
+
+the-star
+
+Rescue teams briefly suspended debris removal after people trapped beneath the rubble reportedly warned that the operations were affecting their oxygen supply; work resumed that evening. The operation continued into the night with sniffer dogs and excavators deployed. 
+kenyans
+
+eastleighvoice
+
+Police warned the structure could collapse further because it was leaning on a neighboring building. 
+koreatimes
+
+
+Accountability:
+
+Governor Johnson Sakaja said the building had been approved for construction but did not have a certificate of occupation, so opening shops on the ground floor was against the law. Some ground-floor shops were operating before the collapse. 
+wral
+
+eastleighvoice
+
+Authorities have launched a manhunt for the building’s owner. The Construction Authority has named the developer, contractor and engineers behind the building. 
+kenyans
+
+eastleighvoice
+
+The available evidence does not yet establish the technical cause of the collapse. 
+peopledaily
+
+
+This is still developing, and the numbers are likely to change as rescue work goes on through today.
+
+Sources:
+
+France 24 / AFP
+AP via WRAL
+Eastleigh Voice
+Kenyans.co.ke
+The Star – workers’ accounts
+The Star – NCA statement
+Korea Times / Reuters
+People Daily
+Rio Times
+
+
+
+
+
+---END---

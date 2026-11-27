@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:48:28Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 157566
+CITATIONS_SHOWN: ibtimes.co.uk; toledo.oh.gov
+CITATION_LINKS: https://www.ibtimes.co.uk/toledo-chemical-leak-evacuation-shelter-order-1827003; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1002
+---RESPONSE---
+The chemical release in North Toledo originated near the Progress Avenue industrial corridor.
+
+Specific road impacts and local closures include:
+
+Enterprise Boulevard: Blocked off between Stickney Avenue and Benore Road.   
+International Business Times UK
+
+Progress Avenue: Direct access restricted around the facility perimeter (specifically near the 1000–1200 blocks of Progress Ave).   
+toledo.oh.gov
+
+Local Surrounding Streets: Local emergency personnel have closed streets immediately surrounding the designated evacuation zone (centered around 1266 Progress Ave).   
+City of Toledo
+
+Interstate Highways: Interstates (such as I-75) have remained open. However, emergency officials advise motorists driving through or near North Toledo to keep vehicle windows rolled up and switch air systems to recirculate inside air.   
+City of Toledo
+
+For live detour updates or changes to perimeter closures, check the City of Toledo emergency notices or local traffic alerts before traveling through the area.
+---END---

@@ -1,0 +1,72 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:23:12Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124849
+CITATIONS_SHOWN: cbsnews.com; apnews.com; sfgate.com; iqair.com; fire.ca.gov; ocpw.maps.arcgis.com
+CITATION_LINKS: https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://apnews.com/article/9356828fc52bf1f1c76c9b0f7a2fa1a3; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates?utm_source=chatgpt.com; https://ocpw.maps.arcgis.com/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abc7news.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.spokesman.com/stories/2026/oct/16/california-wildfires-norte-fire-burns-homes-in-ora/; https://www.sfchronicle.com/california-wildfires/article/norte-fire-san-clemente-evacuations-22480827.php; https://apnews.com/article/9356828fc52bf1f1c76c9b0f7a2fa1a3; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/e208406e-1755-444a-96c5-82d9429992bb; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://allfirefighter.com/wildfires/norte/; https://www.sacbee.com/news/california/fires/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1409
+---RESPONSE---
+Norte Fire Update — October 17, 2026
+Active wildfire — Evacuations in effect
+
+The Norte Fire is burning in southern Orange County, California, affecting San Clemente and San Juan Capistrano. Firefighters made progress overnight, but evacuation orders remain in effect.
+
+Area burned
+
+570 acres
+Approximately 231 hectares
+
+Containment
+
+5%
+Saturday morning report
+
+Residents ordered to evacuate
+
+~16,000
+
+Homes damaged or destroyed
+
+At least 6
+Latest figures found, including CBS Los Angeles's October 17 morning report. 
+CBS Los Angeles
++2
+Evacuations and safety
+
+Evacuation orders have been reported for:
+
+San Clemente: Zones 12 and 13
+
+San Juan Capistrano: Zones 4, 5 and 10
+
+Shelters have opened at the San Clemente and San Juan Capistrano community centers. Strong Santa Ana winds, heat and dry conditions remain concerns. 
+IQAir
++1
+
+For official updates, see CAL FIRE's Norte Fire incident updates.
+
+Latest official confirmation
+
+CAL FIRE's incident page was last updated at 9:47 a.m. Pacific Time, October 17, confirming 570 acres and 5% containment. The fire's cause remains under investigation. 
+CAL FIRE
+
+Official Orange County evacuation map
+
+Are you concerned about San Clemente or San Juan Capistrano? I can help check the evacuation status for a specific neighborhood.
+
+I can also monitor the Norte Fire and notify you when containment increases or evacuation orders change. Want me to set that up?
+---END---

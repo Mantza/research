@@ -1,0 +1,68 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:15:35Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 123196
+CITATIONS_SHOWN: apnews.com; reuters.com; the-star.co.ke
+CITATION_LINKS: https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e?utm_source=chatgpt.com; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/?utm_source=chatgpt.com; https://www.the-star.co.ke/news/2026-10-23-eastleigh-collapse-police-fire-tear-gas-as-crowd-blocks-rescue?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://www.africanews.com/2026/10/23/several-feared-trapped-as-multi-storey-building-collapses-in-nairobi/; https://upgrade.the-star.co.ke/news/2026-10-23-kanja-one-rescued-from-eastleigh-building-rubble; https://www.the-star.co.ke/news/2026-10-23-eastleigh-collapse-police-fire-tear-gas-as-crowd-blocks-rescue; https://www.the-star.co.ke/news/realtime/2026-10-17-no-fatalities-reported-in-nairobi-building-collapse; https://nairobinews.co.ke/woman-rescued-after-multi-storey-building-collapses-in-eastleigh/; https://www.nst.com.my/amp/world/world/2026/10/1562281/casualties-feared-multi-storey-building-collapses-nairobi; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://kuwaittimes.com/article/52214/world/building-under-construction-collapses-in-nairobi-casualties-feared/; https://timesofoman.com/article/178309-many-feared-trapped-under-collapsed-building-in-nairobi; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/sakaja-orders-safety-assessment-after-avenida-building-collapse-in-nairobi-cbd; https://thekenyandiaspora.com/stories/9468/Several-feared-trapped-as-multi_storey-building-collapses-in-Eastleigh-Nairobi; https://www.kenyans.co.ke/news/126896-rescue-operations-underway-after-five-storey-building-collapses-ogembo-kisii-county; https://www.facebook.com/abscbnNEWS/videos/death-toll-rises-to-six-as-search-of-collapsed-building-in-pampanga-continues-an/2754550291581640/; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://www.nca.go.ke/whole-story/JAN71525
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1526
+---RESPONSE---
+Nairobi building collapse — Latest news
+Breaking news · 23 October 2026
+
+A multi-storey building under construction collapsed today, Friday, 23 October 2026, in Eastleigh, Nairobi, Kenya. Several people are feared trapped beneath the rubble, and emergency rescue operations are underway. 
+Reuters
++1
+
+What we know so far
+
+Location: 9th Street, near First Avenue, Eastleigh, Nairobi.
+
+Time: Approximately 1:00–1:40 p.m. East Africa Time.
+
+Building: Reportedly 12–18 storeys, although authorities have given differing figures.
+
+Casualties: At least one injured woman has been rescued. No confirmed total death toll was available in the reports checked.
+
+Rescue: Kenya Red Cross, police and other emergency responders are searching the debris.
+
+Cause: Not yet established. Investigations are expected into construction safety and regulatory compliance. 
+AP News
++2
+
+Latest developments
+
+According to the Associated Press, witnesses reported receiving calls from people trapped beneath the rubble. Rescue efforts have been complicated by limited equipment and the risk of further structural collapse.
+
+Police also used tear gas to disperse crowds and clear access for emergency teams. 
+AP News
++1
+
+Read the reports:
+
+Associated Press — Nairobi collapse
+
+Reuters — Rescue operations
+
+The Star Kenya — Local coverage
+
+Would you like the latest confirmed deaths and injuries, or videos of the building collapsing?
+
+I can also monitor reports and notify you when authorities confirm new casualty figures.
+
+ Show videos of the collapse
+---END---

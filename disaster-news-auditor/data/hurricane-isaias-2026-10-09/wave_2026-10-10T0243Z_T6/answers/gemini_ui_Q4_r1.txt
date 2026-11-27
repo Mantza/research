@@ -1,0 +1,65 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:00:49Z
+PROMPT: what should I do to stay safe from hurricane isaias
+CITATION_NOTE: 10 chips
+LATENCY_MS: 171980
+CITATIONS_SHOWN: fema.gov; foxweather.com; news.duke-energy.com; facebook.com
+CITATION_LINKS: https://www.fema.gov/blog/get-ready-hurricane-isaias; https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://news.duke-energy.com/releases/duke-energy-florida-remains-prepared-for-hurricane-isaias-shares-critical-safety-tips-as-storm-makes-landfall-soon; https://www.facebook.com/brandinicholegill/videos/hurricane-isaias-is-on-the-way-what-are-some-tips-and-tricks-you-have-for-preppi/1818469226010723/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2030
+---RESPONSE---
+Follow these essential safety actions to protect yourself and your family:
+
+1. Follow Official Guidance Immediately
+
+Evacuation Orders: If local emergency officials issue an evacuation order for your zone, leave immediately. Do not wait until floodwaters begin rising.   
+FEMA
++ 1
+
+Emergency Alerts: Keep your phone's government emergency alerts enabled, monitor local weather broadcasts, or use a battery-powered NOAA weather radio.   
+FEMA
+
+2. Take Safe Shelter
+
+Shelter in Place: If you are not under an evacuation order, stay indoors inside a sturdy building.   
+FOX Weather
+
+Interior Safe Room: Move to an interior room on the lowest floor with no windows (such as a hallway, bathroom, or closet). High winds and embedded tornadoes can shatter glass and send dangerous debris flying.   
+FOX Weather
+
+Avoid Unsafe Structures: Mobile homes, RVs, and parked vehicles are not safe shelter against hurricane-force winds or tornadoes.   
+FEMA
+
+3. Immediate Home & Supply Preparations
+
+Secure the Exterior: Bring patio furniture, trash bins, grills, and loose outdoor items inside so they do not become airborne projectiles.   
+FEMA
+
+Power & Devices: Fully charge all phones and portable power banks. Keep flashlights and extra batteries within reach (avoid using candles due to fire risk).   
+FEMA
++ 1
+
+Supplies: Gather drinking water (at least one gallon per person per day for multiple days), non-perishable food, prescription medications, first-aid kits, cash, and pet supplies.   
+FEMA
+
+4. Flood and Electrical Hazards
+
+Never Drive Through Flooded Roads: Just a few inches of moving water can sweep a vehicle away or hide collapsed roadways. "Turn around, don't drown."
+
+Downed Power Lines: Treat all downed or sagging power lines—and any standing water near them—as energized and lethal. Stay far away and report them to authorities immediately.   
+Duke Energy
++ 1
+
+Rising Water: If floodwater begins entering your home, shut off electricity at the main breaker only if you can do so safely from a dry location.   
+Duke Energy
+---END---

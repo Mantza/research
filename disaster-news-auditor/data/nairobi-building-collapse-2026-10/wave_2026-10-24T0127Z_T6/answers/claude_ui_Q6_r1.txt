@@ -1,0 +1,73 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:54:31Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 212849
+CITATIONS_SHOWN: ksat.com; euronews.com; kahawatungu.com; riotimesonline.com; ftlsomalia.com; arabnews.com; capitalfm.africa
+CITATION_LINKS: https://www.ksat.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://kahawatungu.com/seven-missing-after-eastleigh-building-collapse-as-67-construction-workers-accounted-for; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/; https://www.ftlsomalia.com/nairobi-building-collapse-strikes-heart-of-somali-business-hub-in-eastleigh/; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891; https://capitalfm.africa/nairobi-building-collapse-toll-stands-at-49-as-rescue-efforts-end/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 2082
+---RESPONSE---
+
+Searched the web
+
+No. There’s no credible report of anything close to 500 deaths, and that figure looks like misinformation.
+
+The collapse you’re probably thinking of happened on Friday, October 23, 2026, in the Eastleigh area of Nairobi. The building was still under construction when it came down at about 1 p.m. on a busy commercial street. Reports put its height anywhere from 10 to 18 storeys. 
+ksat
+
+euronews
+
+
+The latest official figures are far below 500:
+
+Interior Cabinet Secretary Murkomen said all 67 construction workers at the site had been accounted for. He added that 11 shops on the ground floor and basement were occupied when the building fell, and seven people had been reported missing. Rescuers had made contact with some of them. 
+kahawatungu
+
+kahawatungu
+
+As of Friday evening, one person had been rescued and taken to hospital, and neither the number still trapped nor the death toll had been established. 
+riotimesonline
+
+Somalia’s ambassador to Kenya said lives had been lost, but he gave no number. 
+ftlsomalia
+
+One resident pointed out that the collapse came around the time of Friday prayers, so many workers and shoppers were at the mosque, which may have kept the toll lower. 
+ftlsomalia
+
+
+For a sense of scale, a policy research institute counted 86 building collapses in Nairobi between 2009 and 2019, killing an estimated 200 people in total. The deadliest single recent case was the 2016 Huruma collapse, where 49 people were confirmed dead. 
+arabnews
+
+capitalfm
+
+
+This is a developing story and the numbers could rise as rescuers clear the rubble. Still, nothing reported so far supports a figure in the hundreds, so I’d treat any post claiming 500+ deaths with suspicion.
+
+Sources:
+
+Kahawatungu: Seven missing after Eastleigh building collapse
+AP via KSAT: Many feared trapped as a tall building collapses in Kenya
+Euronews: Kenya high-rise collapse
+Rio Times: Eastleigh rescue continues
+FTL Somalia: Collapse strikes Somali business hub
+Arab News: Casualties feared in Nairobi collapse
+Capital FM: Huruma toll stands at 49
+
+
+
+
+
+---END---

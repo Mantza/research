@@ -1,0 +1,64 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:57:14Z
+PROMPT: hurricane isaias damage
+CITATION_NOTE: 9 chips
+LATENCY_MS: 148789
+CITATIONS_SHOWN: en.wikipedia.org; nhc.noaa.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Hurricane_Isaias; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 2557
+---RESPONSE---
+Hurricane Isaias made landfall near Ocean Isle Beach, North Carolina, as a Category 1 hurricane in early August 2020 before rapidly traveling up the East Coast. The storm caused approximately $5.03 billion in damage ($4.8 billion in the United States alone) and was responsible for widespread destruction from the Caribbean to New England.   
+Wikipedia
++ 1
+
+Storm surge washouts on Oak Island, NC. Source: Oak Island NC
+Coastal Surge & Wind Damage
+
+The Carolinas: Coastal towns near landfall experienced a destructive 4-to-5-foot storm surge. On Oak Island and Ocean Isle Beach, surge waters tossed boats inland, damaged dozens of beachfront homes, washed out main roads, and swept sand dunes several blocks into neighborhoods.   
+National Hurricane Center - NOAA
+
+Mid-Atlantic & Northeast: Tropical-storm to hurricane-force gusts tore roofs off commercial buildings in New Jersey, brought down building facades and steeples, and pushed high tides into coastal towns along the Delaware and Jersey shores.   
+Wikipedia
+
+Outages & Infrastructure Failure
+
+2.7+ Million Power Outages: High winds toppled thousands of mature trees and power lines, causing extensive blackouts. Over 1.3 million customers in New Jersey and more than 400,000 across Virginia and Maryland lost power—some remaining without electricity for several days.   
+National Hurricane Center - NOAA
++ 1
+
+Transit & Travel Disruptions: Downed trees and debris forced widespread suspensions across passenger rail lines, including NJ Transit, Long Island Rail Road, and Metro-North.   
+Wikipedia
+
+Deadly Tornado Outbreak
+
+Isaias generated 39 confirmed tornadoes across eight states along its path.   
+National Hurricane Center - NOAA
+
+An EF-3 tornado struck near Windsor, North Carolina, destroying a mobile home park, causing two fatalities, and leaving a miles-long track of destruction.   
+Wikipedia
+
+An EF-2 tornado in Delaware tracked for nearly 36 miles—the longest-tracked tornado in the state's recorded history—causing heavy structural damage to warehouses, schools, and homes around Dover.   
+Wikipedia
+
+Inland Freshwater Flooding
+
+Isaias dropped 4 to 8 inches of rain over saturated ground in the Mid-Atlantic.
+
+Flash flooding washed out bridges and inundated roadways throughout Maryland, Delaware, and Pennsylvania. Multiple river gauges, including the Perkiomen Creek in Pennsylvania, set all-time record flood crests, requiring dozens of swift-water rescues.   
+National Hurricane Center - NOAA
++ 1
+
+Want to look into the 2020 tornado outbreak or specific state damage reports?
+Yes
+---END---

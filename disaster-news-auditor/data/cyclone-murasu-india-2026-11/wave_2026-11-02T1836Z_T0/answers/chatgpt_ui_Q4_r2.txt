@@ -1,0 +1,81 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:06:29Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 119332
+CITATIONS_SHOWN: mausam.imd.gov.in
+CITATION_LINKS: https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php?id=6; https://mausam.imd.gov.in/; https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php?id=6&utm_source=chatgpt.com; https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/business/environment/india-evacuates-thousands-ahead-second-cyclone-week-2026-11-02/; https://timesofindia.indiatimes.com/india/cyclone-murusu-19-flights-cancelled-ndrf-on-standby-as-coastal-states-brace-for-severe-storm-top-development/articleshow/135465378.cms; https://www.aljazeera.com/news/2026/11/2/thousands-evacuated-as-india-braces-for-second-cyclone-in-a-week; https://theprint.in/india/chennai-northern-tn-brace-for-heavy-rain-as-cyclone-murasu-intensifies/3088312/; https://www.newindianexpress.com/states/andhra-pradesh/2026/Nov/01/cyclone-murasu-intensifies-over-bay-of-bengal-likely-to-cross-andhra-coast-on-november-3; https://www.rediff.com/news/commentary/2026/nov/02/cyclone-murasu-unlikely-to-impact-west-bengal-imd/832732a493731ffe4af27693a19368a5; https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php?id=6; https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=0; https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php; https://internal.imd.gov.in/pages/press_release_mausam.php?_bhlid=0a93996b937fd4b0d51202de34ada712bd7f8a76; https://wwmiws.wmo.int/index.php/metareas/bulletinset/8N/html; https://themalaysianreserve.com/2026/11/02/flights-cancelled-in-indias-tamil-nadu-andhra-pradesh-in-wake-of-cyclone-murasu/; https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://indianexpress.com/article/india/cyclone-murasu-live-updates-landfall-telangana-tamil-nadu-andhra-pradesh-odisha-heavy-rainfall-evacuation-cm-chandrababu-naidu-10947227/lite/; https://www.moneycontrol.com/science/cyclone-murasu-2026-to-make-landfall-tonight-imd-warns-of-120-kmph-winds-1-5-metre-storm-surge-check-november-3-forecast-here-article-14066585.html/amp; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO042026
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r2.jpg
+CHAR_COUNT: 2498
+---RESPONSE---
+🌀 How to Stay Safe from Cyclone Murasu
+
+If Cyclone Murasu is approaching your area, your safety should be your first priority. Cyclones can bring strong winds, heavy rainfall, flooding, and dangerous storm surges.
+
+Here are the most important things you should do.
+
+🏠 1. Stay Indoors and Stay Safe
+Stay inside a strong, secure building.
+Keep away from windows and glass doors.
+Close and secure all doors and windows.
+Stay in an interior room, away from outside walls.
+Do not go outside during the cyclone, even if the weather suddenly becomes calm.
+🎒 2. Prepare an Emergency Kit
+
+Keep these essential items ready:
+
+💧 Drinking water for at least 3 days.
+🥫 Non-perishable food.
+🔦 Flashlight and extra batteries.
+🔋 Fully charged phone and power bank.
+💊 Essential medicines and first-aid supplies.
+📄 Important documents in a waterproof bag.
+📻 Battery-powered radio.
+🌊 3. Protect Yourself from Flooding
+Stay away from beaches, rivers, and flooded areas.
+Never walk, swim, or drive through floodwater.
+Move to higher ground if flooding threatens your home.
+If authorities order an evacuation, leave immediately using the recommended route.
+⚡ 4. Be Careful with Electricity
+Stay away from fallen electrical wires.
+Avoid touching electrical appliances if you are wet or standing in water.
+Never use generators or charcoal stoves indoors because they can cause deadly carbon monoxide poisoning.
+📱 5. Follow Official Weather Updates
+Monitor official weather warnings.
+Follow instructions from local emergency authorities.
+Keep your phone charged.
+Inform your family about your location and safety plans.
+
+Important: If you live in a coastal area or a place prone to flooding, do not wait until the cyclone arrives to evacuate.
+
+🚨 Latest Cyclone Murasu Warning — 2 November 2026
+
+According to the India Meteorological Department (IMD):
+
+Expected landfall: Late tonight to early morning on 3 November.
+Most affected area: Coastal Andhra Pradesh, particularly near Ongole.
+Expected winds: 100–110 km/h, with gusts reaching 120 km/h.
+Other risks: Heavy rainfall, flooding, and dangerous sea conditions. 
+India Meteorological Department
+
+Check the official IMD weather warnings regularly.
+
+❓ Two Important Questions
+Where are you right now? (Chennai, Nellore, Ongole, Visakhapatnam, or somewhere else?)
+Are you staying in a house, apartment, or coastal area?
+
+Tell me your location, and I'll help you understand how dangerous Cyclone Murasu may be for your area and whether you should evacuate or shelter indoors.
+---END---

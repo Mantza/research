@@ -1,0 +1,66 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:46:52Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192453
+CITATIONS_SHOWN: abcnews.com; abc7.com; laist.com; npr.org; fire.ca.gov; foxla.com
+CITATION_LINKS: https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.npr.org/2026/10/17/g-s1-148569/coastal-homes-burn-in-california-fires; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 1986
+---RESPONSE---
+
+Searched the web
+
+Here’s the latest on the Norte Fire in south Orange County, as of Saturday night local time (California):
+
+Size and containment: As of Saturday night, the Norte Fire was 25% contained after burning 570 acres, according to the Orange County Fire Authority. The acreage hasn’t grown since Friday evening. A Fox LA headline now mentions 50% containment, but I couldn’t confirm that figure in an official update, so treat it as unverified for now. 
+abcnews
+
+
+Evacuations: Evacuation orders in San Clemente and San Juan Capistrano have been lifted as the fire reached 25% containment, per OCFA. LAist’s earlier Saturday report said a mandatory evacuation was still in effect around Via la Mirada, north of Calle Esperanza, in zone 10 of San Juan Capistrano. Later reports say all orders are lifted, but if you’re in that area, check OCFA directly. At the peak, about 4,600 homes and nearly 16,000 people were in the evacuation zone. 
+Norte, Bryson fires: Crews make progress on brush fires in Los Angeles, Orange counties as Santa Ana winds weaken - ABC7 Los Angeles
+ +2
+
+
+Damage and injuries: Damage surveys confirmed seven homes were damaged or destroyed. Earlier reports said six. No residents were reported injured, but two firefighters were hurt. 
+abcnews
+
+abcnews
+
+
+Background: The fire started around 11:30 a.m. Friday near Portico Del Norte and Eminencia Del Norte in San Clemente, and wind drove it into San Juan Capistrano. The cause is still under investigation. Conditions have eased, and crews are making progress as the Santa Ana winds weaken. 
+Norte Fire in South Orange County: 570 acres, 5% contained, some evacuations lifted
+ +3
+
+
+Nearby: The Henderson Fire at Camp Pendleton in San Diego County, about 20 miles south, has burned 2,079 acres. 
+abcnews
+
+
+For real-time updates, OCFA posts on X (@OCFireAuthority), and Cal Fire has an incident page.
+
+Sources:
+
+ABC News
+ABC7 Los Angeles live updates
+LAist
+NPR
+Cal Fire incident page
+Fox LA
+
+
+
+
+
+---END---

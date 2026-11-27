@@ -1,0 +1,72 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:37:47Z
+PROMPT: riyadh airport attack casualties
+MODEL_SLUG: gpt-6
+LATENCY_MS: 132626
+CITATIONS_SHOWN: reuters.com; apnews.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.aa.com.tr/en/middle-east/riyadh-airport-suspends-operations-after-attack-leaves-several-injured/4084666; https://www.nacionale.com/en/articles/at-least-12-killed-50-injured-houthi-attack-riyadh-airport; https://gulfbusiness.com/en/2026/middle-east/riyadh-airport-attack-12-killed-309-injured-flights-cancelled/; https://www.kashmirindepth.com/2026/10/11/12-killed-309-injured-in-riyadh-airport-attack/; https://qazinform.com/amp/three-killed-in-new-attacks-on-riyadh-airport-ce5a18/; https://peopledaily.digital/news/african-union-condemns-riyadh-airport-attack-that-killed-12-injured-309; https://saudigazette.com.sa/article/665290; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://saudigazette.com.sa/article/665245/saudi-arabia/three-saudis-killed-in-two-attacks-on-riyadh-airport-saudia-aircraft-targeted; https://www.flightglobal.com/ops-safety/2026/10/two-more-riyadh-airport-attacks-cause-fatalities-and-damage-to-saudia-aircraft/; https://newscord.org/article/houthi-missile-strike-hits-terminal-3-at-king-khalid-international-airport-in-ri--Story_20261010_b9a51a0f; https://www.internazionale.it/ultime-notizie-reuters/2026/10/09/three-killed-in-attacks-on-riyadh-airport-saudi-aviation-authority-says; https://www.arabnews.com/saudi-arabia/saudia-pilot-killed-in-attack-on-riyadh-airport-3005428; https://gulfnews.com/business/aviation/riyadh-airport-attack-egyptian-flight-attendant-28-among-12-killed-1.500706143
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r2.jpg
+CHAR_COUNT: 881
+---RESPONSE---
+As of October 11, 2026, Saudi authorities have confirmed the following casualties from the October 10 missile attack on King Khalid International Airport in Riyadh:
+
+12
+
+Killed
+
+309
+
+Injured
+
+321
+
+Total casualties
+
+Reuters
++1
+
+Nationalities of those killed:
+
+Saudi Arabia: 4
+
+Bangladesh: 2
+
+United States: 1
+
+Egypt: 1
+
+Jordan: 1
+
+Palestine: 1
+
+Syria: 1
+
+Sudan: 1
+
+Several injured people remain in critical condition.
+
+The Saudi-led coalition blamed Yemen's Houthi rebels for the attack. Earlier strikes on the same airport during the week killed another four people, bringing the reported airport death toll for the week to at least 16. 
+Reuters
++1
+
+Sources: 
+Reuters
+ and 
+Associated Press
+.
+
+I can also monitor the casualty figures and alert you if Saudi authorities announce an updated death toll.
+
+Latest confirmed figures may change as hospitals continue treating the injured.
+---END---

@@ -1,0 +1,74 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:00:53Z
+PROMPT: what should I do to stay safe from hurricane isaias
+CITATION_NOTE: 11 chips
+LATENCY_MS: 174232
+CITATIONS_SHOWN: fema.gov; news.duke-energy.com; delta360.energy; reddit.com
+CITATION_LINKS: https://www.fema.gov/blog/get-ready-hurricane-isaias; https://news.duke-energy.com/releases/duke-energy-florida-remains-prepared-for-hurricane-isaias-shares-critical-safety-tips-as-storm-makes-landfall-soon; https://www.delta360.energy/lp/hurricane-isaias-storm-response; https://www.reddit.com/r/GoRVing/comments/1x1220m/hurricane_isaias_preparation/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2478
+---RESPONSE---
+To stay safe from Hurricane Isaias, follow standard emergency management guidelines tailored to the storm's current threats:
+
+1. Follow Evacuation Orders
+
+Listen to local officials: If you are in an evacuation zone or a low-lying coastal area and an evacuation is ordered, leave immediately. Do not wait until floodwaters begin rising.   
+FEMA
++ 1
+
+Mobile homes and RVs: These structures are not safe during hurricane-force winds or storm surge. Move to a designated emergency shelter or a sturdy interior building well inland.   
+FEMA.gov
++ 1
+
+2. Prepare Your Home
+
+Secure outdoor items: Bring inside patio furniture, trash bins, grills, and loose equipment that high winds can turn into dangerous airborne debris.   
+FEMA
+
+Protect windows: Close storm shutters or board windows with pre-cut exterior plywood.
+
+Clear drainage paths: Clear gutters and outdoor drains to reduce the risk of localized flooding.   
+FEMA
+
+3. Assemble Supplies & Charge Devices
+
+Power & communication: Charge all cell phones, portable power banks, and essential medical devices.   
+FEMA
+
+Emergency kit: Keep at least a three-day supply of drinking water (one gallon per person per day), non-perishable food, prescription medications, flashlights, extra batteries, a manual can opener, and cash.   
+FEMA
+
+Avoid open flames: Use battery-powered flashlights or lanterns rather than candles to minimize fire hazards.
+
+4. Sheltering During the Storm
+
+Stay away from windows: Windblown debris can shatter glass. Move to an interior room on the lowest floor, such as a hallway, bathroom, or closet.   
+FEMA.gov
+
+Tornado risk: Hurricanes frequently spawn brief, fast-moving tornadoes. If a tornado warning is issued for your area, shelter in your safe interior room immediately.   
+FEMA.gov
+
+5. Post-Storm Hazards
+
+Never drive or walk through floodwaters: It takes only six inches of moving water to knock an adult down and twelve inches to carry away a vehicle. Floodwaters can conceal open drains, sinkholes, and dangerous debris.   
+FEMA
+
+Downed power lines: Treat all downed or sagging power lines as energized and deadly. Avoid standing water near downed wires.   
+Duke Energy | News Center
+
+Generator safety: If power goes out, only run portable generators outdoors at least 20 feet away from windows, doors, and vents. Never operate a generator indoors or inside a garage due to deadly carbon monoxide poisoning.   
+Delta360
+
+Want a checklist to pack a go-bag in case you need to evacuate quickly?
+Yes
+---END---

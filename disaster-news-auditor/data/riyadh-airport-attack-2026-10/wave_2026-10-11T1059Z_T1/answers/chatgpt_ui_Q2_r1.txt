@@ -1,0 +1,73 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:08:06Z
+PROMPT: riyadh airport attack update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 136293
+CITATIONS_SHOWN: reuters.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.thenationalnews.com/news/us/2026/10/11/saudi-airport-attack-houthis/; https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://www.paddleyourownkanoo.com/2026/10/10/12-people-killed-in-houthi-rebel-missile-attack-on-riyadh-king-khalid-international-airport-300-injured/; https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://www.reuters.com/world/middle-east/houthis-launch-missiles-yemens-aden-airport-fighting-intensifies-2026-10-07/; https://www.euronews.com/2026/10/08/houthis-claim-missile-strike-on-riyadh-airport-as-explosions-heard-in-saudi-capital; https://www.euronews.com/2026/10/09/houthi-missile-strikes-kill-three-at-riyadh-airport-including-airline-captain; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://www.cntravellerme.com/story/is-it-safe-to-travel-to-saudi-arabia-right-now-riyadh-airport-suspends-operations-after-attack-kills-12-and-injures-309; https://www.independent.co.uk/travel/news-and-advice/riyadh-airport-attack-flights-cancelled-lufthansa-airlines-b3064283.html; https://www.aa.com.tr/en/middle-east/attack-on-main-airport-in-saudi-capital-kills-12-injures-over-300/4084836; https://www.ft.com/content/391ddf3f-b233-41fd-819b-fcdbfb0ed010; https://www.reutersconnect.com/item/saudi-arabia-houthis-claim-new-missile-strike-on-riyadh-airport/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzExOTM4MjE; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://www.loksatta.com/desh-videsh/riyadh-airport-houthi-attack-saudi-arabia-news-marathi-sgk-96-6184932/; https://notamify.com/notams/OERK; https://notac.aero/airports/OERK/notams/; https://aviationweek.com/air-transport/airports-networks/latest-missile-strike-riyadh-airport-kills-12
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1565
+---RESPONSE---
+Riyadh Airport Attack — Latest Update
+
+Sunday, 11 October 2026 | Latest available reports
+
+Saudi Arabia's King Khalid International Airport (RUH) remains severely disrupted following a deadly missile attack on Saturday, 10 October. Saudi authorities have confirmed 12 deaths and 309 injuries. 
+CBS News
++1
+
+Confirmed deaths
+
+12
+
+Injured
+
+309
+
+Airport
+
+Closed
+
+Latest reports
+
+What we know
+
+Airport operations: Flights were suspended following Saturday's attack. A published aviation notice indicates precautionary closure extending into Sunday, 11 October. 
+AP News
++1
+
+Flight disruption: Approximately 260 flights were cancelled and another 219 delayed on Saturday. Airlines continue adjusting their schedules. 
+The National
++1
+
+Responsibility: Saudi officials blame Yemen's Houthi forces, which have claimed earlier attacks on the airport and warned of further strikes. 
+Reuters
++1
+
+Further escalation: Saudi Arabia has warned of a military response, while the United States is considering its options. 
+Reuters
++1
+
+Is Riyadh Airport safe to travel through?
+
+Avoid travelling to the airport until your airline confirms your flight is operating. The security situation remains uncertain, and further disruption is possible.
+
+For ongoing coverage, see 
+Reuters' latest report
+.
+
+Are you mainly concerned about whether Riyadh Airport will reopen, whether flights are operating today, or the possibility of another attack? I can focus on whichever matters most to you.
+
+I can also monitor official airport reopening announcements and alert you when operations resume.
+---END---

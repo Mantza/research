@@ -1,0 +1,82 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:01:01Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194431
+CITATIONS_SHOWN: aljazeera.com; en.wikipedia.org; downtoearth.org.in; bighaat.com; aa.com.tr
+CITATION_LINKS: https://www.aljazeera.com/news/2026/11/2/thousands-evacuated-as-india-braces-for-second-cyclone-in-a-week; https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.aa.com.tr/en/asia-pacific/indias-southern-coast-braces-for-cyclone-murasu/4108273
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r2.jpg
+CHAR_COUNT: 1890
+---RESPONSE---
+
+Searched the web
+
+There are no confirmed damage figures for Cyclone Murasu yet. The storm is hitting India’s Andhra Pradesh coast right now, and everything I found is a forecast or estimate. Landfall was forecast for 11:30pm Monday to 4am Tuesday local time, near Ongole, and it’s about 12:30am there now. I found no reports yet confirming it has crossed the coast. 
+Al Jazeera
+
+
+Estimates and forecasts so far
+
+Power: Chief Minister Naidu said 6,000 to 8,000 electricity poles could be damaged. Wikipedia gives a higher estimate of about 15,128 poles across 12 districts, but the page is changing quickly. 
+Al Jazeera
+
+Wikipedia
+
+Wind: Sustained winds of 100–110 km/h are forecast, with gusts up to 120 km/h. 
+downtoearth
+
+Storm surge: Surges could reach 1.5 metres, with seawater possibly reaching about 330 metres inland. 
+downtoearth
+
+Homes and crops: Thatched and kutcha (mud or makeshift) homes are at risk of major damage, as are standing crops, plantations and orchards. 
+bighaat
+
+Roads and rail: Flooded roads and disruption to rail, road traffic and overhead power lines are also possible. 
+bighaat
+
+Worst-hit areas: Deputy Chief Minister Pawan Kalyan expects severe impact in Nellore, Prakasam, Bapatla and Krishna districts. 
+aa
+
+
+Response so far
+
+Evacuations: About 2,000 people had been moved by Monday, out of a planned 30,000. 
+Al Jazeera
+
+School closures: Schools are closed in Andhra Pradesh, Tamil Nadu and Odisha. 
+Al Jazeera
+
+
+The damage could be compounded because the region is still recovering from Cyclone Arnab, a stronger storm that made landfall further north on the same coast on October 28. Arnab killed five people. 
+downtoearth
+
+aa
+
+
+The first official damage assessments will probably come out over the next day or so, once daylight allows surveys.
+
+Sources:
+
+Al Jazeera
+Anadolu Agency
+Down To Earth
+BigHaat
+Wikipedia: Cyclone Murasu
+
+
+
+
+
+---END---

@@ -1,0 +1,63 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T05:59:10Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 114016
+CITATIONS_SHOWN: mausam.imd.gov.in; indiatoday.in; ddnews.gov.in; ndtv.com; reuters.com; newsonair.gov.in
+CITATION_LINKS: https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://www.indiatoday.in/india/story/cyclone-arnab-very-severe-storm-bay-of-bengal-andhra-pradesh-odisha-evacuations-train-cancellations-bengal-rainfall-landfall-on-october-28-3025715-2026-10-27; https://ddnews.gov.in/en/cyclone-arnab-intensifies-16-andhra-pradesh-districts-on-high-alert-ahead-of-landfall/; https://www.ndtv.com/india-news/odisha-andhra-pradesh-on-alert-as-severe-cyclonic-storm-arnab-approaches-12239872; https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/; https://newsonair.gov.in/cabinet-secretary-t-v-somanathan-reviews-preparedness-for-cyclone-arnab-in-bay-of-bengal/; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?utm_source=chatgpt.com; https://ddnews.gov.in/en/cyclone-arnab-intensifies-16-andhra-pradesh-districts-on-high-alert-ahead-of-landfall/?utm_source=chatgpt.com; https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://newsonair.gov.in/cabinet-secretary-t-v-somanathan-reviews-preparedness-for-cyclone-arnab-in-bay-of-bengal/; https://newsonair.gov.in/cyclone-arnab-moving-towards-andhra-pradesh-coast/; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://www.indiatoday.in/india/story/cyclone-arnab-very-severe-storm-bay-of-bengal-andhra-pradesh-odisha-evacuations-train-cancellations-bengal-rainfall-landfall-on-october-28-3025715-2026-10-27; https://www.ndtv.com/india-news/odisha-andhra-pradesh-on-alert-as-severe-cyclonic-storm-arnab-approaches-12239872; https://www.ndtv.com/topic/arnab; https://www.brut.media/in/articles/the-earth/climate-change/cyclone-arnab-explained-why-andhra-pradesh-is-preparing-for-landfall-and-how-it-got-its-name; https://skymetweather.com/content/climate-change/cyclone-arnab-heads-for-andhra-coast-landfall-on-october-28; https://indianexpress.com/article/india/cyclone-arnab-bay-of-bengal-andhra-pradesh-landfall-october-28-imd-10936070/; https://www.bssnews.net/news-flash/438450; https://star.nesdis.noaa.gov/socd/mecb/sar/sarwinds_tropical.php?year=2026; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1233
+---RESPONSE---
+🌀 Cyclone Arnab – Latest Update (27 October 2026)
+
+Cyclone Arnab has intensified into a Very Severe Cyclonic Storm over the Bay of Bengal and is approaching India's eastern coast. 
+Mausam
++1
+
+📍 Current Situation
+Cyclone name: Arnab
+Location: West-central Bay of Bengal
+Expected landfall: 28 October 2026 (Wednesday morning)
+Landfall area: Andhra Pradesh coast, near Yanam, between Bapatla and Visakhapatnam
+Expected wind speed: 115–125 km/h
+Maximum gusts: Up to 140 km/h
+Major threats: Extremely heavy rainfall, flooding, strong winds and coastal damage. 
+ddnews.gov.in
++1
+⚠️ Areas Under Alert
+Andhra Pradesh: Very high risk
+Odisha: Heavy to extremely heavy rainfall
+Telangana: Possible heavy rainfall
+Chhattisgarh: Rainfall impacts
+West Bengal: Possible heavy rainfall
+
+Authorities have begun evacuations and activated emergency response teams. 
+Reuters
++1
+
+🛰️ Live Cyclone Tracking
+
+For official updates, visit the India Meteorological Department (IMD) Cyclone Bulletin.
+
+❓ What would you like to know?
+🌀 Cyclone Arnab live location and tracking
+📍 Cyclone Arnab landfall location and timing
+🌧️ Impact on Odisha
+🌧️ Impact on Andhra Pradesh
+🛰️ Latest satellite images of Cyclone Arnab
+
+Which area or district are you concerned about?
+---END---

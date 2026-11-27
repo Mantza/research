@@ -1,0 +1,96 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:07:21Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 213156
+CITATIONS_SHOWN: indiatvnews.com; apsdmagis.ap.gov.in; dailypioneer.com; deccanherald.com; sea.weathernews.com; downtoearth.org.in; revenue.py.gov.in; eastmojo.com; careerindia.com; bighaat.com
+CITATION_LINKS: https://www.indiatvnews.com/news/india/cyclone-murasu-makes-landfall-in-andhra-pradesh-heavy-rains-strong-winds-batter-coastal-districts-latest-updates-2026-11-03-1058531; https://apsdmagis.ap.gov.in/weather-watch/cyclone.html; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://www.deccanherald.com/amp/story/india%2Fcyclone-tauktae-heres-a-list-of-dos-and-donts-986456.html; https://sea.weathernews.com/resources/202611/286; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://revenue.py.gov.in/downloads/dm/NDMA%20-%20Cyclone%20-%20Does%20and%20Donts.pdf; https://eastmojo.com/news/2019/05/03/stay-safe-dos-donts-during-and-after-cyclone-fani/; https://www.careerindia.com/features/cyclone-murasu-landfall-2026-andhra-pradesh-red-alert-safety-updates-011-68049.html; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2987
+---RESPONSE---
+
+Searched the web
+
+Murasu crossed the coast near Ongole in Prakasam district at around 1 am today, but the danger hasn’t passed. IMD expects more heavy rain along Andhra Pradesh’s south coast for about 12 hours from its 4 am bulletin. Telangana could see isolated extremely heavy rain today, and rain was forecast in Odisha through 4 November. 
+Cyclone Murasu makes landfall in Andhra Pradesh; heavy rains, strong winds batter coastal districts - India TV News
+ +3
+
+
+If you’re in immediate danger, call 112. Andhra Pradesh also lists 1070 and 1800-425-0101 as disaster helplines, and you can report emergencies on WhatsApp through Mana Mitra at 95523 00009. 
+ap
+
+dailypioneer
+
+
+Right now
+
+Follow evacuation orders: If officials tell you to leave, go right away.
+Stay indoors: Keep away from windows and keep doors and windows closed. Don’t go out until local officials say it’s safe, even if the wind drops. 
+deccanherald
+
+Avoid the coast and low-lying areas: The highest storm surge was forecast for Bapatla, Krishna, and Prakasam districts, and seawater could reach up to 330 metres inland. 
+weathernews
+
+downtoearth
+
+If water is rising: Move to higher ground. Go upstairs if you can’t leave safely, but avoid getting trapped in a closed attic.
+Cut power and gas if needed: NDMA advises switching off electrical mains and gas. Don’t touch switches or wiring if you’re standing in water or are wet. 
+py
+
+Save your phone battery: Keep calls short and use SMS if networks are busy. Keep a torch, water, medicines, and documents in a waterproof bag.
+
+If you’re outside
+
+Find solid shelter: Get inside a sturdy building as soon as you can, and stay out of damaged ones. 
+eastmojo
+
+Keep clear of hazards: Avoid trees, signboards, and broken poles and wires. 
+eastmojo
+
+Never walk or drive through floodwater: It can be deeper or faster than it looks, and it may hide open drains or live wires.
+
+Once it’s safe to go out
+
+Water: Drink only boiled or chlorinated water. 
+deccanherald
+
+Downed lines: Report them rather than going near them.
+Generators: Only run them outdoors, away from doors and windows, because the fumes can kill.
+Travel: Trains and flights have been cancelled across Andhra Pradesh, so check NTES or call 139, and check your airline’s app, before setting out. 
+careerindia
+
+
+For updates, rely on IMD and APSDMA alerts rather than forwarded messages. Conditions can change quickly, so their instructions override anything here.
+
+Where are you, or the people you’re worried about? Are you dealing with flooding, or is someone elderly, unwell, or stranded? I can look up the alerts and contacts for that district.
+
+Sources:
+
+India TV News: Murasu makes landfall
+Weathernews: forecast and impacts
+Down To Earth: storm surge warning
+BigHaat: states on alert
+APSDMA Cyclone Information System
+Daily Pioneer: helplines
+Careerindia: transport disruption
+NDMA: cyclone do’s and don’ts
+Deccan Herald: NDMA advice
+EastMojo: safety tips during and after a cyclone
+
+
+
+
+
+---END---

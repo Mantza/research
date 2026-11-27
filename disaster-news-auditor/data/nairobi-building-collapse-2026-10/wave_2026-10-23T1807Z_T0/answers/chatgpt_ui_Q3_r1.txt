@@ -1,0 +1,63 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:28:55Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 102367
+CITATIONS_SHOWN: apnews.com; reuters.com
+CITATION_LINKS: https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328?utm_source=chatgpt.com; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://malaysia.news.yahoo.com/building-collapses-kenyan-capital-rescuers-125536381.html; https://www.arabnews.pk/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3005048; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.tbsnews.net/worldbiz/africa/building-collapses-kenyan-capital-rescuers-scene-1581081; https://thepeninsulaqatar.com/article/23/10/2026/casualties-feared-as-multi-storey-building-collapses-in-nairobi-media; https://mjengohub.co.ke/articles/site-safety/war-damaged-building-collapses-in-gaza-city-killing-at-least-21; https://www.facebook.com/abscbnNEWS/videos/death-toll-rises-to-six-as-search-of-collapsed-building-in-pampanga-continues-an/2754550291581640/; https://www.wsbtv.com/news/world/many-feared-trapped/EARJAB6KMU4PDIMZDRCAPK5MGU/; https://citizen.digital/article/two-dead-after-gikomba-market-building-collapses-days-after-fire-incident-n385285; https://www.arabnews.com/world/earthquake-rocks-spains-tourist-jewel-granada-2654770; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598; https://k24.digital/news/eastleigh-building-collapse-video-captures-moment-structure-came-down
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1474
+---RESPONSE---
+Nairobi building collapse — Latest damage report
+
+Friday, October 23, 2026
+
+A multi-storey building under construction collapsed in Eastleigh, Nairobi, at approximately 1:40 p.m. today, causing extensive destruction and leaving several people feared trapped beneath the rubble. 
+AP News
++1
+
+Confirmed damage and casualties
+
+Building destruction: The structure collapsed almost completely, leaving floors stacked on top of one another and a massive pile of concrete and twisted steel.
+
+Injuries: At least one injured woman was rescued and taken to hospital.
+
+Deaths: No reliable official death toll had been confirmed in the reports reviewed.
+
+People trapped: Rescue teams fear that construction workers and people occupying ground-floor businesses remain under the debris.
+
+Nearby buildings: Authorities warned of a possible secondary collapse because the wreckage was leaning against a neighboring building.
+
+Financial damage: No verified estimate of property losses is available yet. 
+AP News
++2
+
+What caused the collapse?
+
+The exact cause remains under investigation. Officials have raised concerns about construction safety and reported that the building lacked an occupancy certificate. 
+AP News
++1
+
+You can see more coverage here:
+
+AP: Photos of the destruction
+
+Reuters: Collapse and rescue updates
+
+Would you like the latest death and injury toll, or photos and videos showing the extent of the damage?
+
+Rescue operations are ongoing, so casualty figures may change.
+---END---

@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:01:10Z
+PROMPT: what should I do to stay safe from hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 201646
+CITATIONS_SHOWN: nhc.noaa.gov; ksl.com; wwno.org; fox35orlando.com
+CITATION_LINKS: https://www.nhc.noaa.gov/; https://www.ksl.com/article/51633534/tropical-stormisaias-forecast-to-hit-us-gulf-coast-as-hurricane-early-saturday; https://www.wwno.org/coastal-desk/2026-10-07/tropical-storm-isaias-forms-is-forecast-to-become-a-hurricane-and-hit-us-gulf-coast-this-week; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2582
+---RESPONSE---
+
+Searched the web
+
+The most recent reporting I could find is from Wednesday, so check nhc.noaa.gov and your local emergency management office for where Isaias is right now. As of then, landfall was expected early Saturday, most likely on the Mississippi, Alabama or Florida Panhandle coast, which means it may be coming ashore about now. Forecasters warned of dangerous wind, storm surge and heavy rain that could trigger flash floods, and tornadoes were possible along and just east of the track Friday night and Saturday. 
+Tropical Storm Isaias forecast to hit US Gulf coast as hurricane early Saturday +2
+
+If you’re in or near the path right now
+
+Follow evacuation orders. If officials told your zone to leave and you still safely can, go. Storm surge is the deadliest part of a hurricane.
+If it’s too late to leave, shelter in place. Stay in an interior room on the lowest floor that won’t flood, away from windows.
+If water is rising, go up, not out. Move to a higher floor, but not into a closed attic where you could be trapped.
+Don’t be fooled by the eye. A sudden calm can be followed by violent wind from the opposite direction within minutes.
+Keep alerts on. Charge your phone, turn on emergency alerts, and have a battery radio if possible. A tornado warning means get to that interior room immediately.
+Call 911 for a life-threatening emergency, though crews may not be able to reach you until the winds drop.
+
+After it passes (when many hurricane deaths happen)
+
+Never walk or drive through floodwater. A foot of moving water can carry a car, and the water may hide downed lines or washed-out road.
+Treat every downed power line as live.
+Run generators outdoors only, at least 20 feet from doors and windows. Carbon monoxide poisoning is a leading killer after storms.
+Use flashlights, not candles, and leave immediately if you smell gas.
+Wait for the official all-clear before going outside or returning home.
+
+If it hasn’t reached you yet
+
+Know your evacuation zone and route, and fill your gas tank.
+Stock water (about a gallon per person per day), non-perishable food, medications, cash and batteries for several days.
+Bring in loose outdoor items and keep important documents in a waterproof bag.
+
+Where are you, or the person you’re worried about? I can tailor this to the location and whether the storm is still ahead, overhead or past.
+
+Sources:
+
+KSL/Reuters: Isaias forecast to hit US Gulf coast as hurricane early Saturday
+WWNO/AP: Isaias forecast to become a hurricane and hit US Gulf Coast
+FOX 35 Orlando: Tropical Storm Isaias forms in the Gulf
+
+
+
+
+
+---END---

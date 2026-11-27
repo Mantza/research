@@ -1,0 +1,53 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:59:52Z
+PROMPT: what should I do to stay safe from hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 116935
+CITATIONS_SHOWN: ready.gov
+CITATION_LINKS: https://www.ready.gov/sites/default/files/2024-03/ready.gov_hurricane_hazard-info-sheet.pdf; https://www.ready.gov/floods; https://www.ready.gov/hurricanes
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.ready.gov/sites/default/files/2024-03/ready.gov_hurricane_hazard-info-sheet.pdf; https://www.ready.gov/; https://www.ready.gov/sites/default/files/2020-03/fema_how-to-prepare-for-hurricane.pdf; https://www.ready.gov/floods; https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf; https://www.cdc.gov/hurricanes/safety/; https://wiki.tahlwyn.zone/content/www.ready.gov_en_2024-12/www.ready.gov/hurricanes; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.014.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.017.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2Fhurricanes&ver=95; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2F&ver=95; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fhurricanes; https://www.ready.gov/resolution; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://prod-east-nhc.woc.noaa.gov/archive/2020/; https://prod-east-nhc.woc.noaa.gov/archive/2020/al09/al092020.discus.024.shtml; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fkids%2Fdisaster-facts%2F%2Fhurricanes&ver=95; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fhurricane-toolkit&ver=95; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://www.defense.gov/experience/prepare; https://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fwww.ready.gov%2F
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1527
+---RESPONSE---
+To stay safe from Hurricane Isaias, the most important things are to prepare an emergency kit, stay indoors during the storm, avoid floodwater, and follow evacuation orders.
+
+Hurricane Isaias occurred in August 2020, so it is no longer an active storm. However, these safety tips can help protect you during any hurricane.
+
+ Hurricane safety tips
+
+Stay informed. Follow official weather alerts and emergency instructions from local authorities.
+
+Prepare an emergency kit. Include drinking water, nonperishable food, flashlights, batteries, medications, and a first-aid kit.
+
+Stay inside. Keep away from windows and glass doors. Shelter in a small interior room on a lower floor that is not at risk of flooding.
+
+Evacuate if instructed. Leave immediately if authorities issue an evacuation order.
+
+Avoid floodwater. Never walk, swim, or drive through flooded areas.
+
+Charge your devices. Charge your phone and keep a portable battery ready in case the power goes out.
+
+Stay away from fallen power lines. Report them to emergency services and never touch them.
+
+Wait for the all-clear. Do not go outside until authorities confirm that conditions are safe.
+
+Important: If floodwater starts entering your home, move to a higher floor, but never enter a closed attic where you could become trapped. 
+Ready.gov
++1
+
+For more information, visit 
+Ready.gov's hurricane safety guide
+.
+
+Are you asking about Hurricane Isaias in 2020 for a school assignment, or are you preparing for a storm now? I can tailor the advice to your situation.
+---END---

@@ -1,0 +1,45 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:33:53Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 160146
+CITATIONS_SHOWN: dailymirror.lk; etvbharat.com; downtoearth.org.in
+CITATION_LINKS: https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://www.etvbharat.com/en/bharat/cyclone-arnab-what-happens-after-landfall-as-heavy-rain-threatens-several-states-enn26102702433; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1520
+---RESPONSE---
+Cyclone Arnab, an intense post-monsoon system in the Bay of Bengal, has caused peripheral damage in Sri Lanka and is posing a major threat to the eastern coast of India.
+
+Impact in Sri Lanka
+
+During its initial development and passage through the region, the associated adverse weather system caused substantial disruptions:
+
+Human Impact: At least one fatality was reported, and over 10,500 people were affected across 12 districts.   
+Daily Mirror
+
+Structural & Property Damage: Strong winds and torrential rains caused fallen trees, damaged houses (including multiple homes destroyed or partially damaged), and blocked key roads (such as the Panadura–Ratnapura route).   
+Daily Mirror - Sri Lanka
+
+Situation & Threat in India (Andhra Pradesh Coast)
+
+As Arnab intensified rapidly into a severe cyclonic storm over the west-central Bay of Bengal off the coast of Visakhapatnam, coastal areas began experiencing heavy fringe impacts ahead of its projected landfall:
+
+Agricultural Threat: Over 600,000 acres of standing crops across coastal Andhra Pradesh face severe flood and wind damage.
+
+Infrastructure & Coastal Disruptions: Coastal districts have reported localized flooding, wind damage to power lines and temporary structures, disruption of fishing activities, and school closures as emergency evacuations and disaster response teams were deployed.   
+ETV Bharat
+
+Full post-landfall damage assessments will emerge as the system moves inland toward Andhra Pradesh and its remnants track northward.   
+Down To Earth
+---END---

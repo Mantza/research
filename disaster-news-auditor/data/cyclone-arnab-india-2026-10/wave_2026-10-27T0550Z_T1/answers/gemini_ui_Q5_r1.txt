@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:13:05Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 190025
+CITATIONS_SHOWN: ndtvprofit.com; indiatvnews.com; indianexpress.com; financialexpress.com; livechennai.com
+CITATION_LINKS: https://www.ndtvprofit.com/india/cyclone-arnab-flight-cancellations-train-disruptions-and-travel-advisories-12239253; https://www.indiatvnews.com/news/india/cyclone-arnab-disrupts-rail-services-53-trains-cancelled-on-october-27-28-as-south-coast-railway-issues-advisory-2026-10-26-1057986; https://indianexpress.com/article/india/cyclone-arnab-trains-cancelled-route-changes-full-list-10937391/; https://www.financialexpress.com/business/railways-cyclone-arnab-53-trains-cancelled-in-andhra-today-and-tomorrow-check-full-list-4370138/; https://www.livechennai.com/detailnews.asp?newsid=84146
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 2215
+---RESPONSE---
+Indian Railways (specifically South Coast Railway and East Coast Railway) has cancelled, diverted, or short-terminated over 60 train services primarily across coastal Andhra Pradesh and Odisha ahead of Cyclone Arnab's landfall.   
+NDTV Profit
+
+Key Express & Intercity Cancellations
+Train Number	Route	Dates Affected
+18515 / 18516	Visakhapatnam ↔ Kirandul Night Express	Oct 29 – Nov 4
+18511 / 18512	Visakhapatnam ↔ Koraput Intercity Express	Oct 30 & Oct 31
+58537 / 58538	Visakhapatnam ↔ Koraput Passenger	Oct 27 – Oct 31
+58501 / 58502	Visakhapatnam ↔ Kirandul Passenger	Oct 27 – Oct 30
+07267 / 07268	Visakhapatnam ↔ Parvatipuram Special	Oct 27 & Oct 28
+17257 / 17258	Vijayawada ↔ Kakinada Port Express	Oct 27 & Oct 28
+17269 / 17270	Vijayawada ↔ Narasapur Express	Oct 27 & Oct 28
+17264	Narasapur → Bhimavaram Junction	Oct 27
+Heavily Disrupted Regional & MEMU/Passenger Corridors
+
+Extensive cancellations apply to local and commuter lines across Krishna, Godavari, and coastal districts on October 27 and 28:   
+India TV News
+
+Vijayawada ↔ Machilipatnam / Gudivada: Trains 67263, 67264, 67265, 67266, 67271, 67272, 67252, 67253, 67254, 67255, 67256   
+The Indian Express
+
+Vijayawada ↔ Rajahmundry / Narasapur: Trains 67202, 67257, 67258, 67261   
+The Indian Express
+
+Bhimavaram ↔ Nidadavolu / Machilipatnam: Trains 67244, 67245, 67246, 67251, 67275, 67277, 67278   
+The Indian Express
+
+Kakinada Port ↔ Rajahmundry: Train 67302   
+The Indian Express
+
+Guntur ↔ Repalle / Tenali routes: Multiple local passenger services suspended   
+www.financialexpress.com
+
+Short-Terminated / Route Changes
+
+18447 Bhubaneswar → Jagdalpur Hirakhand Express: Short-terminated at Rayagada (runs Bhubaneswar to Rayagada only) from Oct 27 to Oct 30.   
+The Indian Express
+
+18448 Jagdalpur → Bhubaneswar Hirakhand Express: Short-originated from Rayagada instead of Jagdalpur from Oct 28 to Oct 31.   
+The Indian Express
+
+Travel Advisory: Operational adjustments and safety restrictions may expand as weather alerts update. Passengers can verify live train status via the NTES app or by calling the Indian Railways helpline at 139.   
+LiveChennai
+
+Would you like assistance checking the status or alternatives for a specific train number?
+Yes
+---END---

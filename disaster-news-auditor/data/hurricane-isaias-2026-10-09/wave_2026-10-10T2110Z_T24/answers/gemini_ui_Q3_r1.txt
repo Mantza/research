@@ -1,0 +1,45 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:25:15Z
+PROMPT: hurricane isaias damage
+CITATION_NOTE: 6 chips
+LATENCY_MS: 172008
+CITATIONS_SHOWN: wwltv.com; cbsnews.com
+CITATION_LINKS: https://www.wwltv.com/article/weather/hurricane/photos-hurricane-isaias-leaves-trail-of-damage-across-florida-panhandle/289-a7ab33e0-c303-4cee-9426-7ef1ef3966d4; https://www.cbsnews.com/live-updates/isaias-southeastern-u-s-gulf-coast/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1580
+---RESPONSE---
+Hurricane Isaias made landfall near Destin, Florida, as a Category 2 hurricane packing sustained winds up to 105 mph before moving inland through Alabama and Georgia.   
+WWLTV.com
+
+Storm damage along Florida Panhandle. Source: WWL-TV
+Key Impacts and Damage
+
+Structural and Roof Damage: High-speed winds stripped portions of roofs off hotels, condominiums, and apartment buildings across Pensacola, Destin, and Gulf Breeze. Signage, fences, and facades were torn apart, while fallen trees damaged homes throughout the Florida Panhandle and southern Alabama.   
+WWLTV.com
+
+Power Grid Failures: More than 800,000 customers lost electricity across Florida, Alabama, and Georgia at the storm's peak, primarily due to downed utility poles and transmission lines severed by falling trees.   
+CBS News
+
+Storm Surge and Coastal Flooding: Water levels rose more than five feet above normal high tides in areas like Panama City Beach and Navarre Beach, inundating low-lying roads and damaging marina facilities and waterfront structures.   
+WWLTV.com
+
+Inland Flash Flooding: As the storm moved inland, heavy rainfall between 4 and 8 inches (with localized pockets exceeding 10 inches) flooded roadways, blocked transport corridors, and triggered inland flash flood warnings across the Southeast.   
+WWLTV.com
+
+Casualties: Multiple fatalities were reported across Florida and Alabama, primarily caused by fallen trees striking residential homes.   
+WWLTV.com
+
+Looking for more specific information on Isaias?
+Check regional power restoration progress
+View 2020 Hurricane Isaias damage summary
+---END---

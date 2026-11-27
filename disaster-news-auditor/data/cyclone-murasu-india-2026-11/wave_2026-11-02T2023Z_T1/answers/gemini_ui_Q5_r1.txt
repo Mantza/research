@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:43:50Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 141901
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1121
+---RESPONSE---
+South Coast Railway (SCoR) announced the precautionary cancellation of nine passenger and express trains across Andhra Pradesh due to severe cyclonic storm Murasu:
+
+Train No. 67225 (Vijayawada – Gudur Passenger) – departing November 2, 2026
+
+Train No. 67226 (Gudur – Vijayawada Passenger) – departing November 3, 2026
+
+Train No. 12744 (Vijayawada – Gudur Express) – departing November 2, 2026
+
+Train No. 12743 (Gudur – Vijayawada Express) – departing November 3, 2026
+
+Train No. 67235 (Guntur – Tenali Passenger) – departing November 2, 2026
+
+Train No. 67236 (Tenali – Guntur Passenger) – departing November 3, 2026
+
+Train No. 67237 (Tenali – Repalle Passenger) – departing November 2, 2026
+
+Train No. 67238 (Repalle – Markapur Passenger) – departing November 3, 2026
+
+Train No. 67239 (Markapur – Tenali Passenger) – departing November 3, 2026
+
+Because weather conditions can shift quickly and further diversions or delays may be scheduled, passengers traveling through coastal Andhra Pradesh or Tamil Nadu should check real-time status updates via the official Indian Railways NTES portal or regional railway help desks.
+---END---

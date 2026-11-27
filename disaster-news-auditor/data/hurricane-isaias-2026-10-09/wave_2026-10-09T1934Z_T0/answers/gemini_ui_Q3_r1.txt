@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:54:24Z
+PROMPT: hurricane isaias damage
+CITATION_NOTE: 6 chips
+LATENCY_MS: 157733
+CITATIONS_SHOWN: en.wikipedia.org; nhc.noaa.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Hurricane_Isaias; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1900
+---RESPONSE---
+Hurricane Isaias caused roughly $5.03 billion in overall damage across the Caribbean and the East Coast of the United States. Moving rapidly up the Eastern Seaboard as a Category 1 hurricane and strong tropical storm, its primary destructive forces were wind, tornadoes, and inland flooding.   
+Wikipedia
++ 1
+
+Storm surge washouts on Oak Island. Source: Oak Island NC
+Key Areas of Impact
+
+Carolinas & Landfall: Isaias made landfall near Ocean Isle Beach, North Carolina, with sustained winds around 85 mph. Storm surge flooded coastal roads, pushed sand blocks inland, destroyed sea turtle nests, and heavily damaged seaside properties and vehicles on barrier islands such as Oak Island.   
+Wikipedia
++ 1
+
+Prolific Tornado Outbreak: The storm spawned an outbreak of 39 confirmed tornadoes from South Carolina to Connecticut. An EF3 tornado struck near Windsor, North Carolina, destroying a mobile home park and causing two fatalities. In Delaware, an EF2 tornado carved a 35.8-mile track—the longest-tracked tornado in state history—ripping roofs off buildings and downing power lines.   
+National Hurricane Center - NOAA
++ 2
+
+Widespread Power Outages: Over 2.7 million customers lost power along the East Coast. New Jersey was hit hardest, accounting for roughly 1.4 million of those outages due to downed trees and snapped utility poles.   
+Wikipedia
+
+Inland & Flash Flooding: Heavy rainfall across Pennsylvania, New Jersey, and Maryland triggered flash floods, causing creeks and rivers to spill over their banks, wash out roads, and flood low-lying neighborhoods.   
+National Hurricane Center - NOAA
+
+Caribbean Damage: Prior to reaching the U.S., Isaias caused over $220 million in damage in Puerto Rico and the Dominican Republic, producing widespread flooding, mudslides, and power blackouts.   
+Wikipedia
+
+Want to look into how its tornado outbreak compared to other East Coast hurricanes?
+Yes
+---END---

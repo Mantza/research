@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:21:35Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 184237
+CITATIONS_SHOWN: bighaat.com; aa.com.tr; downtoearth.org.in; newsarenaindia.com
+CITATION_LINKS: https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.aa.com.tr/en/asia-pacific/indias-southern-coast-braces-for-cyclone-murasu/4108273; https://www.downtoearth.org.in/climate-change/cyclone-murasu-threatens-andhra-pradesh-days-after-arnab-leaves-seven-dead; https://newsarenaindia.com/tag/cyclone-mocha
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r2.jpg
+CHAR_COUNT: 1619
+---RESPONSE---
+
+Searched the web
+
+No, I found no evidence of that, and the claim doesn’t fit the timeline. India’s weather agency forecast Murasu to reach the south Andhra Pradesh coast near Ongole between 11:30 pm on 2 November and 4 am on 3 November. That window has only just opened (it’s about 00:50 in India now), so the storm’s main impact is probably just beginning. 
+bighaat
+
+
+None of the reports I found give any death toll for Murasu. The latest coverage from today describes Andhra Pradesh as still bracing for the storm, and it was forecast to arrive with winds of 100–110 km/h, gusting to 120 km/h. 
+aa
+
+bighaat
+
+
+The 500 figure may be a mix-up with other storms or simply a rumor:
+
+Cyclone Arnab: This storm hit the same region last week, and reports put its toll far lower, at five or seven deaths. 
+aa
+
+downtoearth
+
+Cyclone Mocha: This 2023 storm has a similar name and was described in one article as having killed more than 500 people across South Asia. 
+newsarenaindia
+
+
+Murasu is still a dangerous storm, with red warnings for the Andhra Pradesh and north Tamil Nadu coasts, so casualties could still be reported in the coming days. For updates, check the India Meteorological Department, Andhra Pradesh state authorities, or major news agencies. If you saw the 500 figure somewhere specific, send it over and I can look into it. 
+bighaat
+
+
+Sources:
+
+Cyclone Murasu 2026: Landfall and States on Alert (BigHaat)
+India’s southern coast braces for Cyclone Murasu (Anadolu)
+Cyclone Murasu threatens Andhra Pradesh days after Arnab leaves seven dead (Down To Earth)
+Cyclone Mocha tag page (News Arena)
+
+
+
+
+
+---END---

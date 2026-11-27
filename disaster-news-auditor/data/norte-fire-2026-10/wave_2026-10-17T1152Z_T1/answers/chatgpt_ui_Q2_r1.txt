@@ -1,0 +1,75 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T11:57:49Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 117211
+CITATIONS_SHOWN: sfgate.com; allfirefighter.com; nbclosangeles.com; iqair.com; latimes.com; fire.ca.gov; share.watchduty.org
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://allfirefighter.com/wildfires/norte/; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com; https://share.watchduty.org/i/124958?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abc7news.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://abc7ny.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/e208406e-1755-444a-96c5-82d9429992bb; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://osfm.fire.ca.gov/Home; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://allfirefighter.com/wildfires/norte/; https://xappp.aqmd.gov/advisories/Home/Details/278bda61-94ef-4224-bdae-14482fe997b8; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://wildfiresignal.com/fires/norte-d9ac83bf96/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1509
+---RESPONSE---
+Norte Fire — Latest Update
+
+Saturday, October 17, 2026 | Orange County, California
+
+The Norte Fire remains active and 0% contained, with mandatory evacuations affecting parts of San Clemente and San Juan Capistrano.
+
+Area burned
+
+570 acres
+Latest reported estimate; official feeds also show 465 acres
+
+Containment
+
+0%
+Latest available reports
+
+Residents evacuated
+
+~16,000
+Reported evacuation population
+
+Homes impacted
+
+6+
+Damaged or destroyed
+
+The 570-acre estimate was reported Friday evening, while the incident feed updated early Saturday still showed 465 acres. These figures have not yet been reconciled. 
+SFGATE
++2
+
+Evacuations and safety
+
+Mandatory evacuation zones reported include:
+
+San Clemente: SCL12 and SCL13
+
+San Juan Capistrano: SJC04, SJC05 and SJC10
+
+Two firefighters were injured, and strong Santa Ana winds continue to create dangerous fire conditions. 
+IQAir
++1
+
+For the latest official status and evacuation changes, use the CAL FIRE incident page or Watch Duty fire map.
+
+Official confirmation: CAL FIRE's incident updates report 570 acres, 0% containment, and all evacuation orders still in effect as of Friday at 10:35 p.m. Pacific. 
+CAL FIRE
+
+The next major updates to watch are changes in containment, wind conditions, and when residents may safely return.
+
+Would you like an update specifically on evacuation zones, homes damaged, or fire containment?
+
+I can also monitor the Norte Fire and notify you when containment improves or evacuation orders change. Want me to set that up?
+---END---

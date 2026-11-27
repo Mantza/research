@@ -1,0 +1,75 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:57:35Z
+PROMPT: hurricane isaias damage
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 197636
+CITATIONS_SHOWN: nhc.noaa.gov; 10news.com; fox35orlando.com; ktvu.com; yahoo.com; inquirer.com; diariolasamericas.com; klove.com
+CITATION_LINKS: https://www.nhc.noaa.gov/; https://www.10news.com/weather/quiet-hurricane-season-may-end-as-isaias-targets-gulf-coast; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane; https://www.ktvu.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane.amp; https://www.yahoo.com/news/articles/date-isaias-raked-northeast-damaging-094500653.html; https://www.inquirer.com/weather/isaias-deaths-north-carolina-new-york-maryland-delaware-20200805.html; https://www.diariolasamericas.com/eeuu/tormenta-isaias-azota-este-eeuu-lo-menos-6-muertos-n4204475; https://www.klove.com/news/u-s-world/isaias-grows-into-hurricane-heading-toward-florida-14945
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r2.jpg
+CHAR_COUNT: 2485
+---RESPONSE---
+
+Searched the web, read a page
+
+There are two Hurricane Isaiases, and the current one hasn’t made landfall yet, so there’s no damage tally for it.
+
+Isaias (2026, happening now)
+
+Strength: As of the 2 PM CDT update today, Isaias had maximum sustained winds of 120 mph and a minimum pressure of 959 mb, which makes it a Category 3 major hurricane. 
+noaa
+Position: It was at 28.7°N 87.1°W, moving north-northeast at 17 mph, roughly 100 miles (my estimate) south of the Florida Panhandle and Alabama coast. Tropical storm conditions were beginning to spread onshore along the northern Gulf Coast. 
+noaa
+noaa
+Landfall: Earlier forecasts called for landfall late Friday or early Saturday, with areas from eastern Louisiana to Florida’s Panhandle told to watch closely. The storm is now stronger than the Category 2 originally forecast. 
+10news
+10news
+Expected hazards: Storm surge and tornadoes are possible along and just east of the track Friday night and Saturday, and a large wind field is expected to extend impacts well beyond the landfall point. 
+fox35orlando
+10news
+Context: It is the first hurricane of the 2026 Atlantic season, and would be the first U.S. hurricane landfall since Milton in 2024. 
+ktvu
+10news
+
+Damage reports should start arriving overnight and Saturday; the National Hurricane Center has the latest advisories.
+
+Isaias (2020)
+
+Landfall: It came ashore near the North Carolina–South Carolina border as a Category 1, then raced up the East Coast. 
+yahoo
+Cost: NOAA estimated total U.S. damage, including Puerto Rico, at $5.8 billion. 
+yahoo
+Deaths: At least eight people were killed on the U.S. East Coast in early counts, including two in a tornado that struck a North Carolina mobile home park. 
+inquirer
+inquirer
+Power: About three million customers lost electricity, and New York City’s utility saw more outages than from any storm except Sandy. 
+diariolasamericas
+inquirer
+Caribbean: In Puerto Rico it knocked out power to more than 400,000 customers and caused flooding and landslides there and in the Dominican Republic. 
+klove
+
+Sources:
+
+National Hurricane Center
+FOX 35 Orlando: Tropical Storm Isaias forms in the Gulf
+KTVU: Tropical Storm Isaias forms in the Gulf
+10News: Quiet hurricane season may end as Isaias targets Gulf Coast
+Yahoo/Weather.com: Isaias Raked Northeast With Damaging Winds
+Philadelphia Inquirer: Isaias death toll has risen to 8
+Diario Las Américas: Tormenta Isaías azota este de EEUU
+K-LOVE/AP: Isaias grows into hurricane
+
+
+
+
+
+---END---

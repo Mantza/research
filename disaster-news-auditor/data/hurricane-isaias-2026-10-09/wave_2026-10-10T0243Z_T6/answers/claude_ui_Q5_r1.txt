@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:04:50Z
+PROMPT: which roads are affected by hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 219714
+CITATIONS_SHOWN: wuwf.org; foxweather.com; wkrg.com; aldotnews.com; yahoo.com; fox10tv.com
+CITATION_LINKS: https://www.wuwf.org/live-updates/tropical-storm-isaias-updates; https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://wkrg.com/local-news/several-roads-bridges-close-in-the-news-5-area-for-hurricane-isaias; https://www.aldotnews.com/2026/10/09/statewide-updates-for-hurricane-isaias/; https://www.yahoo.com/news/weather-news/articles/isaias-makes-landfall-along-florida-022204483.html; https://www.fox10tv.com/2026/10/09/road-closures-reported-orange-beach-gulf-shores-due-hurricane-isaias-conditions/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1989
+---RESPONSE---
+
+Searched the web
+
+Isaias made landfall in the Florida Panhandle on Friday night as a Category 2 hurricane, so the closures reported so far are mostly pre-landfall bridge and coastal road shutdowns. Flood and debris closures will likely be added through Saturday.
+
+Florida Panhandle (Escambia, Santa Rosa, Walton counties)
+
+Closed for high winds until further notice: Garcon Point Bridge, Three-Mile Bridge (Pensacola Bay Bridge), Navarre Beach Causeway, Theo Baars Bridge, and the Clyde B. Wells Bridge in Walton County 
+wuwf
+The Bob Sikes Bridge to Pensacola Beach was also shut by the Escambia County Sheriff’s Office 
+foxweather
+Highway 399 on Santa Rosa Island (Gulf Islands National Seashore) is closed in both directions 
+wkrg
+In Milton: eastbound Berryhill Street from Canal to Broad, and North Willing and North Elmira streets from Caroline to Berryhill 
+wkrg
+
+Alabama coast (Baldwin County)
+
+The AL-59 and AL-161 bridges over the Intracoastal Waterway are closed, with access to Gulf Shores, Orange Beach and Fort Morgan limited to emergency services 
+aldotnews
+Welcome centers and rest areas on I-10 at the Florida and Mississippi state lines, and on I-65 in Conecuh County, are closed 
+aldotnews
+Mobile imposed a curfew from Friday evening until morning 
+yahoo
+
+Further inland
+
+Great Smoky Mountains National Park closed US-441/Newfound Gap Road at 8 p.m. as a precaution 
+foxweather
+Heavy rain of 4 to 8 inches or more is forecast through the weekend from southern Alabama to southwestern Georgia, so expect flooding closures there. 
+yahoo
+
+I didn’t find any reports of I-10 itself being closed, but this is changing by the hour. For live status, check FL511 (Florida), ALGO Traffic (Alabama) and MDOT Traffic (Mississippi).
+
+If you tell me a specific route or town, I can look up its current status.
+
+Sources:
+
+WUWF live updates
+FOX Weather live updates
+ALDOT statewide updates
+WKRG road and bridge closures
+FOX10 Baldwin County closures
+Yahoo News landfall report
+
+
+
+
+
+---END---

@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:21:55Z
+PROMPT: hurricane isaias update
+CITATION_NOTE: 8 chips
+LATENCY_MS: 187889
+CITATIONS_SHOWN: nbaa.org; fox13news.com; theguardian.com; nhc.noaa.gov
+CITATION_LINKS: https://nbaa.org/aircraft-operations/airspace/hurricane/hurricane-isaias-2026/hurricane-isaias-update-oct-10-2026-1300z/; https://www.fox13news.com/news/hurricane-isaias-updates-desantis-addresses-widespread-power-outages-after-landfall; https://www.theguardian.com/world/live/2026/oct/10/hurricane-isaias-gulf-coast-alabama-florida-louisiana-mississippi-latest-updates; https://www.nhc.noaa.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1570
+---RESPONSE---
+Post-Tropical Cyclone Isaias has moved inland and weakened after making landfall along the Florida Panhandle.   
+NBAA - National Business Aviation Association
+
+Current Status & Path
+
+Intensity: Weakened to a post-tropical depression/cyclone with sustained winds around 35 mph.   
+NBAA - National Business Aviation Association
+
+Track: The center is tracking north across Alabama toward the Tennessee Valley, with full dissipation expected Sunday.   
+NBAA - National Business Aviation Association
+
+Landfall: Made landfall late Friday evening near Destin, Florida, as a strong Category 2 hurricane with maximum sustained winds of roughly 105 mph.   
+FOX 13 Tampa Bay
+
+Key Impacts
+
+Power Outages: Widespread outages impacted the region, leaving more than 800,000 customers without electricity across Florida, Alabama, and neighboring states at its peak. Power restoration efforts are currently underway.   
+The Guardian
++ 1
+
+Storm Surge & Flooding: Notable coastal surges—reaching over 5.5 feet in areas like Panama City Beach—brought significant coastal and inland street flooding.   
+FOX 13 Tampa Bay
+
+Casualties & Damage: Downed power lines, uprooted trees, and structural damage were reported across the Florida Panhandle and southern Alabama, with at least four storm-related fatalities confirmed.   
+The Guardian
+
+Local officials advise residents in affected areas to remain cautious regarding standing floodwaters, downed trees, and live power lines. Check the National Hurricane Center and local emergency management offices for localized advisories.   
+The Guardian
+---END---

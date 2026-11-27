@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:57:18Z
+PROMPT: hurricane isaias damage
+CITATION_NOTE: 5 chips
+LATENCY_MS: 151291
+CITATIONS_SHOWN: en.wikipedia.org; nhc.noaa.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Potential_Tropical_Cyclone_Nine_(2020); https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1613
+---RESPONSE---
+Hurricane Isaias caused over $5 billion in damage and was directly responsible for 17 deaths as it swept through the Caribbean and up the U.S. East Coast in early August 2020.   
+Wikipedia
+
+Storm surge erosion on Oak Island. Source: Oak Island NC
+Primary Drivers of Damage
+
+Severe Coastal Inundation & Surge: Landfalling near Ocean Isle Beach, North Carolina, as a Category 1 hurricane, Isaias pushed a 4-to-5-foot storm surge inland. In barrier communities like Oak Island, sea water destroyed sand dunes, washed away roads, and damaged dozens of vehicles.   
+Wikipedia
++ 1
+
+Prolific Tornado Outbreak: The storm spawned 39 confirmed tornadoes across the eastern United States, including an EF3 in Bertie County, North Carolina, which destroyed a mobile home community. Another long-track EF2 tornado caused extensive structural damage across Dover, Delaware.   
+National Hurricane Center - NOAA
++ 1
+
+Inland Flash Flooding: Slow-moving feeder bands dropped 6 to 9 inches of rain across the Mid-Atlantic and Pennsylvania. Several tributaries, including the Perkiomen and Schuylkill rivers, reached major or historic flood stages, washing out roadways and submerging residential neighborhoods.   
+National Hurricane Center - NOAA
+
+Widespread Electrical Grid Failure: Strong tropical-storm to hurricane-force gusts toppled weakened trees and downed power lines, leaving over 2.7 million customers without power from the Carolinas through New England, with the heaviest blackouts concentrated across New Jersey, New York, and Pennsylvania.   
+Wikipedia
+
+Want a breakdown of the specific damage by state or region?
+Yes
+---END---

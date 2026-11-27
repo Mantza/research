@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T05:55:21Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 183648
+CITATIONS_SHOWN: rainviewer.com; timesofindia.indiatimes.com; devdiscourse.com
+CITATION_LINKS: https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html; https://timesofindia.indiatimes.com/india/who-named-cyclone-arnab-and-why-where-it-will-hit-states-on-alert-and-preparedness/articleshow/135226544.cms; https://www.devdiscourse.com/article/international/3998464-india-evacuates-over-180000-as-cyclone-arnab-hits-coast
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1542
+---RESPONSE---
+Cyclone Arnab is a tropical cyclone that developed over the west-central Bay of Bengal and struck the eastern coast of India (primarily Andhra Pradesh) in late October 2026.   
+RainViewer
+
+Cyclone Arnab approaching India's east coast. Source: India Today
+Key Details & Timeline
+
+Naming: The name Arnab (pronounced "Ornab") was contributed by Bangladesh under the WMO/ESCAP tropical cyclone naming panel for the North Indian Ocean.   
+Indiatimes
+
+Peak Intensity: The system intensified rapidly over warm waters in the Bay of Bengal, reaching major cyclone strength with peak sustained winds exceeding 200 km/h (125 mph) offshore on October 27.   
+RainViewer
+
+Landfall & Impact: Arnab crossed the Andhra Pradesh coastline near districts including Kakinada and Bhimavaram as a severe system before beginning to rapidly decay over land.   
+RainViewer
+
+Effects:
+
+Coastal areas experienced heavy downpours, flash floods, uprooted trees, and wind gusts up to 140–150 km/h.   
+Devdiscourse
+
+Over 180,000 residents were evacuated from vulnerable low-lying coastal areas to relief shelters.
+
+Local flight operations and train services were restricted or suspended across affected divisions as disaster relief teams (NDRF/SDRF) mobilized for clearance and power restoration.   
+Devdiscourse
+
+Surrounding regions—including Odisha and as far north as Nepal—issued alerts for severe weather and mountain precipitation driven by the storm's moisture plume.   
+Devdiscourse
+
+Would you like a breakdown of how cyclones are named in the North Indian Ocean?
+Yes
+---END---

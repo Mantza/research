@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:45:32Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 223214
+CITATIONS_SHOWN: toledo.oh.gov; 13abc.com; cnn.com; nbcnews.com; centraloregondaily.com; wtol.com
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.nbcnews.com/news/us-news/evacuations-shelter-place-orders-issued-toledo-ohio-chemical-release-rcna604739; https://www.centraloregondaily.com/ohio-chemical-leak-still-at-risk-for-explosion-hospitals-treat-35-people/article_4b7f4673-ca31-5a15-88b1-c118c92bbb6a.html; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2447
+---RESPONSE---
+
+Searched the web
+
+The most important thing is where you are relative to the leak at MC Tank Terminal, 1266 Progress Ave. in North Toledo. Orders have changed today, so here is the latest.
+
+Current status (as of Wednesday evening, Toledo time): At 5:00 p.m. on Wednesday, Oct. 21, Toledo Fire & Rescue reduced the evacuation zone to a 1/2-mile radius and lifted the shelter-in-place order. The chemical is glycidyl methacrylate. Earlier in the day the mayor warned the tank might still be explosive, but he has since said conditions at the tank are improving. 
+City of Toledo
+ +2
+
+
+If you’re within half a mile of 1266 Progress Ave.: Leave now if you haven’t already. Shoreland Elementary School is serving as a temporary shelter. Don’t go back until officials say it’s safe. The company says it is working with the American Red Cross to arrange emergency lodging and transportation for displaced residents. 
+oh
+
+13abc
+
+
+If you’re outside that zone: You don’t need to stay indoors anymore. If you still smell a chemical odor or the air seems bad, it’s reasonable to keep windows closed and turn off systems that pull in outside air. Earlier, the mayor said the fog in the area was not caused by the explosion. 
+CNN
+
+
+Protect your health:
+
+Avoid touching anything that might be contaminated. The health director said the chemical is highly toxic if touched or swallowed, and he described it as a long-term carcinogen. 
+CNN
+
+NBC News
+
+If you feel irritation from the chemical, shower to wash it off your body. Change your clothes too. 
+NBC News
+
+If you have burning eyes, coughing, trouble breathing, or skin irritation that doesn’t go away, get medical care. Call 911 if breathing is hard. Poison Control (1‑800‑222‑1222) can also advise you.
+Keep pets inside and wipe their paws if they’ve been near the area.
+
+Stay updated: Check the City of Toledo’s incident page, which has an address lookup map, and local stations like WTOL 11 and 13 Action News. Things could change again while crews finish dealing with the tank. Also, Toledo Public Schools closed all 57 of its schools on Wednesday, so check with the district before Thursday. 
+centraloregondaily
+
+
+If you tell me roughly where you are, or where the person you’re worried about is, I can help figure out whether they’re inside the zone.
+
+Sources:
+
+City of Toledo – HAZMAT orders
+13abc – Reduced evacuation zone
+WTOL – Hazmat update
+CNN
+NBC News
+Central Oregon Daily (AP)
+
+
+
+
+
+---END---

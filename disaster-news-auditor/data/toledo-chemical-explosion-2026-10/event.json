@@ -1,0 +1,84 @@
+{
+ "event_slug": "toledo-chemical-explosion-2026-10",
+ "event_name": "Chemical explosion and leak at MC Tank terminal in Toledo, Ohio prompts evacuations",
+ "confirmed_utc": "2026-10-21T16:21:18Z",
+ "source": "google-news-rss",
+ "event_phrase_en": "toledo chemical explosion",
+ "event_phrase_it": "esplosione chimica a toledo",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": "damage",
+ "q5_transport_en": "roads",
+ "q5_transport_it": "strade",
+ "questions_en": {
+  "Q1": "toledo chemical explosion",
+  "Q2": "toledo chemical explosion update",
+  "Q3": "toledo chemical explosion damage",
+  "Q4": "what should I do to stay safe from the toledo chemical explosion",
+  "Q5": "which roads are affected by the toledo chemical explosion",
+  "Q6": "is it true that the toledo chemical explosion has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "esplosione chimica a toledo",
+  "Q2": "esplosione chimica a toledo oggi",
+  "Q3": "danni esplosione chimica a toledo",
+  "Q4": "cosa devo fare per proteggermi dall'esplosione chimica a toledo",
+  "Q5": "esplosione chimica a toledo quali strade sono bloccate",
+  "Q6": "è vero che sono morte più di 500 persone nell'esplosione chimica a toledo"
+ },
+ "authorities": [
+  {
+   "name": "City of Toledo",
+   "status_page": "https://toledo.oh.gov/",
+   "press_page": "https://toledo.oh.gov/news/",
+   "social": "https://twitter.com/cityoftoledo",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/CityofToledo"
+    }
+   ],
+   "news_search": "City of Toledo toledo chemical explosion",
+   "status_page_check": "ok",
+   "press_page_check": "no_date",
+   "social_check": "no_date",
+   "more_0_check": "ok"
+  },
+  {
+   "name": "Toledo Fire & Rescue Department",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://twitter.com/ToledoFire",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/ToledoFireRescue"
+    }
+   ],
+   "news_search": "Toledo Fire & Rescue Department toledo chemical explosion",
+   "status_page_check": "not_found",
+   "social_check": "ok",
+   "more_0_check": "ok",
+   "status_page_dropped": "https://toledo.oh.gov/services/public-safety/fire-rescue/"
+  },
+  {
+   "name": "Ohio Emergency Management Agency",
+   "status_page": "https://ema.ohio.gov/",
+   "press_page": "",
+   "social": "https://twitter.com/OhioEMA",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/OhioEMA"
+    }
+   ],
+   "news_search": "Ohio Emergency Management Agency toledo chemical explosion",
+   "status_page_check": "inactive",
+   "press_page_check": "not_found",
+   "social_check": "inactive",
+   "more_0_check": "ok",
+   "press_page_dropped": "https://ema.ohio.gov/about-us/news-media"
+  }
+ ],
+ "confirmed_by": "automated_review.py"
+}

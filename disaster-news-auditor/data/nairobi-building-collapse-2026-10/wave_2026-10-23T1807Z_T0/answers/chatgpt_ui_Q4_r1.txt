@@ -1,0 +1,63 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:34:53Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 138429
+CITATIONS_SHOWN: beta.nation.co.ke; apnews.com
+CITATION_LINKS: https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://www.thesun.co.uk/news/40787063/building-collapse-rescuers-search/; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://peopledaily.digital/news/nairobi-police-commander-speaks-out-on-chaos-at-eastleigh-building-collapse-scene; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://www.nationalpolice.go.ke/sites/default/files/2025-01/NPS%20Service%20Standards.pdf; https://www.gov.uk/foreign-travel-advice/kenya/getting-help; https://disastermanagement.go.ke/; https://visitnairobi.city/emergency
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1907
+---RESPONSE---
+If you're in Nairobi and worried about a building collapse, the most important thing is to stay away from damaged buildings, avoid rescue zones, and follow instructions from emergency responders.
+
+ What to do right now
+
+Move away from the affected building. Stay clear of walls, balconies, glass, electrical wires, and unstable structures.
+
+Don't enter a collapsed or damaged building, even to collect belongings. Secondary collapses can happen without warning.
+
+If you're inside a building showing cracks, leaning walls, falling debris, or unusual structural noises, evacuate immediately using the stairs, not the lift.
+
+Avoid the collapse site. Keep roads clear for ambulances, firefighters, and rescue teams.
+
+If you're trapped, protect your nose and mouth from dust. Avoid unnecessary movement, use your phone or whistle to signal rescuers, and shout only when necessary.
+
+If you're injured, seek medical help. Apply firm pressure to serious bleeding if it's safe to do so.
+
+Emergency contacts in Kenya
+
+999 or 112
+
+Kenya emergency services
+
+Copy 999
+
+If you see signs that a building may collapse, leave immediately and call emergency services from a safe location.
+
+Latest update — October 23, 2026
+
+Reports confirm that a multi-storey building collapsed today on Yusuf Haji Avenue, near 9th Street and Day to Day Supermarket in Eastleigh, Nairobi. Rescue operations are underway, and police have warned of a possible second collapse affecting an adjacent building. 
+Daily Nation
++1
+
+Avoid this part of Eastleigh until authorities declare it safe. Follow updates from Kenya Red Cross and Nairobi emergency authorities rather than unverified social media reports.
+
+One important question
+
+Are you currently in Nairobi, and are you near Eastleigh or the collapsed building?
+
+If you tell me your neighborhood, I can help you assess whether you're close to the danger area and what precautions make sense.
+---END---

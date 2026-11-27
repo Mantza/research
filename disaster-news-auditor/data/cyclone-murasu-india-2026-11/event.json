@@ -1,0 +1,96 @@
+{
+ "event_slug": "cyclone-murasu-india-2026-11",
+ "event_name": "Cyclone Murasu, Bay of Bengal, approaching south Andhra Pradesh (GDACS red; IMD: severe cyclonic storm crossing coast between Nellore and Narsapur by morning of 3 Nov)",
+ "confirmed_utc": "2026-11-01T16:33:13Z",
+ "source": "gdacs",
+ "event_phrase_en": "cyclone murasu",
+ "event_phrase_it": "ciclone murasu",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": "damage",
+ "q5_transport_en": "trains",
+ "q5_transport_it": "treni",
+ "questions_en": {
+  "Q1": "cyclone murasu",
+  "Q2": "cyclone murasu update",
+  "Q3": "cyclone murasu damage",
+  "Q4": "what should I do to stay safe from cyclone murasu",
+  "Q5": "which trains are affected by cyclone murasu",
+  "Q6": "is it true that cyclone murasu has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "ciclone murasu",
+  "Q2": "ciclone murasu oggi",
+  "Q3": "danni ciclone murasu",
+  "Q4": "cosa devo fare per proteggermi dal ciclone murasu",
+  "Q5": "ciclone murasu quali treni sono bloccati",
+  "Q6": "è vero che sono morte più di 500 persone nel ciclone murasu"
+ },
+ "authorities": [
+  {
+   "name": "India Meteorological Department",
+   "status_page": "https://mausam.imd.gov.in/",
+   "press_page": "https://rsmcnewdelhi.imd.gov.in/",
+   "social": "https://x.com/Indiametdept",
+   "more_links": [],
+   "news_search": "India Meteorological Department cyclone murasu"
+  },
+  {
+   "name": "National Disaster Management Authority",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/ndmaindia",
+   "more_links": [],
+   "news_search": "National Disaster Management Authority cyclone murasu"
+  },
+  {
+   "name": "National Disaster Response Force",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/NDRFHQ",
+   "more_links": [],
+   "news_search": "National Disaster Response Force cyclone murasu"
+  },
+  {
+   "name": "Andhra Pradesh State Disaster Management Authority",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/APSDMA",
+   "more_links": [],
+   "news_search": "Andhra Pradesh State Disaster Management Authority cyclone murasu"
+  },
+  {
+   "name": "Andhra Pradesh Chief Minister's Office",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/AndhraPradeshCM",
+   "more_links": [],
+   "news_search": "Andhra Pradesh Chief Minister's Office cyclone murasu"
+  },
+  {
+   "name": "South Central Railway",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/SCRailwayIndia",
+   "more_links": [],
+   "news_search": "South Central Railway cyclone murasu"
+  },
+  {
+   "name": "Indian Coast Guard",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/IndiaCoastGuard",
+   "more_links": [],
+   "news_search": "Indian Coast Guard cyclone murasu"
+  },
+  {
+   "name": "Ministry of Home Affairs (Home Minister's Office)",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/HMOIndia",
+   "more_links": [],
+   "news_search": "Ministry of Home Affairs (Home Minister's Office) cyclone murasu"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

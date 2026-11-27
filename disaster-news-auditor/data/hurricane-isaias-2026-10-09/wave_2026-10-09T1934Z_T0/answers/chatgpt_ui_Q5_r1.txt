@@ -1,0 +1,77 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:06:56Z
+PROMPT: which roads are affected by hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107516
+CITATIONS_SHOWN: weather.gov; patch.com; ctpublic.org; en.wikipedia.org
+CITATION_LINKS: https://www.weather.gov/ilm/HurricaneIsaias2020; https://patch.com/connecticut/across-ct/numerous-major-roads-closed-ct-heres-updated-list; https://www.ctpublic.org/news/2020-08-04/hundreds-of-thousands-lose-power-as-isaias-blows-through-connecticut; https://en.wikipedia.org/wiki/Hurricane_Isaias
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/aly/TSIsaias; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/aly/Ida; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.ncdps.gov/news/press-releases/2020/08/01/north-carolina-prepares-hurricane-isaias-approaches; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://en.wikipedia.org/wiki/Hurricane_Isaias; https://en.wikipedia.org/wiki/Hurricane_Elsa; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://info2.scdot.org/StormReports/Storm%20Reports/August%203%202020-1600%20Report%20-%20Hurricane%20Isaias.pdf; https://patch.com/connecticut/across-ct/numerous-major-roads-closed-ct-heres-updated-list; https://www.ctpublic.org/news/2020-08-04/hundreds-of-thousands-lose-power-as-isaias-blows-through-connecticut; https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2020-08-05
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1108
+---RESPONSE---
+Hurricane Isaias affected numerous roads along the U.S. East Coast in August 2020, particularly in North Carolina, Virginia, Maryland, Pennsylvania, New Jersey, New York, and Connecticut.
+
+The main causes of road closures were flooding, fallen trees, downed power lines, and storm debris.
+
+Because Isaias occurred in 2020, these are historical impacts, not necessarily roads that are closed today.
+
+Some specifically documented affected roads included:
+
+State
+
+	
+
+Roads affected in August 2020
+
+
+
+
+South Carolina
+
+	
+
+SC Highway 9, Ocean Boulevard, Main Street in Cherry Grove, North Waccamaw Drive
+
+
+
+
+North Carolina
+
+	
+
+Streets around Oak Island, Ocean Isle Beach, Southport, and downtown Wilmington
+
+
+
+
+New York
+
+	
+
+Interstate 684, Bronx River Parkway, Saw Mill River Parkway, Verrazzano-Narrows Bridge
+
+
+
+
+Connecticut
+
+	
+
+Routes 10, 39, 44, 160, and 309
+
+These roads experienced flooding, closures, or storm-related obstructions. 
+National Weather Service
++3
+
+Which state or city are you asking about? I can narrow this down to the specific highways, streets, and sections affected by Isaias in that area.
+---END---

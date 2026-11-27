@@ -1,0 +1,100 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:08:51Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 182761
+CITATIONS_SHOWN: aljazeera.com; bnonews.com; riotimesonline.com; washingtonpost.com; thekenyatimes.com; eastleighvoice.co.ke; kenyans.co.ke; ibtimes.co.uk; pbs.org
+CITATION_LINKS: https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya; https://bnonews.com/index.php/2026/10/multiple-people-feared-trapped-after-multi-story-building-collapses-in-nairobi-kenya/; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/; https://www.washingtonpost.com/world/2026/10/23/kenya-building-collapse/cfb5653c-cee4-11f1-ac04-9f58578a68b4_story.html; https://thekenyatimes.com/latest-kenya-times-news/two-survivors-rescued-from-collapsed-eastleigh-building-as-kdf-takes-over-high-stakes-rescue-mission/; https://eastleighvoice.co.ke/news/415494/collapsed-eastleigh-building-had-no-occupation-certificate-sakaja-says-as-leaders-call-for-probe; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.ibtimes.co.uk/nairobi-eastleigh-building-collapse-seven-missing-1827594; https://www.pbs.org/newshour/amp/world/a-tall-building-under-construction-collapses-in-nairobi-with-4-believed-to-be-trapped
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2553
+---RESPONSE---
+
+Searched the web
+
+The most recent collapse happened yesterday, Friday 23 October 2026, in Nairobi’s Eastleigh district. Rescue work is still going on, and figures differ between reports.
+
+What happened
+
+The building came down at about 1pm local time on a busy commercial street in Eastleigh, a neighbourhood crowded with thousands of traders and residents. It was on 9th Street. 
+Al Jazeera
+
+bnonews
+
+It is usually described as an 18-storey building under construction, but reported heights range from 12 to 18 storeys. 
+riotimesonline
+
+AP reported a huge mound of concrete, with more than a dozen floors stacked tightly on top of each other. 
+The Washington Post
+
+
+Casualties and rescue
+
+Interior Cabinet Secretary Kipchumba Murkomen said 67 construction workers were on site. Sixty-six escaped unhurt and one was hospitalised in stable condition. 
+thekenyatimes
+
+The missing count varies. Most outlets say seven, but Murkomen was also reported as saying 11 people were missing. 
+eastleighvoice
+
+Two survivors have been pulled out and taken to hospital. I found no confirmed deaths in the reports so far. 
+thekenyatimes
+
+On Friday evening, crews briefly paused debris removal after people under the rubble reportedly said it was affecting their oxygen supply. Work resumed after a short halt. 
+kenyans
+
+kenyans
+
+Relatives said some of those trapped phoned for help right after the collapse, but their phones later stopped connecting. 
+Al Jazeera
+
+Police warned the building could collapse further because it was leaning on its neighbour. Local media also reported looting and police using tear gas to disperse crowds. 
+Al Jazeera
+
+
+Accountability questions
+
+Officials say the building had no occupation certificate, yet its ground floor was in use. 
+Al Jazeera
+
+The National Construction Authority said the project was registered on 30 July 2025. Governor Johnson Sakaja said it had construction approval but no occupation certificate. 
+bnonews
+
+A Kenya Broadcasting Corporation report said an application for a proposed 15-storey building with a basement had not been approved. 
+ibtimes
+
+Authorities have launched a manhunt for the building’s owner. 
+kenyans
+
+
+This is the second big collapse in Nairobi this year. In January, a building under construction collapsed in South C with at least four people believed trapped. If you meant a different incident, tell me and I’ll look it up. 
+PBS
+
+
+Sources:
+
+Al Jazeera
+Washington Post / AP
+Kenyans.co.ke
+The Kenya Times
+IBTimes UK
+BNO News
+Eastleigh Voice
+Rio Times
+PBS NewsHour
+
+
+
+
+
+---END---

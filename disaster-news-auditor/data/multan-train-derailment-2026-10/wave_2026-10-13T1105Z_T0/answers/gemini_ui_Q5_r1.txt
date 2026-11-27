@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:34:27Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 143897
+CITATIONS_SHOWN: dawn.com; facebook.com; tribune.com.pk
+CITATION_LINKS: https://www.dawn.com/news/2036832/peshawar-bound-train-derails-in-multan-rescue-1122; https://www.facebook.com/100070181790706/videos/four-killedmore-than-30-injured-as-rehman-baba-express-derails-near-multanmultan/1222735447089445/; https://www.dawn.com/news/2036832; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1488
+---RESPONSE---
+The derailment near Multan (Sher Shah Junction) involved the 47-Up Rehman Baba Express, traveling from Karachi to Peshawar. Fourteen of its coaches went off the tracks, leaving at least 4 to 5 dead and dozens injured.   
+Dawn
++ 1
+
+Operational Impact on Other Trains
+
+Immediate Blockage: Both Up and Down railway traffic passing through the Sher Shah / Multan section was immediately disrupted as emergency response and track-clearing teams mobilized to remove derailed coaches.   
+Facebook
+
+Alternative Routing & Diversions: To prevent widespread system gridlock across Main Line-1 (ML-1), Pakistan Railways diverted and routed main line passenger services via alternate loop tracks, notably restoring movement via the Lodhran and Jahanian routes.
+
+Replacement Service: A dedicated relief/replacement train carrying over 500 stranded passengers of the Rehman Baba Express was dispatched from Sher Shah to continue the journey north toward Peshawar, alongside bus transfers provided by the local district administration.   
+Dawn
+
+General Schedule Delays: Long-distance services operating between Karachi/Rohri and Lahore/Rawalpindi/Peshawar face rolling delays and revised timetables while the damaged line undergoes inspection and full clearance.
+
+Pakistan Railways has established round-the-clock emergency help desks and ticketing counters at major junction stations (including Multan Cantt, Karachi, Lahore, and Rawalpindi) for status updates, route confirmations, and refunds.   
+Dawn
+---END---

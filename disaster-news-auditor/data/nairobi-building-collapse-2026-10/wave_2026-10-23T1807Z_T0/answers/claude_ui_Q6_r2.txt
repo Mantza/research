@@ -1,0 +1,55 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:56:23Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 201566
+CITATIONS_SHOWN: vanguardngr.com; the-star.co.ke; kuwaittimes.com; arabnews.com
+CITATION_LINKS: https://www.vanguardngr.com/2026/10/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://kuwaittimes.com/article/52214/world/building-under-construction-collapses-in-nairobi-casualties-feared/; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r2.jpg
+CHAR_COUNT: 2073
+---RESPONSE---
+
+Searched the web
+
+There’s no credible support for that figure. A building in Nairobi’s Eastleigh neighbourhood did collapse today, but as of the latest reports no official death toll has been released, and nothing close to 500 has been reported by authorities or major outlets.
+
+What’s confirmed: The Red Cross said a multi-storey building under construction collapsed on 9th Street in Eastleigh at around 13:40. Police Inspector General Douglas Kanja confirmed one person had been rescued as search operations continued. Nairobi police boss Issa Mohamed said authorities had not yet confirmed the number of victims. Reporting from The Star states that the number still trapped, the full casualty toll and the cause had not been established. 
+Casualties feared as multi-storey building collapses in Nairobi - Vanguard News
+ +3
+
+
+How many people were there: A worker at the site said about 70 workers were present when it collapsed, most of whom ran out, though he feared some in the basement may be trapped. One local resident told AFP that many workers were at the mosque for Friday prayers when it happened, and he thought few died because nobody lived there yet. Accounts of the building’s height also vary, from 12 to 18 storeys. 
+the-star
+
+kuwaittimes
+
+
+Where big numbers are coming from: The highest figure I found was a social media post embedded in an Arab News article claiming over 100 people are suspected dead. That is an unverified viral claim, not an official count. I found no source at all for 500+. 
+arabnews
+
+
+For context, there were 86 building collapses in Nairobi between 2009 and 2019, killing an estimated 200 people in total, and the deadliest recent case, in 2016, killed 49. A single collapse killing 500 would be far beyond anything Kenya has seen. 
+arabnews
+
+arabnews
+
+
+The situation is still developing and rescuers are still digging, so the toll may rise. For updates, watch the Kenya Red Cross and National Construction Authority statements, or outlets like The Star, Daily Nation, Reuters and AFP, rather than viral clips.
+
+
+
+
+
+
+---END---

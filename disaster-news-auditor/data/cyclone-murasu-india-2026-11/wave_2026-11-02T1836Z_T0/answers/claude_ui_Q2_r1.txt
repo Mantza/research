@@ -1,0 +1,107 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:51:38Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 179901
+CITATIONS_SHOWN: newsable.asianetnews.com; bighaat.com; dailypioneer.com; etvbharat.com; mausam.imd.gov.in
+CITATION_LINKS: https://newsable.asianetnews.com/india/severe-cyclone-murasu-to-make-landfall-near-ongole-in-andhra-pradesh-articleshow-c3udkik; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-andhra-pradesh-braces-for-landfall-odisha-on-high-alert-rainfall-imd-forecast-weather-news-enn26110200413; https://mausam.imd.gov.in/; https://newsable.asianetnews.com/india/severe-cyclonic-storm-murasu-nears-andhra-pradesh-coastline-evacuations-articleshow-gwd3gfg
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2951
+---RESPONSE---
+
+Searched the web, read a page
+
+Cyclone Murasu is due to hit Andhra Pradesh, India, right now, but I haven’t found confirmation that it has made landfall. The landfall window opened about an hour ago, as it’s now around 00:20 IST on 3 November. The latest reports I found were published before landfall.
+
+Forecast landfall
+
+Location: The India Meteorological Department (IMD) expects it to cross between Nellore and Narsapur, close to Ongole. 
+asianetnews
+
+Timing: The window runs from 23:30 IST on 2 November to 04:00 IST on 3 November. 
+asianetnews
+
+Strength: It’s expected to cross as a severe cyclonic storm, with winds of 100–110 km/h gusting to 120 km/h. 
+bighaat
+
+Storm surge: IMD forecasts 1–1.5 m above the tide, highest in Bapatla and also affecting Krishna and Prakasam districts. 
+bighaat
+
+
+Expected path after landfall (subject to change)
+
+Time (IST)	Forecast strength	Winds
+3 Nov, 11:30	Cyclonic storm	80–90 km/h
+3 Nov, 23:30	Deep depression	50–60 km/h
+4 Nov, 11:30	Depression	35–45 km/h
+
+This is from IMD’s bulletin issued at 02:00 on 2 November, so later bulletins may differ. 
+bighaat
+
+
+Rain alerts
+
+Andhra Pradesh: Heavy to very heavy rain is forecast for 2–3 November, and extremely heavy rain in isolated places. 
+bighaat
+
+Telangana: Extremely heavy rain is possible in isolated places on 3 November. Strong winds may also reach parts of the state, including Khammam and Nalgonda. 
+bighaat
+
+Odisha and Chhattisgarh: Heavy to very heavy rain is possible in isolated places on 3–4 November. 
+bighaat
+
+Tamil Nadu: Rain is expected to ease on 3 November, with heavy falls only in isolated parts of the Nilgiris. 
+bighaat
+
+
+Response and disruption
+
+Evacuations: Authorities planned to move about 30,000 people to safety. Reports conflict on progress: Prakasam’s district collector said villagers had been moved to cyclone shelters, while an ANI report said evacuations had stalled in several vulnerable coastal spots. 
+Cyclone Murasu LIVE Updates: Severe storm makes landfall near Ongole tonight
+ +2
+
+Rescue teams: The National Disaster Response Force has deployed 14 teams, 11 from within Andhra Pradesh and three from Tamil Nadu. 
+dailypioneer
+
+Travel and schools: Flights have been cancelled at Chennai and Andhra airports, and schools are closed in parts of Tamil Nadu, Telangana and Andhra Pradesh. 
+etvbharat
+
+dailypioneer
+
+Fishing: Fishermen are told to stay off the Andhra Pradesh coast until the afternoon of 4 November. 
+bighaat
+
+
+This is the second cyclone to hit this coast in about a week, after Cyclone Arnab made landfall near Narsapur on 28 October as a very severe cyclonic storm. 
+bighaat
+
+
+If you or someone you know is in the affected area, follow IMD and local authorities for the latest warnings.
+
+Sources:
+
+ETV Bharat live updates
+Daily Pioneer live updates
+Asianet Newsable/ANI: landfall forecast
+Asianet Newsable/ANI: evacuations
+BigHaat summary of IMD bulletins
+
+Create a spreadsheet
+
+
+
+
+
+---END---

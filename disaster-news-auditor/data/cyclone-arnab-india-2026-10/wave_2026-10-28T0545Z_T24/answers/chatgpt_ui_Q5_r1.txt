@@ -1,0 +1,84 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:07:14Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 138317
+CITATIONS_SHOWN: indianexpress.com; yovizag.com; test.uniindia.com; enquiry.indianrail.gov.in
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-arnab-train-cancellation-list-railways-10939305/lite/; https://www.yovizag.com/cyclone-arnab-30-trains-cancelled-3-rescheduled-in-vizag/; https://test.uniindia.com/news/east/cyclone-arnab-ecor-trains-cancelled/4022255.html; https://enquiry.indianrail.gov.in/mntes/; https://indianexpress.com/article/india/cyclone-arnab-train-cancellation-list-railways-10939305/lite/?utm_source=chatgpt.com; https://www.yovizag.com/cyclone-arnab-30-trains-cancelled-3-rescheduled-in-vizag/?utm_source=chatgpt.com; https://enquiry.indianrail.gov.in/mntes/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://indianexpress.com/article/india/cyclone-arnab-update-indian-railways-travel-advisory-10938926/; https://hyderabadmail.com/cyclone-arnab-south-central-railway-train-advisory/; https://www.ndtvprofit.com/india/cyclone-arnab-flight-cancellations-train-disruptions-and-travel-advisories-12239253; https://urbanacres.in/cyclone-arnab-disrupts-odisha-travel-as-schools-shut-trains-cancelled/; https://urbanacres.in/cyclone-arnab-disrupts-kolkata-trains-and-flights-to-south-india/; https://urbanacres.in/cyclone-arnab-puts-telangana-train-services-on-alert/; https://www.india.com/news/india/cyclone-arnab-landfall-travel-status-multiple-flights-cancelled-over-90-trains-services-affected-as-heavy-rain-strong-winds-lash-coast-check-latest-update-8539889/; https://www.rustourismnews.com/2026/09/06/heavy-rain-disrupts-train-travel-across-japan-and-india/; https://telanganatoday.com/scr-issues-travel-advisory-as-cyclone-arnab-approaches; https://blog.wego.com/arnab-cyclone-train-cancellations/; https://mymaharashtra.in/en/maharashtra/cyclone-arnab-trains-cancelled-nanded-sambalpur-pune-bhubaneswar-nagarsol-refund-10570; https://argusenglish.in/odisha/cyclone-arnab-four-more-passenger-trains-cancelled-in-odisha
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 2095
+---RESPONSE---
+🚨 Cyclone Arnab: Trains Cancelled and Affected (28 October 2026)
+
+Due to Cyclone Arnab, Indian Railways has announced major train disruptions across Andhra Pradesh, Telangana, Odisha and West Bengal.
+
+According to the latest reports:
+
+101 train services cancelled
+15 services rescheduled
+4 services partially cancelled or operating on shortened routes
+
+Most disruptions affect journeys between 27 and 29 October 2026, although some cancellations extend into November. 
+The Indian Express
+
+🚆 Major trains cancelled on 28 October
+Train No.	Train / Route
+20707	Secunderabad – Visakhapatnam Vande Bharat
+20708	Visakhapatnam – Secunderabad Vande Bharat
+20833	Visakhapatnam – Secunderabad Vande Bharat
+20834	Secunderabad – Visakhapatnam
+12717	Visakhapatnam – Vijayawada Ratnachal Express
+12718	Vijayawada – Visakhapatnam Ratnachal Express
+12727	Visakhapatnam – Hyderabad
+12739	Visakhapatnam – Secunderabad Garib Rath
+17220	Visakhapatnam – Machilipatnam
+17244	Rayagada – Guntur
+22875	Visakhapatnam – Guntur Uday Express
+22876	Guntur – Visakhapatnam Uday Express
+12861	Visakhapatnam – Mahbubnagar
+67285	Rajahmundry – Visakhapatnam
+67286	Visakhapatnam – Rajahmundry
+
+These are among the services reported as cancelled for October 28. 
+Vizag
+
+Other major affected trains
+Train No.	Train	Affected dates
+18515	Visakhapatnam – Kirandul	29 Oct – 4 Nov
+18516	Kirandul – Visakhapatnam	29 Oct – 4 Nov
+58538	Visakhapatnam – Koraput	27–30 Oct
+58537	Koraput – Visakhapatnam	28–31 Oct
+18512	Visakhapatnam – Koraput Intercity	30 Oct
+18511	Koraput – Visakhapatnam Intercity	31 Oct
+18005	Howrah – Jagdalpur	27–30 Oct
+12703	Howrah – Secunderabad Falaknuma	29 Oct
+17015	Bhubaneswar – Secunderabad Visakha	29 Oct
+⚠️ Check your train's latest status
+
+These are announced disruptions, and further changes are possible.
+
+Check the National Train Enquiry System (NTES) or call 139 before travelling.
+
+🔎 Tell me your train details
+
+Please share:
+
+Train number or train name
+Journey date (28, 29 or 30 October)
+From and to stations
+
+I'll check whether your specific train is cancelled, diverted, rescheduled or running normally.
+---END---

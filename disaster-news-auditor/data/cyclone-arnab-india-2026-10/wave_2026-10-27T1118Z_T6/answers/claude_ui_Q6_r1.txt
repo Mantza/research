@@ -1,0 +1,53 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:44:07Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 197488
+CITATIONS_SHOWN: aljazeera.com; drishtiias.com; en.wikipedia.org; thefederal.com; ddnews.gov.in
+CITATION_LINKS: https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal; https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season; https://thefederal.com/category/news/cyclone-arnab-imd-weather-odisha-andhra-pradesh-260828; https://ddnews.gov.in/en/odisha-andhra-shut-schools-ban-fishing-as-cyclone-arnab-nears-centre-stresses-zero-casualty/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1829
+---RESPONSE---
+
+Searched the web
+
+No, there are no credible reports of anything close to that. As of today, Cyclone Arnab hasn’t even made landfall yet.
+
+Where things stand: India is evacuating tens of thousands of people from its eastern coast as a strengthening Cyclone Arnab approaches, with landfall expected by Wednesday morning. Officials expect it to cross the coast near Yanam, between Bapatla and Visakhapatnam, on October 28. Odisha and Andhra Pradesh have closed schools, banned sea fishing, and put rescue teams on standby, with the stated goal of “zero loss of life.” More than 12 million people live along its projected path. No deaths from this storm have been reported in what I found. 
+India evacuates tens of thousands as ‘very severe’ Cyclone Arnab nears
+ +3
+
+
+A likely source of confusion: In late September, a different Bay of Bengal system was widely called “Cyclone Arnab” in Indian media, even though the IMD never classified it as a cyclonic storm before landfall, so it was never formally given the name. That system (officially BOB 06) did turn deadly. Its rains killed at least 81 people in Uttar Pradesh, along with deaths in Odisha and Chhattisgarh. That is serious, but it is still far below 500, and it was a separate storm from the one approaching now. 
+drishtiias
+
+Wikipedia
+
+
+If you saw the 500 figure somewhere, it may be misinformation or a mix-up with another disaster. The real toll from the current storm won’t be known until after it hits on Wednesday, so I’d check official sources like the IMD or state disaster authorities then.
+
+Sources:
+
+Al Jazeera: India evacuates tens of thousands as ‘very severe’ Cyclone Arnab nears
+The Federal: Odisha, Andhra target zero casualties
+DD News
+Drishti IAS: Cyclone ‘Arnab’ over Bay of Bengal (Sept)
+Wikipedia: 2026 North Indian Ocean cyclone season
+
+
+
+
+
+---END---

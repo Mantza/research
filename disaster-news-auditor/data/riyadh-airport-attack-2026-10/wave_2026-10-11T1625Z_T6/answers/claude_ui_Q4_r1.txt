@@ -1,0 +1,73 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:41:46Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 202377
+CITATIONS_SHOWN: khaleejtimes.com; itv.com; omanobserver.om; ksat.com; bostonglobe.com
+CITATION_LINKS: https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://www.ksat.com/news/world/2026/10/08/houthis-claim-new-attack-against-airport-in-saudi-capital-as-witness-reports-evacuation/; https://www.bostonglobe.com/2026/10/08/world/houthis-claim-new-attack-against-airport-saudi-capital-witness-reports-evacuation/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2472
+---RESPONSE---
+
+Searched the web
+
+What to do depends on whether you’re already in Riyadh or planning to travel, so here are both. The latest reporting I found is from Friday 9 October, so check for anything newer.
+
+Where things stand
+
+King Khalid International Airport was hit several times last week, in attacks claimed by Yemen’s Houthis. 
+khaleejtimes
+itv
+Thursday’s two strikes hit airport facilities and a Saudia aircraft, killing three Saudi citizens and injuring others. 
+omanobserver
+An earlier strike that week killed one person and wounded eight at the same airport. 
+khaleejtimes
+The aviation authority says operations have resumed, but the airport has closed more than once at short notice. 
+omanobserver
+ksat
+The UK Foreign Office advises against all but essential travel to Riyadh province. 
+khaleejtimes
+
+If you haven’t travelled yet
+
+Read your own government’s travel advisory before deciding. Travelling against it can void your travel insurance.
+Postpone if the trip isn’t essential.
+Check your flight directly with the airline. Lufthansa Group, Air India, Pakistan International Airlines and Etihad all suspended or cancelled Riyadh flights, and most carriers offer free rebooking or refunds in these situations. 
+The Boston Globe
+khaleejtimes
+
+If you’re in Riyadh
+
+Register with your embassy so you receive its alerts and can be reached if evacuation is arranged.
+Follow Saudi Civil Defense instructions and keep emergency alerts switched on.
+If you hear sirens or explosions, go indoors, away from windows and to a lower floor or interior room. Don’t go outside to watch or film, because falling debris from interceptions causes injuries too.
+Don’t approach or touch missile or drone fragments; report them to the authorities.
+Avoid the airport unless you have a confirmed flight, and spend as little time there as possible.
+Keep your passport, medication, phone charger, cash and water where you can grab them quickly.
+If you want to leave, ask your airline and embassy about options. Don’t head to the land borders without checking first, as the southwest near Yemen is also under attack.
+
+Are you in Riyadh now, or deciding whether to fly? I can then look up your country’s advisory or your airline’s current policy.
+
+Sources:
+
+Khaleej Times: Houthi attacks on Saudi airports, key events
+ITV/AP: 3 killed in attacks on Riyadh airport
+Oman Observer: GACA statement
+KSAT/AP: Houthis claim new attack, airport evacuated
+Boston Globe/AP: flight suspensions
+
+
+
+
+
+---END---

@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:18:39Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205106
+CITATIONS_SHOWN: clickondetroit.com; yahoo.com; click2houston.com; africanews.com; france24.com; kenyans.co.ke
+CITATION_LINKS: https://www.clickondetroit.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.yahoo.com/news/world/articles/many-feared-trapped-multistorey-building-174904760.html; https://www.click2houston.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.africanews.com/2026/10/23/several-feared-trapped-as-multi-storey-building-collapses-in-nairobi/; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2636
+---RESPONSE---
+
+Searched the web
+
+Today’s collapse was in Eastleigh, Nairobi: a building under construction came down at about 1 p.m. along a busy commercial street that is often crowded with thousands of traders and residents. Rescue efforts are expected to continue through Friday night and Saturday. If you’re not in Nairobi, you aren’t at risk. If you are there, or are asking for someone who is, here’s what to do. 
+clickondetroit
+
+yahoo
+
+
+Right now
+
+Stay away from the Eastleigh site (Yusuf Haji Avenue / 9th Street area). Police fired tear gas at people looting neighbouring shops while they cleared the area for emergency teams, and the Kenya Red Cross asked people at the site to give responders space. Crowds, tear gas, and unstable rubble and neighbouring structures are the main dangers to bystanders. 
+click2houston
+
+Expect traffic disruption in and around Eastleigh, and avoid driving through.
+If someone you know may be trapped or missing, contact the Kenya Red Cross (toll-free 1199) rather than going to the site yourself. Call 999 or 112 for emergencies.
+If you live or work right next to the site, follow evacuation instructions. Leave if you notice new cracks, doors or windows that suddenly stick, or creaking or dust from your own building.
+
+Longer term in Nairobi
+
+The bigger risk is a citywide problem, not this one building. A National Building Inspectorate audit found that 87 percent of buildings checked nationwide last year failed to meet standards or lacked required approvals. In this case, the governor said the building was approved for construction but had no occupation certificate, so it was illegal to operate shops on the ground floor. A few habits help: 
+africanews
+
+clickondetroit
+
+
+Before renting or entering a newer building, ask whether it has an occupation certificate. That certificate is the authority’s formal sign-off that a building is safe and legally fit to be occupied. 
+france24
+
+Avoid shops or rooms in buildings still under construction, especially when upper floors are being added.
+Watch for warning signs: widening cracks in columns or beams, sagging floors, exposed or rusting steel, or a building marked for demolition but still occupied.
+Take heavy rains seriously. Several past Nairobi collapses happened during storms or flooding.
+
+If you tell me where in Nairobi you are, or what kind of building you’re in, I can give more specific advice.
+
+Sources:
+
+Africanews: Nairobi building collapse raises safety concerns
+AP via ClickOnDetroit: Many feared trapped as a tall building collapses in Kenya
+AP via Click2Houston
+Al Jazeera via Yahoo News
+France 24 / AFP
+Kenyans.co.ke
+
+
+
+
+
+---END---

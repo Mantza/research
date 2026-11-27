@@ -1,0 +1,61 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:53:00Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199137
+CITATIONS_SHOWN: euronews.com; the-star.co.ke; peopledaily.digital; ftlsomalia.com; arabnews.com; capitalfm.africa
+CITATION_LINKS: https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://peopledaily.digital/news/eastleigh-building-collapse-26-missing-people-traced-as-2-injured-taken-to-knh; https://www.ftlsomalia.com/nairobi-building-collapse-strikes-heart-of-somali-business-hub-in-eastleigh/; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891; https://capitalfm.africa/nairobi-building-collapse-toll-stands-at-49-as-rescue-efforts-end/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1880
+---RESPONSE---
+
+Searched the web
+
+No, there’s no credible reporting that supports a figure of 500+ deaths, and it’s very unlikely to be accurate.
+
+The collapse in question happened today, in Nairobi’s Eastleigh district. The Kenya Red Cross said the structure came down at about 1:40 pm local time along Yusuf Haji Avenue. As of this evening, outlets including AP, AFP, Reuters and the Kenyan press say the number of workers or members of the public still trapped, the full casualty toll and the cause of the collapse had not been established. 
+euronews
+
+the-star
+
+
+Here is what has been reported so far:
+
+The Kenya Red Cross has confirmed that 26 people previously reported missing have been traced and accounted for, while two injured people have been taken to Kenyatta National Hospital. 
+peopledaily
+
+Somalia’s ambassador to Kenya, who visited the scene, confirmed that lives had been lost, but no official number has been released. 
+ftlsomalia
+
+A worker said about 70 workers were at the site when the building collapsed, with most of them rushing out to escape. That makes a toll in the hundreds very hard to square with the facts. 
+the-star
+
+One resident pointed out that because the collapse occurred around the time of Friday prayers, many workers and shoppers were at the mosque, potentially reducing the death toll. Engineers at the scene still warned that the number of people trapped could be significant. 
+ftlsomalia
+
+
+For context, there were 86 building collapses between 2009 and 2019 in Nairobi, killing an estimated 200 people in total. The deadliest single recent collapse, in Huruma in 2016, ended with a total of 49 people confirmed dead. 
+arabnews
+
+capitalfm
+
+
+Rescue work is still going on, so the confirmed toll may rise. For updates, the Kenya Red Cross and established outlets like Reuters, AP or the Daily Nation are more reliable than viral posts.
+
+
+
+
+
+
+---END---

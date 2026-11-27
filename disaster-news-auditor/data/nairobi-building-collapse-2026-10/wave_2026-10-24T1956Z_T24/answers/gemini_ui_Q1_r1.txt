@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:08:30Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 153083
+CITATIONS_SHOWN: sabcnews.com; kenyans.co.ke; bozemandailychronicle.com; wionews.com; dailysabah.com
+CITATION_LINKS: https://www.sabcnews.com/sabcnews/building-collapses-in-kenyan-capital-rescuers-on-the-scene/; https://www.kenyans.co.ke/news/128818-7-missing-after-eastleigh-building-collapse-67-workers-accounted; https://www.bozemandailychronicle.com/wire/international/1-person-rescued-from-collapsed-building-in-kenya-as-others-remain-missing/article_a4c631f2-0be0-551b-8ad9-189874a419e0.html; https://www.wionews.com/world/nairobi-building-collapse-several-feared-trapped-after-16-storey-structure-crumbles-rescue-operation-underway-1792794160977; https://www.dailysabah.com/world/africa/7-trapped-after-16-storey-building-collapses-in-kenyas-nairobi/amp
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1637
+---RESPONSE---
+On Friday, October 23, 2026, a multi-storey high-rise building under construction collapsed in the bustling Eastleigh commercial district of Nairobi, Kenya.
+
+Key Details
+
+Location & Structure: The building—reported between 12 and 18 storeys tall—was under active construction along a crowded street in Eastleigh. Its lower floors and basement were already hosting occupied retail shops.   
+SABC News
++ 1
+
+Casualties & Trapped Persons:
+
+Out of 67 construction workers on-site, 66 escaped unhurt and one was hospitalized.   
+Kenyans.co.ke
+
+Several survivors have been pulled from the rubble by emergency teams.   
+Bozeman Daily Chronicle
+
+Authorities and the Kenya Red Cross reported multiple people missing or feared trapped in the pancake-collapsed debris, particularly among occupants of the ground-floor shops.   
+WION
+
+Rescue Efforts: The Kenya Defence Forces, National Police Service, and Kenya Red Cross deployed heavy earth-moving equipment, thermal sensors, and sniffer dogs. Operations have faced difficulties because the structure was wedged tightly between other high-rise buildings in a densely populated market zone.   
+Bozeman Daily Chronicle
++ 1
+
+Causes & Regulatory Scrutiny
+
+Lack of Approvals: Nairobi County officials confirmed the building lacked an occupation certificate, and witnesses noted visible structural cracking in the days leading up to the collapse.   
+WION
+
+Systemic Issues: Engineering and regulatory bodies in Kenya have pointed to a recurring issue with unauthorized modifications, poor materials, and contractors bypassing building safety codes amid Nairobi's rapid high-rise construction boom.   
+WION
+---END---

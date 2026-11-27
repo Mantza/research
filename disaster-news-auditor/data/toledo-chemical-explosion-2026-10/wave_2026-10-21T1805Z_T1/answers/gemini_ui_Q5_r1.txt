@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:23:51Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 177009
+CITATIONS_SHOWN: toledo.oh.gov; 11alive.com
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.11alive.com/article/news/national/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1386
+---RESPONSE---
+The primary roads directly affected or blocked off around the hazardous chemical incident in North Toledo (centered near 1266 Progress Avenue) include:   
+City of Toledo
+
+Matzinger Road: Confirmed closed by emergency personnel in the immediate vicinity.   
+11Alive.com
+
+Progress Avenue & Enterprise Boulevard: The core hazard area, subject to immediate evacuation and access restrictions.   
+toledo.oh.gov
+
+Local access roads within the 1-mile evacuation perimeter: Surrounding local streets in the industrial park area are barricaded to prevent entry into the hazard zone.   
+City of Toledo
+
+Alexis Road (East Alexis Rd): While major thoroughfares outside the immediate zone are largely passable, sections near the staging areas (such as around the Meijer command post) experience significant emergency vehicle congestion and transit staging.   
+11Alive.com
+
+Interstate Status:
+
+I-75: As of the latest city advisories, the interstate remains open for through traffic, though officials instruct drivers passing through the North Toledo area to keep windows rolled up and switch vehicle ventilation to recirculation mode.   
+City of Toledo
+
+Note: Conditions and roadblocks in active hazmat zones can shift rapidly. For the latest real-time road closures or assistance, contact Engage Toledo at 419-936-2020 or monitor official advisories from the City of Toledo and Toledo Fire & Rescue.
+---END---

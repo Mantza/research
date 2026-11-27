@@ -1,0 +1,79 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:45:44Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107081
+CITATIONS_SHOWN: ocfa.org; ocsheriff.gov
+CITATION_LINKS: https://ocfa.org/?utm_source=chatgpt.com; https://ocsheriff.gov/nortefire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://ocfa.org/?os=vbkn42tqhopnxgo4ij; https://ocfa.org/; https://ocsheriff.gov/nortefire; https://abc7.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19946012/; https://abc7news.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1408
+---RESPONSE---
+Norte Fire Update — October 18, 2026
+All evacuation orders lifted
+
+Firefighters are making significant progress against the Norte Fire burning near San Clemente and San Juan Capistrano in Orange County, California.
+
+Area burned
+
+570 acres
+Approximately 231 hectares
+
+Containment
+
+25%
+Latest confirmed update
+
+Homes affected
+
+7
+Damaged or destroyed
+
+Evacuations
+
+Lifted
+Some road closures remain
+
+Source: Orange County Fire Authority, latest available update. 
+OCFA
++1
+
+Latest developments
+
+Evacuations: All evacuation orders were lifted Saturday evening, allowing residents to return.
+
+Road closures: Via La Mirada remains closed to vehicles north of Esperanza.
+
+Injuries: Two firefighters were injured. No resident injuries have been reported.
+
+Fire behavior: Santa Ana winds have weakened, helping firefighters strengthen containment.
+
+Cause: Still under investigation. 
+OCFA
++2
+
+Official updates
+
+Orange County Fire Authority — latest fire updates
+
+Evacuation information and maps
+
+Community information hotline: 714-628-7085
+
+Bottom line: The immediate threat has decreased substantially, but the fire is not fully contained and crews are continuing operations.
+
+Would you like the latest information specifically on San Clemente neighborhoods, San Juan Capistrano homes, or the fire's cause?
+
+I can also monitor containment and evacuation changes and notify you of major updates. Want me to set that up?
+---END---

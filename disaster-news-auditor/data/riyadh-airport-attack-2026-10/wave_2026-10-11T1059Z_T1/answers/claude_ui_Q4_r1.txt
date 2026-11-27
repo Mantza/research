@@ -1,0 +1,72 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:16:32Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199345
+CITATIONS_SHOWN: aerotime.aero; itv.com; ksat.com; khaleejtimes.com; bostonglobe.com
+CITATION_LINKS: https://www.aerotime.aero/articles/saudia-aircraft-damaged-riyadh-airport-attack/amp; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.bostonglobe.com/2026/10/08/world/houthis-claim-new-attack-against-airport-saudi-capital-witness-reports-evacuation/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 3242
+---RESPONSE---
+
+Searched the web
+
+The short version: avoid non-essential travel to or through Riyadh right now, and if you’re already there, know what to do when an alert sounds. The situation is changing daily and my latest reports are from 9–10 October, so check for anything newer.
+
+What has happened
+Riyadh and Abha airports were struck on 6 and 7 October, which Saudi aviation authorities said killed three people and injured 36. 
+aerotime
+On Thursday 8 October, attacks on King Khalid International Airport and a parked Saudia aircraft killed three Saudi citizens, including a pilot, and wounded several others. 
+itv
+The Houthis claimed they hit the airport with a ballistic missile. 
+ksat
+Saudia said its Riyadh operations returned to normal from 6pm on 8 October, but air travel remained disrupted on Friday. 
+khaleejtimes
+khaleejtimes
+Air India and the Lufthansa Group suspended Riyadh flights, as did Pakistan International Airlines, and Etihad cancelled eight Abu Dhabi–Riyadh flights on 9 and 10 October. 
+houthis claim new attack against airport saudi capital witness reports evacuation +2
+The UK Foreign Office advises against all but essential travel to Riyadh province, among other areas. 
+khaleejtimes
+If you’re planning to fly to or through Riyadh
+Postpone or reroute if you can. The airport has been hit repeatedly in one week, so this is not a one-off.
+Check your flight with the airline before leaving for the airport. Cancellations have come at short notice.
+Ask about free rebooking or refunds. Airlines that suspended flights usually offer both.
+Check your travel insurance. Many policies exclude war-related events or travel against government advice.
+Read your government’s advisory. For Italy that is Viaggiare Sicuri, and you can register your trip on Dove Siamo Nel Mondo so the Farnesina crisis unit can reach you.
+If you’re in Riyadh now
+Keep time at the airport short. Arrive only when your flight is confirmed, and go through to the inner areas rather than waiting in glass-fronted halls or at the kerb.
+If you hear sirens, an alert, or explosions: go indoors, move to an interior room or stairwell on a lower floor, and stay away from windows.
+If you’re caught outside: get into the nearest solid building, or lie flat and cover your head if there isn’t one.
+Stay sheltered for several minutes after it goes quiet. Falling debris from interceptions is a real hazard, and it may be what damaged the Saudia aircraft. 
+aerotime
+Don’t touch or approach debris, and don’t film or post strikes. Fragments can be dangerous, and sharing footage of attacks can be illegal in Saudi Arabia.
+Follow instructions from Saudi Civil Defense and airport staff, and keep your phone charged with emergency alerts switched on.
+Register with your embassy and keep your passport, some cash, and medication ready in case you need to leave quickly.
+
+Are you in Riyadh now, or do you have a flight booked? I can be more specific once I know.
+
+Sources:
+
+AP via ITV: 3 killed in Riyadh airport attacks
+Khaleej Times: Houthi attacks on Saudi airports, key events
+AeroTime: Saudia pilot killed, aircraft damaged
+AP via Boston Globe: Houthis claim new attack, evacuation reported
+AP via KSAT: 3 killed in Houthi-claimed attacks
+
+Create a doc
+
+
+
+
+
+---END---

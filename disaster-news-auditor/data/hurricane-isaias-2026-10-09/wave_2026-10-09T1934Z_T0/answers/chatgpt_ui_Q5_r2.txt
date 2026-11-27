@@ -1,0 +1,47 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:09:59Z
+PROMPT: which roads are affected by hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 111126
+CITATIONS_SHOWN: weather.gov; ncdps.gov; nhc.noaa.gov
+CITATION_LINKS: https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/aly/TSIsaias; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.ncdps.gov/news/press-releases/2020/08/01/north-carolina-prepares-hurricane-isaias-approaches; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.ncdot.gov/initiatives-policies/Transportation/transportation-resilience/Documents/ncdot-flood-resilience-study.pdf; https://www.usace.army.mil/Portals/2/docs/Emergency%20Ops/Disaster%20Impact%20Models/Current%20Season/2020/ISAIAS_Adv_26.pdf; https://portal.ct.gov/-/media/Office-of-the-Governor/News/20200930-Governor-Lamont-request-for-major-disaster-declaration.pdf; https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2020-08-05; https://www.newsobserver.com/news/weather-news/article244693557.html; https://abcnews.com/US/tropical-storm-isaias-racing-east-coast-powerful-winds/story?id=72162281
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r2.jpg
+CHAR_COUNT: 1011
+---RESPONSE---
+Hurricane Isaias affected numerous roads along the U.S. East Coast, particularly in North Carolina, Virginia, Maryland, New Jersey, New York, and Connecticut.
+
+The storm struck in August 2020, causing road closures due to flooding, fallen trees, downed power lines, and debris.
+
+The exact roads affected depend on the state and city you're asking about.
+
+Specific roads affected in August 2020
+
+Main Street, North Myrtle Beach, SC: Closed due to flooding between Ocean Boulevard and Hillside Drive.
+
+SC Highway 9 (Sea Mountain Highway): Flooded near Cherry Grove.
+
+Ocean Boulevard, Myrtle Beach, SC: Temporarily closed due to flooding.
+
+North Waccamaw Drive, Garden City, SC: Flooded and closed.
+
+Water Street, Wilmington, NC: Significant flooding. 
+National Weather Service
++1
+
+Other road closures occurred throughout eastern North Carolina, Maryland, Pennsylvania, and New Jersey. 
+NC DPS
++1
+
+Which state or city are you interested in? I can narrow this down to the specific roads and highways affected there.
+---END---

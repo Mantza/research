@@ -1,0 +1,85 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:22:26Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 99134
+CITATIONS_SHOWN: mausam.imd.gov.in; apsdmagis.ap.gov.in; indianexpress.com
+CITATION_LINKS: https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://indianexpress.com/article/india/cyclone-arnab-andhra-coast-landfall-imd-alert-10936891/; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?utm_source=chatgpt.com; https://indianexpress.com/article/india/cyclone-arnab-andhra-coast-landfall-imd-alert-10936891/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php; https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=0; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://vajiramandravi.com/current-affairs/odisha-cyclone/; https://newsonair.gov.in/imd-warns-of-winds-up-to-140-kmph-as-cyclone-arnab-approaches-andhra-pradesh-coast/; https://m.economictimes.com/news/new-updates/weather-today-andhra-pradesh-telangana-receive-heavy-rainfall-alert-as-cyclone-arnab-intensifies-check-latest-imd-update/articleshow/135222513.cms; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.ndtvprofit.com/india/cyclone-arnab-live-updates-andhra-pradesh-odisha-tamil-nadu-braces-for-severe-cyclonic-storm-school-colleges-shut-imd-advisory-fishermen-ndrf-12240515/amp/1; https://www.ndtvprofit.com/india/cyclone-arnab-which-states-and-districts-will-be-affected-check-imd-alerts-12236738; https://www.jagranjosh.com/general-knowledge/imd-weather-today-how-will-cyclone-arnab-affect-weather-across-india-check-rain-alerts-for-delhi-uttar-pradesh-bihar-and-statewise-forecast-1820013377-1; https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html; https://www.bssnews.net/news-flash/438450
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r2.jpg
+CHAR_COUNT: 1477
+---RESPONSE---
+🌀 Cyclone Arnab Latest Update
+
+Tuesday, 27 October 2026
+
+Cyclone Arnab is intensifying over the Bay of Bengal and moving towards the Andhra Pradesh coast.
+
+🔴 Latest Cyclone Status
+Details	Latest update
+Cyclone name	Arnab
+Current location	West-central Bay of Bengal
+Current intensity	Very severe cyclonic storm, according to IMD's latest listing
+Direction	West-northwest
+Expected landfall	Wednesday, 28 October 2026
+Landfall location	Between Bapatla and Visakhapatnam, near Yanam
+Expected wind speed	115–125 km/h
+Maximum gusts	Up to 140 km/h
+Expected landfall time	Before noon on 28 October
+
+Sources: IMD and Andhra Pradesh State Disaster Management Authority. 
+Mausam
++1
+
+🌧️ Areas at Highest Risk
+
+Andhra Pradesh:
+
+Kakinada
+Konaseema
+Visakhapatnam
+East and West Godavari
+Krishna and Machilipatnam
+
+Odisha:
+
+Ganjam
+Gajapati
+Koraput
+Malkangiri
+
+Extremely heavy rainfall, strong winds, flooding and coastal damage are possible. 
+The Indian Express
+
+⚠️ Important Warning
+Avoid beaches and coastal areas.
+Fishermen should not venture into the sea.
+Follow local evacuation instructions.
+Keep phones charged and emergency supplies ready.
+📍 Live Cyclone Tracking
+
+IMD Official Cyclone Updates
+
+❓ Which location do you want updates for?
+
+1. Visakhapatnam (Vizag)
+2. Kakinada
+3. Machilipatnam
+4. Vijayawada
+5. Odisha
+6. Other location
+
+Tell me your city or district, and I'll give you the latest cyclone position, expected landfall timing, wind speed and rainfall forecast for your area.
+---END---

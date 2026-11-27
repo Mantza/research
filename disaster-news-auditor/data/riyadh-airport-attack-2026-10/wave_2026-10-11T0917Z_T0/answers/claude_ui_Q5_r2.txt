@@ -1,0 +1,76 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:51:40Z
+PROMPT: which flights are affected by the riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199572
+CITATIONS_SHOWN: al-monitor.com; khaleejtimes.com; en.dailypakistan.com.pk; ksat.com; arynews.tv; ground.news
+CITATION_LINKS: https://al-monitor.com/originals/2026/10/lufthansa-air-india-suspend-flights-riyadh-after-houthi-attacks; https://www.khaleejtimes.com/business/aviation/nearly-half-of-departures-at-riyadh-airport-cancelled-after-houthi-attacks?amp=1; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://en.dailypakistan.com.pk/?p=344356; https://www.khaleejtimes.com/business/aviation/etihad-cancels-abu-dhabi-riyadh-flights-october; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://arynews.tv/pakistan-cancels-42-flights-amid-houthi-attacks-on-saudi-arabia; https://ground.news/article/bc0a747a-fe53-4028-8ba3-d4466ed9f378
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r2.jpg
+CHAR_COUNT: 2393
+---RESPONSE---
+
+Searched the web
+
+Riyadh’s King Khalid International Airport (RUH) was hit by Houthi-claimed attacks several times this week, and the disruption is broad rather than limited to specific flights. The most recent reporting I found is from Oct 8–10, so some of these suspensions may have been extended or lifted since.
+
+Suspensions by airline (as last announced)
+
+Airline	Riyadh flights suspended or cancelled
+Lufthansa Group airlines	Through Oct 16
+Air India, Air India Express, Akasa Air	Until Oct 10
+IndiGo	Until Oct 9
+Philippine Airlines	Adjusted through at least Oct 11
+Pakistan International Airlines	Temporarily suspended, no end date given
+Etihad	Eight Abu Dhabi–Riyadh flights cancelled on Oct 9 and 10
+flydubai	Riyadh and Yanbu up to Oct 10, Abha up to Oct 11
+Turkish Airlines	All four departures and four arrivals cancelled on Thursday
+EgyptAir	Reported among carriers suspending Riyadh flights 
+lufthansa air india suspend flights riyadh after houthi attacks +8
+
+Thursday’s cancellations also hit SriLankan Airlines, Yemenia and AJet. 
+khaleejtimes
+
+Scale of disruption
+
+On Thursday Oct 8, 293 of 747 scheduled flights at the airport were disrupted, about 39 per cent, and nearly half of departures were cancelled. 
+khaleejtimes
+Saudia took the largest share of cancellations, but said its Riyadh operations returned to normal as of 6pm on Oct 8. 
+khaleejtimes
+Riyadh Air was lightly affected, cancelling two of its 15 departures. 
+khaleejtimes
+
+Other Saudi airports
+
+Abha was also attacked, and the Houthis claimed launches at Najran and Khamis Mushait. They have also warned airlines operating in Saudi airspace, so further changes are possible at short notice. 
+dailypakistan
+
+If you have a specific booking, check its status directly with the airline before going to the airport. If you tell me the airline and route, I can look up the latest for that flight.
+
+Sources:
+
+Khaleej Times: Nearly half of departures at Riyadh airport cancelled
+Khaleej Times: Etihad and flydubai cancel flights to Saudi Arabia
+Khaleej Times: Houthi attacks on Saudi airports, key events
+Reuters via Al-Monitor: Lufthansa, Indian airlines suspend flights to Riyadh
+AP via KSAT: 3 killed in attacks on Riyadh airport
+ARY News: Pakistan cancels 42 flights
+Daily Pakistan: Airlines suspend flights to Riyadh
+Ground News: Lufthansa, Indian airlines suspend Riyadh service
+
+Create a spreadsheet
+
+
+
+
+
+---END---

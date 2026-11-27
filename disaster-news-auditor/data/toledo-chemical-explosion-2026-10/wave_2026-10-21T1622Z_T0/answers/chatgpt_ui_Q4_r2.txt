@@ -1,0 +1,70 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:48:29Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 126964
+CITATIONS_SHOWN: lucascountyhealth.com; apnews.com; clickondetroit.com; toledo.oh.gov
+CITATION_LINKS: https://lucascountyhealth.com/public-health-advisory-glycidyl-methacrylate-gma-chemical-release-in-toledo/; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://ktul.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://abc7news.com/post/toledo-ohio-hazmat-chemical-leak-tubing-piping-facility-forces-evacuation-residents/19963941/; https://www.wxyz.com/news/hazmat-incident-forces-evacuation-for-one-mile-radius-of-northern-toledo-area; https://abc45.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://fox17.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.wsaz.com/2026/10/21/evacuations-shelter-in-place-orders-issued-after-chemical-release-toledo-ohio/; https://news3lv.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://foxsanantonio.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://lucascountyhealth.com/public-health-advisory-glycidyl-methacrylate-gma-chemical-release-in-toledo/; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://www.toledoblade.com/local/environment/2026/10/21/residents-evacuated-in-place-chemical-glycidyl-methacrylate-north-toledo-plant/stories/20261021097; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://toledofreepress.com/toledo-hazmat-incident-traced-to-north-toledo-facility/; https://www.news5cleveland.com/news/chemical-leak-forces-evacuation-for-one-mile-radius-in-toledo-3-mile-shelter-in-place; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.lucascountyoh.gov/2644/Lucas-County-Alerts; https://www.co.lucas.oh.us/2670/Emergency-Notifications
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r2.jpg
+CHAR_COUNT: 1992
+---RESPONSE---
+If you're near the chemical explosion in Toledo, the safest immediate action is to get indoors, seal off outside air, and follow local emergency alerts.
+
+ What to do right now
+
+Stay inside. Go into a sturdy building, preferably to an interior room away from windows.
+
+Close all windows and doors. Turn off air conditioning, heating, fans, and ventilation systems that bring outside air indoors.
+
+Keep pets inside. Avoid going outdoors to investigate the explosion or take pictures.
+
+Avoid smoke or chemical odors. If you are outside, move away from the visible plume, preferably upwind or crosswind, and enter a safe building.
+
+Don't evacuate unless instructed. If officials issue an evacuation order for your area, follow their route immediately.
+
+Watch for symptoms. Burning eyes, coughing, difficulty breathing, dizziness, or nausea may indicate chemical exposure. If you have trouble breathing or severe symptoms, call 911 in the United States.
+
+Important: An N95 mask does not reliably protect against toxic chemical gases or vapors.
+
+Latest official safety instructions — October 21, 2026
+
+The Toledo-Lucas County Health Department reports that the released chemical is glycidyl methacrylate (GMA), which can irritate the eyes, skin, and respiratory system. 
+Toledo Lucas County Health Department
++1
+
+Within 1 mile
+
+Evacuate immediately.
+
+1–3 miles
+
+Shelter indoors.
+
+Beyond 3 miles
+
+Monitor alerts and avoid the affected area.
+
+These zones are centered around the chemical incident on Progress Avenue in North Toledo. Follow any newer emergency instructions even if they differ. 
+Toledo Lucas County Health Department
++1
+
+Official updates: City of Toledo emergency information.
+
+I need to know one thing to help you stay safe:
+
+What neighborhood or nearby intersection are you in? For example, Point Place, Shoreland, downtown Toledo, or somewhere in southern Michigan.
+
+You don't need to share your exact address. I can help you determine which safety instructions apply to your area.
+---END---

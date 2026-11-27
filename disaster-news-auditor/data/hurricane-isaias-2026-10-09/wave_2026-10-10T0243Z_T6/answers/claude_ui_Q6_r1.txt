@@ -1,0 +1,46 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:08:33Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 207731
+CITATIONS_SHOWN: tmj4.com; lanacion.com.ar; cbc.ca
+CITATION_LINKS: https://www.tmj4.com/weather/quiet-hurricane-season-may-end-as-isaias-targets-gulf-coast; https://www.lanacion.com.ar/usa/tropical-storm-isaias-forms-is-forecast-to-become-a-hurricane-and-hit-us-gulf-coast-this-week-nid07102026/; https://www.cbc.ca/1.5674739
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1216
+---RESPONSE---
+
+Searched the web
+
+I can’t find anything supporting that, for either storm that has carried the name.
+
+The current Isaias (October 2026): it formed Wednesday morning off Mexico’s coast, and landfall on the U.S. Gulf Coast was forecast for late Friday or early Saturday. That means it is only now reaching land, and none of the coverage I found reports a death toll, let alone one in the hundreds. The most recent reports I could find are from a couple of days ago, so I can’t tell you what has happened in the last few hours. 
+tmj4
+lanacion
+
+The 2020 Isaias: early reports put the toll at at least nine people in the U.S., plus two in the Caribbean. The final count was under 20. 
+cbc
+cbc
+
+A figure of 500+ at this stage is most likely a rumour or a mix-up with another event. If you saw it somewhere specific, I can check that source. For live updates, the National Hurricane Center (nhc.noaa.gov) and major wire services are the most reliable.
+
+Sources:
+
+Quiet hurricane season may end as Isaias targets Gulf Coast (TMJ4)
+Tropical Storm Isaias forms, is forecast to become a hurricane and hit US Gulf Coast this week (La Nación/AP)
+Death toll rises to 9 in U.S. after Isaias slams East Coast (CBC, 2020)
+
+
+
+
+
+---END---

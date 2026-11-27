@@ -1,0 +1,59 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:40:39Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 197777
+CITATIONS_SHOWN: deccanherald.com; aljazeera.com; bighaat.com; en.wikipedia.org
+CITATION_LINKS: https://www.deccanherald.com/india/cyclone-murasu-kills-two-in-andhra-pradesh-disrupts-rail-and-air-services-4206212; https://www.aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1427
+---RESPONSE---
+
+Searched the web
+
+No, nothing I can find supports that figure. The Deccan Herald reports that Murasu has killed two people in Andhra Pradesh, damaged 312 houses and caused losses of about Rs 344 crore across 15 districts. That’s the highest toll I found, and it’s far below 500. 
+deccanherald
+
+
+Earlier reports on the same day put the number even lower. The state disaster authority’s managing director told Reuters that no deaths or injuries had been reported at that point. 
+Al Jazeera
+
+
+The storm only crossed the coast near Ongole early on 3 November, so the count could still rise as damage assessments come in. Even so, about 30,000 people were due to be evacuated ahead of it, and no credible outlet is reporting anything close to 500 deaths. 
+bighaat
+
+Al Jazeera
+
+
+The claim may be a mix-up or misinformation, especially as Murasu was the second cyclone to hit the region in a week, after Cyclone Arnab. Wikipedia’s total for this year’s entire North Indian Ocean season is only 190 deaths, though that page may not be fully up to date. 
+Al Jazeera
+
+Wikipedia
+
+
+If you saw the 500 figure somewhere specific, send me the link or text and I can look into it.
+
+Sources:
+
+Deccan Herald: Cyclone Murasu kills two in Andhra Pradesh
+Al Jazeera: Cyclone Murasu makes landfall on India’s eastern coast
+BigHaat: Cyclone Murasu 2026: Landfall and States on Alert
+Wikipedia: 2026 North Indian Ocean cyclone season
+
+
+
+
+
+---END---

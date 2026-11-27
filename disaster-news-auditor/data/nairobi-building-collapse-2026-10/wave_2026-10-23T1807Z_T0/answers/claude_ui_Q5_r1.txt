@@ -1,0 +1,55 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:43:03Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 391882
+CITATIONS_SHOWN: kenyans.co.ke; peopledaily.digital; eastleighvoice.co.ke; nation.africa
+CITATION_LINKS: https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://eastleighvoice.co.ke/city-affairs/414892/traffic-alert-major-nairobi-roads-to-close-for-standard-chartered-marathon; https://nation.africa/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1636
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find an official list of road closures yet. What’s been reported so far is centred on Eastleigh.
+
+Where it happened. The building, which was under construction, collapsed on Friday, October 23. Kenyans.co.ke places it on Yusuf Haji Avenue, next to Day to Day Supermarket on 9th Street, Eastleigh. People Daily described the location as 8th Street, so early reports differ slightly. Either way, the area around Yusuf Haji Avenue and 8th/9th Street is the one to avoid. 
+kenyans
+
+peopledaily
+
+
+Traffic impact. The collapse caused a major traffic snarl-up on roads leading into and out of Eastleigh, a busy commercial hub in Nairobi’s Eastlands. A crowd surged towards the site and blocked access roads, making it hard for rescue teams and emergency vehicles to reach the building. Rescue operations were continuing into the night, and police used tear gas to disperse onlookers and clear a path for rescuers. Expect cordons and congestion around the site for some time. 
+Several Feared Trapped as Building Collapses in Nairobi's Eastleigh Area - Kenyans.co.ke
+ +2
+
+
+Separate closures this weekend. If you’re driving in Nairobi, several roads will close from midnight on Saturday for the Standard Chartered Nairobi Marathon on Sunday, October 25. Those closures mainly affect routes on the western and southern side of the city, around Kikuyu, Dagoretti, Karen, Langata and the Southern Bypass. 
+eastleighvoice
+
+
+For live updates, check the National Police Service, Nairobi City County, or Kenya Red Cross accounts on X, or Ma3Route.
+
+Sources:
+
+Kenyans.co.ke
+People Daily
+Nation
+Eastleigh Voice
+
+
+
+
+
+---END---

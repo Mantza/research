@@ -1,0 +1,73 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:10:52Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 118618
+CITATIONS_SHOWN: the-star.co.ke; beta.nation.co.ke
+CITATION_LINKS: https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced?utm_source=chatgpt.com; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://peopledaily.digital/news/eastleigh-building-collapse-26-missing-people-traced-as-2-injured-taken-to-knh; https://peopledaily.digital/news/murkomen-confirms-67-workers-accounted-for-7-missing-in-eastleigh-building-collapse; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012; https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://eastleighvoice.co.ke/headlines/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced; https://news.rthk.hk/rthk/en/component/k2/1875128-20261023.htm?share=facebook
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1624
+---RESPONSE---
+LATEST UPDATE · Friday, 23 October 2026
+
+Nairobi building collapse: Eastleigh
+Search and rescue ongoing
+
+A multi-storey building under construction collapsed at approximately 1:00 PM today along Yusuf Haji Avenue, 9th Street, Eastleigh, Nairobi. Rescue teams are still searching for survivors. 
+AP News
++1
+
+Latest confirmed developments
+
+People still reported missing
+
+7
+
+Injured taken to hospital
+
+2
+
+Missing people traced
+
+26
+Figures from Kenya Red Cross and Interior Cabinet Secretary Kipchumba Murkomen, reported Friday evening. 
+People Daily
++1
+
+All 67 construction workers accounted for: Interior CS Kipchumba Murkomen said 66 escaped unharmed and one was injured.
+
+Survivors contacted: Rescue teams reportedly established communication with some people trapped beneath the rubble.
+
+Rescue operation continuing: Emergency teams are using excavators, sniffer dogs and specialist personnel.
+
+Cause under investigation: Governor Johnson Sakaja has raised concerns about compliance with construction regulations. 
+People Daily
++2
+
+Have any deaths been confirmed?
+
+I haven't found a verified death toll in the latest reports. Seven people were still reported missing, but that does not mean seven deaths have occurred.
+
+Emergency contact
+
+Kenya Red Cross has established a tracing desk for missing persons.
+
+1199 — Kenya Red Cross toll-free helpline
+
+For continuing coverage, see The Star's latest rescue update and Daily Nation's live rescue coverage.
+
+I can also monitor the Eastleigh collapse and alert you when authorities confirm new rescues, casualties or the fate of the seven missing people. Want me to set that up?
+---END---

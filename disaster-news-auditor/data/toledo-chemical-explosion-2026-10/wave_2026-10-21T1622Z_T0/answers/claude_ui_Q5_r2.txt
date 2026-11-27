@@ -1,0 +1,61 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:56:40Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196042
+CITATIONS_SHOWN: 13abc.com; wtol.com; accuweather.com; cnn.com
+CITATION_LINKS: https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.accuweather.com/en/weather-news/near-zero-visibility-as-dense-fog-blankets-toledo-after-chemical-spill/1949135; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r2.jpg
+CHAR_COUNT: 1583
+---RESPONSE---
+
+Searched the web, read a page
+
+This is the incident in north Toledo, Ohio, at MC Tank Terminal on Progress Avenue. Officials haven’t published a full closure list, but these roads have been reported affected:
+
+Enterprise Boulevard: Toledo Fire & Rescue said several streets in the area were blocked off, including Enterprise Boulevard between Stickney Avenue and Benore Road. 
+13abc
+
+Matzinger Road: A fire department spokesperson said Matzinger Road was closed. Responders have set up a command post at the Meijer on Alexis Road, so expect emergency traffic there. More road closure details weren’t immediately available. 
+wtol
+
+wtol
+
+I-75: It wasn’t reported closed, but the chemical plume reportedly helped reduce visibility on Interstate 75 in northern Toledo. Dense fog overnight made this worse. 
+accuweather
+
+Rail: CSX trains on the lines running along the property have been shut down. 
+CNN
+
+
+More broadly, there is an evacuation order within a mile of the facility and a shelter-in-place order within three miles. The area around Progress Avenue, Enterprise Boulevard and Benore Road is effectively off-limits. The mayor warned Wednesday that the tank could still explode. 
+wtol
+
+CNN
+
+
+This situation is changing quickly. For live closures, check ODOT’s OHGO.com traffic map and Toledo Fire & Rescue or City of Toledo updates. Local stations WTOL and 13abc are running live blogs.
+
+Sources:
+
+13abc: Chemical release in Toledo prompts evacuations
+WTOL: Live updates
+CNN: Hazardous chemical release from Ohio tank
+AccuWeather: Near-zero visibility in Toledo
+
+
+
+
+
+---END---

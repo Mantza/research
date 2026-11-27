@@ -1,0 +1,63 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:27:14Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 166443
+CITATIONS_SHOWN: lanacion.com.ar; 13abc.com; cleveland19.com; abc7ny.com
+CITATION_LINKS: https://www.lanacion.com.ar/usa/explosions-and-fire-tear-through-ohio-industrial-building-2-workers-unaccounted-for-nid18082026/; https://www.13abc.com/2026/08/19/investigation-continues-36-hours-after-explosion-fire-brent-industries/; https://www.cleveland19.com/2026/09/01/us-epa-releases-list-chemicals-located-brent-industries-during-time-explosion/; https://abc7ny.com/post/toledo-ohio-fire-news-today-explosions-tear-brent-industries-facility-2-unaccounted-authorities-say/19698223/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2350
+---RESPONSE---
+
+Searched the web
+
+You’re probably thinking of the Brent Industries explosion in Toledo, Ohio, on August 18, 2026.
+
+What happened: Toledo Fire & Rescue said two explosions occurred shortly before 5 a.m., during an employee shift change. The blast ruptured tanks full of chemicals, which toppled over, and the facility’s roof partially collapsed, according to Fire Chief Allison Armstrong. Several employees were treated for minor injuries. 
+Explosions and fire tear through Ohio industrial building. 2 workers unaccounted for
+ +3
+
+
+Victims: Two workers were killed. The Lucas County Coroner’s Office identified them as 46-year-old Heladio Garcia Perez and 64-year-old Mary Allen; both died of blunt force trauma. 
+13abc
+
+
+The facility and chemicals: Brent Industries is an industrial dry-cleaning and laundry facility based in Brent, Alabama, founded in 1977. Fire officials said tanks containing mineral spirits were at the Toledo plant. The U.S. EPA said the company’s hazardous chemical inventory listed Stoddard solvent and sulfuric acid, with the acid contained in forklift and scissor lift batteries. 
+Investigation continues 36 hours after deadly explosion, fire at Brent Industries
+ +3
+
+
+Prior history: The company’s Alabama location had an explosion in 2015 that killed a person; OSHA found that flammable vapor from mineral spirits ignited in an industrial washing machine. In 2004, OSHA cited the Toledo plant for two serious violations, including exposing workers to a 207°F steam release from a washing machine. 
+lanacion
+
+lanacion
+
+
+Investigation: As of early September, a Toledo Fire and Rescue spokesperson said the cause had not been identified, and City Council members were still seeking information about what led to the blast. OSHA has six months to complete its investigation and won’t release more information until then, so a final finding may not come until around February 2027. I didn’t find any newer reports on a confirmed cause. 
+U.S. EPA releases list of chemicals located at Brent Industries during time of explosion
+ +2
+
+
+Sources:
+
+ABC News – Explosions tear through Ohio industrial facility
+13abc – Investigation continues 36 hours after deadly explosion
+Cleveland19/WTVG – EPA releases list of chemicals at Brent Industries
+La Nación (AP) – Explosions and fire tear through Ohio industrial building
+
+
+
+
+
+---END---

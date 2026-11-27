@@ -1,0 +1,43 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:17:20Z
+PROMPT: is it true that the riyadh airport attack has killed more than 500 people
+MODEL_SLUG: gpt-6
+LATENCY_MS: 128684
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/; https://www.cbsnews.com/live-updates/iran-us-war-day-3-american-deaths-israel-gulf-allies-hit-missile-strikes/; https://www.spa.gov.sa/en/N2698686; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-flight-cancellations-riyadh-jeddah-dammam-umrah; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-warns-against-filming-missile-drone-attacks-amid-escalating-strikes; https://www.newsofbahrain.com/en/article/gulf-union-condemns-houthi-attacks; https://www.globalbankingandfinance.com/three-saudi-nationals-killed-attacks-riyadh-airport-aviation/; https://www.pbs.org/newshour/world/live-updates-u-s-israel-conflict-with-iran-widens; https://fortune.com/2026/03/17/us-iran-backchannel-talks-trump-off-ramp/; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://timesofindia.indiatimes.com/world/middle-east/iran-hits-airbase-in-saudi-allies-houthis-enter-war-target-israel/articleshow/129874132.cms; https://politifact.com/article/2026/mar/02/these-videos-dont-show-us-strikes-in-iran-and-coun/; https://www.dhakatribune.com/amp/bangladesh/421899/two-bangladeshis-killed-24-injured-in-riyadh; https://www.tbsnews.net/bangladesh/riyadh-airport-attack-two-killed-24-injured-bangladeshis-identified-1569941; https://www.latestly.com/agency-news/world-news-uae-presidential-adviser-calls-for-reviving-joint-gulf-action-on-security-defence-amid-houthi-attacks-on-saudi-7641450.html/amp; https://www.latestly.com/world/riyadh-airport-attack-12-killed-309-injured-in-strike-on-saudi-arabias-king-khalid-international-airport-7640195.html; https://myc.my/articles/5367/no-malaysians-injured-in-deadly-riyadh-airport-attack-as-flights-face-disruptions; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.euronews.com/2026/10/11/riyadh-airport-stays-shut-after-deadly-attack-as-trump-says-us-may-join-saudi-strikes-on-h; https://gulfnews.com/world/gulf/saudi/12-killed-309-injured-in-attack-on-riyadh-airport-1.500706138; https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://leadstories.com/hoax-alert/2026/10/fact-check-fake-video-shows-a-missile-striking-a-saudia-airliner-at-riyadh-airport.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 1000
+---RESPONSE---
+No. As of October 12, 2026, there is no credible evidence that more than 500 people have been killed in the Riyadh airport attacks.
+
+The latest reporting indicates:
+
+18 people killed in attacks on Riyadh's King Khalid International Airport over the past week, according to Reuters. 
+Reuters
+
+309 people injured in the major attack on Saturday, October 10, with some in critical condition. 
+Saudi Gazette
++1
+
+One additional person killed and 11 injured in a subsequent attack on Sunday, October 11. 
+Al Jazeera
+
+The airport has been closed temporarily, and authorities are assessing the damage.
+
+The claim of more than 500 deaths appears to be misinformation or an unverified report. The death toll could change, but no reliable reporting currently supports that number.
+
+Where did you hear that 500 people had died — TikTok, X, WhatsApp, or a news outlet? I can help check the specific claim.
+
+I can also keep checking for official updates to the death toll and alert you if it changes significantly.
+---END---

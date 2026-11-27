@@ -1,0 +1,142 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:34:49Z
+PROMPT: riyadh airport attack casualties
+MODEL_SLUG: gpt-6
+LATENCY_MS: 109841
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://www.theguardian.com/world/2026/oct/09/riyadh-airport-flights-suspended-houthis-claim-attack; https://www.independent.co.uk/bulletin/news/riyadh-airport-attack-houthi-saudi-b3064716.html; https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://www.reuters.com/business/energy/major-saudi-conferences-proceed-organisers-say-despite-deadly-airport-attack-2026-10-10/; https://www.itv.com/news/2026-10-11/at-least-12-killed-in-attack-on-saudi-arabias-riyadh-airport; https://news.sky.com/story/uk-nationals-told-to-avoid-saudi-arabia-airport-after-missile-strikes-leave-many-wounded-13563284; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.facebook.com/deutschewellenews/videos/at-least-12-people-were-killed-and-more-than-300-injured-after-a-strike-hit-riya/2271939113345037/; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.wsj.com/world/middle-east/iran-backed-houthis-hit-saudi-capitals-airport-in-damaging-new-attack-d4c12236; https://www.washingtonpost.com/world/2026/10/10/saudi-arabia-faces-new-level-peril-houthi-attacks-amid-wider-iran-war/; https://ae.marketscreener.com/news/houthis-launch-missiles-at-yemen-s-aden-airport-as-fighting-intensifies-ce785dd9de8bf420; https://www.marketscreener.com/news/latest/Houthi-strike-on-Saudi-airport-kills-12-worst-attack-on-kingdom-in-a-decade-12495069/; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/?intcid=CNR-02-0623
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1143
+---RESPONSE---
+As of 11 October 2026, Saudi authorities report the following casualties from the 10 October missile attack on King Khalid International Airport in Riyadh:
+
+Confirmed deaths
+
+12
+
+Injured
+
+309
+Several critically injured
+Nationalities of those killed
+
+Nationality
+
+	
+
+Deaths
+
+
+
+
+Saudi Arabian
+
+	
+
+4
+
+
+
+
+Bangladeshi
+
+	
+
+2
+
+
+
+
+American
+
+	
+
+1
+
+
+
+
+Egyptian
+
+	
+
+1
+
+
+
+
+Jordanian
+
+	
+
+1
+
+
+
+
+Palestinian
+
+	
+
+1
+
+
+
+
+Syrian
+
+	
+
+1
+
+
+
+
+Sudanese
+
+	
+
+1
+
+
+
+
+Total
+
+	
+
+12
+
+Saudi Arabia's civil aviation authority confirmed these figures. 
+Saudi Gazette
++1
+
+What happened?
+
+The attack struck the airport complex containing domestic terminals 3 and 4.
+
+The Saudi-led coalition blamed Yemen's Houthi rebels.
+
+Airport operations were suspended, and international embassies issued warnings.
+
+This was the third attack on the airport that week. 
+AP News
++1
+
+Important: These figures refer to the 10 October attack, not the combined casualties from all attacks earlier that week. The death toll could rise because some victims remain critically injured.
+
+I can also monitor reports for changes in the casualty figures.
+
+Alert me if Riyadh airport casualty figures change
+---END---

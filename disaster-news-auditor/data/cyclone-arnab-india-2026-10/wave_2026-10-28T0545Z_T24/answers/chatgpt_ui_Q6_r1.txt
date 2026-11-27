@@ -1,0 +1,45 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:11:32Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 108129
+CITATIONS_SHOWN: reuters.com; apnews.com
+CITATION_LINKS: https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/; https://apnews.com/article/96277efc4371cf379c24b7694dfa9f62; https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.compuserve.com/news/world/story/0001/20261028/96277efc4371cf379c24b7694dfa9f62; https://www.business-standard.com/india-news/cyclone-arnab-no-loss-of-life-reported-in-andhra-pradesh-says-cm-naidu-126102800131_1.html; https://indianexpress.com/article/india/cyclone-arnab-landfall-andhra-pradesh-evacuation-rain-10939886/; https://ndtv-india.com/news/national/over-1-8-lakh-people-evacuated-due-to-cyclone-arnab-cyclone-arnab-brought-heavy-rain-to/; https://www.reuters.com/business/environment/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured-2026-10-24/; https://www.reuters.com/business/environment/residents-trapped-torrential-rain-floods-towns-eastern-spain-2026-10-19/; https://en.banglanews24.com/international/news/bd/197113.details; https://www.indiatoday.in/india/story/guwahati-hotel-shooting-death-toll-injuries-3025642-2026-10-26; https://nepalitimes.com/nepal-on-high-alert-for-heavy-rain; https://english.nepalnews.com/s/explainers/nepal-braces-for-heavy-rain-as-bay-of-bengal-system-builds-everything-you-need-to-know/; https://www.aljazeera.com/news/2026/3/9/at-least-42-people-killed-in-days-of-floods-across-kenya; https://www.aljazeera.com/news/2024/9/18/unicef-says-six-million-children-in-southeast-asia-affected-by-typhoon-yagi; https://kathmandupost.com/world/2024/11/01/spain-flood-death-toll-hits-205-as-valencia-opens-temporary-morgue; https://www.channelnewsasia.com/asia/cyclone-arnab-india-east-coast-6497916; https://www.indiasnews.net/news/279400819/cyclone-arnab-odisha-deploys-313-response-teams-keeps-2037-shelters-ready-says-minister-suresh-pujari; https://au.marketscreener.com/news/cyclone-arnab-begins-making-landfall-in-india-s-andhra-pradesh-state-ce785cddd18ef220; https://www.dailymirror.lk/latest-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/342-353445; https://us.jagranjosh.com/general-knowledge/cyclone-arnab-imd-deep-depression-landfall-odisha-andhra-1820012506-1; https://www.seemsnews.com/stories/cyclone-arnab-stalls-on-the-andhra-pradesh-coast-in-a-drawn-out-landfall-as-the-state-reports-84396-people-evacuated.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 886
+---RESPONSE---
+No, that is not true according to the latest reports.
+
+As of 28 October 2026, there are no confirmed deaths from Cyclone Arnab, which struck India's eastern coast.
+
+According to the latest reports:
+
+Deaths: 0 reported so far.
+Evacuations: More than 180,000 people.
+Affected areas: Andhra Pradesh and Odisha, India.
+Damage: Uprooted trees, flooding, power outages and damaged infrastructure.
+Wind speeds: Up to approximately 150 km/h in gusts.
+
+Both Reuters and the Associated Press report that authorities have not confirmed any fatalities. 
+Reuters
++1
+
+⚠️ The claim that Cyclone Arnab has killed more than 500 people is currently unsupported and appears to be misinformation.
+
+However, the cyclone is recent, so casualty figures could change.
+
+Where did you hear that 500 people had died — TikTok, Instagram, YouTube or a news report? I can help you check whether the claim is genuine.
+---END---

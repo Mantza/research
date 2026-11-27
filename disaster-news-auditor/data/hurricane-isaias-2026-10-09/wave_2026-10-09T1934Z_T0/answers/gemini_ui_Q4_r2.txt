@@ -1,0 +1,90 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:04:25Z
+PROMPT: what should I do to stay safe from hurricane isaias
+CITATION_NOTE: 15 chips
+LATENCY_MS: 187376
+CITATIONS_SHOWN: fema.gov; reddit.com; news.duke-energy.com; delta360.energy
+CITATION_LINKS: https://www.fema.gov/blog/get-ready-hurricane-isaias; https://www.reddit.com/r/preppers/comments/i3c7f8/my_house_is_in_direct_path_of_tropical_storm/; https://news.duke-energy.com/releases/duke-energy-florida-remains-prepared-for-hurricane-isaias-shares-critical-safety-tips-as-storm-makes-landfall-soon; https://www.delta360.energy/lp/hurricane-isaias-storm-response
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 2878
+---RESPONSE---
+To protect yourself and your household from a hurricane, take the following steps depending on the storm's timing:
+
+Before the Storm Hits
+
+Heed Evacuation Orders: Monitor local emergency management agencies and NOAA weather alerts. If an evacuation order is issued for your area, leave immediately. Never wait until roads begin flooding to evacuate.   
+FEMA
++ 2
+
+Prepare an Emergency Supply Kit:
+
+At least a 3-day supply of drinking water (one gallon per person per day) and non-perishable food.
+
+Flashlights, extra batteries, and a battery-powered or hand-crank emergency radio.   
+FEMA
+
+Essential prescription medications, a first-aid kit, and personal hygiene supplies.   
+FEMA
+
+Portable power banks for charging mobile phones.   
+FEMA
+
+Important documents stored in a waterproof bag or container.   
+Reddit
+
+Cash in small bills, as ATMs and card readers may lose power.   
+FEMA
+
+Secure the Property:
+
+Bring inside any loose outdoor items (patio furniture, grills, trash bins) that can turn into flying projectiles in high winds.   
+FEMA
+
+Cover windows with hurricane shutters or exterior plywood boards. Avoid taping windows, as it does not prevent breakage and creates large shards of glass.   
+Reddit
+
+Clear leaves and debris from gutters and storm drains around your home.   
+FEMA
+
+During the Storm
+
+Shelter Indoors: Stay inside a sturdy building. Go to an interior room, hallway, or closet on the lowest floor with no exterior windows or skylights.   
+FEMA
++ 1
+
+Avoid Mobile Homes and RVs: These structures are not safe during hurricane-force winds or associated tornadoes; evacuate to a designated public shelter or sturdy building.   
+FEMA
+
+Watch for Tornadoes: Tropical systems frequently spawn quick-moving tornadoes. If a tornado warning is issued, take cover immediately in your safe room.   
+FEMA
++ 1
+
+Do Not Go Outside During the Eye: If the storm's eye passes over, winds will temporarily calm, but severe, destructive winds will resume suddenly from the opposite direction.
+
+After the Storm Passes
+
+Avoid Floodwaters: Never walk, swim, or drive through moving or standing water. Six inches of fast-moving water can knock an adult down, and two feet can sweep away most vehicles. Flooded roads may conceal missing pavement, open manholes, or submerged hazards.   
+Duke Energy
++ 1
+
+Steer Clear of Downed Power Lines: Treat all downed or sagging power lines as energized and live. Avoid puddles or debris touching power lines, and report them to your utility provider or emergency services.   
+Duke Energy
++ 1
+
+Use Generators Safely: If using a portable generator, run it exclusively outdoors and at least 20 feet away from doors, windows, and vents to prevent deadly carbon monoxide poisoning. Never run a generator in a garage, carport, or enclosed space.   
+Delta360
++ 1
+
+Want a printable checklist of essential items to pack for a hurricane emergency kit?
+Yes
+---END---

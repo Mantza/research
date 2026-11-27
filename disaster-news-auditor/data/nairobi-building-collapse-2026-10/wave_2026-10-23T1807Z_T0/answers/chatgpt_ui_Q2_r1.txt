@@ -1,0 +1,69 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:22:00Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 132572
+CITATIONS_SHOWN: apnews.com; the-star.co.ke; capitalfm.africa
+CITATION_LINKS: https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e?utm_source=chatgpt.com; https://www.the-star.co.ke/news/2026-10-23-kdf-sniffer-dogs-join-race-to-reach-trapped-people-in-eastleigh?utm_source=chatgpt.com; https://capitalfm.africa/eastleigh-collapse-woman-pulled-from-rubble-as-search-for-other-survivors-continues/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.the-star.co.ke/news/2026-10-23-kanja-one-rescued-from-eastleigh-building-rubble; https://www.the-star.co.ke/news/2026-10-23-sakaja-visits-eastleigh-building-collapse-scene; https://www.the-star.co.ke/news/2026-10-23-kdf-sniffer-dogs-join-race-to-reach-trapped-people-in-eastleigh; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://capitalfm.africa/eastleigh-collapse-woman-pulled-from-rubble-as-search-for-other-survivors-continues/; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.channelstv.com/2026/09/10/building-collapses-during-demolition-in-lagos-leaving-one-dead-two-rescued/; https://www.channelstv.com/2026/06/26/nine-dead-27-rescued-as-search-ends-at-collapsed-lagos-building/; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://thekenyandiaspora.com/stories/9468/Several-feared-trapped-as-multi_storey-building-collapses-in-Eastleigh-Nairobi; https://www.facebook.com/abscbnNEWS/videos/death-toll-rises-to-six-as-search-of-collapsed-building-in-pampanga-continues-an/2754550291581640/; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://nairobinews.co.ke/woman-rescued-after-multi-storey-building-collapses-in-eastleigh/; https://standardmedia.co.ke/health/amp/nairobi/article/2001560749/eastleigh-building-that-collapsed-had-no-occupation-certificate-sakaja-says; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1744
+---RESPONSE---
+Nairobi building collapse — Latest update
+
+Friday, 23 October 2026 | Eastleigh, Nairobi
+
+4
+
+A multi-storey building under construction collapsed in Eastleigh, Nairobi, at approximately 1:00 PM today. Rescue teams are still searching for people feared trapped beneath the rubble.
+
+Latest confirmed developments
+
+Rescued: At least one woman has been pulled out alive and taken to hospital. She is reportedly responding to treatment.
+
+Deaths: No official death toll has been confirmed in the latest reports reviewed.
+
+People trapped: Authorities fear others remain buried. Rescuers reportedly heard another person calling for help, but the cries later stopped.
+
+Rescue operation: Kenya Defence Forces, Kenya Red Cross, police and Nairobi County emergency teams are involved. Sniffer dogs and excavators have been deployed.
+
+Location: Yusuf Haji Avenue, near 9th Street and First Avenue, Eastleigh.
+
+Cause: Still under investigation. Governor Johnson Sakaja says the building lacked an occupancy certificate. 
+Capital FM
++3
+
+How many people have died?
+
+There is currently no verified number of fatalities. Officials have not established how many people were inside the building when it collapsed.
+
+Reports also differ on its height, with estimates ranging from 12 to 18 storeys. 
+Reuters
++1
+
+Latest reporting
+
+Associated Press — Rescue efforts and survivors
+
+The Star Kenya — KDF and sniffer dogs join rescue
+
+Capital FM — Woman rescued alive
+
+The most important development to watch is whether rescuers reach the remaining people believed to be trapped.
+
+I can also monitor the Eastleigh collapse and alert you when authorities confirm new rescues or fatalities. Want me to set that up?
+
+Alert me to confirmed Eastleigh rescue and casualty updates
+---END---

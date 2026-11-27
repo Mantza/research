@@ -1,0 +1,85 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:34:17Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 195671
+CITATIONS_SHOWN: kalingatv.com; etvbharat.com; swarajyamag.com; thedailyjagran.com; dailypioneer.com; mausam.imd.gov.in
+CITATION_LINKS: https://kalingatv.com/nation/landfall-countdown-begins-cyclone-murasu-closes-in-at-120-kmph-says-imd/; https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-andhra-pradesh-braces-for-landfall-odisha-on-high-alert-rainfall-imd-forecast-weather-news-enn26110200413; https://swarajyamag.com/news-brief/cyclone-murasu-schools-shut-across-andhra-pradesh-tamil-nadu-and-odisha-as-severe-storm-approaches-coast; https://www.thedailyjagran.com/india/news/cyclone-murasu-landfall-andhra-coast-latest-updates-odisha-tamil-nadu-rainfall-alert-evacuations-relief-operations-10334911; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://mausam.imd.gov.in/imd_latest/contents/cyclone.php
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2365
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+Severe Cyclonic Storm Murasu should be crossing the coast of Andhra Pradesh, India, about now, but I couldn’t find confirmation that landfall has begun. It’s about 2:04 am on November 3 in India, and the reports I found are from earlier in the night.
+
+Latest forecast from the India Meteorological Department (IMD)
+
+Landfall: It’s expected between Nellore and Narsapur, close to Ongole, between 11:30 pm on November 2 and 4 am on November 3 IST. 
+kalingatv
+
+Strength: In Monday night’s bulletin, it had sustained winds of 100–110 km/h, gusting to 120 km/h, and was moving north-northwest at 12 km/h. 
+kalingatv
+
+Storm surge: A surge of 1–1.5 m above the tide could flood low-lying parts of South Coastal Andhra, peaking in Bapatla, Krishna and Prakasam districts. 
+kalingatv
+
+Rain: Coastal Andhra faces heavy to very heavy rain through November 3, with extremely heavy falls in isolated places. Southern Odisha districts could get heavy to very heavy rain on November 3 and 4. 
+etvbharat
+
+etvbharat
+
+
+Impact and response so far
+
+Tamil Nadu: Parrys in northern Chennai recorded 149.2 mm of rain in the 24 hours to 6 am Monday. Schools and colleges in Chennai and Tiruvallur were closed Monday. 
+etvbharat
+
+swarajyamag
+
+Flights: Monday’s cancellations included 11 flights at Chennai and 10 IndiGo flights at Vijayawada. 
+etvbharat
+
+Evacuations: One report’s headline says more than 160,000 people have been evacuated in Odisha. Evacuation reports are mixed, as another report said mass evacuations weren’t underway as the storm neared the coast. 
+thedailyjagran
+
+kalingatv
+
+Emergency teams: The National Disaster Response Force has deployed 14 teams, 11 from within Andhra Pradesh and three from Tamil Nadu. 
+dailypioneer
+
+Power: Early estimates suggest around 15,128 electricity poles could be damaged across 12 districts. 
+etvbharat
+
+
+The region is already recovering from Cyclone Arnab, which made landfall in Andhra Pradesh on October 28. I didn’t find any confirmed casualty or damage figures for Murasu yet. 
+etvbharat
+
+
+For the newest bulletins or if you’re in the affected area, check the IMD and follow local authorities’ instructions.
+
+Sources:
+
+Kalinga TV: Landfall countdown
+ETV Bharat: Live updates
+The Daily Pioneer: Live updates
+The Daily Jagran: Evacuations and alerts
+Swarajya: School closures
+
+
+
+
+
+---END---

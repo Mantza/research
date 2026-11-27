@@ -1,0 +1,79 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:54:49Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 172997
+CITATIONS_SHOWN: kalingatv.com; downtoearth.org.in; aljazeera.com; dailypioneer.com; mausam.imd.gov.in
+CITATION_LINKS: https://kalingatv.com/nation/landfall-countdown-begins-cyclone-murasu-closes-in-at-120-kmph-says-imd/; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://www.aljazeera.com/news/2026/11/2/thousands-evacuated-as-india-braces-for-second-cyclone-in-a-week; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://mausam.imd.gov.in/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q2_r2.jpg
+CHAR_COUNT: 2227
+---RESPONSE---
+
+Searched the web, read a page
+
+Severe Cyclonic Storm Murasu is due to hit the south Andhra Pradesh coast, and the forecast landfall window is open now. It’s about 00:25 IST on Nov 3, and I haven’t found any report confirming landfall yet.
+
+Landfall: The IMD expects it to cross between Nellore and Narsapur, close to Ongole, between 23:30 IST on Nov 2 and 04:00 IST on Nov 3. 
+kalingatv
+
+Intensity: The latest hourly bulletin, issued Monday night, gives sustained winds of 100–110 km/h with gusts to 120 km/h, and movement north-northwest at 12 km/h. 
+kalingatv
+
+Coastal conditions: Winds along the coast were 70–90 km/h, gusting to 100, and are forecast to reach full cyclone strength from midnight into early morning. 
+kalingatv
+
+Storm surge: The IMD warns of surges up to 1.5 metres in low-lying coastal areas. Surges above 0.5 metres were already flooding some coastal pockets. 
+downtoearth
+
+kalingatv
+
+After landfall: It’s expected to weaken into a depression and move northwest toward Telangana. Rain may continue over parts of Andhra Pradesh, Telangana, Odisha and Chhattisgarh until Wednesday. Isolated extremely heavy rain is forecast for Telangana on Nov 3. 
+Cyclone Murasu races across Bay of Bengal, IMD warns of storm surges up to 1.5 metres
+ +2
+
+
+Response and disruption
+
+Evacuations: Andhra Pradesh’s disaster agency said about 2,000 people had been moved by Monday, with plans for about 30,000. One local report said mass evacuations weren’t underway on the ground, raising safety concerns. 
+Al Jazeera
+
+kalingatv
+
+Closures: Schools are shut and flights cancelled across Tamil Nadu, Telangana and Andhra Pradesh, and schools are also closed in Odisha. 
+dailypioneer
+
+Al Jazeera
+
+Power: Officials told the Chief Minister that 6,000–8,000 or more electricity poles could be damaged. 
+dailypioneer
+
+Earlier storm: The region is still recovering from a deadly cyclone last week. 
+Al Jazeera
+
+
+This is changing by the hour, so if you or someone you know is in the affected area, follow the IMD and local authorities’ instructions.
+
+Sources:
+
+Kalinga TV: Landfall countdown begins
+Down To Earth: Murasu races across Bay of Bengal
+Al Jazeera: Thousands evacuated
+The Daily Pioneer: Live updates
+
+
+
+
+
+---END---

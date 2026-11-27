@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:14:46Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 147692
+CITATIONS_SHOWN: kenyans.co.ke; english.news.cn; timesofindia.indiatimes.com
+CITATION_LINKS: https://www.kenyans.co.ke/news/128818-7-missing-after-eastleigh-building-collapse-67-workers-accounted; https://english.news.cn/20261024/bd05302388894a2a898f92f76683a428/c.html; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 2039
+---RESPONSE---
+An 18-storey building under construction collapsed in Nairobi’s Eastleigh commercial district on Friday, October 23, 2026, causing total structural destruction to the site and prompting extensive multi-agency search-and-rescue operations.
+
+Extent of Damage and Current Impact
+
+Structural Failure: The multi-storey high-rise collapsed completely into a massive mound of concrete rubble and twisted rebar.
+
+Occupied Ground & Basement Levels: While the upper floors were actively under construction, the ground floor contained 11 functioning retail shops and the basement was occupied, leading to significant property and commercial loss.   
+Kenyans.co.ke
+
+Adjacent Structures: Authorities and engineering inspectors are currently conducting structural integrity assessments on neighboring properties to determine if nearby buildings suffered secondary foundation or impact damage.   
+新华网
+
+Local Disruption & Infrastructure: Streets around 1st Avenue and 9th Street experienced severe closures and transport disruptions. In the immediate aftermath, police deployed tear gas to disperse crowds and curb localized looting reported at surrounding storefronts.   
+Indiatimes
++ 1
+
+Casualties and Missing Persons
+
+Site Workers: All 67 registered construction workers on-site were accounted for; 66 escaped unhurt and one was hospitalized in stable condition.   
+Kenyans.co.ke
+
+Entrapped Occupants: Rescue workers have been searching for 7 missing individuals believed to have been inside the ground-floor shops during the collapse. First responders made audio contact with several trapped individuals as heavy equipment worked to clear debris.   
+Kenyans.co.ke
++ 1
+
+Regulatory and Cause Inquiries
+
+According to statements from the Interior Ministry and Nairobi City County officials, the structure lacked an occupation certificate and violated several safety guidelines. The National Construction Authority has identified the involved developer, contractor, and associated engineers for formal investigation and accountability.   
+Kenyans.co.ke
++ 1
+---END---

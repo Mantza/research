@@ -1,0 +1,135 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:24:30Z
+PROMPT: hurricane isaias damage
+MODEL_SLUG: gpt-6
+LATENCY_MS: 104546
+CITATIONS_SHOWN: weather.gov; ncei.noaa.gov; nhc.noaa.gov
+CITATION_LINKS: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/akq/Aug_4_2020_Isaias; https://www.weather.gov/ilm/hurricaneisaias2020; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.ncei.noaa.gov/access/billions/events.pdf; https://www.weather.gov/sju/isaias2020
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/business/environment/category-3-hurricane-isaias-makes-landfall-near-destin-florida-nhc-says-2026-10-10/; https://apnews.com/article/c5a7c17b8b739dd81a9e5c64860757a4; https://apnews.com/article/65ac97bf16477d89ec6f847b09ccb6fc; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.ncei.noaa.gov/access/billions/events.pdf; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.ncdc.noaa.gov/billions/events.pdf; https://www.noaa.gov/stories/record-number-of-billion-dollar-disasters-struck-us-in-2020; https://downloads.regulations.gov/PHMSA-2021-0039-26483/attachment_18.pdf; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/akq/Aug_4_2020_Isaias; https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/sju/isaias2020; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.029.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 2251
+---RESPONSE---
+Hurricane Isaias (2020): Damage and Impact
+16
+
+Hurricane Isaias struck the United States in August 2020, causing widespread flooding, destructive winds, tornadoes, and power outages along the East Coast.
+
+Key damage statistics
+
+Category
+
+	
+
+Impact
+
+
+
+
+Date
+
+	
+
+July 30 – August 5, 2020
+
+
+
+
+Peak intensity
+
+	
+
+Category 1 hurricane
+
+
+
+
+Maximum sustained winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+U.S. economic damage
+
+	
+
+Approximately $4.8 billion
+
+
+
+
+Deaths
+
+	
+
+17 in the United States
+
+
+
+
+Power outages
+
+	
+
+More than 3 million customers
+
+
+
+
+Most affected areas
+
+	
+
+North Carolina, New York, New Jersey, Connecticut, and Pennsylvania
+
+Major types of damage
+
+Flooding: Heavy rainfall and storm surge flooded homes, roads, and coastal communities.
+
+Wind damage: Strong winds knocked down trees, damaged roofs, and destroyed electrical infrastructure.
+
+Tornadoes: The storm spawned numerous tornadoes, damaging buildings and neighborhoods.
+
+Power outages: Millions lost electricity, with some outages lasting several days.
+
+Coastal erosion: Strong waves and storm surge damaged beaches, dunes, and waterfront property.
+
+Areas hit hardest
+
+North Carolina: Isaias made landfall near Ocean Isle Beach on August 3. Storm surge flooded coastal properties, while powerful winds damaged buildings and electrical lines. An EF3 tornado in Bertie County destroyed homes and killed two people. 
+National Weather Service
++1
+
+New York, New Jersey, and Connecticut: Fallen trees damaged houses, vehicles, and power infrastructure. Some communities remained without electricity for up to a week. 
+National Weather Service
++1
+
+Pennsylvania: Heavy rainfall caused flash flooding, road closures, and damage to homes and businesses. 
+AL092020_Isaias_20210611
++1
+
+Puerto Rico: Flooding, landslides, damaged roofs, and fallen power lines affected communities, with nearly half a million residents reporting power outages. 
+July 29-31, 2020
+
+Overall impact
+
+According to NOAA's official report, approximately $3.5 billion of the $4.8 billion in U.S. damage occurred in the Northeast. Isaias was the region's costliest tropical cyclone since Hurricane Sandy in 2012. 
+AL092020_Isaias_20210611
+
+You can read the 
+official National Hurricane Center report
+ for a detailed damage assessment.
+---END---

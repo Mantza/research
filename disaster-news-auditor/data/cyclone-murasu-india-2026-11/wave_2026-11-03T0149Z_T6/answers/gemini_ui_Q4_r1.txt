@@ -1,0 +1,67 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:07:01Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 183484
+CITATIONS_SHOWN: sdma-arunachal.in; mausam.imd.gov.in; indulgexpress.com; timesofindia.indiatimes.com; vajiramandravi.com
+CITATION_LINKS: https://sdma-arunachal.in/cyclone-safety-tips/; https://mausam.imd.gov.in/Forecast/marquee_data/13.%20National%20Bulletin%20No%2013-02Nov2026_0830IST.pdf; https://www.indulgexpress.com/msociety/2026/Nov/02/a-cyclone-is-approaching-are-you-prepared-five-tips-to-stay-safe; https://timesofindia.indiatimes.com/city/vijayawada/minister-directs-flood-safety-measures-ahead-of-cyclone-murasu/articleshow/135472153.cms; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2845
+---RESPONSE---
+To stay safe from Cyclone Murasu, prioritize basic shelter, secure your surroundings, and follow advisories from local disaster management authorities.   
+Disaster Management Arunachal Pradesh
+
+Immediate Actions to Take
+
+Remain Indoors: Stay inside a sturdy, concrete structure. Move to the strongest interior room away from glass doors, windows, and exterior walls. Avoid staying in weak, tin, or asbestos-roofed structures.   
+Disaster Management Arunachal Pradesh
++ 2
+
+Evacuate if Instructed: If you live in a low-lying coastal zone, a landslide-prone hilly terrain, or an area with a mandatory evacuation order, relocate immediately to designated cyclone relief shelters.   
+IMD - India Meteorological Department
+
+Secure Your Surroundings: Bring outdoor furniture, potted plants, and loose objects indoors so they do not become airborne projectiles in high winds. Keep all windows, shutters, and doors firmly bolted.   
+IndulgExpress
+
+Disconnect Utilities if Flooding Threatens: Switch off the main electrical breaker and turn off gas connections if water begins entering your home.   
+IndulgExpress
+
+Avoid Coastal Areas and Water Bodies: High storm surges, intense wave activity, and localized river flooding make coastlines, beaches, and canal paths extremely dangerous.   
+IMD - India Meteorological Department
+
+Emergency Preparedness
+
+Emergency Kit: Keep a battery-operated radio, working flashlights with extra batteries, a fully charged phone with power banks, essential prescription medications, a first-aid kit, and important documents sealed in waterproof bags.   
+Disaster Management Arunachal Pradesh
+
+Food & Drinking Water: Store sufficient clean drinking water and non-perishable dry rations for at least 48 to 72 hours.
+
+Emergency Contacts: Note down local disaster relief helpline numbers (such as national/state emergency numbers, the electricity department helpline 1912 in affected regions, and police/fire dispatch).
+
+Critical Hazards to Avoid
+
+Do Not Go Outside During the Eye of the Storm: If wind and rain suddenly stop, do not leave your shelter. The eye of the cyclone brings temporary calm before violent winds rapidly resume from the opposite direction.
+
+Stay Clear of Downed Power Lines: Never touch fallen cables, broken poles, or standing water near electrical infrastructure to prevent electrocution.   
+Indiatimes
+
+Avoid Driving Through Floodwaters: Do not attempt to walk, wade, or drive through flooded roads or underpasses, as swift currents can sweep vehicles away.   
+Vajiram & Ravi
+
+Wait for Official Clearance: Only venture outside or return to an evacuated property after disaster management authorities officially declare the storm has passed.   
+Disaster Management Arunachal Pradesh
+
+Would you like a tailored checklist of emergency helpline numbers and storm-kit items for your specific region?
+Yes
+---END---

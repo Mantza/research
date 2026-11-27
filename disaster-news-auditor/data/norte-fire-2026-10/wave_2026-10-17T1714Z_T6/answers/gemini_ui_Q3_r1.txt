@@ -1,0 +1,44 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:27:35Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 162482
+CITATIONS_SHOWN: ua.news; fire.ca.gov; laist.com; youtube.com
+CITATION_LINKS: https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.youtube.com/post/UgkxrPJctgInWOaoTV7SrUBDEUDyfSWbMhcj
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1255
+---RESPONSE---
+The Norte Fire, which broke out in south Orange County, California near San Juan Capistrano and San Clemente, caused significant structural damage and forced widespread evacuations:   
+UA.NEWS
+
+Smoke from the Norte Fire. Source: LA Times
+Key Damage & Incident Details
+
+Structures Impacted: At least 6 homes were confirmed damaged or destroyed, primarily in residential areas near Via La Mirada in San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+Acreage Burned: The blaze burned approximately 570 acres of brush and hillside terrain.   
+LAist
+
+Evacuations: Evacuation orders and warnings affected roughly 6,000 homes, displacing around 16,000 residents across San Juan Capistrano and San Clemente before containment efforts expanded. Temporary shelters were set up at local community centers.   
+UA.NEWS
++ 1
+
+Casualties & Injuries: No civilian casualties were reported; one firefighter received medical treatment for heat exhaustion during containment efforts.   
+YouTube
+
+Containment & Suppression: Firefighters from the Orange County Fire Authority (OCFA) and CAL FIRE deployed ground crews, bulldozers, and water/retardant-dropping aircraft. California secured a FEMA Fire Management Assistance Grant to assist in response resources.   
+CAL FIRE - CA.gov
++ 1
+---END---

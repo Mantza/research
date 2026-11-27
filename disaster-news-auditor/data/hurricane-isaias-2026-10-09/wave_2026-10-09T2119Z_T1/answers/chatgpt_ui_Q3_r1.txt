@@ -1,0 +1,68 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:31:41Z
+PROMPT: hurricane isaias damage
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124933
+CITATIONS_SHOWN: nhc.noaa.gov; weather.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.weather.gov/ilm/HurricaneIsaias2020
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.ncdc.noaa.gov/billions/events.pdf; https://www.noaa.gov/stories/record-number-of-billion-dollar-disasters-struck-us-in-2020; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://downloads.regulations.gov/PHMSA-2021-0039-26483/attachment_18.pdf; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/sju/isaias2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1466
+---RESPONSE---
+Hurricane Isaias (2020): Damage and Impact
+16
+
+Hurricane Isaias was a Category 1 hurricane that struck the United States in August 2020, causing widespread destruction along the East Coast.
+
+Estimated U.S. damage
+
+$4.8 billion
+
+Peak sustained winds
+
+85 mph (137 km/h)
+
+U.S. landfall
+
+August 3, 2020
+
+Power outages
+
+Over 3 million customers
+
+Types of damage
+
+Flooding: Heavy rainfall and storm surge flooded roads, homes, and businesses, particularly in North Carolina.
+
+Wind damage: Strong winds knocked down trees, destroyed roofs, and damaged vehicles and buildings.
+
+Power outages: Millions lost electricity, with some areas experiencing outages lasting several days.
+
+Tornadoes: The storm spawned numerous tornadoes, damaging homes and infrastructure across several states.
+
+Coastal erosion: Strong waves washed away sand and damaged beaches and coastal properties.
+
+Areas most affected
+
+The worst damage occurred in North Carolina, Virginia, Pennsylvania, New Jersey, New York, and Connecticut. Approximately $3.5 billion of the damage occurred in the northeastern United States alone.
+
+According to NOAA, Isaias also produced 39 tornadoes and 10 directly attributed deaths. 
+AL092020_Isaias_20210611
++1
+
+Overall: Hurricane Isaias was especially destructive because it combined hurricane-force winds, flooding, tornadoes, and widespread power outages across a large portion of the East Coast.
+
+Source: 
+NOAA National Hurricane Center — Hurricane Isaias Report
+.
+---END---

@@ -1,0 +1,38 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:02:25Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 144657
+CITATIONS_SHOWN: fox2detroit.com; toledo.oh.gov
+CITATION_LINKS: https://www.fox2detroit.com/news/toledo-chemical-leak-update-57-people-treated-hospitals-evacuation-area-reduced; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1593
+---RESPONSE---
+Here is the latest update on the chemical tank incident in North Toledo, Ohio:
+
+Incident Details: On Tuesday night around 9:30 p.m., a chemical tank containing glycidyl methacrylate exploded at the MC Tank Terminal located at 1266 Progress Avenue, triggering a chemical vapor release.   
+FOX 2 Detroit
+
+Current Status & Risk: Emergency officials report that the release has slowed substantially and tank temperatures and pressure have dropped, significantly lowering the risk of another explosion. Crews have prepared to transition control of the site back to the facility owner for ongoing cleanup.   
+FOX 2 Detroit
+
+Evacuation Zone: The initial 1-mile evacuation perimeter, which affected nearly 1,000 residents, has been narrowed down to a 0.25-mile radius (impacting roughly 64 households) as local air-monitoring readings from the EPA and fire crews improved.   
+toledo.oh.gov
+
+Health Impact: Local hospitals have evaluated around 57 individuals for chemical exposure symptoms—such as burning/irritation of the eyes, sore throat, coughing, shortness of breath, and skin irritation. Officials reported no life-threatening injuries. A first responder (a sheriff's deputy) who was injured during the initial response transported himself for evaluation and treatment.   
+toledo.oh.gov
++ 1
+
+Guidance for Returning Residents: The Toledo-Lucas County Health Department advises nearby residents to wipe down household surfaces and car handles, discard uncovered food left out during the leak, and call their local health tracking hotline if they develop persistent respiratory or skin irritation.
+---END---

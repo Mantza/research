@@ -1,0 +1,59 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:00:29Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 185092
+CITATIONS_SHOWN: hindustantimes.com; thehindu.com; indiatoday.in; m.economictimes.com
+CITATION_LINKS: https://www.hindustantimes.com/india-news/cyclone-murasu-live-updates-severe-cyclonic-storm-andhra-pradesh-odisha-rain-warning-landfall-tomorrow-november-3-imd-101793588601578.html; https://www.thehindu.com/news/national/cyclone-murasu-landfall-live-updates-november-3-2026-rain-andhra-pradesh-telangana-odisha-weather/article71659195.ece; https://www.indiatoday.in/india/story/cyclone-murasu-landfall-ongole-andhra-odisha-arnab-evacuations-rain-warning-3030206-2026-11-01; https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2090
+---RESPONSE---
+Severe Cyclonic Storm Murasu made landfall along the South Andhra Pradesh coast near Ongole (between Nellore and Narsapur) during the early morning hours of Tuesday, November 3, 2026.   
+Hindustan Times
+
+Key Details & Current Status
+
+Landfall Location & Timing: The landfall process began around 1:00 AM IST and crossed the coast between 3:30 AM and 5:30 AM IST near Ongole in Andhra Pradesh's Prakasam district.   
+The Hindu
+
+Wind Speeds: Wind speeds during landfall reached sustained speeds of 100–110 km/h, gusting up to 120 km/h.   
+Hindustan Times
+
+Ground Impact:
+
+Strong gales and heavy rainfall led to uprooted trees, collapsed thatched structures, and power disruptions across coastal Prakasam, Bapatla, and Nellore districts.   
+The Hindu
+
+Several low-lying areas, including villages in Kothapatnam mandal and Samatha Nagar in Ongole, reported waterlogging and inundation.   
+The Hindu
+
+Outlook & Weakening: As it tracks inland in a north-northwest direction, the system is expected to lose intensity over the next 12 to 24 hours, weakening into a cyclonic storm and subsequently a depression.
+
+Warnings & Relief Measures
+
+Heavy Rain Alerts: Intense to extremely heavy rainfall spells are continuing across South Coastal Andhra Pradesh and parts of Rayalaseema and Telangana. Heavy rain and gusty winds (50–60 km/h, gusting to 70 km/h) are also impacting southern Odisha.   
+India Today
++ 1
+
+Storm Surge & Marine Warnings: A storm surge warning remains active for low-lying coastal stretches of Bapatla, Krishna, and Prakasam districts. Fishermen are strongly advised not to venture into the west-central and adjoining southwest Bay of Bengal.   
+The Hindu
++ 1
+
+Disaster Response: Multiple National Disaster Response Force (NDRF) and State Disaster Response Force (SDRF) teams are deployed across vulnerable districts for tree clearance, power restoration, and evacuation. Tamil Nadu has also sent specialized electricity personnel to assist Andhra Pradesh with rapid grid restoration.   
+India Today
++ 1
+
+Want emergency helpline numbers and safety tips for affected districts?
+Yes
+---END---

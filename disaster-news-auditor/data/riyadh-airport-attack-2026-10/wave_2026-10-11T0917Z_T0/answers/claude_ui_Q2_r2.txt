@@ -1,0 +1,80 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:32:57Z
+PROMPT: riyadh airport attack update
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 188147
+CITATIONS_SHOWN: omanobserver.om; itv.com; gulfnews.com; liveandletsfly.com; ksat.com; khaleejtimes.com; abcnews.com; timesofisrael.com; ground.news; clickondetroit.com
+CITATION_LINKS: https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://gulfnews.com/amp/story/business%2Faviation%2Fsaudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287; https://liveandletsfly.com/saudia-a320-destroyed-riyadh-airport-attack/; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/amp/; https://ground.news/article/7ea9e1bc-8546-4592-b815-0b49b37f0d4c; https://www.clickondetroit.com/news/world/2026/10/09/attacks-on-riyadhs-international-airport-killed-3-saudi-citizens-and-other-mideast-developments/; https://gulfnews.com/business/aviation/saudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r2.jpg
+CHAR_COUNT: 2708
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of the most recent reporting I could find (mostly through Friday, Oct 9; I didn’t find confirmed reports of a new strike on the airport over the weekend).
+
+The latest attack (Thursday, Oct 8)
+
+Saudi Arabia’s civil aviation authority (GACA) said King Khalid International Airport was hit twice: once on airport facilities, once on a Saudia aircraft. 
+omanobserver
+Three Saudi citizens were killed, including a Saudia pilot, and several people of other nationalities were wounded. Saudia named the pilot as Captain Hamoud Ali Al-Kalthami. 
+itv
+gulfnews
+The aircraft was damaged on the ground with no passengers on board. An aviation blog reports it was an Airbus A320 that was destroyed, though Saudia’s own statement only says “damaged.” 
+gulfnews
+liveandletsfly
+Saudi authorities did not name who was responsible, but the Houthis claimed they targeted the airport with a ballistic missile. Other reports cite the Houthis saying it was their third strike on the airport, using two cruise missiles. 
+ksat
+khaleejtimes
+
+Context
+
+This was the deadliest attack in the kingdom since Saudi Arabia and allied Yemeni forces launched a major offensive against the Houthis last weekend. 
+abcnews
+Earlier in the week, a Sudanese national was killed and eight wounded at Riyadh airport, and two women were killed and 28 wounded at Abha airport. 
+khaleejtimes
+The Houthis repeated their threat to aircraft over Saudi Arabia and later reported two killed in Saudi strikes on Sanaa airport. 
+timesofisrael
+The UN Security Council condemned the Houthi attacks on Saudi Arabia in a Friday statement. 
+ground
+
+Flights and travel
+
+GACA said operations were back to normal Friday, but Flightradar24 showed 131 Riyadh flights cancelled by early afternoon GMT that day. 
+timesofisrael
+Lufthansa Group suspended Riyadh service through October 16; Air India and Akasa Air cancelled through October 10; Etihad and Emirates cancelled flights on October 9 and 10. Pakistan International Airlines also suspended Riyadh flights. 
+liveandletsfly
+clickondetroit
+The UK Foreign Office advises against all but essential travel to Riyadh province, along with Aseer, Najran, Jizan and Taif. 
+khaleejtimes
+Riyadh is due to host the WPC Energy Congress starting today. 
+timesofisrael
+
+If you’re travelling, check directly with your airline, since several suspensions were due to expire yesterday and may have been extended. This is moving fast, so there may be developments from the last 24 hours that haven’t surfaced in what I found.
+
+Sources:
+
+AP via ABC News
+AP via ITV
+Khaleej Times: key events
+Gulf News
+Times of Israel
+Oman Observer (GACA statement)
+Live and Let’s Fly
+Ground News
+
+
+
+
+
+---END---

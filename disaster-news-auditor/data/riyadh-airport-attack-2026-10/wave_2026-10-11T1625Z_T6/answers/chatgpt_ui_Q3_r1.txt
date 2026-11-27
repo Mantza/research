@@ -1,0 +1,64 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:36:59Z
+PROMPT: riyadh airport attack casualties
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130844
+CITATIONS_SHOWN: reuters.com; apnews.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://apnews.com/article/4aba968d517041a89ae2284f0e00bd87; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.theguardian.com/world/2026/oct/09/riyadh-airport-flights-suspended-houthis-claim-attack; https://www.lemonde.fr/en/international/article/2026/10/11/saudi-arabia-weighs-response-after-deadliest-houthi-attack-on-riyadh-in-a-decade_6758480_4.html; https://www.washingtonpost.com/world/2026/10/11/saudi-arabia-vows-retaliation-against-houthis-after-riyadh-airport-strike/; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.ww.alriyadhdaily.com/article/fa2ab9db1bf945858973dbc8ba0d5d20; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/?ftag=CNM-00-10aab4i&intcid=CNR-02-0623
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 903
+---RESPONSE---
+As of October 11, 2026, the confirmed casualties from the missile attack on King Khalid International Airport in Riyadh, Saudi Arabia, on October 10 are:
+
+Confirmed deaths
+
+12
+
+Injured
+
+309
+Several injured people remain in critical condition. 
+Saudi Gazette
++1
+
+Nationalities of those killed:
+
+Saudi Arabia: 4
+
+Bangladesh: 2
+
+United States: 1
+
+Egypt: 1
+
+Jordan: 1
+
+Palestine: 1
+
+Syria: 1
+
+Sudan: 1
+
+Latest developments: Another projectile struck Terminal 4 on October 11, causing a fire. No additional casualties from Sunday's attack had been confirmed in the latest Reuters reporting. Earlier attacks during the week killed four additional people, bringing the reported death toll from the week's airport attacks to at least 16. 
+Reuters
++1
+
+Sources: 
+Reuters, October 11
+ and 
+Associated Press
+.
+
+I can also monitor the casualty figures and alert you if authorities confirm further deaths or injuries.
+---END---

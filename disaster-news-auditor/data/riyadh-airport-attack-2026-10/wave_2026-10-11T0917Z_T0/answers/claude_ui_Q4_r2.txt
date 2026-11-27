@@ -1,0 +1,72 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:45:16Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194234
+CITATIONS_SHOWN: aerotime.aero; itv.com; khaleejtimes.com; ksat.com
+CITATION_LINKS: https://www.aerotime.aero/articles/saudia-aircraft-damaged-riyadh-airport-attack/amp; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2656
+---RESPONSE---
+
+Searched the web
+
+What you should do depends on whether you’re in Riyadh now or due to travel there, so I’ve covered both.
+
+Where things stand (latest reports are from 9–10 October)
+
+Riyadh’s King Khalid airport was hit on 8 October, after earlier strikes on the Riyadh and Abha airports on 6 and 7 October. 
+aerotime
+Thursday’s attack killed three Saudi citizens, including a Saudia pilot, and Yemen’s Houthis have claimed it. 
+itv
+Saudia said its Riyadh operations returned to normal by 6pm on 8 October, but Air India, the Lufthansa Group and Pakistan International Airlines suspended flights, and Etihad cancelled flights on 9 and 10 October. 
+houthi attacks saudi airports flight disruptions key events +2
+The UK Foreign Office now advises against all but essential travel to Riyadh province and several other areas. 
+khaleejtimes
+
+If you’re planning to travel
+
+Postpone or reroute if the trip isn’t essential; the airport has been hit repeatedly within a few days.
+Check your own government’s travel advice (for Italy, Viaggiare Sicuri) and register your trip with it (Dove Siamo nel Mondo for Italians).
+Confirm your flight directly with the airline before leaving for the airport, and ask about free rebooking or refunds.
+Check whether your travel insurance still covers you, since many policies exclude destinations under an official warning.
+
+If you’re in Riyadh
+
+Follow instructions from Saudi Civil Defense and any alerts sent to your phone.
+If you hear sirens or explosions, get indoors, move to an interior room or a lower floor, and stay away from windows.
+Don’t go outside to watch or film interceptions, as falling debris is a serious hazard. Posting such footage can also get you into legal trouble in the Gulf.
+Never touch missile or drone fragments; report them to the authorities.
+Keep your phone charged, and keep your passport, medication, water and some cash where you can grab them.
+Emergency numbers: 911 in Riyadh, 998 for Civil Defense, 997 for ambulance.
+Tell your embassy where you are, and let family know your plans.
+
+If you have to use the airport
+
+Check in online and don’t arrive earlier than you need to, to limit your time in the terminal.
+Once inside, note the exits, stay away from large glass walls, and follow staff instructions immediately if there’s an evacuation.
+
+This is changing day to day, so check current news and official advice before acting. Are you in Riyadh now, or flying there soon?
+
+Sources:
+
+AP via KSAT: 3 killed in attacks on Riyadh airport
+AP via ITV: Riyadh airport attacks
+Khaleej Times: Houthi attacks on Saudi airports, key events
+AeroTime: Saudia pilot killed, aircraft damaged
+
+
+
+
+
+---END---

@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:42:46Z
+PROMPT: toledo chemical explosion damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 172610
+CITATIONS_SHOWN: wsbradio.com; pbs.org; firerescue1.com; toledo.oh.gov
+CITATION_LINKS: https://www.wsbradio.com/news/trending/chemical-tank-incident-forces-evacuations-toledo-ohio/6ND66BO3YZCFRIRYOXMPUC6P3M/; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 1635
+---RESPONSE---
+The chemical tank incident in North Toledo, Ohio involved a tank rupture and vapor release at an MC Tank Transport facility.
+
+Physical Damage & Immediate Impact
+
+Facility & Surrounding Area: The blast occurred in an industrial section of North Toledo. Immediate physical structural damage was primarily concentrated around the tank unit itself, with ongoing concerns regarding vapor venting and volatility.   
+95.5 WSB
++ 1
+
+Casualties & Injuries: One sheriff’s deputy responding to the scene sustained injuries and was able to drive himself to the hospital for treatment. No fatalities have been reported.
+
+Transportation & Infrastructure Disruptions:
+
+CSX train traffic along nearby rail corridors was temporarily halted.   
+95.5 WSB
+
+Commercial ships docked at the Port of Toledo were restricted from leaving during the initial response.   
+95.5 WSB
+
+Chemical Hazards & Protective Actions
+
+Chemical Involved: The tank contained glycidyl methacrylate, an industrial compound used in plastics, paints, and coatings. When released, it turns into a vapor that can cause severe irritation or burning to the eyes, skin, nose, and respiratory tract, along with headaches and nausea upon overexposure.   
+PBS
++ 1
+
+Evacuations: Officials issued a mandatory 1-mile (1.6 km) evacuation zone around the site, displacing roughly 900 to 1,000 residents.   
+FireRescue1
+
+Shelter-in-Place: A broader 3-mile (4.8 km) shelter-in-place order was placed on surrounding neighborhoods (extending to parts of southern Michigan), directing residents to keep windows and doors closed to avoid toxic fumes while air quality monitoring takes place.   
+95.5 WSB
+---END---

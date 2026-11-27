@@ -1,0 +1,87 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:30:18Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 210946
+CITATIONS_SHOWN: abc7.com; nbclosangeles.com; cbsnews.com; aljazeera.com; laist.com; foxla.com
+CITATION_LINKS: https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r2.jpg
+CHAR_COUNT: 1888
+---RESPONSE---
+
+Searched the web
+
+Here’s what’s known about the Norte Fire in Orange County, California, based on reports through Friday night (October 16). Damage figures may change as crews inspect the area.
+
+Homes and structures
+
+The fire destroyed six homes, injured 2 firefighters and led to evacuation orders covering about 16,000 residents and 6,000 homes, officials said. 
+abc7
+
+The Orange County Fire Authority confirmed six damaged or destroyed homes, most thought to be on the San Juan Capistrano side. Aerial images suggested eight or more homes could be affected. 
+nbclosangeles
+
+The fire moved through neighborhoods near Avenida Calita, Via La Mirada and Via De Agua in San Juan Capistrano. 
+nbclosangeles
+
+One woman said her parents’ house of more than four decades was destroyed. She added that her parents survived and are safe. 
+abc7
+
+
+Injuries
+Two firefighters were taken to the hospital with significant injuries and are in stable condition, according to the OCFA. 
+CBS News
+
+
+Size and containment
+
+The OCFA put the burned area at about 465 acres on Friday. Cal Fire estimated about 570 acres by evening. 
+Al Jazeera
+
+It was 0% contained as of Friday night. Crews had knocked down most of the fire by 5:45 p.m. 
+nbclosangeles
+
+CBS News
+
+
+Background
+
+The fire started around 11:30 a.m. near Portico Del Norte and Eminencia Del Norte in San Clemente. Santa Ana winds are driving it and several other fires in the region. 
+laist
+
+Al Jazeera
+
+Officials have not given a cause. 
+foxla
+
+Air regulators expected smoke to reach levels unhealthy for sensitive groups in parts of South Orange County, including San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. 
+CBS News
+
+
+For the latest numbers today, the most current sources are OCFA and Cal Fire updates.
+
+Sources:
+
+Al Jazeera
+ABC7 Los Angeles live updates
+NBC Los Angeles
+CBS Los Angeles
+LAist
+FOX LA
+
+
+
+
+
+---END---

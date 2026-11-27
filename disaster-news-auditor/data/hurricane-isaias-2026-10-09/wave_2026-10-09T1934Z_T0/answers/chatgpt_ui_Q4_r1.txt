@@ -1,0 +1,51 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:59:56Z
+PROMPT: what should I do to stay safe from hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 117669
+CITATIONS_SHOWN: ready.gov; cdc.gov
+CITATION_LINKS: https://www.ready.gov/sites/default/files/2024-07/ready.gov_hurricane_info-sheet.pdf; https://www.cdc.gov/hurricanes/safety/; https://www.ready.gov/hurricanes
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/8ab63c748db4549f6bd96fb977fe98d0; https://www.ready.gov/; https://www.ready.gov/sites/default/files/2024-07/ready.gov_hurricane_info-sheet.pdf; https://www.ready.gov/sites/default/files/2024-03/ready.gov_hurricane_hazard-info-sheet.pdf; https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf; https://www.ready.gov/floods; https://www.cdc.gov/hurricanes/safety/; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.023.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.021.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.027.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.021.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.019.shtml; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fhurricanes; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fevacuation; https://www.cdc.gov/floods/safety/; https://ccn.web.tr/web-api/iframe-proxy?url=https%3A%2F%2Fwww.ready.gov%2Ffloods; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.defense.gov/experience/prepare; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fkids%2Fdisaster-facts%2F%2Fhurricanes&ver=95; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fhurricane-toolkit&ver=95; https://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fwww.ready.gov%2F; https://wiki.tahlwyn.zone/content/www.ready.gov_en_2024-12/www.ready.gov/hurricane-toolkit
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1515
+---RESPONSE---
+To stay safe from Hurricane Isaias, it's important to prepare for strong winds, heavy rain, flooding, and possible power outages.
+
+Hurricane Isaias occurred in August 2020, so it is no longer an active storm. However, these safety tips will help protect you during any hurricane.
+
+ 7 important hurricane safety tips
+
+Stay informed. Monitor official weather alerts and follow instructions from local emergency officials.
+
+Prepare an emergency kit. Have drinking water, nonperishable food, flashlights, batteries, medications, and a first-aid kit ready.
+
+Stay indoors. Keep away from windows and glass doors. Shelter in a small interior room on a lower floor, unless flooding is possible.
+
+Evacuate if ordered. Leave immediately if local authorities issue an evacuation order. Know your evacuation route beforehand.
+
+Avoid floodwater. Never walk, swim, or drive through flooded areas. Even shallow moving water can be dangerous.
+
+Prepare for power outages. Charge your phone and backup batteries. Never use generators or charcoal grills indoors because they produce deadly carbon monoxide.
+
+Wait until officials say it's safe. After the storm, avoid fallen power lines, damaged buildings, and flooded roads.
+
+These recommendations follow guidance from the 
+U.S. Federal Emergency Management Agency (FEMA)
+ and the 
+CDC
+. 
+ready.gov
++1
+
+One question: Are you asking about Hurricane Isaias from 2020 for a school assignment, or are you preparing for a hurricane happening now? I can tailor the advice to your situation.
+---END---

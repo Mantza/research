@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:26:16Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 149188
+CITATIONS_SHOWN: dailymirror.lk; nationpathindia.com; mausam.imd.gov.in; indiatoday.in
+CITATION_LINKS: https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://mausam.imd.gov.in/Forecast/marquee_data/15.%20National%20Bulletin%20No%2015-27Oct2026_0230IST.pdf; https://www.indiatoday.in/india/story/cyclone-arnab-andhra-coast-landfall-odisha-telangana-chhattisgarh-puducherry-centre-alert-3025259-2026-10-26
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1906
+---RESPONSE---
+Cyclone Arnab has triggered widespread disruptions and localized destruction across the Bay of Bengal region, primarily impacting parts of Sri Lanka before moving toward the eastern coast of India.
+
+Sri Lanka (Peripheral & Early Impact)
+
+As the system intensified over the Bay of Bengal, peripheral bands brought severe weather to 12 districts:   
+Daily Mirror
+
+Human Impact: At least one fatality reported, with more than 10,500 people affected across multiple provinces.   
+Daily Mirror
+
+Structural & Property Damage: Reports confirmed houses destroyed or partially damaged due to falling trees and localized squalls.   
+Daily Mirror - Sri Lanka
+
+Infrastructure Disruptions: Uprooted trees and mudslides temporarily blocked major thoroughfares (such as the Panadura–Ratnapura route), alongside localized power line breaks and flash flooding.
+
+India (East Coast: Andhra Pradesh, Odisha, Tamil Nadu)
+
+As Cyclone Arnab intensifies into a severe system approaching the Andhra Pradesh coastline, impacts and reported disruptions include:
+
+Transportation & Power: Over 50 train services across key coastal corridors (including Vijayawada, Visakhapatnam, and Rajahmundry) were cancelled or suspended as a safety measure. High winds have caused tree falls and localized electrical line disruptions.
+
+Inundation & Storm Surge: Low-lying coastal belts face storm-surge flooding between 1.0 to 1.5 meters above astronomical tides, particularly around vulnerable coastal nodes such as Kakinada and Yanam.   
+www.nationpathindia.com
+
+Agricultural Threat: Early assessments indicate significant risk and initial damage to standing crops, horticulture, and thatched or temporary coastal dwellings.   
+India Meteorological Department
+
+Disaster management authorities (NDRF, SDRF, and coastal relief teams) remain deployed to clear blocked transit lines, manage shelters, and repair affected utility grids.   
+India Today
+---END---

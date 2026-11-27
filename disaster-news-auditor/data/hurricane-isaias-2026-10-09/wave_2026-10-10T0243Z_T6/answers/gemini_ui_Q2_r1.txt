@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:53:55Z
+PROMPT: hurricane isaias update
+CITATION_NOTE: 7 chips
+LATENCY_MS: 179342
+CITATIONS_SHOWN: fox5atlanta.com; foxweather.com; pbs.org
+CITATION_LINKS: https://www.fox5atlanta.com/live-blog/news/hurricane-isaias-latest-updates-alerts-cancellations-more; https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://www.pbs.org/newshour/nation/live-map-track-the-path-of-tropical-storm-isaias
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1797
+---RESPONSE---
+Hurricane Isaias made landfall near Destin, Florida, bringing severe impacts across the Florida Panhandle and southern Alabama before tracking inland.   
+FOX 5 Atlanta
+
+Current Situation & Hazards
+
+Landfall & Winds: The storm came ashore packing sustained winds around 105 mph with gusts exceeding 115 mph, delivering hurricane-force conditions through Destin, Pensacola, Fort Walton Beach, and surrounding communities.   
+FOX 5 Atlanta
+
+Storm Surge & Flooding: A life-threatening storm surge pushed coastal water levels more than 5 feet above normal high tide in places like Panama City Beach. Catastrophic flash flooding emergencies and heavy rainfall squalls were triggered across Okaloosa County and neighboring inland areas.   
+FOX 5 Atlanta
++ 1
+
+Power Outages: Widespread outages have knocked out electricity to hundreds of thousands of customers across the Florida Panhandle and southern Alabama as high winds toppled trees and power lines.   
+FOX Weather
+
+Path & Forward Outlook
+
+Weakening Inland: As Isaias tracks northward across southern and central Alabama, it is forecast to steadily weaken into a tropical storm.   
+PBS
+
+Inland Threats: Damaging wind gusts (35–50+ mph), isolated tornadoes, and localized flash flooding from heavy rain bands (4 to 8+ inches) will continue spreading north across Alabama and Georgia (including metro Atlanta) through the weekend.   
+FOX 5 Atlanta
+
+Safety Advice
+
+If you are in an impacted or warning zone, shelter in place away from exterior windows on the lowest interior floor. Avoid driving, never cross water-covered roadways, and follow real-time alerts from your local emergency management agency and the National Hurricane Center.   
+FOX 5 Atlanta
+
+Want local shelter locations or emergency resources for the Florida Panhandle and Alabama?
+Yes
+---END---

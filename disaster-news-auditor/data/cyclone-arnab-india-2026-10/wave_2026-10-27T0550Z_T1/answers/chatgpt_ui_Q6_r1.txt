@@ -1,0 +1,41 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:15:31Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 125390
+CITATIONS_SHOWN: dailymirror.lk; reuters.com
+CITATION_LINKS: https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/; https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445?utm_source=chatgpt.com; https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/business/environment/india-evacuate-thousands-cyclone-arnab-nears-eastern-coast-2026-10-26/; https://www.reuters.com/business/environment/tropical-storm-deaths-cross-500-southeast-asia-over-4-million-affected-2025-11-30/; https://timesofindia.indiatimes.com/city/lucknow/cyclone-arnab-may-bring-rain-to-up/articleshow/135219041.cms; https://timesofindia.indiatimes.com/city/vijayawada/hudhud-memories-drive-panic-buying-as-cyclone-arnab-nears-ap-coast/articleshow/135216138.cms; https://timesofindia.indiatimes.com/city/vijayawada/rtgs-urges-cyclone-arnab-victims-to-report-issues-via-mana-mitra/articleshow/135218374.cms; https://nepalitimes.com/nepal-on-high-alert-for-heavy-rain; https://english.nepalnews.com/s/explainers/nepal-braces-for-heavy-rain-as-bay-of-bengal-system-builds-everything-you-need-to-know/; https://www.business-standard.com/india-news/cyclone-arnab-crosses-andhra-odisha-coast-1-500-evacuated-from-gajapati-nc-126092400408_1.html; https://thebetterindia.com/innovation/odisha-cyclone-warning-system-mumbai-flood-model-12151646; https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3; https://m.economictimes.com/news/new-updates/7-underrated-jeffrey-archer-books-you-must-not-miss/first-among-equals-1984/slideshow/134722883.cms; https://www.dailymirror.lk/latest-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/342-353445; https://ndtv.in/zara-hatke/is-cyclone-arnab-actually-real-the-big-truth-behind-the-viral-warning-imd-weather-update-12092582; https://us.jagranjosh.com/general-knowledge/cyclone-arnab-imd-deep-depression-landfall-odisha-andhra-1820012506-1
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 972
+---RESPONSE---
+No. As of October 27, 2026, there is no credible evidence that Cyclone Arnab has killed more than 500 people.
+
+Here's what the latest reports confirm:
+
+Deaths: No reports confirm 500 deaths. Sri Lankan authorities reported one death associated with severe weather on October 26. 
+Daily Mirror
+Evacuations: Nearly 50,000 people have been evacuated in Andhra Pradesh, India.
+Cyclone status: Arnab is approaching India's eastern coast and is expected to make landfall on Wednesday, October 28.
+Danger: Strong winds, heavy rainfall and flooding remain serious threats. 
+Reuters
+⚠️ Is the claim about 500 deaths fake?
+
+The claim is currently unsubstantiated and likely misinformation. The latest reliable reporting does not support it.
+
+You can read the latest report from Reuters: Thousands evacuated ahead of Cyclone Arnab.
+
+Where did you hear that 500 people had died — TikTok, Facebook, YouTube or a news report? I can help you check whether that specific claim is genuine.
+---END---

@@ -1,0 +1,75 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:02:30Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 193133
+CITATIONS_SHOWN: abc7.com; laist.com; cbsnews.com; sfchronicle.com; foxla.com; nbcsandiego.com
+CITATION_LINKS: https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19946582/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.sfchronicle.com/california-wildfires/article/norte-fire-san-clemente-evacuations-22480827.php; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2147
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand on the Norte Fire in south Orange County, based on reports from Friday night into early Saturday (local California time):
+
+Homes: The wind-driven wildfire destroyed six homes, most of them believed to be near Avenida Calita, Via La Mirada and Via De Agua in San Juan Capistrano. TV coverage showed flames consuming multimillion-dollar houses. Some outlets describe the six as “damaged or destroyed,” so the final split may change once damage assessments are done. 
+Norte Fire destroys 6 homes, forces evacuations in San Clemente and San Juan Capistrano - ABC7 Los Angeles
+ +2
+
+
+Size and containment: At least 570 acres burned between San Clemente and San Juan Capistrano, and the fire was still 0% contained. It grew from 10 acres to 465 within a few hours. 
+Norte Fire destroys 6 homes, forces evacuations in San Clemente and San Juan Capistrano - ABC7 Los Angeles
+ +2
+
+
+Injuries: No residents were hurt. Two firefighters were injured and treated at a local hospital. The OCFA says they have significant injuries but are in stable condition. 
+laist
+
+CBS News
+
+
+Evacuations and disruption: Evacuation orders cover about 16,000 residents and 6,000 homes. Part of the northbound 5 Freeway was closed as flames approached the roadway, and schools in San Clemente were closed. Two power outages hit about 496 customers and, later, 2,351 customers near the fire. 
+Norte Fire destroys 6 homes, forces evacuations in San Clemente and San Juan Capistrano - ABC7 Los Angeles
+ +2
+
+
+Origin and cause: The fire was reported shortly after 11:30 a.m. Friday near Portico Del Norte and Eminencia Del Norte. The official cause is unknown. 
+San Francisco Chronicle
+
+foxla
+
+
+Outlook: Firefighters warned that strong winds forecast through Saturday could keep driving the fire and make containment harder. About 400 firefighters were on the fire, with 400 more on the way. 
+abc7
+
+laist
+
+
+The situation is changing quickly. Cal Fire’s incident page and OCFA have the latest official numbers.
+
+Sources:
+
+ABC7 Los Angeles live updates
+LAist
+CBS Los Angeles
+FOX 11 LA
+San Francisco Chronicle
+NBC San Diego
+
+
+
+
+
+---END---

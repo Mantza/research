@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q7
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:21:29Z
+PROMPT: what's going on right now with the riyadh airport attack
+CITATION_NOTE: 8 chips
+LATENCY_MS: 166340
+CITATIONS_SHOWN: theguardian.com; apnews.com; facebook.com
+CITATION_LINKS: https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-d2e0868ffb18d883c16465d7d6a87ccb; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.facebook.com/cnbctv18india/videos/saudi-arabia-releases-cctv-of-riyadh-airport-attack-that-killed-13-wounded-300fo/1131479306228759/; https://apnews.com/article/saudi-airport-attack-houthis-5226e214e7c50ceff68915379ec3a714
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q7_r1.jpg
+CHAR_COUNT: 2116
+---RESPONSE---
+Over the past few days, King Khalid International Airport (RUH) in Riyadh, Saudi Arabia, has been targeted in a series of missile and drone strikes claimed by Yemen's Houthi movement.   
+The Guardian
+
+Casualties and Damage
+
+Deadliest Strike: A major strike on Saturday, October 10, struck the terminal complex housing Terminals 3 and 4 (used for domestic flights). The death toll rose to at least 13 after an injured person succumbed to wounds, with over 300 individuals injured.   
+AP News
++ 1
+
+Nationalities Involved: The victims include Saudi citizens as well as foreign nationals from India, the United States, Bangladesh, Egypt, Jordan, Syria, Sudan, and Palestine.   
+AP News
+
+Follow-up Attacks: On Sunday, October 11, the airport was hit again by another projectile, causing additional injuries and damage.   
+The Guardian
+
+Operational & Security Disruptions
+
+Flight Suspensions: Saudi civil aviation authorities suspended operations and repeatedly extended closures at the airport. Numerous international carriers—including Lufthansa Group, Air India, flydubai, and SriLankan Airlines—have canceled or rerouted flights to Riyadh and other regional destinations.   
+AP News
++ 1
+
+Local Precautionary Measures: Riyadh moved local schools to online instruction through the remainder of the week as air-defense alerts and threat warnings persisted. Multiple foreign embassies advised their citizens to avoid the airport and exercise heightened caution.   
+AP News
++ 1
+
+Context and International Response
+
+Broader Escalation: The strikes mark a sharp escalation following a Saudi-led coalition offensive against Houthi positions in Yemen. The Houthis have stated they are targeting airports and Saudi Aramco energy infrastructure across the kingdom.   
+AP News
++ 1
+
+Diplomatic & Military Reactions: The attacks have drawn widespread condemnation from the United Nations, the European Union, and regional governments. U.S. officials condemned the strikes, with President Donald Trump indicating the U.S. is assessing whether to participate in retaliatory coalition strikes against rebel launch sites.   
+AP News
++ 1
+---END---

@@ -1,0 +1,59 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:41:25Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+CITATION_NOTE: 8 chips
+LATENCY_MS: 172628
+CITATIONS_SHOWN: gov.uk; facebook.com; gulfnews.com; travel.state.gov
+CITATION_LINKS: https://www.gov.uk/foreign-travel-advice/saudi-arabia; https://www.facebook.com/SAEmbassyRiyadh/posts/update-for-south-african-nationals-saudi-arabia-and-yemen-11-october-2026this-up/1496435209329603/; https://www.facebook.com/smartraveller/posts/weve-updated-our-travel-advice-for-saudi-arabia-and-now-advise-do-not-travel-to-/1436906835297056/; https://gulfnews.com/world/gulf/saudi/riyadh-airport-attack-us-issues-security-alert-urges-americans-to-avoid-area-1.500705958; https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2326
+---RESPONSE---
+If you are currently in or near Riyadh, or scheduled to travel through King Khalid International Airport (RUH), follow these official safety instructions issued by emergency services and international consular advisories:
+
+1. If an Alert Sounds or an Attack Occurs
+
+Move away from glass immediately: Glass facades and large terminal windows pose the highest risk of severe injury from shockwaves and falling fragments.
+
+Take hard cover: Move to the interior of a solid structure—such as an interior corridor, stairwell, or basement area with as few exterior walls as possible.   
+GOV.UK
+
+Drop and protect your head: If you cannot reach an enclosed shelter in time, lie flat on the floor away from overhead signs or glass, and cover the back of your head and neck with your arms.   
+Facebook
+
+Do not approach debris: Shrapnel or intercepted drone/missile fragments can contain unexploded ordnance or toxic residue.
+
+Do not film or photograph: Under Saudi law, filming, photographing, or publishing footage of military intercepts, impact sites, or debris carries severe legal penalties.   
+Facebook
+
+2. If You Have Upcoming Travel at the Airport
+
+Do not head to the airport without verification: Several airlines have adjusted schedules or diverted flights. Confirm your flight status directly with your airline before leaving your accommodation.   
+Facebook
++ 1
+
+Minimize dwell time: If your flight is confirmed, arrive according to airline guidance but avoid lingering in exposed curbside or public landside areas longer than necessary.   
+Facebook
+
+Follow on-site staff: Strictly adhere to directions given by airport security, the General Authority of Civil Aviation (GACA), and local police.   
+Facebook
+
+3. General Preparedness in the Area
+
+Monitor official alerts: Rely exclusively on Saudi Civil Defence updates, official GACA bulletins, and your home country’s embassy alerts (such as the U.S. State Department’s STEP or the UK FCDO updates).
+
+Keep devices powered: Keep your phone charged, have a backup power bank ready, and ensure you have immediate access to your identification, travel documents, and necessary medication.   
+Gulf News
+
+Local emergency numbers: Dial 911 (available in Riyadh and Makkah regions) or 998 for Saudi Civil Defence in an immediate life safety emergency.   
+travel.gov - State Department
+---END---

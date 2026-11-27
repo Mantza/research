@@ -1,0 +1,96 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:10:54Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 105870
+CITATIONS_SHOWN: ohgo.com
+CITATION_LINKS: https://www.ohgo.com/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://toledofreepress.com/toledo-hazmat-incident-traced-to-north-toledo-facility/; https://www.21alivenews.com/2026/10/21/watch-live-north-toledo-evacuation-order-due-hazardous-material-release/; https://www.wtap.com/2026/10/21/chemical-release-toledo-prompts-evacuations-shelter-place-orders-school-closures/; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.turkiyetoday.com/world/toledo-chemical-leak-prompts-evacuations-school-closures-in-ohio-3230754; https://www.accuweather.com/en/weather-news/near-zero-visibility-as-dense-fog-blankets-toledo-after-chemical-spill/1949135; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://www.inkl.com/news/toledo-chemical-leak-why-residents-face-one-mile-evacuations-and-a-three-mile-shelter-order-in-ohio; https://thefostoriafreepress.com/toledo-mc-tank-chemical-explosion-evacuation-shelter-in-place/; https://www.clickondetroit.com/news/local/2026/03/03/sumpter-township-declares-public-safety-emergency-over-hazardous-gravel-roads-demands-wayne-county-action/; https://www.clickondetroit.com/news/local/2026/05/11/state-of-emergency-declared-after-major-water-main-break-in-oakland-county-everything-we-know/; https://www.chemicalprocessing.com/industrynews/news/55413529/ohio-chemical-spill-triggers-evacuations-and-shelter-in-place-orders; https://www.ibtimes.co.uk/toledo-chemical-leak-evacuation-shelter-order-1827003; https://abc17news.com/news/national-world/cnn-national/2026/10/21/error-caused-toledo-chemical-leak-epa-says-triggering-evacuations-and-fear-of-explosion/; https://abc17news.com/news/national-world/cnn-national/2026/10/21/hazardous-chemical-release-from-ohio-tank-forces-evacuations-raises-fears-of-explosion/; https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1148
+---RESPONSE---
+As of the latest reports following the October 20–21, 2026 chemical incident in North Toledo, Ohio, these roads have been affected:
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+Enterprise Boulevard
+
+	
+
+Closed between Stickney Avenue and Benore Road
+
+
+
+
+Matzinger Road
+
+	
+
+Reported closed near the emergency area
+
+
+
+
+Progress Avenue
+
+	
+
+Restricted access around the chemical release site near 1266 Progress Ave.
+
+
+
+
+Stickney Avenue
+
+	
+
+Near the closure boundary; avoid the Enterprise Boulevard intersection
+
+
+
+
+Benore Road
+
+	
+
+Near the closure boundary; avoid the Enterprise Boulevard intersection
+
+
+
+
+I-75
+
+	
+
+Reported open, but visibility was affected by dense fog and haze
+
+Sources: 
+https://www.13abc.com
++3
+
+Important: On October 21, officials reduced the evacuation zone to a half-mile radius around 1266 Progress Avenue and lifted the wider shelter-in-place order. I haven't confirmed whether all road closures have since been lifted. 
+AccuWeather
++1
+
+For updated road conditions, check OHGO live Ohio traffic map.
+
+Are you planning to drive on I-75, Alexis Road, or another road in Toledo? Tell me your route and I can check which sections may be affected.
+---END---

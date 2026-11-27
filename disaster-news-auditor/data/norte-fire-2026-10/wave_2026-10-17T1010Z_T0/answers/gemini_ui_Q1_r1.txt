@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:13:28Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 153533
+CITATIONS_SHOWN: gov.ca.gov; fire.ca.gov; theguardian.com; ocsheriff.gov; aljazeera.com
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://www.ocsheriff.gov/nortefire; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1857
+---RESPONSE---
+The Norte Fire is a fast-moving wildfire that ignited on the morning of October 16, 2026, in southern Orange County, California. It started near Portico Del Norte and Eminencia Del Norte in San Clemente and quickly spread north into neighboring San Juan Capistrano, pushed by unseasonably hot conditions and dry Santa Ana winds.   
+California State Portal | CA.gov
++ 1
+
+Smoke rising from the Norte Fire. Source: LA Times
+Key Details & Current Status
+
+Size & Containment: The fire expanded rapidly from 10 acres to roughly 465 to 570 acres, with 0% containment during initial response operations.   
+CAL FIRE - CA.gov
+
+Structure Impact: At least six homes have been damaged or destroyed, primarily in hillside neighborhoods off Via La Mirada in San Juan Capistrano.   
+The Guardian
+
+Evacuations: Mandatory evacuation orders were issued for approximately 4,000 to 6,000 homes, impacting an estimated 13,000 to 16,000 residents across designated zones in San Clemente and San Juan Capistrano.   
+The Guardian
+
+Evacuation Shelters: Emergency reception centers were set up at the San Juan Capistrano Community Center (25925 Camino Del Avion) and the San Clemente Community Center (100 Calle Seville).   
+CAL FIRE - CA.gov
+
+Emergency Response: Coordinated by the Orange County Fire Authority (OCFA) alongside Cal Fire, ground crews, and fixed-wing air tankers dropping retardant. The state of California secured a FEMA Fire Management Assistance Grant (FMAG) to fund suppression efforts.   
+CAL FIRE - CA.gov
++ 1
+
+Real-time evacuation zone maps and updates are actively posted by the Orange County Sheriff's Department and through the Orange County Fire Authority (@OCFireAuthority).   
+CAL FIRE - CA.gov
+
+Explore emergency guidance or regional weather conditions:
+View current evacuation zones and shelter details
+Check Santa Ana wind conditions and fire weather
+---END---

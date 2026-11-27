@@ -1,0 +1,73 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:13:26Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 129790
+CITATIONS_SHOWN: indianexpress.com; financialexpress.com; enquiry.indianrail.gov.in
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-murasu-indian-railways-train-cancellations-war-room-10947323/; https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/lite/; https://enquiry.indianrail.gov.in/; https://indianexpress.com/article/india/cyclone-murasu-indian-railways-train-cancellations-war-room-10947323/?utm_source=chatgpt.com; https://enquiry.indianrail.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.ndtvprofit.com/india/cyclone-murasu-flight-cancellations-train-disruptions-and-travel-advisories-12270039; https://www.ndtvprofit.com/india/cyclone-murasu-flight-cancellations-train-disruptions-and-travel-advisories-12270039/amp/1; https://themalaysianreserve.com/2026/11/02/flights-cancelled-in-indias-tamil-nadu-andhra-pradesh-in-wake-of-cyclone-murasu/; https://www.rustourismnews.com/2026/11/02/cyclone-murasu-cancels-11-chennai-airport-flights-as-india-faces-severe-storm/; https://www.travelandleisureasia.com/in/news/cyclone-murasu-multiple-flights-cancelled-as-storm-nears-andhra-coast/amp/; https://www.travelandleisureasia.com/in/news/cyclone-murasu-multiple-flights-cancelled-as-storm-nears-andhra-coast/; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://timesofindia.indiatimes.com/city/vijayawada/12-flights-cancelled-at-vijayawada-airport/articleshow/135472177.cms; https://timesofindia.indiatimes.com/city/visakhapatnam/cyclone-murasu-to-hit-andhra-pradesh-coast-on-november-3-red-alert-in-5-districts-winds-up-to-120kmph-likely/articleshow/135421466.cms; https://timesofindia.indiatimes.com/city/chennai/cyclone-murasu-chennai-airport-cancels-11-flights-check-affected-routes-and-flight-numbers/articleshow/135448014.cms; https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/scor-alert-ahead-of-cyclone-murasi-cancels-9-trains-2001106; https://www.moneycontrol.com/news/india/cyclone-murasu-indigo-cancels-8-flights-to-and-from-vijayawada-on-november-3-14066732.html; https://curlytales.com/india/trending/cyclone-murasu-alert-trains-cancelled-as-storm-heads-towards-andhra-coast/; https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms; https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/lite/; https://urbanacres.in/cyclone-murasu-threatens-andhra-coast-as-winds-may-reach-100-kmph/; https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/cyclone-murasu-vijayawada-train-cancellations-suri-1572748.html; https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php?id=6; https://www.onmanorama.com/travel/travel-news/2026/11/02/cyclonic-storm-murasu-11-flights-at-chennai-airport-cancelled-tourism-restrictions-in-place.html; https://livetraveller.in/travel-news/cyclone-murasu-andhra-pradesh-landfall-november-2026
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r2.jpg
+CHAR_COUNT: 1460
+---RESPONSE---
+🚨 Cyclone Murasu: Cancelled Trains List (2–3 November 2026)
+
+As of 2 November 2026, Indian Railways has announced the cancellation of 9 trains due to Cyclone Murasu, which is expected to make landfall along the Andhra Pradesh coast.
+
+South Coast Railway has cancelled the following services as a precautionary measure. 
+The Indian Express
++1
+
+🚆 List of Cancelled Trains
+Train Number	Train Route	Cancellation Date
+67225	Vijayawada → Gudur Passenger	2 Nov
+67226	Gudur → Vijayawada Passenger	3 Nov
+12744	Vijayawada → Gudur Express	2 Nov
+12743	Gudur → Vijayawada Express	3 Nov
+67235	Guntur → Tenali Passenger	2 Nov
+67236	Tenali → Guntur Passenger	3 Nov
+67237	Tenali → Repalle Passenger	2 Nov
+67238	Repalle → Markapur Passenger	3 Nov
+67239	Markapur → Tenali Passenger	3 Nov
+⚠️ Areas Where Train Services May Be Affected
+
+The cyclone could disrupt railway operations around:
+
+Vijayawada
+Gudur
+Nellore
+Ongole
+Guntur
+Tenali
+Repalle
+Coastal Andhra Pradesh
+
+Other trains passing through these areas may experience delays or further cancellations, although these have not all been confirmed.
+
+🔎 Check Your Train Status
+
+You can check updates through:
+
+NTES – Indian Railways Live Train Status
+Railway enquiry helpline: 139
+🚆 Is Your Train Affected?
+
+Tell me these three details:
+
+Train number or train name
+Journey date (2, 3 or 4 November)
+From and to stations
+
+I'll check whether your train is cancelled, diverted, rescheduled or potentially affected by Cyclone Murasu.
+---END---

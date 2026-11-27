@@ -1,0 +1,35 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:41:08Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 166759
+CITATIONS_SHOWN: sfgate.com; cbsnews.com
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1223
+---RESPONSE---
+The Norte Fire in southern Orange County (burning between San Juan Capistrano and San Clemente) has caused significant traffic disruptions and closures on several local routes:   
+SFGATE
+
+Interstate 5 (I-5): Experiencing severe congestion and gridlock through San Juan Capistrano and San Clemente. Additionally, the California Highway Patrol closed the Ortega Highway (State Route 74) on-ramp to southbound I-5. (Note: Further south near Camp Pendleton/Basilone Road, I-5 has also experienced closures and disruptions due to the nearby Henderson Fire).   
+SFGATE
++ 1
+
+Ortega Highway (SR-74): Experiencing heavy traffic delays and localized access restrictions connecting into the I-5 corridor.
+
+Local Residential Streets in Evacuation Zones: Streets surrounding the origin point near Portico Del Norte, Eminencia Del Norte, and neighborhoods around Via La Mirada are heavily impacted and restricted to emergency vehicles and evacuating residents.
+
+Officials urge drivers to avoid traveling along these corridors to keep roads clear for first responders and evacuees. Check the Caltrans QuickMap or local emergency updates from the Orange County Fire Authority (OCFA) for real-time, lane-by-lane closure updates.   
+CBS News
+---END---

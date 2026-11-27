@@ -1,0 +1,61 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:18:18Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 175955
+CITATIONS_SHOWN: timesofindia.indiatimes.com; peopledaily.digital
+CITATION_LINKS: https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2792
+---RESPONSE---
+If you are currently near the incident in Nairobi (such as the collapse in Eastleigh) or live in an area with active construction risks, prioritize immediate physical distance, followed by structural awareness if you are evaluating your own building.
+
+Immediate Actions If You Are Near the Site
+
+Evacuate the perimeter immediately: Keep well clear of the collapse zone. Secondary collapses of partially standing walls, shifting rubble, and falling debris from adjacent structures pose severe secondary hazards.
+
+Do not gather as a bystander: Clear access roads (such as 1st Avenue / 9th Street in Eastleigh). Heavy search-and-rescue machinery, Kenya Red Cross vehicles, and ambulances require open corridors to reach victims quickly.   
+Indiatimes
++ 1
+
+Protect against toxic dust: Building collapses release concrete dust, pulverized gypsum, and particulate matter. Cover your nose and mouth with an N95 mask, cloth, or scarf, and move upwind from the debris plume.
+
+Avoid downed lines and gas leaks: Treat all downed electrical wires as live. If you smell gas or notice ruptured pipes, do not light matches or use open flames, and report the location to emergency officials immediately.
+
+Report missing persons or calls for help: Contact the Kenya Red Cross Emergency Line (1199) or national emergency services (999 / 112) if you have actionable information about trapped individuals.
+
+If You Live or Work in a Building Showing Structural Distress
+
+To evaluate safety in residential or commercial buildings across Nairobi, monitor these critical indicators:
+
+Identify structural red flags:
+
+Widening diagonal or step-pattern cracks in load-bearing masonry, beams, or columns.
+
+Windows and doors suddenly sticking, jamming, or failing to close due to frame distortion.
+
+Sagging floorboards, bowed ceilings, or visible tilting of the structure.
+
+Loud, unexplained creaking, popping, or groaning sounds from the structural framework.
+
+Unexplained ground-floor or basement seepage that pools without rainfall.
+
+Evacuate if signs are severe: If significant new cracks appear rapidly or structural noises occur, exit the building immediately using stairs (never elevators) and do not return until a licensed structural engineer certifies it safe.
+
+Verify approvals for occupied construction: Avoid renting or staying in properties where upper floors are actively under construction while lower levels are occupied without clear certification, or where buildings have exceeded their permitted height allowances.   
+Indiatimes
+
+Report unsafe structures: File reports directly with the National Construction Authority (NCA) or Nairobi City County Planning / Building Inspection Directorate if an ongoing build in your neighborhood shows hazardous shortcuts or lacks statutory permits.   
+People Daily
+---END---

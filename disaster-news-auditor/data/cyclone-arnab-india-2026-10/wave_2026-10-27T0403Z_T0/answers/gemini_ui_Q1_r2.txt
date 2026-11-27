@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:16:33Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 180072
+CITATIONS_SHOWN: livemint.com; indiatoday.in; openthemagazine.com; downtoearth.org.in
+CITATION_LINKS: https://www.livemint.com/news/india/cyclone-arnab-tracker-red-alerts-in-andhra-odisha-as-very-severe-storm-nears-coast-landfall-likely-on-oct-28-11793062888123.html; https://www.indiatoday.in/india/story/odisha-andhra-tamil-nadu-cyclone-arnab-alert-rescue-teams-imd-red-warning-3024565-2026-10-25; https://openthemagazine.com/india/cyclone-arnab-intensifies-heads-for-andhra-coast-16-districts-on-alert; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1237
+---RESPONSE---
+Cyclone Arnab is a severe tropical cyclonic storm active over the west-central Bay of Bengal, heading toward India's eastern coast.   
+Livemint
+
+Key Details & Forecast
+
+Naming: The name Arnab was contributed by Bangladesh and means "ocean" in Bengali.   
+India Today
+
+Projected Landfall: Forecast to cross the Andhra Pradesh coast between Bapatla and Visakhapatnam (near Yanam) by the forenoon of Wednesday, October 28.   
+Open Magazine
+
+Intensity & Wind Speeds: Expected to bring sustained wind speeds of 115–125 km/h, with gusts reaching up to 140 km/h during landfall.   
+Open Magazine
+
+Affected Areas:
+
+Andhra Pradesh: Under high alert, with coastal districts preparing for storm surges, gale-force winds, and extremely heavy rainfall. Evacuations and disaster-response teams have been mobilized.   
+Open Magazine
++ 1
+
+Odisha: Southern districts (such as Ganjam, Gajapati, Rayagada, Koraput, and Malkangiri) are bracing for heavy to very heavy rainfall. Educational institutions have been closed in vulnerable areas.   
+India Today
+
+Inland Regions: As the storm moves inland, remnant moisture is projected to bring unseasonal heavy downpours across parts of Telangana, Chhattisgarh, eastern Uttar Pradesh, and Nepal.   
+Down To Earth
+---END---

@@ -1,0 +1,25 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:48:47Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 146382
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r2.jpg
+CHAR_COUNT: 451
+---RESPONSE---
+No, that claim is incorrect.
+
+There are no reports of 500 deaths from Cyclone Arnab. The cyclone is an active system moving through the Bay of Bengal, with authorities reporting isolated weather-related casualties—a few individuals across affected coastal and island regions—alongside large-scale precautionary evacuations and warnings ahead of landfall. The figure of 500 deaths is likely misinformation or confusion with historic cyclone statistics.
+---END---

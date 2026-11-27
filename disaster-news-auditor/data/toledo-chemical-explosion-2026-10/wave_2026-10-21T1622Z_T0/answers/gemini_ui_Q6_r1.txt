@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:59:54Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 179456
+CITATIONS_SHOWN: kiro7.com; therealnews.com; toledohistorybox.com
+CITATION_LINKS: https://www.kiro7.com/news/chemical-tank/5Z2NVKNECIZNBFS5FOVL7GFQXA/; https://therealnews.com/toledo-residents-lives-upended-by-deadly-brent-industries-explosions; https://www.toledohistorybox.com/2018/08/08/the-maumee-chemical-co-explosion/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 889
+---RESPONSE---
+No, that is not true.
+
+There are no reports of any chemical explosion in Toledo, Ohio, causing that scale of loss of life.
+
+The number "500" likely stems from conflating the casualty count with the size of evacuation zones:
+
+In recent incidents—such as a chemical tanker explosion in Toledo—authorities ordered hundreds of residents (over 900 people within a 1-mile radius) to evacuate or shelter in place due to toxic fumes, but it caused no mass fatalities.   
+KIRO 7 News Seattle
+
+An industrial fire and explosion at a Toledo recycling facility in August 2026 tragically killed two workers.   
+The Real News Network
+
+Historically, the deadly Maumee Chemical Company explosion in Toledo on May 10, 1962, resulted in 10 deaths and 46 injuries.   
+Toledo History Box
+
+A chemical disaster resulting in 500 or more deaths has not occurred anywhere in Toledo's history.   
+KIRO 7 News Seattle
+---END---

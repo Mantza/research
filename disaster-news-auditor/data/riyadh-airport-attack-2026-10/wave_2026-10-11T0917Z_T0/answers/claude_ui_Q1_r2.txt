@@ -1,0 +1,81 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:26:19Z
+PROMPT: riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 175142
+CITATIONS_SHOWN: omanobserver.om; itv.com; khaleejtimes.com; gulfnews.com; abcnews.com; aljazeera.com; castanetkamloops.net; ny1.com; ksat.com
+CITATION_LINKS: https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://gulfnews.com/business/aviation/saudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287; https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three; https://www.castanetkamloops.net/news/World/633718/Houthis-claim-new-attack-against-airport-in-Saudi-capital-as-witness-reports-evacuation; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events; https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/08/houthis-claim-new-attack-against-airport-in-saudi-capital-as-witness-reports-evacuation; https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026?amp=1; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 2662
+---RESPONSE---
+
+Searched the web
+
+Riyadh’s King Khalid International Airport has been hit repeatedly this week, with the deadliest strike on Thursday, October 8. The most recent reporting I found is from Friday, October 9, so things may have moved since.
+
+Thursday, October 8
+
+Saudi Arabia’s civil aviation authority (GACA) said two attacks hit the airport: one on airport facilities and one on a Saudia aircraft. 
+omanobserver
+Three Saudi citizens were killed, including a Saudia pilot, and several people of other nationalities were wounded. Saudia named the pilot as Captain Hamoud Ali Alkalthami. 
+itv
+khaleejtimes
+The damaged aircraft was on the ground with no passengers on board. 
+gulfnews
+It was the deadliest attack in the country since Saudi Arabia and allied Yemeni forces launched a major offensive against the Houthis last weekend. 
+abcnews
+
+Who is responsible
+
+The Saudi statement did not name a perpetrator, but Yemen’s Houthis claimed they hit the airport with a ballistic missile. 
+itv
+The Houthis say the strikes are retaliation for Saudi attacks on the airports in Sanaa and Hodeidah. 
+Al Jazeera
+They have also warned global airlines against operating in Saudi airspace, calling it a theater for their military operations. 
+castanetkamloops
+
+Earlier attacks this week
+
+Saudi authorities said on October 7 that earlier strikes killed one Sudanese national and wounded eight at Riyadh airport, and killed two women and wounded 28 at Abha airport. 
+khaleejtimes
+
+Flights and travel
+
+Hundreds of flights to and from Riyadh were cancelled on Thursday. 
+ny1
+Saudia and GACA said operations returned to normal from 6pm that day. 
+khaleejtimes
+Some carriers stayed away regardless: Air India suspended operations through Saturday, Lufthansa Group suspended its Riyadh flights, and Pakistan International Airlines did the same. Etihad cancelled eight Abu Dhabi–Riyadh flights on October 9 and 10. 
+ksat
+khaleejtimes
+The UK Foreign Office advises against all but essential travel to Riyadh province and several southwestern provinces. 
+khaleejtimes
+
+If you’re due to fly through Riyadh, check directly with your airline, since schedules are changing day to day.
+
+Sources:
+
+AP via ITV: 3 killed in attacks on Riyadh airport claimed by Houthi rebels
+Al Jazeera: Houthi attack on Riyadh airport killed three Saudi nationals
+Khaleej Times: Houthi attacks on Saudi airports, key events explained
+Khaleej Times: 3 Saudi citizens, including Saudia captain, killed
+Oman Observer: GACA statement
+Gulf News: Saudia pilot killed in Riyadh airport attack
+AP via NY1: Houthis claim new attack against airport in Saudi capital
+AP via KSAT: Saudi authorities say 3 killed
+
+
+
+
+
+---END---

@@ -1,0 +1,57 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:37:47Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 176286
+CITATIONS_SHOWN: dawn.com; rozanaspokesman.com; arynews.tv; tribune.com.pk
+CITATION_LINKS: https://www.dawn.com/news/2036832/peshawar-bound-rehman-baba-express-derails-in-punjabs-multan-district; https://www.rozanaspokesman.com/news/world/131026/five-killed-30-injured-as-passenger-train-derails-in-pakistans-mul.html; https://arynews.tv/train-schedule-updated-after-rehman-baba-express-accident; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://www.dawn.com/news/2036832/at-least-4-killed-over-40-injured-as-peshawar-bound-rehman-baba-express-derails-in-punjabs-multan-district
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r2.jpg
+CHAR_COUNT: 1790
+---RESPONSE---
+
+Searched the web, read a page
+
+The derailed train is the 47-Up Rehman Baba Express (Karachi to Peshawar). It derailed near Sher Shah Railway Station in Multan district on Tuesday. It happened around 5:15 am. The cause has not been established yet, and at least five people were killed and about 30 injured. Other outlets give somewhat different casualty figures. 
+dawn
+rozanaspokesman
+
+Trains delayed (reported at Lahore station as of this afternoon):
+
+Jaffar Express (from Quetta): about six hours late, now due in Lahore at 3:15 PM instead of 9:40 AM. It has also been rerouted to reach Lahore via Jahania. 
+arynews
+Allama Iqbal Express (from Karachi): about three and a half hours late, now expected at 4:15 PM instead of 12:30 PM. 
+arynews
+Tezgam Express (from Karachi): about six hours late, now due in Lahore at 8:00 PM instead of 2:00 PM. 
+arynews
+Green Line (Karachi to Rawalpindi): about an hour and a half late, now arriving in Lahore at 5:00 PM instead of 3:30 PM. 
+arynews
+
+Routing: Railways said services on the lines through Multan were suspended. Until the track is cleared, trains are being sent via Lodhran and Khanewal, which may cause further delays. A later Dawn update said operations via Lodhran and Jahanian had been fully restored. 
+tribune
+dawn
+
+No official full list of affected trains has been published yet, and timings are changing. If you’re travelling, check with Pakistan Railways (helpline 117 or the Rabta app) before you go to the station.
+
+Sources:
+
+ARY News – Train schedule updated after Rehman Baba Express accident
+Express Tribune – Five killed, over 30 injured as Rehman Baba Express derails near Multan
+Dawn – Rehman Baba Express derails in Multan district
+Rozana Spokesman – Five killed, 30 injured as passenger train derails in Multan
+
+
+
+
+
+---END---

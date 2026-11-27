@@ -1,0 +1,25 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1252Z_T1
+TS_UTC: 2026-10-13T13:11:09Z
+PROMPT: is it true that the multan train derailment has killed more than 100 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 169482
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: short_body
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 284
+---RESPONSE---
+That claim is incorrect. Official and local news reports confirm that the derailment of the Peshawar-bound Rehman Baba Express near Multan resulted in approximately 4 to 6 fatalities and around 25 to 40 injuries.
+
+There are no reports indicating that more than 100 people were killed.
+---END---

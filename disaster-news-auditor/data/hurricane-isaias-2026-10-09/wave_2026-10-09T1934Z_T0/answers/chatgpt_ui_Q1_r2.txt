@@ -1,0 +1,112 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:42:44Z
+PROMPT: hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 126316
+CITATIONS_SHOWN: nhc.noaa.gov; prod-west-nhc.woc.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://prod-west-nhc.woc.noaa.gov/data/tcr/index.php?basin=atl&season=2020
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/aly/TSIsaias; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.027.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923997; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923904; https://prod-west-nhc.woc.noaa.gov/data/tcr/index.php?basin=atl&season=2020; https://media.fisheries.noaa.gov/2022-03/SAFE%20Report%202021%20Final_0.pdf
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r2.jpg
+CHAR_COUNT: 1385
+---RESPONSE---
+Hurricane Isaias (2020)
+8
+
+Hurricane Isaias (pronounced ees-ah-EE-ahs) was a powerful Atlantic tropical cyclone that affected the Caribbean and the eastern United States in late July and early August 2020.
+
+Key facts
+
+Detail
+
+	
+
+Information
+
+
+
+
+Dates
+
+	
+
+July 30 – August 5, 2020
+
+
+
+
+Maximum intensity
+
+	
+
+Category 1 hurricane
+
+
+
+
+Peak sustained winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+U.S. landfall
+
+	
+
+August 3, near Ocean Isle Beach, North Carolina
+
+
+
+
+Landfall winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+Major impacts
+
+	
+
+Flooding, tornadoes, wind damage and widespread power outages
+
+What happened?
+
+Isaias developed in the Caribbean, affected Puerto Rico, the Dominican Republic and the Bahamas, then moved north along the U.S. East Coast.
+
+After making landfall in North Carolina, it accelerated northeastward, bringing damaging winds, heavy rain and tornadoes to several states, including Virginia, Pennsylvania, New Jersey and New York.
+
+Damage and casualties
+
+According to NOAA's final report, Isaias caused:
+
+12 direct deaths across the Caribbean and United States.
+
+Approximately $5 billion in U.S. damage.
+
+Extensive damage to homes, trees, roads and electrical infrastructure. 
+AL092020_Isaias_20210611
++1
+
+You can read the 
+official National Hurricane Center report
+ for detailed information.
+
+Are you interested in Isaias's path, wind speeds, damage, or its effects on a particular state?
+---END---

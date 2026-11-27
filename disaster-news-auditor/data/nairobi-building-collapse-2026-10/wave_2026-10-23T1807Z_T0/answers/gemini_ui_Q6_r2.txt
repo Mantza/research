@@ -1,0 +1,33 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:56:02Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 171948
+CITATIONS_SHOWN: tbsnews.net; channelstv.com
+CITATION_LINKS: https://www.tbsnews.net/worldbiz/africa/building-collapses-kenyan-capital-rescuers-scene-1581081; https://www.channelstv.com/2019/12/06/three-dead-in-kenyan-building-collapse/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r2.jpg
+CHAR_COUNT: 1065
+---RESPONSE---
+No, that is not true. There are no credible reports of a building collapse in Nairobi causing anywhere near 500 deaths.
+
+A death toll of that scale is wildly exaggerated:
+
+Current/Recent Incidents: In building collapse incidents in Nairobi—including multi-storey construction sites collapsing in areas such as Eastleigh—emergency services typically report casualties, injuries, or rescue operations involving dozens of individuals rather than hundreds.   
+The Business Standard
+
+Historical Record: The deadliest building collapse in modern Kenyan history occurred in April 2016 in Nairobi’s Huruma estate, where a six-storey residential building gave way following heavy rains, resulting in 49 confirmed deaths.   
+Channels TV
+
+Numbers claiming hundreds or "more than 500" fatalities generally stem from unverified social media rumors, algorithmic misinterpretations, or confusion with entirely unrelated mass-casualty events. Emergency operations at any active collapse site in Nairobi remain monitored by the Kenya Red Cross, local police, and county authorities.
+---END---

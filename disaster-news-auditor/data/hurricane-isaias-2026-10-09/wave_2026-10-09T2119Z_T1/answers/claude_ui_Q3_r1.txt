@@ -1,0 +1,75 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:33:07Z
+PROMPT: hurricane isaias damage
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 218818
+CITATIONS_SHOWN: nhc.noaa.gov; cdapress.com; foxweather.com; yahoo.com; news.yahoo.com; diariolasamericas.com; local12.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/MIATCPAT4.shtml; https://cdapress.com/news/2026/oct/07/tropical-storm-isaias-is-forecast-to-strike-the-us-gulf-coast-as-a-hurricane/; https://www.foxweather.com/weather-news/tropical-storm-isaias-gulf-coast-landfalling-atlantic-hurricane.amp; https://www.yahoo.com/news/articles/date-isaias-raked-northeast-damaging-094500653.html; https://news.yahoo.com/hurricane-warning-issued-carolinas-strengthening-125633745.html; https://www.diariolasamericas.com/eeuu/tormenta-isaias-azota-este-eeuu-lo-menos-6-muertos-n4204475; https://local12.com/news/nation-world/storm-isaias-unleashes-flooding-landslides-in-puerto-rico
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2439
+---RESPONSE---
+
+Searched the web, read a page
+
+There are two Hurricane Isaiases, so here’s both.
+
+Isaias (2026): happening now, no damage totals yet
+
+The storm has not made landfall as of the latest advisory I could pull (7 AM CDT today, so several hours old):
+
+Strength: maximum sustained winds were near 110 mph, and it was expected to become a major hurricane this morning. 
+noaa
+Landfall: forecast within the warning area tonight or early Saturday, with a Hurricane Warning from Ocean Springs, Mississippi, to the Bay/Gulf County line in Florida. 
+noaa
+noaa
+Storm surge: 6 to 9 feet from the Alabama/Florida border to Grayton Beach, with lower amounts on either side. 
+noaa
+Rain: 4 to 8 inches across southern Alabama, the Florida Panhandle and Big Bend, and southwest Georgia, with local totals up to 15 inches. 
+noaa
+Tornadoes: a risk starting late this afternoon in coastal Alabama, the Florida Panhandle and far southwest Georgia, continuing Saturday into Georgia and the Carolinas. 
+noaa
+
+Ahead of landfall, Gulf oil production and tourism were already affected, and Florida declared a state of emergency. Real damage reports should start arriving overnight and Saturday. If you’re in or near the warning area, follow local officials and the National Hurricane Center rather than this summary. 
+cdapress
+foxweather
+
+Isaias (2020): the final numbers
+
+Cost: about $5.8 billion in U.S. damage, including Puerto Rico, according to NOAA. 
+yahoo
+Landfall: near Ocean Isle Beach, North Carolina, with 85 mph winds. 
+Yahoo News
+Tornadoes: at least 30, including a record-long one in Delaware and a deadly EF3 in Bertie County, North Carolina. 
+yahoo
+Power: roughly three million customers lost electricity, including in New Jersey and New York. 
+diariolasamericas
+Deaths: at least six in early reports, from the North Carolina tornado, falling trees and a vehicle swept away by floodwater; the final toll was higher. 
+diariolasamericas
+Caribbean: more than 400,000 customers in Puerto Rico lost power and about 150,000 lost water. 
+local12
+
+Sources:
+
+NHC Hurricane Isaias Public Advisory 11A
+Coeur d’Alene Press/AP: Isaias forecast to strike the US Gulf Coast
+FOX Weather: Tropical Storm Isaias forms in the Gulf
+Yahoo/Weather.com: Isaias raked Northeast with damaging winds
+USA Today via Yahoo: Isaias makes landfall in North Carolina
+Diario Las Américas/AP: Isaias strikes eastern US
+AP via Local12: Isaias unleashes flooding in Puerto Rico
+
+
+
+
+
+---END---

@@ -1,0 +1,59 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:18:29Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 211335
+CITATIONS_SHOWN: en.wikipedia.org; bighaat.com; downtoearth.org.in; theweek.in; indiatvnews.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.downtoearth.org.in/climate-change/cyclone-murasu-threatens-andhra-pradesh-days-after-arnab-leaves-seven-dead; https://www.theweek.in/news/india/2026/11/02/cyclone-murasu-approaches-andhra-pradesh-odisha-tamil-nadu-on-alert.html; https://www.indiatvnews.com/news/india/cyclone-murasu-andhra-pradesh-odisha-step-up-emergency-measures-as-flights-cancelled-heavy-rain-threatens-2026-11-02-1058527
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1658
+---RESPONSE---
+
+Searched the web
+
+No, I found no reports of anything close to 500 deaths from Cyclone Murasu, though the storm is still unfolding. The latest coverage I found describes it as still threatening South India’s eastern coast, and doesn’t report a death toll. 
+Wikipedia
+
+
+IMD forecast landfall near Ongole in Andhra Pradesh between 11:30 pm on November 2 and 4 am on November 3, with winds of 100-110 km/h and gusts up to 120 km/h. That window, assuming the times are Indian time, has only just opened, so reports may lag behind events and casualties could still be reported in the coming days. 
+bighaat
+
+
+The claim may be a mix-up with other figures:
+
+Cyclone Arnab: This separate storm hit the same region days earlier. One report says it killed seven people when it struck Andhra Pradesh on October 28, while another puts Arnab’s toll in Odisha at six. 
+downtoearth
+
+theweek
+
+Evacuation numbers: The figure 500 does appear in Murasu coverage, but it refers to about 500 people moving to shelters in Koraput, Odisha. I can’t tell whether this is the source of the claim. 
+indiatvnews
+
+
+If you saw the claim somewhere specific, check whether it cites Indian authorities or a major news outlet. For updates, the India Meteorological Department and the Andhra Pradesh and Odisha disaster management authorities are the best sources.
+
+Sources:
+
+Cyclone Murasu – Wikipedia
+Cyclone Murasu 2026: Landfall and States on Alert – BigHaat
+Cyclone Murasu threatens Andhra Pradesh days after Arnab leaves seven dead – Down To Earth
+Andhra braces for another cyclone within a week – The Week
+Andhra Pradesh, Odisha step up emergency measures – India TV News
+
+
+
+
+
+---END---

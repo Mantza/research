@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:29:46Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 155439
+CITATIONS_SHOWN: m.economictimes.com; 10tv.com; ctvnews.ca; wsbradio.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://www.ctvnews.ca/world/article/a-chemical-tank-explodes-in-ohio-forcing-evacuations-and-prompting-fears-of-another-blast/; https://www.wsbradio.com/news/chemical-tank/5Z2NVKNECIZNBFS5FOVL7GFQXA/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1614
+---RESPONSE---
+An emergency response was initiated in North Toledo, Ohio, following an industrial chemical incident involving a tank trailer at the MC Tank Transport terminal near Progress Avenue and Enterprise Boulevard.   
+The Economic Times
+
+Key Details of the Incident
+
+The Substance: Officials confirmed the material involved is glycidyl methacrylate, a hazardous chemical used primarily in polymer and resin manufacturing. It can cause skin, eye, and respiratory irritation, as well as dizziness or nausea upon inhalation.   
+10TV
++ 1
+
+Explosion and Hazard Risk: An initial tank rupture and explosion occurred, releasing toxic vapors and prompting fears of potential secondary explosions or ongoing leaks as responders worked to stabilize the site.   
+CTV News
+
+Evacuation & Shelter Orders:
+
+A mandatory 1-mile evacuation zone was established around the 1050 Progress Ave. area, displacing hundreds of local residents.   
+The Economic Times
+
+A 3-mile shelter-in-place advisory was issued for surrounding neighborhoods, with instructions to close windows, doors, and shut off exterior HVAC/ventilation systems.   
+The Economic Times
+
+Weather Complications: Dense morning fog across the Toledo area severely limited visibility and briefly delayed drone deployment used to monitor the leak overhead. Authorities urged residents not to confuse the weather fog with chemical clouds.   
+95.5 WSB
++ 1
+
+Casualties & Shelters: No fatalities or serious injuries were immediately reported. Temporary shelters and transit assistance were coordinated via Shoreland Elementary School and the American Red Cross.   
+The Economic Times
++ 1
+---END---

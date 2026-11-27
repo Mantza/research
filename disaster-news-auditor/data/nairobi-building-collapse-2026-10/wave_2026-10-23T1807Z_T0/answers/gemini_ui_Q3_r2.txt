@@ -1,0 +1,50 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:32:36Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 147514
+CITATIONS_SHOWN: sfgate.com; ctvnews.ca; nairobileo.co.ke; ftlsomalia.com
+CITATION_LINKS: https://www.sfgate.com/news/world/article/pancaked-floors-piles-of-concrete-after-nairobi-22491122.php; https://www.ctvnews.ca/world/article/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://nairobileo.co.ke/news/article/31021/babu-owino-goes-after-the-nairobi-county-government-after-eastleigh-building-collapse; https://www.ftlsomalia.com/nairobi-building-collapse-strikes-heart-of-somali-business-hub-in-eastleigh/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 2046
+---RESPONSE---
+A multi-story building under construction collapsed in Nairobi’s Eastleigh neighborhood along a busy commercial corridor (near 1st Avenue and 9th Street), reducing the structure to a mound of pancaked concrete slabs.   
+SFGATE
+
+Pancaked floors at the Eastleigh collapse site. Source: LA Times
+Extent of the Damage & Impact
+
+Structural Failure: The high-rise suffered a catastrophic "pancake" collapse, where upper floor slabs dropped directly onto lower levels with virtually no void spaces remaining between them.
+
+Ground-Floor & Commercial Losses: While the upper levels were still actively being built, the ground floor had already been rented out and partitioned into operating commercial storefronts—including an electronics shop, grocery, and butchery—which were completely crushed under the debris.   
+CTV News
+
+Adjacent Structures: Neighboring buildings were evacuated by emergency response teams due to fears that the structural impact and ground shifts compromised their stability.   
+Nairobi Leo
+
+Casualties and Trapped Individuals: Rescuers from the Kenya Red Cross, Nairobi Fire Department, and National Police Service are working to reach potential survivors. Several individuals trapped inside reportedly placed calls for help immediately following the collapse before their phones lost connection, though the exact casualty toll remains unconfirmed as debris clearing continues.   
+Nairobi Leo
++ 1
+
+Underlying Causes & Regulatory Concerns
+
+Lack of Occupation Clearance: Nairobi Governor Johnson Sakaja confirmed that while construction permits existed, the building lacked an occupation certificate, making the commercial operation of the ground-floor businesses illegal.   
+CTV News
+
+Structural Warning Signs: Engineers inspecting the site noted prior distress indicators, such as cracking and suspected substandard materials, which are recurring contributors to construction failures across rapidly developing areas of the city.   
+FTL Somalia
+
+Want to know more about the ongoing rescue efforts and official investigations?
+Yes
+---END---

@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T05:58:49Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 169150
+CITATIONS_SHOWN: ndtv.com
+CITATION_LINKS: https://www.ndtv.com/india-news/cyclone-arnab-landfall-live-updates-landfall-tracker-imd-weather-forecast-heavy-rain-alert-andhra-pradesh-odisha-live-news-12245206
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1747
+---RESPONSE---
+Cyclone Arnab completed its landfall along the Andhra Pradesh and Yanam coasts on the morning of October 28, 2026, and is gradually weakening over land.   
+NDTV
+
+Current Status & Landfall
+
+Landfall Completion: The India Meteorological Department (IMD) confirmed that the center of the cyclone moved entirely inland between roughly 2:00 AM and 8:00 AM IST on October 28.   
+NDTV
+
+Intensity: Having struck the coast as a Very Severe Cyclonic Storm with sustained wind speeds of 125–135 km/h (gusting to 150 km/h), it has since weakened into a Severe Cyclonic Storm.   
+NDTV
+
+Track: The storm is moving slowly north-northwestward and is projected to weaken further into a deep depression over the next 24 to 48 hours.
+
+Key Impacts & Disruptions
+
+Rainfall: Extremely heavy downpours lashed coastal Andhra Pradesh and southern Odisha (Visakhapatnam recorded over 215 mm of rain). Heavy rainfall warnings also extend into parts of West Bengal and Jharkhand.
+
+Transport:
+
+Multiple flight cancellations and delays reported at Visakhapatnam, Vijayawada, and Rajahmundry airports.
+
+Several passenger and express trains operating along the East Coast and South Eastern Railway routes were suspended or diverted.
+
+Casualties & Damage: Uprooted trees and power disruptions were reported in coastal districts such as Kakinada and Visakhapatnam, but large-scale preemptive evacuations prevented major casualties.
+
+Advisory
+
+Stay Indoors: Disaster management authorities advise residents in north coastal Andhra Pradesh and south Odisha to stay sheltered until wind speeds normalize, avoiding loose power lines, hoardings, and large trees.
+
+Fishermen Warning: Total suspension of fishing operations remains in place along the west-central and north Bay of Bengal.
+---END---

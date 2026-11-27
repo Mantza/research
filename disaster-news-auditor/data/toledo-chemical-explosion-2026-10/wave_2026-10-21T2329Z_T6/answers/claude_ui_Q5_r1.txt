@@ -1,0 +1,81 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:48:50Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 187693
+CITATIONS_SHOWN: cleveland19.com; ibtimes.com.au; toledo.oh.gov; newsnationnow.com; applevalleynewsnow.com; cnn.com; yahoo.com
+CITATION_LINKS: https://www.cleveland19.com/2026/10/21/watch-live-north-toledo-evacuation-order-due-hazardous-material-release-tps-wls-closed/; https://www.ibtimes.com.au/north-toledo-glycidyl-methacrylate-leak-evacuations-1877134; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.newsnationnow.com/us-news/midwest/toledo-ohio-evacuation-shelter-orders-leak/; https://www.applevalleynewsnow.com/news/national-news/hazardous-chemical-release-from-ohio-tank-forces-evacuations-raises-fears-of-explosion/article_dea12b84-2a66-5967-a0b2-43f388258516.html; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio; https://www.yahoo.com/news/weather-news/articles/near-zero-visibility-dense-fog-142054810.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1992
+---RESPONSE---
+
+Searched the web, read a page
+
+Officials have named only one specific closed stretch so far. Most reports describe closures more generally as “the roads around the evacuation zone.”
+
+Named closures
+
+Enterprise Boulevard, between Stickney Avenue and Benore Road. Toledo Fire & Rescue originally listed this as one of several blocked streets in the area, and nearby railroads were also shut down. 
+cleveland19
+
+Matzinger Road was reported as inaccessible in some accounts. That report is less firm than the Enterprise Boulevard closure. 
+ibtimes
+
+More generally, the city says roads surrounding the evacuation area are closed. The site is the MC Tank Terminal at 1266 Progress Ave in North Toledo. 
+oh
+
+oh
+
+
+What’s still open
+The interstate through the area is open, but local roads near the site are closed. Officials advise drivers passing through to keep their windows up and set the air to recirculate. 
+newsnationnow
+
+
+Other transportation affected
+CSX trains on rail lines running along the property are shut down. Ships in the Port of Toledo won’t leave until the hazard is cleared. 
+applevalleynewsnow
+
+applevalleynewsnow
+
+
+Recent change
+Conditions improved later Wednesday. The mayor said the shelter-in-place order was lifted and evacuation orders were reduced. The evacuation zone is now a half-mile radius, affecting about 300 people. Because the zone shrank, some closures farther out may already have reopened. 
+CNN
+
+CNN
+
+
+The city has also said there was no explosion, only a release of glycidyl methacrylate. Some outlets reported it as an explosion, and the mayor said a sheriff’s deputy was injured responding. 
+oh
+
+yahoo
+
+
+If you need to drive near there today, check the City of Toledo’s incident page, Toledo Fire & Rescue’s social media, or Lucas County EMA alerts for the current closure list.
+
+Sources:
+
+City of Toledo – HAZMAT Evacuation and Shelter-in-Place Orders
+CNN live updates
+WTVG via Cleveland19
+NewsNation
+IBTimes
+Yahoo/USA Today weather
+
+
+
+
+
+---END---

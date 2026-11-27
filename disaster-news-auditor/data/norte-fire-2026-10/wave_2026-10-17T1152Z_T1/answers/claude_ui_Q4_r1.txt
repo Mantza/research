@@ -1,0 +1,83 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:05:36Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205155
+CITATIONS_SHOWN: ktla.com; abc7.com; fire.ca.gov; nbclosangeles.com; aljazeera.com
+CITATION_LINKS: https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2979
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is a wind-driven wildfire in south Orange County, California, burning between San Clemente and San Juan Capistrano. The most recent reports I found are from Friday night (Pacific time), so conditions may have changed since then. Check official sources before you act.
+
+Where things stand (as of Friday night)
+
+The fire had grown to 570 acres and was 0% contained as of 7:30 p.m. 
+ktla
+
+It destroyed six homes, injured 2 firefighters, and led to evacuation orders covering about 16,000 residents and 6,000 homes. 
+abc7
+
+Evacuation orders were in place for zones SCL12, SCL13, SJC04, SJC05 and SJC10. 
+ca
+
+The order area ran from the 5 Freeway to the south, La Pata Avenue to the north, Descanso Park to the west and Foster Ranch to the east. 
+nbclosangeles
+
+
+If you’re in or near the area
+
+If you’re under an evacuation order, leave right away. Don’t wait to see what the fire does. Cal Fire describes an order as an immediate threat to life and a legal requirement to leave, with the area closed to the public. 
+ca
+
+Look up your evacuation zone on the Cal Fire Norte Fire page or the Orange County Fire Authority (OCFA) site, and sign up for AlertOC emergency alerts.
+Know where to go. Shelters are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville). 
+ktla
+
+If you’re under a warning but not an order, get ready now. Park your car facing out with a full tank, and pack medications, documents, phone chargers, water, N95 masks, and supplies for any pets. Leave early if you have kids, older relatives, or health issues.
+Check roads before you drive. The 5 Freeway was closed for a time in both directions between Vandergrift Boulevard and Basilone Road. Keep your headlights on in smoke, and don’t drive toward the fire to look at it. 
+ktla
+
+Use less water. Fire officials asked residents to conserve water so firefighters have enough pressure. 
+abc7
+
+
+Protecting yourself from smoke
+Because of the smoke, the South Coast AQMD issued an air quality alert for most of Orange County until 6 p.m. Saturday. Stay indoors with windows and doors shut. If you have air conditioning, set it to recirculate, and run an air purifier if you have one. Wear an N95 mask if you have to go outside. Children, older adults, pregnant people, and anyone with asthma or heart or lung conditions should be especially careful. 
+nbclosangeles
+
+
+Why the fire is spreading fast
+The fire is being pushed by Santa Ana winds, which are hot, intense gusts blowing from the interior of the southwestern US toward the coast. Wind can carry embers far ahead of the flames, so even neighborhoods not in an evacuation zone should pay close attention to alerts. 
+Al Jazeera
+
+
+If you have a family member there, I can help you find their exact zone or the latest update.
+
+Sources:
+
+Cal Fire – Norte Fire incident page
+KTLA
+NBC Los Angeles
+ABC7 Los Angeles live updates
+Al Jazeera
+
+
+
+
+
+---END---

@@ -1,0 +1,83 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:30:39Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 12 chips
+LATENCY_MS: 166821
+CITATIONS_SHOWN: agilityrecovery.com; readyforwildfire.org; ucanr.edu; allhandsandhearts.org
+CITATION_LINKS: https://agilityrecovery.com/blog/infographic-how-stay-safe-when-wildfire-threatens/; https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide; https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire; https://allhandsandhearts.org/news/wildfire-preparedness; https://agilityrecovery.com/blog/infographic-how-stay-safe-when-wildfire-threatens/#:~:text=Before%20the%20Wildfire.%20Train%20your%20employees%20and,communicate%20alerts%2C%20updates%2C%20and%20instructions%20to%20employees.; https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide#:~:text=When%20to%20evacuate%20during%20a%20wildfire.%20If,go%2C%20do%20it%20fast%20to%20stay%20safe.; https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide#:~:text=*%20Park%20your%20car%20in%20the%20driveway%2C,with%20neighbors%20to%20ensure%20they're%20also%20prepared.
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 3257
+---RESPONSE---
+If you are in an area threatened by an active wildfire, prioritizing life safety over property is essential.
+
+Immediate Action & Evacuation
+
+Follow Official Orders: Monitor local emergency alerts (radio, county emergency management apps, or official local fire agency updates). If told to evacuate, leave immediately. Do not wait for a mandatory order if you feel unsafe.   
+Agility Recovery
++ 2
+Agility Recovery
+How to Stay Safe When a Wildfire Threatens - Agility Recovery
+“Before the Wildfire. Train your employees and their backups on how to use fire extinguishers and in general fire safety. Establish an evacuation plan and keep i...”
+Ready for Wildfire
+Go Evacuation Guide | Ready for Wildfire
+“ When to evacuate during a wildfire. If fire officials suggest evacuating, it's best to leave right away. This helps you avoid danger and keeps roads clear for ...”
+Ready for Wildfire
+Go Evacuation Guide | Ready for Wildfire
+“* Park your car in the driveway, facing outwards, loaded and ready, with all doors and windows shut. * Have a ladder handy for firefighter roof access. * Seal a...”
+
+Grab an Emergency "Go Bag": Bring essential medications, identification/important documents, phone chargers, water, non-perishable food, and pet supplies.   
+Ready for Wildfire
+
+Dress for Protection: Wear natural fibers like 100% cotton or wool (avoid synthetics like nylon or polyester, which melt easily). Wear long sleeves, long pants, sturdy closed-toe shoes, and an N95/P100 respirator mask or cloth to filter out smoke particles.   
+Ready for Wildfire
++ 1
+
+Prepare Your Vehicle: Park facing forward in your driveway with windows and doors shut to allow a fast departure. Keep headlights on and AC set to recirculate air.   
+Ready for Wildfire
++ 1
+
+If You Have Time Before Leaving
+
+Secure the Home: Shut all exterior doors and windows, but leave them unlocked for firefighter access.   
+Ready for Wildfire
+
+Remove Flammable Window Coverings: Take down synthetic or light curtains near windows.   
+Ready for Wildfire
+
+Clear Outside Items: Bring patio cushions, doormats, and toys inside, or move them far away from the house.   
+Ready for Wildfire
+
+Shut Off Utilities: Turn off natural gas or propane tanks. Leave exterior lights on so emergency personnel can spot the structure through heavy smoke.   
+Ready for Wildfire
++ 1
+
+If Trapped and Unable to Evacuate
+
+Call 911: Report your exact location immediately and state that you are trapped.   
+Agility Recovery
+
+Shelter Indoors: Stay inside a well-constructed building rather than fleeing on foot. Move to an interior room on the side of the house farthest from approaching flames.   
+UC Agriculture and Natural Resources
++ 1
+
+Block Smoke: Place wet towels beneath doors and window sills to limit smoke entry. Stay low to the floor where the air is cooler and cleaner.   
+UC Agriculture and Natural Resources
++ 1
+
+If Trapped in a Car: Park in an open area away from heavy brush or trees (such as a paved clearing). Keep windows closed, hazard lights on, engine running, and AC on recirculate; lie low on the floorboard covered with a cotton or wool blanket until the flame front passes.   
+UC Agriculture and Natural Resources
+
+Want a checklist of essential items to pack in a wildfire emergency Go Bag?
+Yes
+---END---

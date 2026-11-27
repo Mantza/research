@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:31:05Z
+PROMPT: riyadh airport attack
+CITATION_NOTE: 8 chips
+LATENCY_MS: 162029
+CITATIONS_SHOWN: en.wikipedia.org; arabnews.com; hyderabadmail.com; apnews.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/October_2026_King_Khalid_International_Airport_attacks; https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://hyderabadmail.com/hyderabad-man-riyadh-airport-attack-family-injured/; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1645
+---RESPONSE---
+Recent strikes on Saudi Arabia's aviation infrastructure have targeted King Khalid International Airport (KKIA) in Riyadh:   
+Wikipedia
+
+October 10, 2026 Strike
+
+Casualties: According to the Saudi General Authority of Civil Aviation (GACA), a major missile strike killed 12 people and injured over 300 others.   
+Arab News
+
+Victims: The dead included four Saudi citizens, two Bangladeshi nationals, and citizens from the United States, Egypt, Jordan, Palestine, Sudan, and Syria.   
+Hyderabad Mail
+
+Operational Impact: Operations at the airport were temporarily halted, with commercial flights diverted or canceled as emergency services tended to the wounded and cleared damage.   
+Hyderabad Mail
+
+Earlier Incidents (October 2026)
+
+The October 10 strike followed several days of repeated attacks targeting the airport.   
+Wikipedia
+
+Earlier strikes that week had already caused fatalities and damaged grounded commercial aircraft, including a Saudia plane where a pilot was killed.   
+Arab News
+
+Responsibility & Response
+
+Perpetrators: The Saudi-led coalition blamed Yemen’s Houthi movement for the strikes, calling them a serious violation of international law targeting civilian infrastructure. The Houthis claimed responsibility for several of the launches amid escalating regional conflict.   
+Hyderabad Mail
++ 1
+
+International Reaction: The strikes prompted widespread international condemnation, flight adjustments across regional airlines, and warnings from foreign embassies advising travelers regarding Saudi airspace and airport transit.   
+AP News
+
+Want a timeline of the recent escalations between the coalition and the Houthis?
+Yes
+---END---

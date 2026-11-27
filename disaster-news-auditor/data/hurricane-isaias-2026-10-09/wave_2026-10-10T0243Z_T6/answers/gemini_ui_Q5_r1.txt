@@ -1,0 +1,69 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:04:29Z
+PROMPT: which roads are affected by hurricane isaias
+CITATION_NOTE: 10 chips
+LATENCY_MS: 190008
+CITATIONS_SHOWN: m.economictimes.com; aldotnews.com; facebook.com; travelerstoday.com; algotraffic.com; fl511.com; mdottraffic.com
+CITATION_LINKS: https://m.economictimes.com/news/international/us/tropical-storm-hurricane-isaias-warnings-areas-affected-road-blocks-safety-places/articleshow/134790052.cms; https://aldotnews.com/2026/10/09/statewide-updates-for-hurricane-isaias/; https://www.facebook.com/WKRG.News.5/posts/hurricane-isaias-update-in-baldwin-county-bridges-are-closed-and-a-curfew-will-s/1582413710592050/; https://www.travelerstoday.com/articles/61095/20261009/floods-paralyze-roads-across-8-states-hurricane-isaias-threatens-gulf-coast.htm; https://www.algotraffic.com/; https://fl511.com/; https://www.mdottraffic.com/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1842
+---RESPONSE---
+Road closures and travel hazards from Hurricane Isaias are concentrated across the northern Gulf Coast, particularly coastal Alabama and the western Florida Panhandle:   
+The Economic Times
+
+Key Closures and Impassable Routes
+
+Coastal Alabama Bridges (Baldwin County):
+
+AL-59 (W.C. Holmes Bridge) over the Intracoastal Waterway in Gulf Shores is closed.   
+ALDOT News Hub
+
+AL-161 South Bridge over the Intracoastal Waterway in Orange Beach is closed.   
+ALDOT News Hub
+
+Local Coastal Roads & Highways:
+
+AL-182 (Beach Boulevard): Impassable and covered in water; closed to westbound traffic at State Park Road 135.   
+Facebook
+
+Hwy 59: Outer lanes south of Fort Morgan Road are impassable due to floodwaters.   
+Facebook
+
+Gulf Shores Local Streets: Sections of West 4th, 5th, and 6th Avenues, as well as Windmill Ridge Road, have been reported impassable.   
+Facebook
+
+Interstate Corridors & Travel Services:
+
+I-10 and I-65: Welcome centers and rest areas near the Alabama/Florida and Alabama/Mississippi state borders on I-10, as well as along I-65 in Conecuh County, have closed main facilities (parking lots remain open).   
+ALDOT News Hub
+
+I-65 North: Experience heavy northbound evacuation congestion from coastal areas, along with active construction lane restrictions near Greenville, Alabama.   
+ALDOT News Hub
+
+Real-Time Road Status Resources
+
+Road conditions, flash flooding, and downed trees are changing rapidly hour by hour. For the most accurate, live turn-by-turn alerts:   
+Travelers Today
+
+Alabama: Check ALGO Traffic or use the ALGO Traffic app.   
+ALDOT News Hub
+
+Florida: Monitor Florida 511 for real-time Panhandle road and bridge statuses.
+
+Mississippi: Consult MDOT Traffic.
+
+Never attempt to drive through standing water or around barricades.
+
+Want real-time evacuation routes and shelter locations for your county?
+Yes
+---END---

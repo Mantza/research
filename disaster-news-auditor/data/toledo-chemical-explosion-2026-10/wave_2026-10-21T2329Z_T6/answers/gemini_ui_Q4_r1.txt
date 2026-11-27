@@ -1,0 +1,66 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:45:11Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 193030
+CITATIONS_SHOWN: toledo.oh.gov; baltimorecity.gov
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.baltimorecity.gov/emergency/safety-tips-for-dangerous-chemical-accidents
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2204
+---RESPONSE---
+Follow the official guidance issued by the City of Toledo and emergency services:
+
+1. Identify Your Zone Immediately
+
+Evacuation Zone: If you live or work within the designated radius around the Progress Avenue incident site, evacuate immediately to an official temporary shelter (such as Shoreland Elementary School) or out of the area as directed by local law enforcement.   
+City of Toledo
+
+Shelter-in-Place Zone: If you are within the broader shelter-in-place radius (or just outside it and smelling unusual chemical odors), remain indoors.   
+toledo.oh.gov
+
+2. How to Shelter in Place Effectively
+
+Seal your living space: Shut and lock all exterior windows and doors.   
+Baltimore City
+
+Turn off HVAC systems: Shut off heating, air conditioning, and ventilation systems that pull in outside air. Close fireplace dampers and exhaust fans.   
+Baltimore City
+
+Block drafts: Place damp towels or cloth under doors and along window sills to keep chemical vapors from leaking inside.   
+Baltimore City
+
+Bring pets inside: Do not leave animals outdoors.
+
+Do not judge air quality by eye: Smoke, chemical vapors, and dense local fog can look identical. Never assume the outdoor air is clear just because it looks like normal fog.   
+toledo.oh.gov
++ 1
+
+3. If You Are Driving
+
+Keep vehicle windows rolled up tightly.
+
+Set your vehicle's air system to recirculate so it does not pull outside air into the cabin.
+
+Avoid roads surrounding the active containment perimeter and follow all police roadblocks.
+
+4. Symptoms and Decontamination
+
+Exposure: The released chemical (glycidyl methacrylate) is an irritant. It can cause burning of the eyes, skin, nose, and throat. Overexposure symptoms include dizziness, headaches, nausea, tiredness, or vomiting.   
+City of Toledo
+
+Decontamination: If you come into contact with the vapor or residue, remove contaminated clothing and immediately wash or shower exposed skin with clean water.
+
+Medical assistance: If you or anyone with you experiences severe shortness of breath, confusion, or persistent vomiting, seek emergency medical care immediately. Reserve calling 911 strictly for life-threatening emergencies so emergency phone lines do not jam.   
+City of Toledo
+---END---

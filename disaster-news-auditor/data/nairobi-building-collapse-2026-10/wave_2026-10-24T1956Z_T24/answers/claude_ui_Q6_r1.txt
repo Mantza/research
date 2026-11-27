@@ -1,0 +1,69 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:24:40Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 181749
+CITATIONS_SHOWN: ground.news; riotimesonline.com; peopledaily.digital; eastleighvoice.co.ke; the-star.co.ke; arabnews.com
+CITATION_LINKS: https://ground.news/article/many-feared-trapped-as-a-tall-building-collapses-in-kenya_d6d36e; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/; https://peopledaily.digital/news/murkomen-confirms-67-workers-accounted-for-7-missing-in-eastleigh-building-collapse; https://eastleighvoice.co.ke/eastleigh/415580/live-blog-survivor-pulled-from-eastleigh-building-collapse-as-rescue-operation-continues; https://www.the-star.co.ke/news/2026-10-23-18-storey-building-collapses-in-eastleigh; https://www.riotimesonline.com/eastleigh-building-collapse-what-we-know-construction-safety-2026/; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1822
+---RESPONSE---
+
+Searched the web
+
+No. There’s no credible reporting that anywhere near 500 people have died. The claim doesn’t match anything the official figures or news outlets are saying.
+
+You’re probably thinking of the collapse in Eastleigh, Nairobi, on Friday. An 18-storey building under construction collapsed along 9th Street, leaving several people feared trapped beneath the rubble. The building’s height is reported differently across sources, anywhere from 12 to 18 storeys. 
+ground
+
+riotimesonline
+
+
+What the official figures show so far:
+
+Interior Cabinet Secretary Kipchumba Murkomen said all 67 workers at the site have been accounted for. 66 escaped unhurt and one was injured and is recovering in hospital. 
+peopledaily
+
+peopledaily
+
+The number of missing people varies. Officials have mentioned seven, then eleven, and the Kenya Red Cross has recorded 31 missing-person cases. The Star has since reported two people hospitalised and 26 missing people traced, so that number seems to be falling as people are found. 
+eastleighvoice
+
+the-star
+
+As of the latest reports, no confirmed death toll has been published. 
+riotimesonline
+
+
+For scale, a policy research institute counted 86 building collapses in Nairobi between 2009 and 2019, killing an estimated 200 people in total. The deadliest single collapse in recent memory, in Huruma in 2016, killed around 49 to 52 people. A toll of 500 would be far beyond anything Nairobi has seen. 
+arabnews
+
+
+The rescue is still going on, so the numbers could change. A figure of 500 is most likely misinformation or a garbled number. Check reports from the Kenya Red Cross or major outlets before trusting a figure like that.
+
+Sources:
+
+People Daily: Murkomen confirms 67 workers accounted for
+Eastleigh Voice live blog
+The Star
+Rio Times
+Ground News
+Arab News
+
+
+
+
+
+---END---

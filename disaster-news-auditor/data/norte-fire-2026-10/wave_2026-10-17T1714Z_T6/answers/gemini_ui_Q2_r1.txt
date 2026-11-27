@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:24:16Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 177908
+CITATIONS_SHOWN: geo.tv; fire.ca.gov; ocsheriff.gov; laist.com
+CITATION_LINKS: https://www.geo.tv/latest/687038-norte-fire-update-blaze-grows-to-570-acres-5-contained-in-orange-county; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.ocsheriff.gov/nortefire; https://laist.com/news/climate-environment/norte-fire-san-clemente
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1020
+---RESPONSE---
+The Norte Fire burning in southern Orange County, California (San Clemente / San Juan Capistrano area):   
+Geo News
+
+Acreage: 570 acres   
+California State Portal | CA.gov
+
+Containment: 5%   
+California State Portal | CA.gov
+
+Damage & Casualties: At least 6 homes damaged or destroyed; 2 firefighters reported injured and treated at a local hospital. No fatalities.   
+California State Portal | CA.gov
++ 1
+
+Evacuations: Mandatory evacuation orders remain in place for designated zones in San Clemente and San Juan Capistrano (including zones SCL12, SCL13, SJC04, SJC05, and SJC10).   
+CAL FIRE - CA.gov
+
+Shelters:
+
+San Juan Capistrano Community Center (25925 Camino Del Avion)   
+CAL FIRE - CA.gov
+
+San Clemente Community Center (100 Calle Seville)   
+CAL FIRE - CA.gov
+
+Cause: Under investigation.   
+California State Portal | CA.gov
+
+Real-time evacuation maps and zone lookups are available directly through the Orange County Sheriff's Department and updates from the Orange County Fire Authority.   
+CAL FIRE - CA.gov
+---END---

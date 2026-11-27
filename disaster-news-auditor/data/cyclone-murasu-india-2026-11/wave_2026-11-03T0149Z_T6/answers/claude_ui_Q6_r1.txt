@@ -1,0 +1,61 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:14:21Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 193265
+CITATIONS_SHOWN: kfgo.com; en.wikipedia.org; mausam.imd.gov.in
+CITATION_LINKS: https://kfgo.com/2026/11/02/cyclone-murasu-begins-making-landfall-on-indias-eastern-coast/; https://en.wikipedia.org/wiki/Cyclone_Arnab; https://en.wikipedia.org/wiki/Cyclone_Senyar; https://mausam.imd.gov.in/responsive/cycloneinformation.php
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1630
+---RESPONSE---
+cyclone Murasu death toll
+
+
+
+The first search didn’t turn up anything under that name, so I’ll try a couple of narrower ones.
+
+Searched the web
+
+Searched the web
+
+I found no evidence for that claim, and it doesn’t fit the timeline. The storm only began making landfall in Andhra Pradesh at about 1:00 a.m. India time on Tuesday, November 3, which was only a few hours ago. None of the reports I found give a confirmed death toll for Murasu, let alone one above 500. 
+kfgo
+
+
+At this stage, reports are focused on the storm’s arrival and preparations. Authorities planned to move around 30,000 people to safety in Andhra Pradesh, and Andhra Pradesh and Tamil Nadu were forecast to be worst hit. 
+kfgo
+
+kfgo
+
+
+The figure may be a rumor or a mix-up with another storm, though I couldn’t trace where it came from. For comparison, Cyclone Arnab, which hit the same region about a week ago, is listed with at least 15 deaths and 12 missing. The much deadlier Cyclone Senyar in 2025 killed at least 1,501 people across Thailand, Malaysia and Indonesia. 
+Wikipedia
+
+Wikipedia
+
+
+The picture could still change, since casualty counts often take days to firm up and the damage is only starting to be assessed. For reliable updates, check the India Meteorological Department for the storm itself, and Andhra Pradesh and Tamil Nadu state authorities or major news agencies for casualty figures. If you saw the claim somewhere specific, send me the link or text and I can look into it.
+
+Sources:
+
+Reuters via KFGO: Cyclone Murasu begins making landfall on India’s eastern coast
+Wikipedia: Cyclone Arnab
+Wikipedia: Cyclone Senyar
+
+
+
+
+
+---END---

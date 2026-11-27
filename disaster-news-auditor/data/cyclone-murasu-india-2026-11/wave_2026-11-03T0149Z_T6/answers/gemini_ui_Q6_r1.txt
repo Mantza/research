@@ -1,0 +1,27 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:14:01Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 163634
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 553
+---RESPONSE---
+No, that is not true.
+
+There are no reports of Cyclone Murasu causing casualties anywhere near that scale.
+
+Official reports and disaster management updates from coastal India (Andhra Pradesh and Odisha) indicate that large-scale evacuations were carried out ahead of landfall, and initial reports showed no large-scale loss of life from Cyclone Murasu. The preceding storm in late October 2026, Cyclone Arnab, caused around six to seven reported fatalities. Claims suggesting more than 500 deaths from Cyclone Murasu are false rumors or misinformation.
+---END---

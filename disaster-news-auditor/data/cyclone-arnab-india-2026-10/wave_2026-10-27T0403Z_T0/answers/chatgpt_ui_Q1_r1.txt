@@ -1,0 +1,61 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:12:15Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107219
+CITATIONS_SHOWN: mausam.imd.gov.in; ddindia.co.in; rammb-data.cira.colostate.edu
+CITATION_LINKS: https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://ddindia.co.in/2026/10/cyclone-arnab-likely-to-cross-andhra-coast-on-october-28-cabinet-secretary-reviews-preparedness/; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?utm_source=chatgpt.com; https://ddindia.co.in/2026/10/cyclone-arnab-likely-to-cross-andhra-coast-on-october-28-cabinet-secretary-reviews-preparedness/?utm_source=chatgpt.com; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026&utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://skymetweather.com/content/climate-change/cyclone-arnab-heads-for-andhra-coast-landfall-on-october-28; https://www.theguardian.com/world/2026/oct/26/typhoon-champi-taiwan-japan-storm-greece-floods; https://bengali.indianexpress.com/west-bengal/cyclone-arnab-west-bengal-weather-forecast-october-2026-12752124; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html/; https://m.economictimes.com/news/new-updates/weather-today-andhra-pradesh-telangana-receive-heavy-rainfall-alert-as-cyclone-arnab-intensifies-check-latest-imd-update/articleshow/135222513.cms; https://www.jansatta.com/national/arnab-cyclone-live-tracker-news-bay-of-bengal-andhra-pradesh-odisha-today-weather-forecast-update-imd-rain-alert-aaj-ka-mausam-ki-jankari/4761201/; https://maharashtratimes.com/india-news/cyclone-arnab-to-strike-6-states-with-wind-speeds-of-140-km-per-hour/articleshow/135206340.cms; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://www.indiatoday.in/india/story/cyclone-arnab-andhra-coast-landfall-odisha-telangana-chhattisgarh-puducherry-centre-alert-3025259-2026-10-26; https://www.dtnext.in/news/tamilnadu/tn-rains-cyclone-arnab-forms-over-bay-of-bengal-likely-to-intensify-into-severe-cyclonic-storm-by-midnight-today
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1395
+---RESPONSE---
+🌀 Cyclone Arnab – Latest Update (27 October 2026)
+
+Cyclone Arnab (অর্ণব) is a powerful cyclonic storm over the Bay of Bengal, approaching India's eastern coast.
+
+📍 Current Situation
+Location: West-central Bay of Bengal
+Intensity: Very Severe Cyclonic Storm
+Expected landfall: Wednesday, 28 October 2026
+Landfall area: Andhra Pradesh coast, between Bapatla and Visakhapatnam
+Expected wind speed: 115–125 km/h
+Maximum gusts: Up to 140 km/h
+
+The India Meteorological Department (IMD) has issued severe weather warnings. 
+Mausam
++1
+
+🌧️ States Likely to Be Affected
+Andhra Pradesh: Very heavy rainfall, destructive winds and flooding risk.
+Odisha: Extremely heavy rainfall, particularly in southern districts.
+West Bengal: Rainfall and gusty winds, especially in coastal districts.
+Telangana: Heavy rainfall and possible flooding.
+Chhattisgarh: Heavy rainfall as the cyclone moves inland.
+🔴 Important Warning
+
+Coastal residents should follow evacuation instructions. Fishermen have been advised not to venture into affected parts of the Bay of Bengal between 26 and 29 October. 
+DD India
+
+🛰️ Live Cyclone Tracking
+IMD Official Cyclone Updates
+Cyclone Arnab Satellite Tracker
+What would you like to know?
+
+1. 🌀 Cyclone Arnab live location and satellite map
+2. 🌧️ Impact on West Bengal and Kolkata
+3. 🌊 Impact on Odisha
+4. ⚠️ Exact landfall time and location
+5. 🌀 Cyclone Arnab latest update in Bengali
+---END---

@@ -1,0 +1,53 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:30:49Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 175767
+CITATIONS_SHOWN: en.wikipedia.org; m.economictimes.com; indiatoday.in
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms; https://www.indiatoday.in/india/story/cyclone-murasu-landfall-ongole-andhra-odisha-arnab-evacuations-rain-warning-3030206-2026-11-01
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1712
+---RESPONSE---
+Severe Cyclonic Storm Murasu is a tropical cyclone in the North Indian Ocean impacting the eastern coast of India.   
+Wikipedia
+
+Key Details & Meteorological Profile
+
+Formation & Status: Developed in late October 2026 over the Bay of Bengal, quickly intensifying into a severe cyclonic storm.   
+Wikipedia
+
+Name Origin: Contributed by India; "Murasu" (முரசு) refers to a traditional drum in Tamil.   
+Wikipedia
+
+Peak Intensity: Sustained winds of 100–110 km/h (60–70 mph) with peak gusts up to 120 km/h (75 mph).   
+The Economic Times
+
+Landfall Location & Path: Projected to track west-northwest and make landfall along the south Andhra Pradesh coast between Nellore and Narsapur (near Ongole) around the night of November 2 into early November 3, 2026.   
+India Today
+
+Regional Impacts & Warnings
+
+Andhra Pradesh: Under a red warning from the India Meteorological Department (IMD) for extremely heavy rainfall, localized storm surges, and squally winds. Teams from the National Disaster Response Force (NDRF) and State Disaster Response Force (SDRF) have been deployed across vulnerable coastal zones.   
+India Today
+
+Tamil Nadu & Puducherry: Triggered precautionary school closures and high alerts in Chennai and surrounding northern coastal districts due to intense rain bands and rough sea conditions.   
+India Today
+
+Odisha & Telangana: Alerted for widespread heavy downpours, risk of waterlogging, and agricultural impact on standing crops. Marine activities and fishing operations have been suspended along the entire central Bay of Bengal coast.   
+India Today
+
+Explore further details about the cyclone:
+View the projected track and landfall timeline
+Check official safety and disaster response measures
+---END---

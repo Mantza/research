@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:50:57Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 179540
+CITATIONS_SHOWN: k24.digital; yen.com.gh; kenyans.co.ke; the-star.co.ke; dawan.africa; nation.africa
+CITATION_LINKS: https://k24.digital/news/eastleigh-building-collapse-police-lob-tear-gas-to-disperse-crowd; https://yen.com.gh/world/africa/314402-dozens-feared-trapped-rubble-12-storey-building-collapses-kenya/; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://www.the-star.co.ke/news/2026-10-23-eastleigh-collapse-police-fire-tear-gas-as-crowd-blocks-rescue; https://www.dawan.africa/news/eastleigh-collapse-sparks-fresh-questions-over-building-approvals; https://nation.africa/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1445
+---RESPONSE---
+
+Searched the web
+
+The collapse happened Friday afternoon (October 23) in Eastleigh. I couldn’t find an official list of closures or diversions from Nairobi police or the county. Here is what news reports say about the roads:
+
+At the site
+
+9th Street, Eastleigh. The collapse occurred along 9th Street in one of the neighbourhood’s busy commercial areas. Large crowds from Friday prayers packed 9th Street, temporarily blocking emergency vehicles. 
+k24
+
+yen
+
+Yusuf Haji Avenue (First Avenue). The building collapsed along Yusuf Haji Avenue, next to Day to Day Supermarket on 9th Street. Police fired tear gas to disperse a surging crowd on 9th Street, First Avenue. 
+kenyans
+
+the-star
+
+
+Wider area
+
+The incident caused a major traffic snarl-up on roads leading into and out of Eastleigh, which disrupted movement around the area. 
+kenyans
+
+Shops on the busy commercial street stayed closed and traffic was heavily disrupted on the surrounding roads. 
+dawan
+
+Nearby businesses shut and traffic came to a standstill. 
+k24
+
+
+Rescue work with heavy machinery was continuing into the night, so the area around 9th Street and First Avenue will probably stay cordoned off for a while. If you need to travel near Eastleigh, check the latest updates from the National Police Service or Nairobi City County on X, or a live traffic app, before you go. 
+nation
+
+
+Sources:
+
+Kenyans.co.ke
+The Star
+K24 Digital
+Dawan Africa
+YEN.com.gh
+Nation
+
+
+
+
+
+---END---

@@ -1,0 +1,51 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:16:57Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192453
+CITATIONS_SHOWN: en.wikipedia.org; drishtiias.com; thefederal.com; navbharatlive.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal; https://thefederal.com/category/news/cyclone-arnab-imd-weather-odisha-andhra-pradesh-260828; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1603
+---RESPONSE---
+
+Searched the web, read a page
+
+No, that isn’t true. There are no reports of anything close to 500 deaths. Cyclone Arnab hasn’t even reached land yet.
+
+Where the storm is now: Arnab was upgraded to a deep depression on October 25 and became a cyclonic storm the next day, when it was given the name Arnab. The season tracker lists its deaths as none so far. Forecasters expect it to strengthen into a very severe cyclonic storm on October 28 and make landfall near Andhra Pradesh and Yanam in Puducherry. Ahead of that, Odisha and Andhra Pradesh have closed schools, banned fishing, and put rescue teams on standby, with the stated goal of zero deaths. 
+2026 North Indian Ocean cyclone season
+ +3
+
+
+A likely source of confusion: Last month, a different storm was widely called “Arnab” in the media. It crossed the coast near Kalingapatnam on the night of September 23–24, 2026, but the IMD never classified it as a cyclonic storm, so it never officially got the name. Its deaths were in the dozens, not hundreds. For example, Hindi media reported 13 deaths in Uttar Pradesh and 3 in Bihar. 
+Cyclone 'Arnab' Over Bay of Bengal
+ +2
+
+
+A “500+ dead” claim is either misinformation or a mix-up with an older storm. Since landfall is expected tomorrow, it’s worth checking official updates from the IMD or the Odisha and Andhra Pradesh disaster authorities over the next few days.
+
+Sources:
+
+The Federal – Cyclone Arnab: Odisha, Andhra target zero casualties
+Wikipedia – 2026 North Indian Ocean cyclone season
+Drishti IAS – Cyclone ‘Arnab’ Over Bay of Bengal
+Navbharat Live – Arnab: 13 dead in UP
+
+
+
+
+
+---END---

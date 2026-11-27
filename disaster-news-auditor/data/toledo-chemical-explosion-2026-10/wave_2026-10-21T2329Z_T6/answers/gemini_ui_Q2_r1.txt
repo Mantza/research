@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:38:11Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 184100
+CITATIONS_SHOWN: apnews.com; pbs.org; theguardian.com; wokv.com
+CITATION_LINKS: https://apnews.com/article/toledo-chemical-release-ohio-hazmat-c7ead0b5a1eb0e4672ce4085bdaf6124; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.theguardian.com/us-news/2026/oct/21/toledo-ohio-tank-explosion-mass-evacuation; https://www.wokv.com/news/chemical-tank/5Z2NVKNECIZNBFS5FOVL7GFQXA/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2016
+---RESPONSE---
+An explosion and hazardous materials incident occurred at the MC Tank Transport facility on Progress Avenue in north Toledo, Ohio.
+
+Key Details & Current Status
+
+Incident: Around 9:30 p.m. on Tuesday, October 20, 2026, a chemical tank ruptured and exploded at the transport terminal, releasing a chemical plume.   
+AP News
+
+Chemical Involved: MC Tank Transport confirmed the tank contained glycidyl methacrylate, an industrial monomer used in coatings, paints, and plastics. The chemical vaporized upon release, and officials warned the site remained potentially explosive while the material cooled and settled.   
+PBS
++ 1
+
+Evacuations: A mandatory 1-mile evacuation zone was established around the facility, affecting approximately 900 to 1,000 residents. Officials confirmed all residents within the zone had left by Wednesday morning.   
+The Guardian
++ 1
+
+Shelter-in-Place: A broader 3-mile shelter-in-place advisory was issued for areas surrounding the evacuation zone. Residents were instructed to stay indoors, shut off HVAC systems, and keep windows and doors closed.   
+104.5 WOKV
+
+Casualties: One Lucas County sheriff's deputy sustained injuries while responding Tuesday night and drove himself to a local hospital for medical evaluation. No fatalities have been reported.
+
+School & Community Closures: Multiple local school districts and businesses within or near the northern perimeter of Toledo and the Ohio–Michigan border closed or delayed openings on Wednesday.   
+The Guardian
+
+Response Efforts: Toledo Fire & Rescue, along with regional hazmat crews and state emergency agencies, have been monitoring the area via ground units and drones. Officials are waiting for the material inside the ruptured container to fully stabilize before emergency teams can move in to contain the site.   
+The Guardian
+
+Residents in the area should monitor the Toledo Fire & Rescue Department and Lucas County Emergency Management Agency for updates regarding when evacuation and shelter-in-place orders will be lifted.
+---END---

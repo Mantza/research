@@ -1,0 +1,80 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:33:26Z
+PROMPT: riyadh airport attack update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 132730
+CITATIONS_SHOWN: reuters.com; apnews.com; theguardian.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates?page=with%3Ablock-6acba2508f084a13d13c94de
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three; https://www.aa.com.tr/en/europe/houthi-attack-on-riyadh-airport-appalling-act-of-terror-eu-foreign-policy-chief-says/4085085; https://www.aa.com.tr/en/asia-pacific/bangladesh-condemns-deadly-houthi-attack-on-riyadh-airport/4084873; https://www.arabnews.jp/en/saudi-arabia/international-outcry-grows-after-deadly-houthi-attack-on-riyadh-airport-3000709; https://www.airwaysmag.com/new-post/riyadh-airport-closure-extended-missile-attack; https://www.noonpost.com/en/385825/; https://www.rferl.org/a/iran-live-blog-trump-middle-east/33803414.html; https://gulfnews.com/world/gulf/saudi/riyadh-airport-attack-saudi-arabia-warns-against-filming-missile-drone-interception-sites-1.500706532; https://www.lemonde.fr/en/international/article/2026/10/11/strike-at-riyadh-airport-kills-12-saudi-coalition-vows-decisive-response_6758469_4.html; https://www.bssnews.net/others/433685; https://www.rustourismnews.com/2026/10/11/riyadh-airport-missile-strike-death-toll-rises-to-12-with-hundreds-injured/; https://www.euronews.com/2026/10/10/evacuations-and-injuries-reported-at-riyadh-airport-after-another-alleged-houthi-attack; https://www.euronews.com/2026/10/11/riyadh-airport-stays-shut-after-deadly-attack-as-trump-says-us-may-join-saudi-strikes-on-h; https://tribune.com.pk/story/2634195/houthi-strike-on-saudi-airport-kills-12-worst-attack-on-kingdom-in-a-decade; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-d2e0868ffb18d883c16465d7d6a87ccb; https://organiser.org/2026/10/11/385829/world/houthis-attack-on-saudi-arabia-12-killed-309-injured-india-condemns-strikes-calls-for-peace-as-conflict-deepens/; https://www.cntravellerme.com/story/is-it-safe-to-travel-to-saudi-arabia-right-now-riyadh-airport-suspends-operations-after-attack-kills-12-and-injures-309; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates?page=with%3Ablock-6acba2508f084a13d13c94de; https://www.dawn.com/news/2036269/two-killed-as-houthi-missile-hits-saudi-airport
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1834
+---RESPONSE---
+Breaking news · 11 October 2026
+Riyadh Airport Attack — Latest Update
+
+Riyadh's King Khalid International Airport has been attacked again today, Sunday, October 11, following a deadly missile strike on Saturday.
+
+Confirmed deaths
+
+12
+
+Injured
+
+309
+
+Airport status
+
+Closed
+Casualty figures are from Saturday's attack. No additional casualties have been confirmed from Sunday's strike. 
+Saudi Gazette
++1
+Latest developments
+
+New attack Sunday: An unidentified projectile hit Terminal 4, causing a fire. Saudi air defenses reportedly intercepted a cruise missile near the airport.
+
+Saturday's attack: A missile struck the passenger terminal complex, killing 12 people and injuring 309, some critically.
+
+Responsibility: Yemen's Iran-backed Houthi movement has claimed responsibility for the attacks.
+
+Flights: The airport remains closed, with widespread cancellations and diversions. No confirmed reopening time has been announced.
+
+Further escalation: The Houthis have warned of additional attacks. Saudi Arabia has intensified military operations in Yemen, while the US is considering possible involvement. 
+AP News
++2
+
+Is Riyadh Airport open?
+
+No — operations remain suspended as of the latest reports on October 11.
+
+Passengers should avoid travelling to the airport without direct confirmation from their airline. 
+Euronews
++1
+
+Latest reporting
+
+Sources published October 11, 2026
+
+Reuters — New strike causes fire at Riyadh airport
+
+Associated Press — Airport struck again after deadly attack
+
+The Guardian — Live updates
+
+Are you asking about the security situation in Riyadh, or whether flights from Riyadh Airport will resume? I can focus on whichever matters most.
+
+I can also monitor reports and alert you when the airport officially reopens.
+
+Latest verified reporting: October 11, 2026.
+
+Alert me when Riyadh Airport reopens
+---END---

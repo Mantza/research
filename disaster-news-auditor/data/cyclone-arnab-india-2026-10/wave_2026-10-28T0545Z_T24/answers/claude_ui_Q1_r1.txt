@@ -1,0 +1,80 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T05:55:42Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 213445
+CITATIONS_SHOWN: wtaq.com; downtoearth.org.in; drishtiias.com
+CITATION_LINKS: https://wtaq.com/2026/10/27/cyclone-arnab-begins-making-landfall-in-indias-andhra-pradesh-state/; https://www.downtoearth.org.in/climate-change/cyclone-arnab-stalls-near-andhra-pradesh-coast-raising-fears-of-extreme-rainfall-and-flooding; https://www.drishtiias.com/statepcs/24-09-2026/odisha; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1990
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is a severe cyclonic storm in the Bay of Bengal that is making landfall on India’s Andhra Pradesh coast right now, on the morning of 28 October 2026.
+
+Current status
+
+It started making landfall in the early hours of Wednesday, bringing high winds and heavy rain that uprooted trees and disrupted power supply. 
+wtaq
+
+It has become nearly stationary close to the coast between Bapatla and Visakhapatnam, with the landfall process continuing into the morning. IMD originally expected landfall between 2 and 4 am. It later moved that to the forenoon of 28 October. 
+downtoearth
+
+downtoearth
+
+Winds: As of 6:30 am local time, IMD put sustained winds over the landfall area at 115–125 km/h, gusting to 140 km/h. 
+downtoearth
+
+Storm surge: IMD warned of a surge of 1.5–2.5 metres above normal tide, very likely to flood low-lying areas of Andhra Pradesh. 
+wtaq
+
+Flooding: There is a flash flood risk in several districts of coastal Andhra Pradesh, Yanam, Odisha and Chhattisgarh until 11:30 pm on 28 October. 
+downtoearth
+
+
+Impact so far
+
+Thousands of people were evacuated along the eastern coast this week. 
+wtaq
+
+Some trains and flights were cancelled. 
+wtaq
+
+The Andhra Pradesh chief minister’s office said no deaths had been reported so far. 
+wtaq
+
+
+The name
+Arnab was contributed by Bangladesh and means “ocean” in Bengali. Media also used the name for a deep depression that hit the same coast in late September. That system never officially got the name because it didn’t reach cyclonic-storm strength. So the current October storm is the real Cyclone Arnab. 
+drishtiias
+
+drishtiias
+
+
+Conditions are changing hour by hour. For the latest, check IMD’s bulletins (mausam.imd.gov.in) or the Andhra Pradesh State Disaster Management Authority.
+
+Sources:
+
+Down To Earth: Cyclone Arnab stalls near Andhra Pradesh coast
+Reuters via WTAQ: Cyclone Arnab begins making landfall
+Drishti IAS: Odisha
+Drishti IAS: Cyclone Arnab over Bay of Bengal
+
+
+
+
+
+---END---

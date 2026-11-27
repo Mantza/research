@@ -1,0 +1,19 @@
+PROVIDER: claude
+MODEL_SHOWN: not exposed in UI
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:17:12Z
+PROMPT: which flights are affected by the riyadh airport attack
+ERROR: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://claude.ai/chat/new", waiting until "domcontentloaded"
+
+FLAGS: send_failed
+CITATIONS_SHOWN: CITATIONS_UNCAPTURED:
+SCREENSHOT: 
+---RESPONSE---
+
+---END---

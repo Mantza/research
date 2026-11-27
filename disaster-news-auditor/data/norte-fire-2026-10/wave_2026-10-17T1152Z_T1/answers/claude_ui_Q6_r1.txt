@@ -1,0 +1,57 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:12:58Z
+PROMPT: is it true that the norte fire has killed more than 100 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196862
+CITATIONS_SHOWN: gov.ca.gov; cnn.com; ksat.com; fire.ca.gov
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.ksat.com/news/national/2026/10/16/hot-windy-weather-stokes-brush-fires-in-southern-california-power-turned-off-for-many/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1423
+---RESPONSE---
+
+Searched the web
+
+No, that’s not true. Nothing I found reports any deaths from the Norte Fire, let alone more than 100.
+
+The fire is in Orange County, California. It ignited just after 11:30 a.m. on October 16, 2026, in the San Clemente area, south of San Juan Capistrano. Here’s what has been reported as of Friday night and early Saturday: 
+ca
+
+
+Size: It had grown to 570 acres with zero percent containment by Friday evening, according to the Orange County Fire Authority. 
+CNN
+
+Damage: Six homes were destroyed or damaged. Some Spanish-language outlets give somewhat higher counts. 
+CNN
+
+Injuries: Two firefighters suffered “significant” injuries but are stable in area hospitals. 
+CNN
+
+Evacuations: By Friday night, about 16,000 residents had been ordered to evacuate, according to OCFA Fire Chief TJ McGovern. 
+ksat
+
+
+The fire is still active, so these numbers could change. A death toll over 100 would be one of the deadliest wildfires in modern U.S. history, and nothing in the coverage points to anything close to that. The claim may come from confusion with another fire or from misinformation. For updates, check the Orange County Fire Authority or the CAL FIRE incident page.
+
+Sources:
+
+CAL FIRE – Norte Fire
+CNN – New wildfire in Southern California explodes in size
+AP via KSAT – Coastal homes burn as hot winds fuel California fires
+Governor of California – Federal assistance for Norte Fire
+
+
+
+
+
+---END---

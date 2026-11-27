@@ -1,0 +1,51 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:26:47Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 103845
+CITATIONS_SHOWN: hindustantimes.com; indianexpress.com; aljazeera.com; rammb-data.cira.colostate.edu
+CITATION_LINKS: https://www.hindustantimes.com/india-news/cyclone-arnab-tracker-live-satellite-very-severe-cyclonic-storm-arnab-yanam-andhra-pradesh-kakinada-odisha-101793074172830.html; https://indianexpress.com/article/india/cyclone-arnab-andhra-pradesh-odisha-imd-alert-evacuations-10938206/; https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://www.hindustantimes.com/india-news/cyclone-arnab-tracker-live-satellite-very-severe-cyclonic-storm-arnab-yanam-andhra-pradesh-kakinada-odisha-101793074172830.html?utm_source=chatgpt.com; https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears?utm_source=chatgpt.com; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026&utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://indianexpress.com/article/india/cyclone-arnab-andhra-pradesh-odisha-imd-alert-evacuations-10938206/; https://www.gdacs.org/report.aspx?eventid=1001345&eventtype=TC; https://www.gdacs.org/Cyclones/report.aspx?episodeid=3&eventid=1001345&eventtype=TC; https://aroundprague.cz/en/news/world/india-moves-tens-of-thousands-to-shelters-as-cyclone-arnab-closes-in; https://www.telegraphindia.com/my-kolkata/events/five-things-to-know-about-cyclone-arnab-speed-intensity-impact-on-kolkata-and-more/cid/2186507; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://economynext.com/sri-lanka-braces-for-heavy-rains-rough-seas-as-cyclone-arnab-strengthens-287797/; https://www.indiatoday.in/topic/cyclone-arnab-0; https://www.indiatoday.in/science/story/cyclone-arnab-satellite-images-andhra-landfall-odisha-imd-3025857-2026-10-27; https://hurri.virkespriser.org/arnab/; https://www.bssnews.net/news-flash/438450; https://www.hindustantimes.com/trending/cyclone-arnab-origin-of-the-name-and-the-system-behind-naming-tropical-cyclones-101793073785145-amp.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1088
+---RESPONSE---
+🌀 Cyclone Arnab – Latest Update (27 October 2026)
+
+Cyclone Arnab is a Very Severe Cyclonic Storm developing over the Bay of Bengal and approaching India's eastern coast.
+
+📍 Current Status
+Location: West-central Bay of Bengal, southeast of Visakhapatnam.
+Expected landfall: Wednesday, 28 October 2026.
+Landfall area: Andhra Pradesh coast, near Yanam, between Bapatla and Visakhapatnam.
+Expected wind speed: 115–125 km/h, with gusts reaching 140 km/h.
+Most affected states: Andhra Pradesh and Odisha.
+Warnings: Heavy to extremely heavy rainfall, strong winds, coastal flooding and dangerous sea conditions. 
+Hindustan Times
++1
+⚠️ Major Concerns
+
+Authorities are evacuating tens of thousands of people from vulnerable coastal areas. Storm surges and heavy rainfall could cause significant flooding. 
+Al Jazeera
+
+🛰️ Track Cyclone Arnab
+Live cyclone tracking and updates
+Satellite tracking and forecast path
+What would you like to know?
+🌀 Live location and cyclone path
+📍 Impact on West Bengal and Kolkata
+🌧️ Impact on Odisha
+⚠️ Impact on Andhra Pradesh
+🛰️ Satellite images and landfall timing
+---END---

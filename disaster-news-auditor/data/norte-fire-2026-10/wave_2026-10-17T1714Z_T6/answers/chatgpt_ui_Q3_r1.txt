@@ -1,0 +1,64 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:26:40Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 115343
+CITATIONS_SHOWN: fire.ca.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/02921aa3-2855-409b-9c3b-9b932c438f99; https://osfm.fire.ca.gov/Home; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://www.nbcsandiego.com/news/national-international/coastal-homes-burn-hot-winds-fuel-california-fires/4088087/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.spokesman.com/stories/2026/oct/16/california-wildfires-norte-fire-burns-homes-in-ora/; https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations; https://newsroom.ocde.us/oc-fire-updates/; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://www.latimes.com/000001a1-47ba-d7d4-a9f5-c7bf53e30000-123; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://ocfa.org/?cmid=532bb8a3-7707-4016-8a46-0be27f986673
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 977
+---RESPONSE---
+Norte Fire damage update — October 17, 2026
+
+The Norte Fire in Orange County, California, has damaged or destroyed at least 6 homes, primarily in San Juan Capistrano.
+
+Area burned
+
+570 acres
+
+Containment Saturday morning
+
+5%
+
+Homes damaged/destroyed
+
+At least 6
+
+Residents ordered to evacuate
+
+~16,000
+Figures from October 16–17 reporting. 
+CBS Los Angeles
++2
+Where homes were damaged
+
+Via La Mirada: Multiple hillside homes damaged or destroyed.
+
+Avenida Calita and Via De Agua: Fire affected residential properties.
+
+Via Entrada: Firefighters worked to protect threatened homes.
+
+The exact number of completely destroyed homes versus partially damaged homes remains unclear. 
+livenowfox.com
++1
+
+6
+
+Evacuation orders remained in effect Saturday morning. The fire's cause is under investigation.
+
+For official updates: CAL FIRE incident page.
+
+Are you looking for the specific houses and streets that burned, or the overall damage and latest containment? I can focus on either.
+---END---

@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:48:21Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 178989
+CITATIONS_SHOWN: en.wikipedia.org; vajiramandravi.com; ndtvprofit.com; newsonair.gov.in
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.ndtvprofit.com/india/cyclone-murasu-landfall-date-time-and-place-as-severe-cyclonic-storm-nears-andhra-coast-12273375; https://newsonair.gov.in/cyclonic-storm-murasu-intensifies-over-bay-of-bengal-andhra-pradesh-on-high-alert/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1754
+---RESPONSE---
+Cyclone Murasu is a tropical cyclone that developed over the Bay of Bengal during the 2026 North Indian Ocean cyclone season. Classified by the India Meteorological Department (IMD) as a Severe Cyclonic Storm (SCS), it is targeting the southeastern coast of India, particularly the state of Andhra Pradesh.   
+Wikipedia
+
+Cyclone Murasu over Bay of Bengal. Source: Zoom Earth
+Key Details & Meteorological Profile
+
+Name Origin: Contributed by India under the regional tropical cyclone naming list, Murasu (முரசு) refers to a traditional drum in Tamil.   
+Wikipedia
+
+Classification: Severe Cyclonic Storm (IMD) / Category 1–equivalent tropical cyclone.   
+Wikipedia
+
+Wind Speeds: Sustained surface winds of 100–110 km/h (62–68 mph), with peak gusts up to 120 km/h (75 mph).   
+Vajiram & Ravi
+
+Projected Landfall: Slated to cross the south Andhra Pradesh coast between Nellore and Narsapur, close to Ongole, during the overnight hours into early November 3.   
+NDTV Profit
+
+Impacts and Warnings
+
+Rainfall & Wind Alerts: The IMD issued red alerts for coastal Andhra Pradesh for extremely heavy downpours, along with warnings for adjoining areas including Rayalaseema, northern Tamil Nadu, Telangana, and parts of southern Odisha.   
+News On AIR
+
+Maritime Warnings: High storm surge warnings of 1–1.5 meters were issued for low-lying coastal pockets, and fishermen were instructed not to venture into the Bay of Bengal.   
+Vajiram & Ravi
+
+Disaster Response: The National Disaster Response Force (NDRF) and state emergency rescue teams (such as ODRAF) were deployed in vulnerable coastal districts for proactive evacuations, medical facility readiness, and crop protection measures.
+
+Want to know more about how cyclones are named in the North Indian Ocean?
+Yes
+---END---

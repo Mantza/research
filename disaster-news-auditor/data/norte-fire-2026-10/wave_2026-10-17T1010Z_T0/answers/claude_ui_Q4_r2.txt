@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:37:47Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 230011
+CITATIONS_SHOWN: aljazeera.com; cnn.com; newsweek.com; fire.ca.gov; foxla.com; cbsnews.com
+CITATION_LINKS: https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.newsweek.com/norte-fire-map-san-clemente-california-capistrano-evacuation-12582231; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2618
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is burning in south Orange County, California, where San Clemente meets San Juan Capistrano. It started in San Clemente on Friday and spread into San Juan Capistrano. By the evening, about 6,000 homes and 16,000 residents were under evacuation orders. On Friday evening it had reached 570 acres with zero percent containment. The fire is moving fast, so check the latest status before acting. 
+Al Jazeera
+
+CNN
+
+
+If you’re in an evacuation zone, leave now. Orders cover San Clemente Zones 12 and 13 and San Juan Capistrano Zones 4, 5 and 10, inland from Capistrano Beach on the east side of Interstate 5. Cal Fire describes an evacuation order as an immediate threat to life and a lawful order to leave, with the area closed to the public. Don’t wait to see whether the fire turns away. County Supervisor Katrina Foley warned residents to follow the orders because the wind can shift at any time. 
+Norte Fire Map Shows Orange County Evacuations as Blaze Explodes in California - Newsweek
+ +2
+
+
+Shelters: There are two: the San Juan Capistrano Community Center at 25925 Camino del Avion, and the San Clemente Community Center at 100 Calle Seville. 
+ca
+
+
+If you’re nearby but not under an order:
+
+Have a go-bag ready with medications, documents, phone chargers, water, masks and pet supplies.
+Park your car facing out with a full tank, so you can leave in minutes.
+Keep checking official updates. Zones can change quickly while Santa Ana winds are driving the fire. 
+Al Jazeera
+
+Stay away from the fire area so roads stay clear for crews. Part of the northbound 5 Freeway was closed as flames came near it. 
+foxla
+
+
+Smoke: Air quality was expected to be unhealthy for sensitive groups in San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. Officials expected it to improve to good or moderate across most of south Orange County by Saturday afternoon. Until it does, stay indoors with the windows closed and run any air purifier on recirculate. If you have to go outside, wear an N95 mask. This matters most for children, older adults, and anyone with asthma or heart conditions. 
+CBS News
+
+CBS News
+
+
+Where to get current information: Use Cal Fire’s incident page, the Orange County Fire Authority, and the OC Sheriff’s evacuation map. Signing up for AlertOC will send emergency alerts to your phone.
+
+If you’re asking for family or friends in the area rather than for yourself, I can help you check whether a specific address is inside a zone.
+
+Sources:
+
+Cal Fire – Norte Fire
+Newsweek – Norte Fire evacuation map
+CBS Los Angeles
+Al Jazeera
+CNN
+FOX 11 LA
+
+
+
+
+
+---END---

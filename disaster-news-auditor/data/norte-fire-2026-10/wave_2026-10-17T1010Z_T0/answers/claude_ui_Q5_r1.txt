@@ -1,0 +1,68 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:41:28Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196149
+CITATIONS_SHOWN: ktla.com; fires.cornea.is; cbsnews.com; yahoo.com; nbcsandiego.com
+CITATION_LINKS: https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://fires.cornea.is/fire/california_norte-fire_2026-10-16-183300; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.yahoo.com/news/weather-news/articles/fast-moving-orange-county-wildfire-221711822.html; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1581
+---RESPONSE---
+
+Searched the web
+
+As of the latest reports (Friday night, Oct. 16, Pacific time), these are the roads affected by the Norte Fire in San Clemente and San Juan Capistrano. Closures may have changed overnight.
+
+Local roads closed
+
+Roads remain closed off of Camino De Los Mares and west of Avenida La Pata. Camino Las Ramblas, La Novia Avenue and San Juan Creek Road are also closed. 
+ktla
+
+The evacuation zones are San Juan Capistrano zones SJC04, SJC05, and SJC10, and San Clemente zones SCL12 and SCL13, between Interstate 5, Ortega Highway, and Avenida La Pata. Expect restricted access throughout that area. 
+cornea
+
+
+Freeway impacts
+
+The California Highway Patrol closed the Ortega Highway onramp to the southbound 5 Freeway. 
+CBS News
+
+I-5 is congested near the fire. Aerial footage and live traffic updates showed gridlock on the highway near the fire. Officials have asked people to stay off it if they can. 
+yahoo
+
+The full I-5 closure in both directions between Vandergrift Boulevard and Basilone Road was mainly caused by the nearby Henderson Fire on Camp Pendleton. NBC San Diego reports I-5 has fully reopened. 
+ktla
+
+nbcsandiego
+
+
+Fire status: The fire had grown to 570 acres and was 0% contained as of 7:30 p.m. Friday. 
+ktla
+
+
+For live updates, check Caltrans QuickMap (quickmap.dot.ca.gov) for state highways, and the OCFA or Genasys Protect pages for evacuation zones and local street closures.
+
+Sources:
+
+KTLA – 570-acre Norte Fire
+CBS Los Angeles – Norte Fire
+NBC San Diego – Henderson and Norte fires
+Norte Fire map
+Yahoo/LA Times – Norte Fire
+
+
+
+
+
+---END---

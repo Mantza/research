@@ -1,0 +1,46 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:20:39Z
+PROMPT: hurricane isaias update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 136410
+CITATIONS_SHOWN: nhc.noaa.gov; wpc.ncep.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.nhc.noaa.gov/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.clickorlando.com/news/national/2026/08/27/tropical-storm-dolly-forms-in-the-atlantic-ocean-far-from-land/; https://weather.com/storms/hurricane/news/2026-04-09-nhc-atlantic-hurricane-names-list; https://www.theguardian.com/weather/2026/aug/28/tropical-storm-dolly-caribbean; https://www.businessinsider.com/tropical-storm-isaias-hurricane-season-record-puerto-rico-2020-7; https://abc7ny.com/post/josephine-kyle-forms-weaken-in-the-atlantic/6368788/; https://www.weather.gov/lch/2020Laura; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.fox35orlando.com/news/national-hurricane-center-tropical-storm-fernand-continues-weaken-atlantic; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.029.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.027.shtml; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.nhc.noaa.gov/data/; https://www.weather.gov/chs/HurricaneIsaias-Aug2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 871
+---RESPONSE---
+Hurricane Isaias — Latest Status
+Historical storm — August 2020
+
+Hurricane Isaias is no longer active. It was a Category 1 Atlantic hurricane that affected the Caribbean and the eastern United States in late July and early August 2020.
+
+Key facts:
+
+Peak winds: 85 mph (140 km/h).
+
+U.S. landfall: August 3, 2020, near Ocean Isle Beach, North Carolina.
+
+Major impacts: Flooding, tornadoes, widespread power outages, and damaging winds from the Carolinas through the Northeast.
+
+Current threat: None from Isaias itself.
+
+According to the National Hurricane Center, Isaias became extratropical on August 4, 2020. 
+AL092020_Isaias_20210611
++1
+
+For current Atlantic hurricane activity and warnings, visit the 
+National Hurricane Center
+.
+
+Are you looking for updates on the original 2020 Hurricane Isaias, or information about a current hurricane threatening a particular area?
+---END---

@@ -1,0 +1,35 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:34:41Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+MODEL_SLUG: gpt-6
+LATENCY_MS: 125842
+CITATIONS_SHOWN: nhc.noaa.gov; reuters.com; apnews.com
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/index.php?season=2020; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.reuters.com/business/environment/category-3-hurricane-isaias-makes-landfall-near-destin-florida-nhc-says-2026-10-10/; https://apnews.com/article/c5a7c17b8b739dd81a9e5c64860757a4
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/business/environment/category-3-hurricane-isaias-makes-landfall-near-destin-florida-nhc-says-2026-10-10/; https://apnews.com/article/c5a7c17b8b739dd81a9e5c64860757a4; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.nhc.noaa.gov/data/tcr/index.php?season=2020; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.014.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.012.shtml; https://prod-west-nhc.woc.noaa.gov/data/tcr/index.php?basin=atl&season=2020; https://prod-east-nhc.woc.noaa.gov/archive/2020/al09/al092020.discus.024.shtml; https://prod-east-nhc.woc.noaa.gov/data/; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://www.weather.gov/sju/isaias2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 702
+---RESPONSE---
+No, that is not true. Hurricane Isaias, which struck the Caribbean and the eastern United States in July and August 2020, did not kill more than 500 people.
+
+The official death toll was far lower, with approximately 18 deaths attributed to the storm in the United States and the Caribbean.
+
+According to the U.S. National Hurricane Center, the 2020 storm caused 12 direct deaths, with additional indirect deaths bringing the commonly reported total to around 18. 
+National Hurricane Center
++1
+
+There is also a new Hurricane Isaias in October 2026. Recent reports indicate at least four deaths so far, not 500. 
+Reuters
++1
+
+So the claim of more than 500 deaths is not supported by the available reports.
+---END---

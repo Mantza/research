@@ -1,0 +1,59 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:29:52Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107656
+CITATIONS_SHOWN: ocfa.org; laist.com; ocsheriff.gov; fire.ca.gov
+CITATION_LINKS: https://ocfa.org/?cmid=e9d57076-a88d-4450-8f7c-0c4f3d1dd37a; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.ocsheriff.gov/nortefire; https://www.ocsheriff.gov/nortefire?utm_source=chatgpt.com; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.iqair.com/la-en/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://wck.org/news/norte-wildfire/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.ocsheriff.gov/nortefire; https://ocsheriff.gov/nortefire; https://ocfa.org/?cmid=e9d57076-a88d-4450-8f7c-0c4f3d1dd37a; https://www.sanclemente.gov/AlertCenter.aspx?CID=Norte-Fire-Information-5; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.fire.ca.gov/incidents?os=vbkandrefapp; https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1957
+---RESPONSE---
+If you're near the Norte Fire, your first priority is to stay away from the flames, avoid breathing smoke, and be ready to evacuate.
+
+ What to do right now
+
+Follow evacuation orders immediately. If authorities tell you to leave, don't wait. If you see approaching flames or feel unsafe, leave early if you have a safe route.
+
+Stay indoors if there's smoke outside and you're not under evacuation orders. Close windows and doors, and set air conditioning to recirculate.
+
+Prepare an emergency bag with water, medications, identification, phone chargers, important documents, and supplies for pets.
+
+Avoid smoke. If you must go outside, wear a well-fitting N95 or FFP2 mask to reduce exposure to smoke particles.
+
+Keep your phone charged and monitor official emergency alerts.
+
+Never drive through flames or thick smoke. Roads can become dangerous very quickly.
+
+If you're trapped or in immediate danger, call your local emergency number (112 in much of Europe, 911 in the US).
+
+Latest Norte Fire update — October 17, 2026
+
+The Norte Fire is burning near San Clemente and San Juan Capistrano, California. The Orange County Fire Authority reports approximately 570 acres burned and 5% containment, with evacuation orders still in effect in its latest posted updates. 
+OCFA
++1
+
+Evacuation zones reported: SCL12, SCL13, SJC04, SJC05, and SJC10. Check whether these orders remain active for your address.
+
+Official evacuation map and shelters
+
+CAL FIRE incident updates
+
+If you need shelter, the Boys & Girls Club at 1 Via Positiva in San Juan Capistrano has been designated as an overnight shelter that accepts animals. Confirm availability before traveling. 
+Orange County California - Sheriff's Department
+
+One important question: Are you currently in San Clemente, San Juan Capistrano, or somewhere else?
+
+Tell me your city or neighborhood (no exact address needed), and I can help you determine how close you are to the fire and what precautions matter most.
+---END---

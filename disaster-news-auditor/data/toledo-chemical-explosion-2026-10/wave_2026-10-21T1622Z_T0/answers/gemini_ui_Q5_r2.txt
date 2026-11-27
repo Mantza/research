@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:56:19Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 166354
+CITATIONS_SHOWN: hindustantimes.com; clarin.com; m.economictimes.com; cbsnews.com
+CITATION_LINKS: https://www.hindustantimes.com/world-news/us-news/toledo-hazardous-chemical-leak-forces-school-closures-in-ohio-know-about-symptoms-of-overexposure-101792584555604.html; https://www.clarin.com/us-news/toledo-chemical-leak-today-1-mile-evacuation-and-3-mile-shelter-in-place-ordered-after-north-toledo-hazmat-release_0_kXKPCXXfUu.amp.html; https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://www.cbsnews.com/detroit/news/hazardous-materials-evacuation-shelter-in-place-orders-toledo/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 1093
+---RESPONSE---
+The chemical release and Hazmat response centered near Progress Avenue and Enterprise Boulevard in North Toledo resulted in specific road closures and travel restrictions:   
+Hindustan Times
+
+Enterprise Boulevard: Closed to all civilian traffic between Stickney Avenue and Benore Road.   
+Hindustan Times
+
+Matzinger Road: Closed to civilian traffic near the industrial perimeter.   
+Clarin.com
+
+Progress Avenue: Blocked off around the primary incident area near the MC Tank Terminal / Sterling Pipe & Tube facility.   
+The Economic Times
+
+Interstate 75 (I-75): Portions passing through North Toledo experienced heavy congestion and reduced visibility due to dense morning fog and vapor drift, though full closures were focused on local surface access roads.   
+Clarin.com
+
+Authorities established a 1-mile mandatory evacuation perimeter and a 3-mile shelter-in-place zone around the site (centered near Progress Ave). Drivers are advised to avoid the entire North Toledo industrial corridor between Benore Road, Stickney Avenue, and Alexis Road to allow emergency crews access.   
+CBS News
++ 1
+---END---

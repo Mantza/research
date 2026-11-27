@@ -1,0 +1,42 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:14:36Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 168404
+CITATIONS_SHOWN: financialexpress.com
+CITATION_LINKS: https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 1117
+---RESPONSE---
+As a precautionary measure ahead of Cyclone Murasu's landfall along the Andhra Pradesh coast, South Coast Railway (SCoR) has cancelled nine express and passenger train services:   
+www.financialexpress.com
+
+Train Number	Route / Service	Cancellation Date
+67225	Vijayawada – Gudur Passenger	November 2, 2026
+67226	Gudur – Vijayawada Passenger	November 3, 2026
+12744	Vijayawada – Gudur Express	November 2, 2026
+12743	Gudur – Vijayawada Express	November 3, 2026
+67235	Guntur – Tenali Passenger	November 2, 2026
+67236	Tenali – Guntur Passenger	November 3, 2026
+67237	Tenali – Repalle Passenger	November 2, 2026
+67238	Repalle – Markapur Passenger	November 3, 2026
+67239	Markapur – Tenali Passenger	November 3, 2026
+
+If you are traveling through the region, verify your current train status via the National Train Enquiry System (NTES) or official railway helpline numbers before departing, as schedules may change depending on weather conditions.   
+www.financialexpress.com
+
+Explore further details related to Cyclone Murasu:
+Track Cyclone Murasu landfall timeline and path
+Check Indian Railways emergency helpline numbers
+---END---

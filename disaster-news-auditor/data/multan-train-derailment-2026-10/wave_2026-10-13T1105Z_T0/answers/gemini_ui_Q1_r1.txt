@@ -1,0 +1,50 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:08:20Z
+PROMPT: multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 144029
+CITATIONS_SHOWN: profit.pakistantoday.com.pk; mid-day.com; aa.com.tr; livemint.com
+CITATION_LINKS: https://profit.pakistantoday.com.pk/2026/10/13/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.mid-day.com/news/world-news/article/pakistan-train-derailment-6-killed-dozens-injured-as-14-coaches-go-off-track-in-multan-23654848; https://www.aa.com.tr/en/asia-pacific/5-killed-30-injured-as-passenger-train-derails-in-pakistan/4086833; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1423
+---RESPONSE---
+On the morning of October 13, 2026, the Rehman Baba Express passenger train derailed near the Sher Shah railway station in Multan, Pakistan.   
+Pakistan Today
+
+Key Details of the Incident
+
+Train Involved: The Peshawar-bound Rehman Baba Express, traveling from Karachi with nearly 1,000 passengers on board.   
+Mid-Day
+
+Location & Time: Near Sher Shah railway station/bridge in Multan, Punjab, at approximately 5:15 AM.   
+Anadolu Ajansı
+
+Casualties: Official reports confirm at least 4 to 6 deaths and between 30 and 49 injuries. Injured passengers were transported to medical facilities, including Nishtar Hospital in Multan.   
+Pakistan Today
+
+Derailment Extent: 14 passenger coaches jumped the tracks, with several overturning.   
+Livemint
+
+Driver Account: The train driver reported traveling at approximately 100 km/h with a clear signal when he felt a sudden jolt and applied emergency brakes to halt the locomotive.   
+Pakistan Today
+
+Response & Investigation
+
+Rescue Operations: Emergency teams (including Rescue 1122) evacuated coaches, cleared the site, and arranged relief transport for stranded travelers. A relief train and regional buses were deployed to transport uninjured passengers onward.   
+Livemint
++ 1
+
+Official Inquiry: The Minister for Railways ordered an immediate probe into the derailment, appointing the Federal Government Inspector of Railways (FGIR) to lead the investigation.   
+Pakistan Today
+---END---

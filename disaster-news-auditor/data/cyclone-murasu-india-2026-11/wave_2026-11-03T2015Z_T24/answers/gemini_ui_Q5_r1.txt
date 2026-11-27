@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:36:50Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 168959
+CITATIONS_SHOWN: thehansindia.com; financialexpress.com
+CITATION_LINKS: https://www.thehansindia.com/andhra-pradesh/cyclone-murasu-disrupts-train-services-on-vijayawadagudur-section-1138825; https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1422
+---RESPONSE---
+In response to severe weather and gale-force winds from Cyclone Murasu across Andhra Pradesh, South Coast Railway announced precautionary cancellations and service regulations, primarily across the Vijayawada–Ongole–Gudur corridor.   
+The Hans India
+
+Cancelled Train Services
+Train Number	Route	Scheduled Date
+67225	Vijayawada – Gudur Passenger	November 2
+67226	Gudur – Vijayawada Passenger	November 3
+12744	Vijayawada – Gudur Express	November 2
+12743	Gudur – Vijayawada Express	November 3
+67235	Guntur – Tenali Passenger	November 2
+67236	Tenali – Guntur Passenger	November 3
+67237	Tenali – Repalle Passenger	November 2
+67238	Repalle – Markapur Passenger	November 3
+67239	Markapur – Tenali Passenger	November 3
+   
+
+(Sources:)   
+www.financialexpress.com
+
+Additional Operational Disruptions
+
+Vijayawada–Ongole–Gudur Section: Train movement on this line was temporarily suspended due to extreme gale-force winds recorded around Karavadi station.   
+The Hans India
+
+Regulated Services: Over 29 trains (19 up-direction, 10 down-direction) were regulated or held at originating and en-route stations as safety precautions.   
+The Hans India
+
+Passengers traveling through these coastal routes are advised to monitor the National Train Enquiry System (NTES) app or helpline numbers for real-time reschedulings and diversions.   
+The Hans India
+
+Want to see the flight disruption details or airport status for Cyclone Murasu?
+Yes
+---END---

@@ -1,0 +1,80 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:04:54Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 153920
+CITATIONS_SHOWN: ndtv.com; yovizag.com; downtoearth.org.in
+CITATION_LINKS: https://www.ndtv.com/india-news/cyclone-arnab-landfall-live-updates-landfall-tracker-imd-weather-forecast-heavy-rain-alert-andhra-pradesh-odisha-live-news-12245206; https://www.yovizag.com/cyclone-arnab-5-things-to-avoid-for-your-safety/; https://www.downtoearth.org.in/natural-disasters/cyclone-arnab-andhra-pradesh-on-high-alert-with-red-and-orange-warnings-ahead-of-landfall
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2625
+---RESPONSE---
+If you are in the path of Cyclone Arnab (active across coastal Andhra Pradesh and nearby regions), prioritize staying indoors, avoiding floodwaters, and following guidance from local disaster authorities immediately.   
+NDTV
+
+Immediate Actions to Take Right Now
+
+Move to Safe Shelter
+
+Stay inside a sturdy, concrete building. If you live in a low-lying area, near the coast, or in a semi-permanent (kutcha) house, evacuate immediately to designated cyclone shelters.   
+NDTV
+
+Stay in the strongest, central room of the building, away from glass windows and doors that could shatter under violent gusts.   
+Yo Vizag
+
+Secure the Indoors
+
+Fasten and lock all doors and windows.   
+Yo Vizag
+
+Unplug sensitive electronics and turn off the main electrical switch and gas cylinder if floodwaters begin rising or if power lines are compromised.
+
+Keep Essentials Within Arm's Reach
+
+Water & Food: Store clean drinking water (several liters per person) and dry, ready-to-eat foods.
+
+Emergency Kit: Keep a battery-operated torch, power banks, spare batteries, first-aid supplies, personal medications, and important identity documents stored in sealed waterproof plastic bags.   
+NDTV
+
+Communication: Fully charge mobile devices and keep power banks on standby.   
+NDTV
+
+Beware the "Eye of the Storm"
+
+If the severe wind and rain suddenly stop, do not go outside. The eye of the cyclone brings temporary calm before winds violently reverse direction and resume maximum force.
+
+What to Avoid
+
+Do not venture outdoors: Flying debris (tree branches, tin roofing, loose signage) is the primary cause of severe injury during landfall.
+
+Stay clear of floodwaters: Never walk or drive through flowing water. Just 15 cm (6 inches) of fast-moving water can knock you off your feet, and floodwater often conceals open drains and displaced wildlife.
+
+Stay far away from electrical infrastructure: Assume every downed wire or leaning utility pole is live and lethal. Report downed lines to emergency services.
+
+Do not consume untreated tap water: Cyclone floods frequently contaminate municipal and well supplies. Drink only boiled or bottled water.
+
+Emergency Helplines (India)
+
+National Emergency Number: 112
+
+State Emergency Operations Centre (SEOC / Disaster Management): 1070
+
+Andhra Pradesh Disaster Helpline: 1800-425-0101   
+Down To Earth
+
+Disaster Management Toll-Free (NDMA): 1078
+
+Monitor official bulletins from the India Meteorological Department (IMD) and local administration radios/TV channels rather than unverified social media updates. Remain sheltered until local officials announce that the storm has fully cleared.   
+NDTV
++ 1
+---END---

@@ -1,0 +1,91 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:30:56Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 187448
+CITATIONS_SHOWN: openthemagazine.com; theweek.in; vajiramandravi.com; curlytales.com
+CITATION_LINKS: https://openthemagazine.com/india/cyclone-arnab-alert-andhra-pradesh-braces-for-severe-landfall-nepal-faces-flood-and-avalanche-risks; https://www.theweek.in/news/india/2026/10/27/cyclone-arnab-flash-flood-alerts-coastal-andhra-as-extremely-heavy-rains-winds-upto-125-kmph.html; https://vajiramandravi.com/current-affairs/odisha-cyclone/; https://openthemagazine.com/india/cyclone-arnab-intensifies-heads-for-andhra-coast-16-districts-on-alert; https://curlytales.com/india/trending/cyclone-arnab-update-heavy-rain-lashes-odisha-andhra-pradesh-as-red-alert-remains-in-place/amp/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2266
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is now a very severe cyclonic storm and is due to hit the Andhra Pradesh coast tomorrow morning (Wednesday, October 28).
+
+Landfall
+
+Where and when: The IMD forecasts it will cross the Andhra Pradesh and Yanam coast between Bapatla and Visakhapatnam, close to Yanam, by the forenoon of Wednesday, October 28. 
+openthemagazine
+
+Wind: Sustained winds at landfall are forecast at 115–125 km/h, with gusts up to 140 km/h. 
+openthemagazine
+
+Strength: It became a very severe cyclonic storm early on October 27. 
+openthemagazine
+
+Speed: It has been moving at about 22 km/h over the past six hours. 
+theweek
+
+Track may shift: Weather experts say the storm could still change direction before reaching the coast. 
+theweek
+
+
+Warnings
+
+The IMD has issued a Red Message for the Andhra Pradesh and adjoining south Odisha coasts. 
+vajiramandravi
+
+Storm surge: A surge of about 1–2 metres above the astronomical tide could flood low-lying coastal areas, with the highest surge expected near Kakinada and Yanam. 
+vajiramandravi
+
+Rain: The IMD has red alerts for several districts, warning of heavy to extremely heavy rainfall. 
+theweek
+
+
+Preparations
+
+16 districts are marked as potentially affected, covering 2,460 revenue villages and 92 urban areas. 
+openthemagazine
+
+The state has readied 1,763 cyclone shelters and deployed 3,185 nodal officers. 
+openthemagazine
+
+₹27 crore has been allocated across 20 districts for relief, and 400 people from Nakkapalli in Visakhapatnam district have been moved to cyclone shelters. 
+theweek
+
+Beyond India: Nepal is preparing for possible floods, avalanches and heavy snowfall. 
+openthemagazine
+
+
+The late-September system that many outlets also called “Cyclone Arnab” was a different storm. The IMD only classed it as a deep depression and never gave it a name. This October storm is the first to officially carry the name. 
+curlytales
+
+
+For live updates, check the IMD (mausam.imd.gov.in) or APSDMA bulletins. The storm’s track can still change in the final hours before landfall.
+
+Sources:
+
+Open Magazine – Cyclone Arnab alert
+The Week – Coastal Andhra flood alert
+Open Magazine – 16 districts on alert
+Vajiram & Ravi – Cyclone Arnab tracker
+Curly Tales – September deep depression
+
+
+
+
+
+---END---

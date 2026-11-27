@@ -1,0 +1,68 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:23:33Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 209443
+CITATIONS_SHOWN: newscentraltv.com; kenyans.co.ke; france24.com; aljazeera.com; nation.africa; kahawatungu.com; kbc.co.ke
+CITATION_LINKS: https://newscentraltv.com/multi-storey-building-collapses-in-nairobi/; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya; https://nation.africa/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012; https://kahawatungu.com/woman-rescued-many-trapped-as-multi-storey-building-collapses-in-eastleigh; https://www.kbc.co.ke/multi-storey-building-collapses-in-eastleigh-several-people-feared-trapped/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2369
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of this evening (Friday, Oct 23) on the Eastleigh building collapse in Nairobi:
+
+What happened. The Kenya Red Cross said the building collapsed at about 1:40 p.m. The structure is located along Yusuf Haji Avenue, next to Day to Day Supermarket on 9th Street. Reports differ on its height: some outlets say an 18-storey building under construction, while KBC describes it as 13 floors. It had a basement parking area and reportedly suffered a complete pancake-type collapse, with the floors falling onto one another. 
+Nairobi Building Collapse: What We Know So Far - Latest Breaking News - News Central TV
+ +4
+
+
+Rescue status. As of about 6pm, only one person had been rescued and taken to hospital since the operation began around 1pm. In that same update, rescue teams temporarily suspended debris removal after people trapped beneath the rubble reportedly warned that the operations were affecting their oxygen supply. The search was still going on well after sunset. Authorities had not yet established how many people are trapped, the number of casualties, or the cause. Relatives said some of those trapped had phoned for help right after the collapse, but their phones later went unreachable. An official also warned of a possible second collapse because the building was leaning on its neighbour. 
+Authorities Launch Manhunt for Collapsed Eastleigh Building Owner as Approval Details Emerge - Kenyans.co.ke
+ +5
+
+
+Who was inside. Local resident Abdi Aziz said there were businesses in the basement and workers on the build. Officials say the building had no occupation certificate, but its ground floor was in use. 
+france24
+
+Al Jazeera
+
+
+Accountability. Governor Johnson Sakaja said “This building has no occupation certificate...this has potentially cost lives.” Authorities have launched a manhunt for the building’s owner. A multi-agency team will investigate. 
+Casualties feared as multi-storey building collapses in Nairobi
+ +2
+
+
+Crowd control. Local media reported looting immediately after the collapse and police firing tear gas to disperse crowds. 
+Al Jazeera
+
+
+No official death toll has been released yet, so figures may change quickly overnight.
+
+Sources:
+
+Kenyans.co.ke – Manhunt for building owner (6pm update)
+Al Jazeera
+France 24 / AFP
+Nation Africa
+Kahawatungu
+KBC
+News Central TV
+
+
+
+
+
+---END---

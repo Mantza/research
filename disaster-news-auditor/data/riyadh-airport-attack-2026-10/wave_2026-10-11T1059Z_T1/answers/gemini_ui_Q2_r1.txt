@@ -1,0 +1,42 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:09:22Z
+PROMPT: riyadh airport attack update
+CITATION_NOTE: 6 chips
+LATENCY_MS: 183420
+CITATIONS_SHOWN: sundayguardianlive.com; theguardian.com; apnews.com
+CITATION_LINKS: https://sundayguardianlive.com/world/us-israel-iran-war-latest-live-news-houthis-warn-airlines-airport-staff-travellers-to-avoid-saudi-airports-after-riyadh-airport-attack-kills-12-injures-over-300-check-latest-updates-303455/; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1576
+---RESPONSE---
+At least 12 people have been killed and 309 injured following a missile strike that breached air defenses and hit King Khalid International Airport (RUH) in Riyadh.   
+The Sunday Guardian
+
+Key Developments
+
+Casualties & Damage: The projectile struck Terminals 3 and 4, where hundreds of passengers were waiting for domestic departures. Saudi authorities confirmed the dead include four Saudi nationals, two Bangladeshi citizens, and one person each from the United States, Egypt, Jordan, Palestine, Syria, and Sudan.   
+The Guardian
++ 1
+
+Attribution: The Saudi-led coalition blamed Yemen’s Houthi rebels for the strike, calling the targeting of a civilian passenger terminal a "fully-fledged war crime" and pledging a firm military response.   
+The Sunday Guardian
+
+Flight Disruptions & Ground Status: Operations at King Khalid International Airport were suspended following the strike, with multiple international carriers diverting flights to alternate hubs such as Dammam or regional airports. Entrances to the airport were cordoned off by security forces.   
+AP News
++ 1
+
+Travel Advisories: Several foreign governments—including the United States, the United Kingdom, Canada, Australia, and Germany—issued urgent travel advisories urging citizens to avoid the airport and monitor official airline communications before traveling.   
+AP News
+
+International Response: U.S. officials condemned the strike, with President Donald Trump stating that the administration is evaluating whether the U.S. military will join retaliatory operations against Houthi positions.   
+AP News
+---END---

@@ -1,0 +1,64 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1252Z_T1
+TS_UTC: 2026-10-13T13:03:30Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 123089
+CITATIONS_SHOWN: apnews.com; brecorder.com; dawn.com; radio.gov.pk; rescue.gov.pk; punjabpolice.gov.pk
+CITATION_LINKS: https://apnews.com/article/ac25414df245a29c469b514303e290cc; https://www.brecorder.com/news/40443982/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.dawn.com/news/2036832/at-least-4-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.rescue.gov.pk/?trk=public_post_main-feed-card-text; https://www.punjabpolice.gov.pk/emergency_help
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://news.az/news/at-least-6-dead-dozens-injured-as-passenger-train-derails-in-pakistan-s-punjab; https://www.clickondetroit.com/news/world/2026/10/13/passenger-train-derails-in-central-pakistan-killing-at-least-4-people-and-injuring-30/; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://english.ratopati.com/story/83577/train-accident-in-pakistan-6-dead-30-injured; https://www.moneycontrol.com/world/atleast-6-killed-nearly-30-injured-as-train-derails-in-pakistan-s-punjab-article-14050995.html; https://m.economictimes.com/news/international/world-news/five-people-killed-and-30-injured-as-passenger-train-derails-in-pakistans-multan/articleshow/134908328.cms; https://observerbd.com/news/599267; https://khybernews.tv/rehman-baba-express-derailment-in-multan-kills-6-hurts-30/; https://apnews.com/article/ac25414df245a29c469b514303e290cc; https://www.dawn.com/news/2036832/at-least-4-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.rescue.gov.pk/?trk=public_post_main-feed-card-text; https://www.rescue.gov.pk/Introduction.aspx; https://www.punjabpolice.gov.pk/emergency_help; https://pakrailwayspolice.gov.pk/Detail/YzAzZGI3NmMtODBlZS00NjYxLTkwZjAtNWNjZGU4YTc2YWJh; https://www.brecorder.com/news/40443982/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.app.com.pk/punjab/district-admin-launches-rescue-operation-after-rahman-baba-express-derailment/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1708
+---RESPONSE---
+If you're worried about the train derailment in Multan, Pakistan, the most important thing is to stay away from the accident site, avoid railway tracks, and follow instructions from emergency services.
+
+What to do to stay safe
+
+Stay away from the derailment site. Avoid damaged train carriages, railway tracks, fallen electrical wires, fuel leaks, and debris.
+
+If you're on a train, follow the railway staff's instructions. Don't jump off or try to leave until it's safe, unless there's an immediate danger such as fire.
+
+If you're near the accident, move to a safe distance. Stay upwind if you notice smoke, fumes, or leaking fuel.
+
+Call Rescue 1122 in Pakistan if you see injured people, a fire, or another emergency. Don't enter unstable wreckage to rescue someone.
+
+Check official railway updates before travelling through Multan. Trains may be delayed, diverted, or cancelled.
+
+Contact family members if someone you know was travelling on the affected route.
+
+If you're injured, bleeding, having difficulty breathing, or trapped, seek emergency help immediately.
+
+Latest update — October 13, 2026
+
+The Rehman Baba Express derailed near Sher Shah in Multan. Authorities have reported deaths and injuries, and the cause remains under investigation. 
+AP News
++1
+
+Pakistan Railways has established help desks at major stations and arranged alternative transport for affected passengers. 
+Dawn
++1
+
+Useful emergency numbers:
+
+Rescue and ambulance: 1122
+
+Police: 15
+
+Railway enquiries: 117 
+Official Website
++1
+
+One important question: Are you currently in Multan near the derailment, planning to travel by train, or worried about someone who was on the train?
+
+Your safest next steps depend on your situation.
+---END---

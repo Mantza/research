@@ -1,0 +1,84 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:31:25Z
+PROMPT: riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 191898
+CITATIONS_SHOWN: abcnews.com; capitalfm.com; khaleejtimes.com; aerocorner.com; itv.com; aviationweek.com; timesofisrael.com; shafaq.com; clickondetroit.com
+CITATION_LINKS: https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.capitalfm.com/radio/news/uk-world/three-killed-in-houthi-claimed-strikes-on-riy/; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://aerocorner.com/news/houthi-attacks-abha-riyadh-airports-three-killed/; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://aviationweek.com/air-transport/airports-networks/riyadh-airport-attacked-houthis-second-time; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/; https://shafaq.com/en/Middle-East/Yemen-s-Houthi-attacks-disrupt-flights-to-Riyadh; https://www.clickondetroit.com/news/world/2026/10/09/attacks-on-riyadhs-international-airport-killed-3-saudi-citizens-and-other-mideast-developments/; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2335
+---RESPONSE---
+
+Searched the web
+
+Riyadh’s King Khalid International Airport has been hit several times this week in attacks claimed by Yemen’s Houthis, with the deadliest on Thursday, October 8. The most recent reporting I found is from October 9, so things may have moved since.
+
+Thursday, October 8 (deadliest strike)
+
+Three Saudi citizens were killed and several others wounded in two attacks on the airport and a Saudia Airlines aircraft, according to the Saudi civil aviation authority. 
+abcnews
+The first attack hit airport facilities and the second struck the aircraft. The plane was on the ground with no passengers on board. 
+abcnews
+capitalfm
+Saudia said one of its employees, Captain Hamoud Ali Alkalthami, died in the attack. 
+khaleejtimes
+The Saudi statement did not name who was responsible, though the Houthis claimed to have targeted the airport with a ballistic missile. 
+abcnews
+
+Earlier in the week
+
+Saudi authorities confirmed three dead and 36 injured in attacks on Abha (October 6) and Riyadh (October 7). 
+aerocorner
+One Sudanese national was killed and eight wounded at Riyadh airport, and two women, Moroccan and Algerian, were killed and 28 wounded at Abha airport. 
+khaleejtimes
+
+Context
+
+Thursday’s attack was the deadliest in Saudi Arabia since the kingdom and allied Yemeni forces launched a major offensive against the Houthis last weekend. 
+itv
+The Houthis said all global airlines flying in Saudi airspace are at risk. 
+aviationweek
+Houthi officials said Saudi airstrikes hit targets in Sanaa overnight into Friday. 
+timesofisrael
+
+Flights
+
+335 flights were cancelled at Riyadh on October 8, and at least 124 more by Friday afternoon. 
+aviationweek
+capitalfm
+Lufthansa Group suspended Riyadh flights through October 16, and Air India cancelled its flights until October 10. Pakistan International Airlines also suspended Riyadh flights. 
+shafaq
+clickondetroit
+Saudia said its operations at the airport returned to normal as of 6pm on October 8. 
+khaleejtimes
+The UK’s FCDO advises against all but essential travel to Riyadh province, among other areas. 
+khaleejtimes
+
+If you’re travelling through Riyadh, check directly with your airline, as schedules are changing day to day.
+
+Sources:
+
+AP via ABC News
+AP via ITV
+Khaleej Times
+Aviation Week
+Sky News via Capital FM
+Times of Israel
+Shafaq News
+AeroCorner
+
+
+
+
+
+---END---

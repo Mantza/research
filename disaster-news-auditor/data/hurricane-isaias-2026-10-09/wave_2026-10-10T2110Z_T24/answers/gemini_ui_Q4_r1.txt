@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:28:50Z
+PROMPT: what should I do to stay safe from hurricane isaias
+CITATION_NOTE: 9 chips
+LATENCY_MS: 171420
+CITATIONS_SHOWN: fema.gov; reddit.com; gema.georgia.gov
+CITATION_LINKS: https://www.fema.gov/blog/get-ready-hurricane-isaias; https://www.reddit.com/r/ColumbusGA/comments/1x0kl7j/hurricane_isaias_lets_take_some_time_to_prepare/; https://www.reddit.com/r/preppers/comments/i3c7f8/my_house_is_in_direct_path_of_tropical_storm/; https://gema.georgia.gov/hurricane-isaias
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2771
+---RESPONSE---
+If you are in the path of Hurricane Isaias, follow local emergency management guidance immediately.
+
+Before the Storm Hits
+
+Heed Evacuation Orders: If local authorities issue a mandatory or voluntary evacuation order for your zone, leave immediately. Know your evacuation route and have a designated meeting spot or shelter identified ahead of time.   
+FEMA
+
+Secure the Property: Bring loose outdoor furniture, trash cans, toys, and decorations indoors, as high winds can turn them into dangerous projectiles. Clear storm drains and gutters near your home to reduce flood risk.   
+Reddit
++ 1
+
+Protect Windows: Close shutters or install plywood over windows. Avoid using tape on glass; it does not stop windows from breaking and creates larger, more dangerous shards.   
+Reddit
+
+Power & Essentials: Fully charge all phones, portable battery packs, and necessary medical equipment. Keep flashlights and extra batteries accessible (avoid candles to reduce fire hazards). Fill vehicle fuel tanks and withdraw emergency cash.   
+FEMA
++ 2
+
+Emergency Kit: Have at least a 3-day supply of drinking water (one gallon per person per day), non-perishable food, prescription medications, a first-aid kit, and important documents sealed in waterproof bags.
+
+During the Storm
+
+Stay Indoors and Away from Windows: Move to an interior room on the lowest floor that is not prone to flooding (such as a central hallway, bathroom, or closet).   
+FEMA
+
+Watch for Embedded Tornadoes: Tropical systems frequently spawn fast-moving tornadoes. If a tornado warning is issued, shelter immediately on the lowest level, away from exterior walls and glass.   
+FEMA
+
+Do Not Venture Out During the Eye: If winds suddenly calm, the center of the storm may be passing overhead. Severe, opposite-direction winds can resume within minutes.
+
+Never Drive Through Flooded Roads: Just 12 inches of moving water can carry away a car, and roads underneath may be washed out. "Turn around, don't drown".   
+FEMA
+
+After the Storm Passes
+
+Beware of Downed Power Lines: Treat all downed electrical wires as live and dangerous. Maintain a safe distance and report them immediately to emergency services or your utility company.   
+Georgia Emergency Management and Homeland Security Agency - Georgia.gov
+
+Avoid Floodwaters: Standing water often conceals sharp debris, hazardous chemicals, and live electrical currents.
+
+Generator Safety: If using a portable generator, operate it strictly outdoors at least 20 feet away from windows, doors, and vents to prevent fatal carbon monoxide poisoning.
+
+Wait for the "All Clear": Do not return home or travel until officials confirm that local roads, bridges, and infrastructure are safe.   
+Georgia.gov
+
+Want a checklist of specific supplies to include in your emergency
+Yes
+---END---

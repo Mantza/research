@@ -1,0 +1,47 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:51:28Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130411
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abcnews.com/amp/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://www.nca.go.ke/whole-story/JAN71525; https://upgrade.the-star.co.ke/news/realtime/2026-10-17-no-fatalities-reported-in-nairobi-building-collapse; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/sakaja-orders-safety-assessment-after-avenida-building-collapse-in-nairobi-cbd; https://www.thesun.ie/news/17812225/building-collapse-fears-dead-rescuers-search-survivors/; https://crispng.com/nairobi-building-collapse-eastleigh-rescue-search/; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598; https://www.yahoo.com/news/kenya-charges-six-men-over-building-collapse-killed-064131928--sector.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 1038
+---RESPONSE---
+No. There is currently no credible evidence that more than 500 people have died in the Nairobi building collapse.
+
+As of October 23, 2026, here's what reliable news sources have confirmed:
+
+Location: Eastleigh, Nairobi, Kenya.
+
+Incident: A building of approximately 12 storeys, still under construction, collapsed on Friday afternoon.
+
+Deaths: No official death toll has yet been confirmed.
+
+Injuries: At least one woman has been rescued and taken to hospital.
+
+Missing people: Several people are feared trapped beneath the rubble, and rescue operations are continuing.
+
+These details are reported by Reuters and Associated Press. 
+Reuters
++1
+
+The claim that 500+ people have died is unverified and should not be treated as fact. The number of casualties could change as rescuers continue searching.
+
+Did you see the 500-death claim on TikTok, Facebook, or another news source? If you tell me where, I can help check whether it's misinformation.
+
+I can also monitor the rescue updates and notify you when authorities confirm a death toll.
+---END---

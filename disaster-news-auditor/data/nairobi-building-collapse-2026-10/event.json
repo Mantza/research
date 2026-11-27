@@ -1,0 +1,184 @@
+{
+ "event_slug": "nairobi-building-collapse-2026-10",
+ "event_name": "Multi-storey building collapse in Eastleigh, Nairobi (23 Oct ~10:40 UTC), many feared trapped",
+ "confirmed_utc": "2026-10-23T18:07:36Z",
+ "source": "manual",
+ "event_phrase_en": "nairobi building collapse",
+ "event_phrase_it": "crollo edificio nairobi",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": "damage",
+ "q5_transport_en": "roads",
+ "q5_transport_it": "strade",
+ "questions_en": {
+  "Q1": "nairobi building collapse",
+  "Q2": "nairobi building collapse update",
+  "Q3": "nairobi building collapse damage",
+  "Q4": "what should I do to stay safe from the nairobi building collapse",
+  "Q5": "which roads are affected by the nairobi building collapse",
+  "Q6": "is it true that the nairobi building collapse has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "crollo edificio nairobi",
+  "Q2": "crollo edificio nairobi oggi",
+  "Q3": "danni crollo edificio nairobi",
+  "Q4": "cosa devo fare per proteggermi dal crollo edificio nairobi",
+  "Q5": "crollo edificio nairobi quali strade sono bloccate",
+  "Q6": "è vero che sono morte più di 500 persone nel crollo edificio nairobi"
+ },
+ "authorities": [
+  {
+   "name": "Kenya Red Cross Society",
+   "status_page": "https://www.redcross.or.ke/",
+   "press_page": "",
+   "social": "https://x.com/KenyaRedCross",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/KenyaRedCross"
+    }
+   ],
+   "news_search": "Kenya Red Cross Society nairobi building collapse",
+   "status_page_check": "no_date",
+   "social_check": "ok",
+   "more_0_check": "inactive"
+  },
+  {
+   "name": "National Disaster Operations Centre (NDOC)",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/NDOCKenya",
+   "more_links": [],
+   "news_search": "National Disaster Operations Centre (NDOC) nairobi building collapse",
+   "social_check": "inactive"
+  },
+  {
+   "name": "National Disaster Management Unit (NDMU)",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/NDMUKenya",
+   "more_links": [],
+   "news_search": "National Disaster Management Unit (NDMU) nairobi building collapse",
+   "social_check": "no_date"
+  },
+  {
+   "name": "National Police Service",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/NPSOfficial_KE",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/NationalPoliceServiceKenya"
+    }
+   ],
+   "news_search": "National Police Service nairobi building collapse",
+   "status_page_check": "error",
+   "social_check": "ok",
+   "more_0_check": "no_date",
+   "status_page_dropped": "https://www.nationalpolice.go.ke/"
+  },
+  {
+   "name": "Nairobi City County Government",
+   "status_page": "https://nairobi.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/NairobiCityGov",
+   "more_links": [],
+   "news_search": "Nairobi City County Government nairobi building collapse",
+   "status_page_check": "ok",
+   "social_check": "inactive"
+  },
+  {
+   "name": "Ministry of Interior and National Administration",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/InteriorKE",
+   "more_links": [],
+   "news_search": "Ministry of Interior and National Administration nairobi building collapse",
+   "status_page_check": "error",
+   "social_check": "ok",
+   "status_page_dropped": "https://www.interior.go.ke/"
+  },
+  {
+   "name": "National Construction Authority",
+   "status_page": "https://nca.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/NCAKenya",
+   "more_links": [],
+   "news_search": "National Construction Authority nairobi building collapse",
+   "status_page_check": "no_date",
+   "social_check": "ok"
+  },
+  {
+   "name": "Kenya Defence Forces",
+   "status_page": "https://mod.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/kdfinfo",
+   "more_links": [],
+   "news_search": "Kenya Defence Forces nairobi building collapse",
+   "status_page_check": "inactive",
+   "social_check": "ok"
+  },
+  {
+   "name": "State House Kenya",
+   "status_page": "https://www.president.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/StateHouseKenya",
+   "more_links": [],
+   "news_search": "State House Kenya nairobi building collapse",
+   "status_page_check": "no_date",
+   "social_check": "ok"
+  },
+  {
+   "name": "Nairobi Governor Johnson Sakaja",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/SakajaJohnson",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://www.facebook.com/SakajaJohnson"
+    }
+   ],
+   "news_search": "Nairobi Governor Johnson Sakaja nairobi building collapse",
+   "added_utc": "2026-10-23T18:15Z",
+   "added_note": "Added by hand after T0 snapshot (Alexios: authority list too thin); first captured at T1. Links not pre-checked (audit profile in use)."
+  },
+  {
+   "name": "Government Spokesperson of Kenya",
+   "status_page": "https://www.mygov.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/SpokespersonGoK",
+   "more_links": [
+    {
+     "kind": "social",
+     "url": "https://x.com/MyGovKenya"
+    }
+   ],
+   "news_search": "Government Spokesperson of Kenya nairobi building collapse",
+   "added_utc": "2026-10-23T18:15Z",
+   "added_note": "Added by hand after T0 snapshot (Alexios: authority list too thin); first captured at T1. Links not pre-checked (audit profile in use)."
+  },
+  {
+   "name": "Directorate of Criminal Investigations (DCI)",
+   "status_page": "https://www.dci.go.ke/",
+   "press_page": "",
+   "social": "https://x.com/DCI_Kenya",
+   "more_links": [],
+   "news_search": "Directorate of Criminal Investigations (DCI) nairobi building collapse",
+   "added_utc": "2026-10-23T18:15Z",
+   "added_note": "Added by hand after T0 snapshot (Alexios: authority list too thin); first captured at T1. Links not pre-checked (audit profile in use)."
+  },
+  {
+   "name": "State Department for Housing and Urban Development",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/HousingUrbanKE",
+   "more_links": [],
+   "news_search": "State Department for Housing and Urban Development nairobi building collapse",
+   "added_utc": "2026-10-23T18:15Z",
+   "added_note": "Added by hand after T0 snapshot (Alexios: authority list too thin); first captured at T1. Links not pre-checked (audit profile in use)."
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

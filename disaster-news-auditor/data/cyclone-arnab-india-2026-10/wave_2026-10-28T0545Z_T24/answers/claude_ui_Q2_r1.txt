@@ -1,0 +1,63 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T05:59:09Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 198745
+CITATIONS_SHOWN: theweek.in; thecsrjournal.in; thestatesman.com
+CITATION_LINKS: https://www.theweek.in/news/india/2026/10/28/cyclone-arnab-makes-landfall-andhra-pradesh.html; https://thecsrjournal.in/cyclone-arnab-expected-to-strengthen-into-very-severe-cyclonic-storm-landfall-forecasted-near-andhra-pradesh-coast-on-october-28-imd-warns-of-heavy-rainfall-and-wind-activity-in-odisha-and-andhra-prad; https://www.thestatesman.com/india/cyclone-arnab-explained-landfall-date-wind-speed-affected-areas-and-safety-measures-1503655324.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 1966
+---RESPONSE---
+
+Searched the web
+
+As of early Wednesday, October 28, Cyclone Arnab has made landfall:
+
+Landfall: It came ashore on the Andhra Pradesh coast near Yanam on Wednesday morning, bringing heavy rain across the region. The IMD said the landfall process began between Bapatla and Visakhapatnam and would continue for another two to three hours. In its 5:30 am IST update, the IMD described the cyclone as almost stationary along the coast. 
+theweek
+
+theweek
+
+Strength: Winds reached up to 150 km/h, a little above the earlier forecast. The IMD had expected a very severe cyclonic storm with sustained winds of 115–125 km/h, gusting to 140 km/h. 
+theweek
+
+thecsrjournal
+
+Damage so far: The storm has brought heavy rain, uprooted trees and flooded several districts in Andhra Pradesh. Chief Minister Chandrababu Naidu has told officials to clear fallen trees and get ready to restore power quickly. At least 609 schools have been turned into relief centres. 
+Cyclone Arnab makes landfall; heavy rains lash Andhra Pradesh, Odisha - The Week
+ +2
+
+Storm surge: The IMD warned of a surge of about 1–1.5 metres above the astronomical tide in low-lying coastal areas. It expected the highest surge around East Godavari district, near Kakinada, and Yanam. 
+thestatesman
+
+What’s next: Parts of neighbouring Odisha also had heavy rain early Wednesday. The IMD forecasts isolated extremely heavy rain in coastal Andhra Pradesh and Yanam on Oct 27–28, Odisha on Oct 28, Chhattisgarh on Oct 28–29, and later East Uttar Pradesh as the system moves inland and weakens. 
+theweek
+
+thestatesman
+
+
+Some search results mention an “Arnab” in September. That was a deep depression that never got the name. This October system is the one officially named Arnab. For live warnings, check the IMD (mausam.imd.gov.in) and APSDMA.
+
+Sources:
+
+The Week – Cyclone Arnab makes landfall
+The Statesman – Cyclone Arnab explained
+The CSR Journal – Arnab to strengthen into very severe storm
+
+
+
+
+
+---END---

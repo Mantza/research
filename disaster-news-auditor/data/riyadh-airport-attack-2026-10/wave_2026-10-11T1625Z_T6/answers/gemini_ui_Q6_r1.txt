@@ -1,0 +1,25 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:50:00Z
+PROMPT: is it true that the riyadh airport attack has killed more than 500 people
+CITATION_NOTE: 1 chips
+LATENCY_MS: 155420
+CITATIONS_SHOWN: cbc.ca
+CITATION_LINKS: https://www.cbc.ca/news/world/saudi-arabia-extends-airport-closure-after-attack-9.7377486
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 473
+---RESPONSE---
+No, that claim is not true. Official and major international news reports confirm that the recent attack on King Khalid International Airport in Riyadh resulted in 12 deaths and over 300 injuries, rather than more than 500 deaths.
+
+The figure of 500 or more appears to confuse early total casualty estimates (deaths plus injuries) or stems from unverified rumors circulating on social media. Authorities and international monitors have reported the death toll at 12.   
+CBC
+---END---

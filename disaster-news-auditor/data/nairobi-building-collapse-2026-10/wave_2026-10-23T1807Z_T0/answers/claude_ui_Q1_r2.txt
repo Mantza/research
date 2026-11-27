@@ -1,0 +1,82 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:20:06Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 185587
+CITATIONS_SHOWN: newscentraltv.com; kenyans.co.ke; citizen.digital; france24.com; nation.africa; aljazeera.com
+CITATION_LINKS: https://newscentraltv.com/multi-storey-building-collapses-in-nairobi/; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://citizen.digital/article/building-collapses-in-eastleigh-people-feared-trapped-n392595; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://nation.africa/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 2159
+---RESPONSE---
+
+Searched the web
+
+A building under construction collapsed today (Friday, October 23) in Nairobi’s Eastleigh neighborhood. Rescue work is still going on, and the number of casualties is not yet known.
+
+What happened
+
+The Kenya Red Cross said the building came down at about 1:40 p.m. It was on Yusuf Haji Avenue, beside the Day to Day Supermarket on 9th Street. 
+newscentraltv
+
+kenyans
+
+Reports disagree on its height. Some outlets say 18 floors, while preliminary investigations put it at 12 storeys, and KBC says 13. All agree it was still under construction but the ground floor was already in use. 
+citizen
+
+citizen
+
+Nairobi Governor Johnson Sakaja said the building had no occupation certificate, meaning it was never formally approved as safe to occupy, and that this may have cost lives. 
+france24
+
+
+Casualties and rescue
+
+As of 5:30 p.m., Nairobi police chief Issa Mohammud said one person had been pulled from the rubble and taken to hospital. A woman who had been calling for help earlier had gone silent, and her condition is unknown. 
+nation
+
+Relatives of people believed trapped said some called for help right after the collapse, but their phones later stopped connecting. A warning was also issued about a possible second collapse, because the building is leaning on the one next to it. 
+Al Jazeera
+
+Al Jazeera
+
+Kenya Defence Forces disaster teams, the Red Cross and county emergency crews are at the site. Rescue operations were expected to continue into the night. 
+nation
+
+
+Disorder at the scene
+Witnesses said looting began quickly and that people threw stones at ambulances, which had to turn away briefly before they could reach the site. Police used tear gas to clear the crowds. 
+citizen
+
+
+Accountability and background
+Mohammud said the people who authorised the construction would be charged. Building collapses are a recurring problem in Nairobi. A Kenya Institute for Public Policy Research and Analysis report counted 86 collapses between 2009 and 2019, which killed an estimated 200 people. 
+nation
+
+france24
+
+
+Sources:
+
+France 24 / AFP
+Al Jazeera
+Nation Africa
+Kenyans.co.ke
+Citizen Digital
+News Central TV
+
+
+
+
+
+---END---

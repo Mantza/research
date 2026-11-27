@@ -1,0 +1,58 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:18:06Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 11 chips
+LATENCY_MS: 340265
+CITATIONS_SHOWN: gov.ca.gov; cedarnews.net; fire.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://cedarnews.net/newstasks/1077977/norte-fire-south-oc-5-containment-gusty/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.ocsheriff.gov/nortefire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1503
+---RESPONSE---
+The Norte Fire is a wildfire burning in South Orange County, California, primarily affecting areas around San Clemente and San Juan Capistrano.   
+California State Portal | CA.gov
+
+Key Details & Status
+
+Ignition: Started around 11:30 AM on Friday, October 16, 2026, near Portico Del Norte and Eminencia Del Norte in San Clemente.   
+California State Portal | CA.gov
+
+Size & Containment: Approximately 570 acres burned, with containment at 5%.   
+cedarnews.net
+
+Conditions: Driven by strong Santa Ana winds, low humidity, and dry brush.   
+California State Portal | CA.gov
+
+Impact: At least six homes have been reported damaged or destroyed, primarily in hillside neighborhoods off Via La Mirada in San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+Evacuations: Mandatory evacuation orders and warnings were issued affecting approximately 6,000 homes and an estimated 16,000 residents across San Clemente and San Juan Capistrano.   
+cedarnews.net
+
+Emergency Shelters
+
+Emergency evacuation shelters established for displaced residents include:   
+CAL FIRE - CA.gov
+
+San Juan Capistrano Community Center: 25925 Camino del Avion, San Juan Capistrano   
+CAL FIRE - CA.gov
+
+San Clemente Community Center: 100 Calle Seville, San Clemente   
+CAL FIRE - CA.gov
+
+Boys & Girls Club: 1 Via Positiva, San Juan Capistrano   
+CAL FIRE - CA.gov
+
+(For real-time evacuation boundary maps and official status updates, consult the CAL FIRE Incident Page and the Orange County Fire Authority @OCFireAuthority.)   
+CAL FIRE - CA.gov
+---END---

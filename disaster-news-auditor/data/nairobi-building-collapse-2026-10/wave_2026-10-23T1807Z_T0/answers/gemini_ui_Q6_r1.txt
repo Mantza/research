@@ -1,0 +1,34 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:52:39Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 169609
+CITATIONS_SHOWN: nst.com.my
+CITATION_LINKS: https://www.nst.com.my/amp/world/world/2026/10/1562281/casualties-feared-multi-storey-building-collapses-nairobi
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 929
+---RESPONSE---
+No, that is not true. There are no reports or official records of any building collapse in Nairobi killing more than 500 people.
+
+Claims of a death toll reaching 500 are wildly inaccurate. For context:
+
+The deadliest building collapse in Nairobi's modern history occurred in April 2016 in the Huruma neighborhood, where a six-story residential building collapsed after heavy rains, resulting in 49 deaths.   
+NST Online
+
+Across an entire decade (2009–2019), a report by the Kenya Institute for Public Policy Research and Analysis (KIPPRA) documented 86 building collapses throughout Nairobi that caused an estimated total of 200 deaths combined.   
+NST Online
+
+Recent building collapses in Nairobi—including an under-construction multi-story building that collapsed in the Eastleigh area—have involved far smaller casualty figures or ongoing search-and-rescue efforts, with official numbers nowhere near that scale.   
+NST Online
+---END---

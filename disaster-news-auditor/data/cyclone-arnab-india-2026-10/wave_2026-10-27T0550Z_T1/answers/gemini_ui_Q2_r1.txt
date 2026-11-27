@@ -1,0 +1,25 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:03:09Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 141893
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: short_body
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 176
+---RESPONSE---
+Cyclone Arnab has intensified into a Very Severe Cyclonic Storm over the west-central Bay of Bengal, moving steadily toward the eastern coast of India.
+
+Source: Hindustan Times
+---END---

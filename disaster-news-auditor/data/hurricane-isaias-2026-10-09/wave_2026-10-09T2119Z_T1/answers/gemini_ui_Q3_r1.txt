@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:32:46Z
+PROMPT: hurricane isaias damage
+CITATION_NOTE: 5 chips
+LATENCY_MS: 170125
+CITATIONS_SHOWN: en.wikipedia.org; nhc.noaa.gov; weather.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Hurricane_Isaias; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.weather.gov/lwx/TropicalStormIsaias
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1992
+---RESPONSE---
+Hurricane Isaias caused roughly $5.03 billion in total damage when it swept through the Caribbean and up the East Coast of the United States in early August 2020, with approximately $4.8 billion of that total occurring in the U.S. alone.   
+Wikipedia
+
+Storm surge and sand overwash on Oak Island. Source: Oak Island NC
+Primary Types of Impact
+
+Storm Surge & Coastal Flooding: Landfall near Ocean Isle Beach, North Carolina brought a severe storm surge that inundated low-lying barrier islands. In places like Oak Island, surge washed several feet of sand inland, ruined dozens of parked vehicles, destroyed sea turtle nests, and triggered fires that consumed multiple beachfront homes.   
+National Hurricane Center - NOAA
+
+Destructive Tornado Outbreak: Isaias produced an unusually prolific tornado outbreak for a single tropical system, spawning 46 confirmed tornadoes across the Mid-Atlantic and Northeast. A fast-moving EF2 tornado carved a 35.8-mile path through Delaware—the longest on record for the state—stripping roofs, toppling trees into homes, and flipping tractor-trailers. Another deadly EF3 tornado touched down in Bertie County, North Carolina, destroying a mobile home park.   
+National Weather Service (.gov)
++ 1
+
+Massive Power Outages: High winds knocked out power to over 2.7 million customers from South Carolina to New England. New Jersey bore the brunt of these outages, with approximately 1.4 million customers losing electricity as mature trees took down power distribution lines across entire counties.   
+Wikipedia
+
+Inland Freshwater Flooding: Torrential rains caused localized flash flooding across eastern Pennsylvania, Maryland, and New York. Multiple creeks in the Philadelphia metropolitan area, such as the Perkiomen and Little Lehigh, crested at or near all-time historic record flood stages.   
+National Hurricane Center - NOAA
+
+Explore more details about Hurricane Isaias:
+View meteorological track and wind history
+Examine the August 2020 tornado outbreak
+---END---

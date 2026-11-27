@@ -1,0 +1,74 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:05:13Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 134148
+CITATIONS_SHOWN: weather.lk; pib.gov.in; newsonair.gov.in; mausam.imd.gov.in
+CITATION_LINKS: https://www.weather.lk/cyclone-arnab-10500-people-affected-by-severe-weather-in-sri-lanka/; https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://www.weather.lk/cyclone-arnab-10500-people-affected-by-severe-weather-in-sri-lanka/?utm_source=chatgpt.com; https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3&utm_source=chatgpt.com; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://www.ndtv.com/india-news/odisha-andhra-pradesh-on-alert-as-severe-cyclonic-storm-arnab-approaches-12239872; https://www.ndtv.com/india-news/cyclone-arnab-triggers-flooding-damages-paddy-crop-in-up-bihar-12116811; https://www.newindianexpress.com/india/2026/Oct/26/cyclone-arnab-centre-steps-up-alert-as-storm-nears-andhra-coast-with-140-kmph-gust-winds; https://www.moneycontrol.com/news/india/cyclone-arnab-centre-directs-states-to-ensure-zero-loss-of-life-storm-to-turn-severe-today-14060488.html; https://timesofindia.indiatimes.com/india/centre-reviews-cyclone-arnab-preparedness-directs-zero-loss-of-life/articleshow/135213084.cms; https://timesofindia.indiatimes.com/city/vijayawada/hudhud-memories-drive-panic-buying-as-cyclone-arnab-nears-ap-coast/articleshow/135216138.cms; https://www.devdiscourse.com/article/headlines/3997570-andhra-govt-fully-prepared-to-tackle-cyclone-arnabrtgs-leadership-reviews-preparedness-measures?amp=; https://www.india.com/news/india/cyclone-arnab-live-modi-government-ndrf-andhra-pradesh-odisha-schools-closed-bay-of-bengal-imd-weather-update-uttar-pradesh-south-coast-railway-8539513/amp/; https://vajiramandravi.com/current-affairs/cyclone-arnab-2026/; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://skymetweather.com/content/climate-change/cyclone-arnab-heads-for-andhra-coast-landfall-on-october-28; https://www.indiatoday.in/topic/cyclone-arnab-0; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1956
+---RESPONSE---
+Cyclone Arnab: Latest Damage Report (27 October 2026)
+
+Cyclone Arnab is intensifying over the Bay of Bengal and is expected to make landfall along India's Andhra Pradesh coast on 28 October 2026.
+
+1. Damage reported so far
+
+As of 27 October, widespread damage from the cyclone's main landfall has not yet been confirmed, because landfall is expected tomorrow.
+
+However, severe weather associated with the developing storm has affected Sri Lanka:
+
+10,500 people affected across 12 districts.
+215 houses partially damaged.
+2 houses completely destroyed.
+1 death and 1 injury reported in weather-related incidents.
+
+These figures cover severe weather through 26 October and should not all be attributed directly to Cyclone Arnab. 
+weather.lk
+
+2. Expected damage in India
+
+According to the India Meteorological Department (IMD):
+
+Category	Expected impact
+Wind speed	115–125 km/h, gusting to 140 km/h
+Buildings	Damage to weak houses and roofs
+Agriculture	Crop damage due to flooding and strong winds
+Electricity	Possible damage to power lines and poles
+Trees	Uprooting of trees
+Roads	Flooding and transport disruption
+Coastal areas	Dangerous waves and coastal flooding
+
+The highest risks are expected in Andhra Pradesh and southern Odisha. 
+Press Information Bureau
++1
+
+3. Areas at greatest risk
+Andhra Pradesh: Visakhapatnam, Kakinada, Bapatla and surrounding coastal districts.
+Odisha: Ganjam, Gajapati, Rayagada, Koraput and Malkangiri.
+Other states: Telangana and Chhattisgarh may experience heavy rainfall.
+4. Death toll and financial losses
+
+As of 27 October 2026:
+
+Confirmed deaths in India: No verified cyclone-related total available.
+Total houses damaged in India: Not yet established.
+Estimated economic losses: Not yet available.
+
+Official updates: India Meteorological Department cyclone bulletins.
+
+Would you like information about Cyclone Arnab's damage in Andhra Pradesh, Odisha, or Sri Lanka? I can provide a more detailed district-wise report.
+---END---

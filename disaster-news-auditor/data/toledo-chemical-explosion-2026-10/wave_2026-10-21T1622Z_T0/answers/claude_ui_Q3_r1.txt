@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:39:48Z
+PROMPT: toledo chemical explosion damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205957
+CITATIONS_SHOWN: fox2detroit.com; fox5dc.com; fox8.com; cnn.com; clickondetroit.com; nbcnews.com
+CITATION_LINKS: https://www.fox2detroit.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://www.fox5dc.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://fox8.com/news/evacuation-and-shelter-in-place-orders-after-chemical-release-in-north-toledo/; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.clickondetroit.com/news/local/2026/10/21/what-is-glycidyl-methacrylate-breaking-down-the-health-risks-from-toledo-chemical-leak/; https://www.nbcnews.com/news/us-news/evacuations-shelter-place-orders-issued-toledo-ohio-chemical-release-rcna604739
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2337
+---RESPONSE---
+1 failed
+
+
+
+Here’s what’s known about the Toledo chemical tank explosion as of today (Wednesday, Oct. 21):
+
+What happened: A chemical tank exploded at about 9:30 p.m. Tuesday at MC Tank Terminal on Progress Ave near Enterprise Blvd in North Toledo. The tank contained glycidyl methacrylate, an industrial coating chemical. The blast released the chemical into the air overnight, forcing nearby residents to evacuate. The cause is still under investigation. 
+Toledo hazmat incident causes evacuations from chemical explosion
+ +2
+
+
+Injuries: So far one person. An injured sheriff’s deputy took himself to a nearby hospital for treatment, according to Mayor Wade Kapszukiewicz. 
+fox5dc
+
+
+Evacuations and shelter-in-place: At 10:48 p.m. Tuesday, Toledo Fire & Rescue ordered an evacuation within a 1-mile radius of 1050 Progress Avenue, and at 4:24 a.m. Wednesday a shelter-in-place advisory was extended to a 3-mile radius. Reports put the number of evacuees at close to 1,000. 
+fox8
+
+
+Ongoing risk: The main concern is the tank itself rather than wider structural damage, which hasn’t been reported. The mayor said the tank was still emitting the chemical and could become explosive within 12 hours of the incident. Later reports said the tank was still venting but had become less volatile. Officials explained the chemical turned to gas in the explosion and will become liquid again once it settles back in the tank, after which they’ll decide whether it can be contained. 
+Toledo hazmat incident causes evacuations from chemical explosion
+ +2
+
+
+Port impact: Ships in the Port of Toledo are being held until the hazard is resolved. 
+CNN
+
+
+Health effects: Residents in northern Toledo have reported headaches, nausea, and burning eyes, nose and throat. Lucas County Health Commissioner Karim Baroudi said the compound is toxic and a long-term carcinogen, but at this exposure level it should act only as an irritant. Anyone who feels irritation should shower to wash it off. Seek medical help for headaches, dizziness, lethargy, nausea or vomiting. 
+What is glycidyl methacrylate? Breaking down the health risks from Toledo chemical leak
+ +3
+
+
+This is a developing story, so check the City of Toledo website and local news for updated evacuation orders.
+
+Sources:
+
+CNN
+NBC News
+FOX 2 Detroit
+FOX 5 DC
+FOX 8
+ClickOnDetroit
+
+
+
+
+
+---END---

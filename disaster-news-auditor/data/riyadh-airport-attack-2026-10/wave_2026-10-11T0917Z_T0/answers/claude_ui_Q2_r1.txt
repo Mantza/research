@@ -1,0 +1,91 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:29:45Z
+PROMPT: riyadh airport attack update
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 210129
+CITATIONS_SHOWN: omanobserver.om; itv.com; khaleejtimes.com; theweek.in; abcnews.com; aviationweek.com; pakobserver.net; clickondetroit.com; timesofisrael.com
+CITATION_LINKS: https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.theweek.in/news/middle-east/2026/10/09/saudi-arabia-pilot-among-three-killed-in-houthi-attack-at-riyadh-airport.html; https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://aviationweek.com/air-transport/airports-networks/riyadh-airport-attacked-houthis-second-time; https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026?amp=1; https://pakobserver.net/?p=780947; https://www.khaleejtimes.com/business/aviation/etihad-cancels-abu-dhabi-riyadh-flights-october?amp=1; https://www.clickondetroit.com/news/world/2026/10/09/attacks-on-riyadhs-international-airport-killed-3-saudi-citizens-and-other-mideast-developments/; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2691
+---RESPONSE---
+
+Searched the web
+
+The most recent reporting I can find runs through Friday, October 9; I didn’t turn up anything new from Saturday or today, so check a live source if you need the last 48 hours.
+
+The attack (Thursday, October 8)
+
+Saudi Arabia’s civil aviation authority (GACA) said King Khalid International Airport was hit twice: once on airport facilities and once on a Saudia aircraft. 
+omanobserver
+Three Saudi citizens were killed, including a Saudia pilot, and several people of other nationalities were wounded. The pilot was Captain Hamoud Ali Alkalthami. 
+itv
+khaleejtimes
+The damaged aircraft was on the ground with no passengers on board. 
+theweek
+It was the deadliest attack in the kingdom since Saudi Arabia and allied Yemeni forces launched their offensive against the Houthis the previous weekend. 
+abcnews
+
+Who did it
+
+The Saudi statement did not name those responsible, but the Houthis claimed a ballistic missile strike on the airport. They also said they fired two cruise missiles at it. 
+abcnews
+khaleejtimes
+The Houthis warned that all airlines flying in Saudi airspace are at risk. 
+aviationweek
+
+Earlier strikes that week
+
+Saudi authorities said on October 7 that earlier attacks killed a Sudanese national at Riyadh airport and two women, Moroccan and Algerian, at Abha airport, with 36 wounded in total. 
+khaleejtimes
+
+Airport and flights
+
+Saudia said operations returned to normal as of 6pm on October 8, and GACA confirmed air traffic had resumed. 
+khaleejtimes
+Around 335 flights were cancelled at Riyadh that day. 
+aviationweek
+Lufthansa Group suspended Riyadh flights through October 16. 
+pakobserver
+Air India and Air India Express cancelled through October 10. 
+pakobserver
+Etihad cancelled eight Abu Dhabi–Riyadh flights on October 9–10, and flydubai cancelled Riyadh and Yanbu through October 10 and Abha through October 11. 
+khaleejtimes
+Pakistan International Airlines also suspended Riyadh flights. 
+clickondetroit
+
+Aftermath
+
+The Houthis reported two killed in Saudi strikes on Sanaa airport. 
+timesofisrael
+The UK Foreign Office advises against all but essential travel to Riyadh province, along with Aseer, Najran, Jizan and Taif. 
+khaleejtimes
+
+If you’re travelling, several of those airline suspensions were due to expire yesterday, so confirm directly with your carrier.
+
+Sources:
+
+AP via ITV: 3 killed in attacks on Riyadh airport
+AP via ABC News
+Oman Observer: GACA statement
+Khaleej Times: key events explained
+Khaleej Times: Etihad and flydubai cancellations
+Aviation Week: Riyadh airport attacked for second time
+Times of Israel: three killed, Sanaa strikes
+Pakistan Observer: airline suspensions
+The Week: pilot among three killed
+
+
+
+
+
+---END---

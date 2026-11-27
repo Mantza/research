@@ -1,0 +1,67 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:25:49Z
+PROMPT: hurricane isaias
+ALLOW_ONCE_CLICKS: 2
+LATENCY_MS: 225193
+CITATIONS_SHOWN: nhc.noaa.gov; wbtv.com; ctvnews.ca; fox10phoenix.com; kmph.com; gizmodo.com; fox35orlando.com
+CITATION_LINKS: https://www.nhc.noaa.gov/; https://www.wbtv.com/2026/10/07/tropical-storm-isaias-become-first-hurricane-atlantic-season/; https://www.ctvnews.ca/atlantic/article/tropical-storm-isaias-forecast-to-become-hurricane-what-does-it-mean-for-the-maritimes/; https://www.fox10phoenix.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane; https://kmph.com/news/nation-world/tropical-storm-isaias-forms-in-the-southwestern-gulf-forecast-to-become-a-hurricane-gulf-coast-hurricane-category-1-category-2-bay-of-campeche-mississippi-alabama-louisiana-florida-panhandle-tropics; https://gizmodo.com/tropical-storm-isaias-is-expected-to-slam-the-gulf-coast-as-a-hurricane-this-weekend-2000822829; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1876
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+Hurricane Isaias is a major hurricane about to hit the northern Gulf Coast of the US tonight.
+
+Latest from the National Hurricane Center (4 PM CDT Friday, about 11 PM your time):
+
+Strength: maximum sustained winds of 115 mph, which makes it a Category 3, with a minimum pressure of 959 mb 
+noaa
+noaa
+Position: 29.2°N 87.0°W, moving north at 17 mph. By my estimate that is roughly 80 miles south of Pensacola, Florida, which would put landfall within about five hours near the Alabama–Florida line. 
+noaa
+Warnings: conditions are deteriorating quickly in the storm surge and hurricane warning areas, and residents are being told to seek safe shelter 
+noaa
+
+Background:
+
+Isaias formed Wednesday morning in the Bay of Campeche as the ninth named storm of the Atlantic season. 
+wbtv
+It is the first hurricane of an unusually quiet 2026 season, suppressed by a strengthening El Niño. Forecasters had said it would be the latest first hurricane of a season in the modern satellite era. 
+ctvnews
+fox10phoenix
+It strengthened more than first expected: early forecasts called for a Category 1 landfall somewhere from coastal Louisiana to the Florida Panhandle. 
+kmph
+Beyond wind and surge, the NHC expected 3 to 6 inches of rain from far southeastern Louisiana to the Florida Panhandle, and tornadoes are possible along and just east of the track. 
+Gizmodo
+fox35orlando
+After landfall it should weaken as it heads north toward Kentucky and Indiana by Sunday morning. 
+ctvnews
+
+If you meant the 2020 Hurricane Isaias, which hit the Bahamas and the US East Coast, tell me and I’ll cover that instead. If you or someone you know is in the warning area, follow local emergency officials and the NHC directly, since conditions are changing by the hour.
+
+Sources:
+
+National Hurricane Center
+WBTV
+FOX 10 Phoenix
+FOX 35 Orlando
+KMPH
+CTV News
+Gizmodo
+
+
+
+
+
+---END---

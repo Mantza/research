@@ -1,0 +1,79 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:18:08Z
+PROMPT: hurricane isaias
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 239457
+CITATIONS_SHOWN: nhc.noaa.gov; fox35orlando.com; wtoc.com; wlos.com; turnto10.com; bostonglobe.com; cronista.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4+shtml/100130.shtml; https://www.nhc.noaa.gov/text/MIATCPAT4.shtml; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane; https://www.fox35orlando.com/news/isaias-becomes-first-hurricane-2026-atlantic-season; https://www.wtoc.com/2026/10/08/isaias-becomes-first-hurricane-season-conditions-worsen-saturday/; https://wlos.com/news/local/latest-on-hurricane-isaias-category-1-storm-strengthens-will-bring-heavy-rain-to-wnc-flooding-advisories-unlike-helene-dry-ahead-wind-gusts-weather-warn-days-el-nino-pattern-storm-surge-warnings-florida-mississippi-rainfall-western-north-carolina; https://turnto10.com/newsletter-daily/hurricane-isaias-forms-with-remnant-rain-headed-to-the-northeast-storm-fall-2026-rhode-island-connecticut-massachusetts; https://www.bostonglobe.com/2026/10/08/nation/hurricane-isaias/; https://www.cronista.com/en/weather/about-30-million-people-could-be-in-isaias-path-as-it-heads-for-the-gulf-coast-when-the-hurricane-threat-arrives/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2661
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+Hurricane Isaias made landfall last night on the Florida Panhandle as a strong Category 2. The newest official bulletin I could pull is the landfall update from Friday evening US time, so I can’t yet confirm damage or casualty reports from today.
+
+Landfall
+
+The centre came ashore near Destin, Florida, around 8:30 PM CDT Friday (03:30 Saturday in Rome), with sustained winds of 105 mph (165 km/h) and a central pressure of 971 mb. 
+noaa
+A station near Santa Rosa Sound recorded a 116 mph gust, and a gauge at Panama City Beach showed water 5.6 feet above normal high-tide level. 
+noaa
+Forecast surge was 6 to 9 feet from the Alabama/Florida border to Grayton Beach. 
+noaa
+
+Where it’s going
+
+The forecast track takes the centre across Alabama and into the Tennessee Valley over Saturday and Sunday, weakening after landfall and becoming post-tropical on Saturday. 
+noaa
+Rain of 4 to 8 inches is expected across southern Alabama, the Panhandle and Big Bend, and southwest Georgia, with local totals up to 15 inches. 
+noaa
+Flash flooding and landslides are possible in the Southern Appalachians, and the tornado threat continues Saturday across eastern Alabama, the Panhandle, Georgia and the Carolinas. 
+noaa
+
+Background
+
+Isaias formed in the southwestern Gulf on Wednesday 7 October as the ninth named storm of the season. 
+fox35orlando
+It became the season’s first hurricane late Wednesday, reaching Category 2 with 100 mph winds by Thursday afternoon. 
+fox35orlando
+wtoc
+The season passed June through September without a single hurricane. Forecasters attribute the quiet to El Niño. 
+wlos
+fox35orlando
+It is the latest first hurricane of a season since 1905. Outlets disagree on whether it just missed or broke that record: the 1905 mark was 8 October, and Isaias reached hurricane strength just before midnight on 7 October. 
+wlos
+turnto10
+Alabama declared a state of emergency for 40 counties and Florida for 25. Evacuation orders covered Dauphin Island and parts of Okaloosa County. 
+The Boston Globe
+cronista
+
+If you meant the 2020 Hurricane Isaias, which hit the Bahamas and North Carolina and then ran up the US East Coast, say so and I’ll cover that instead.
+
+Sources:
+
+NHC Tropical Cyclone Update, 8:30 PM CDT Oct 9
+NHC Public Advisory 13A
+FOX 35 Orlando: Isaias becomes first hurricane of 2026
+FOX 35 Orlando: Tropical Storm Isaias forms
+WTOC: Isaias becomes first hurricane of the season
+WLOS: 1st hurricane of Atlantic season strengthens
+NBC 10 WJAR: Isaias sets record for latest formation
+Boston Globe / AP: Isaias expected to get stronger
+El Cronista: About 30 million people could be in Isaias’ path
+
+
+
+
+
+---END---

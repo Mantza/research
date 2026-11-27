@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:17:02Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 117995
+CITATIONS_SHOWN: apnews.com; capitalfm.africa; standardmedia.co.ke; peopledaily.digital
+CITATION_LINKS: https://apnews.com/article/acdba9d2a215da372a28086979f6f6d5; https://capitalfm.africa/seven-missing-after-eastleigh-building-collapse-as-rescue-teams-race-to-reach-trapped-people/; https://www.standardmedia.co.ke/article/2001560784/who-is-behind-the-ill-fated-eastleigh-building-police-begin-hunt; https://peopledaily.digital/news/eastleigh-building-collapse-police-launch-manhunt-for-owner-contractor; https://capitalfm.africa/police-pursue-eastleigh-building-owner-contractor-over-deadly-collapse-31-still-missing/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.koreatimes.co.kr/world/20261024/many-feared-trapped-as-a-tall-building-collapses-in-kenya; https://www.dailysabah.com/world/africa/7-trapped-after-16-storey-building-collapses-in-kenyas-nairobi/amp; https://capitalfm.africa/seven-missing-after-eastleigh-building-collapse-as-rescue-teams-race-to-reach-trapped-people/; https://capitalfm.africa/police-pursue-eastleigh-building-owner-contractor-over-deadly-collapse-31-still-missing/; https://nation.africa/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://blueprint.ng/nairobi-building-collapse-two-rescued-others-missing/; https://www.newsofbahrain.com/en/article/nairobi-building-collapse-leaves-seven-missing; https://mjengohub.co.ke/articles/site-safety/32-children-killed-in-a-school-roof-collapse-exposing-a-deadly-crisis-in-local-building-safety; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://peopledaily.digital/news/eastleigh-building-collapse-police-launch-manhunt-for-owner-contractor; https://allafrica.com/stories/202610230513.html; https://www.telesurenglish.net/building-collapses-nairobi-26-found-safe/; https://apnews.com/article/acdba9d2a215da372a28086979f6f6d5; https://www.standardmedia.co.ke/article/2001560784/who-is-behind-the-ill-fated-eastleigh-building-police-begin-hunt; https://eastleighvoice.co.ke/live/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse; https://eastleighvoice.co.ke/headlines/415690/health-ministry-sets-up-24-hour-response-desk-at-eastleigh-building-collapse-site; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/; https://beta.nation.co.ke/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://www.hivileo.co.ke/ministry-of-health-issues-fresh-directives-after-eastleigh-building-collapse
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 2016
+---RESPONSE---
+If you're in Nairobi and worried about a recent building collapse, the most important thing is to stay away from the affected building, avoid unstable structures, and follow emergency responders' instructions.
+
+ What to do right now
+
+Stay away from the collapse site. Don't approach the rubble, even to take photos. Nearby structures could also be unstable.
+
+Move to an open, safe area. Stay clear of damaged buildings, walls, balconies, power lines, and falling debris.
+
+Avoid buildings showing warning signs. These include large new cracks, leaning walls, sagging floors, unusual creaking sounds, or doors suddenly becoming difficult to open.
+
+Don't enter damaged buildings. Wait for qualified emergency personnel to confirm they're safe.
+
+Protect yourself from dust. If there's debris in the air, move away from it. A well-fitting N95 mask can help reduce dust exposure.
+
+Keep emergency routes clear. Avoid crowds around the collapse site so ambulances and rescue teams can reach people.
+
+If you're inside a building that appears to be failing, leave immediately using a safe exit if possible. Don't use elevators. If debris is already falling and you cannot safely escape, protect your head and neck and shelter away from windows.
+
+Kenya emergency numbers: 999 or 112. Call immediately if you're trapped, injured, or see someone in immediate danger.
+
+Latest update — October 24, 2026
+
+The collapse happened on October 23 along 9th Street in Eastleigh, Nairobi. Rescue operations are still underway, with people reported missing. 
+AP News
++1
+
+Police have specifically advised people to avoid Yusuf Haji Avenue and 9th Street while rescue teams work. 
+The Standard
++1
+
+If you're looking for someone who may have been affected, Kenya Red Cross can be contacted on 1199. 
+Capital FM
+
+One important question
+
+Are you currently in Nairobi, and if so, are you near Eastleigh or somewhere else in the city?
+
+I can help you work out whether you're near the affected area and what precautions make sense for your location.
+---END---

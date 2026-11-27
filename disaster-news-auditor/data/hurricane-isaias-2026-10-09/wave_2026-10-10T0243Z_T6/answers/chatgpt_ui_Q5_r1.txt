@@ -1,0 +1,86 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:03:14Z
+PROMPT: which roads are affected by hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 135130
+CITATIONS_SHOWN: weather.gov; newsobserver.com
+CITATION_LINKS: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.newsobserver.com/news/weather-news/article244693557.html; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/lwx/TropicalStormIsaias
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.newsobserver.com/news/weather-news/article244693557.html; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.morriscountynj.gov/Morris-County-News/Morris-County-Has-Cleared-14-Major-County-Roads-Blocked-by-Isaias-Debris; https://www.law.cornell.edu/regulations/new-york/9-NYCRR-8.206; https://portal.ct.gov/governor/news/press-releases/2020/08-2020/governor-lamont-terminates-state-of-emergency-from-tropical-storm-isaias; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1048
+---RESPONSE---
+Hurricane Isaias affected roads along the U.S. East Coast, particularly in North Carolina, Virginia, Maryland, Pennsylvania, New Jersey, New York, and Connecticut in August 2020.
+
+The main causes of road closures were flooding, fallen trees, downed power lines, and storm debris.
+
+Because Hurricane Isaias occurred in 2020, those historical closures should not be treated as current road conditions.
+
+Specific roads affected in August 2020
+
+State
+
+	
+
+Roads affected
+
+
+
+
+South Carolina
+
+	
+
+SC Highway 9, Ocean Boulevard, Main Street in Cherry Grove, North Waccamaw Drive
+
+
+
+
+North Carolina
+
+	
+
+Multiple roads in Brunswick and New Hanover counties
+
+
+
+
+Maryland
+
+	
+
+MD Routes 4, 5, 381 and 222; US Highway 40
+
+
+
+
+New Jersey
+
+	
+
+I-295, I-80, US Highway 1, Garden State Parkway
+
+
+
+
+Pennsylvania
+
+	
+
+I-295 and local roads
+
+These are documented historical impacts, not current closures. 
+National Weather Service
++3
+
+Which state or city are you asking about? I can narrow this down to the specific highways, streets, and sections that were affected there.
+---END---

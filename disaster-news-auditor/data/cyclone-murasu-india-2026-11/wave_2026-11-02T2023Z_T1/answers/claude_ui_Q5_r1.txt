@@ -1,0 +1,77 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:44:10Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 171611
+CITATIONS_SHOWN: deccanchronicle.com; onmanorama.com; uniindia.com; bighaat.com; nativeplanet.com
+CITATION_LINKS: https://www.deccanchronicle.com/southern-states/andhra-pradesh/scor-cancels-9-trains-as-cyclone-murasu-approaches-2001141; https://www.onmanorama.com/travel/travel-news/2026/11/02/cyclonic-storm-murasu-11-flights-at-chennai-airport-cancelled-tourism-restrictions-in-place.html; https://www.uniindia.com/east-india/cyclone-arnab-ecor-trains-cancelled/227713; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.nativeplanet.com/news/andhra-pradesh-train-cancellations-check-out-the-list-of-trains-that-have-been-cancelled-resched-025003.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2058
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+The Curly Tales list is cut off in the search snippet, so I’m pulling the full article and checking for newer announcements.
+
+
+
+Read 3 pages, searched the web
+
+South Coast Railway has cancelled nine trains because of Cyclone Murasu, according to reports from the evening of 2 November (India time): 
+deccanchronicle
+
+
+Train no.	Route	Type	Cancelled departure
+67225	Vijayawada–Gudur	Passenger	2 Nov
+67226	Gudur–Vijayawada	Passenger	3 Nov
+12744	Vijayawada–Gudur	Express	2 Nov
+12743	Gudur–Vijayawada	Express	3 Nov
+67235	Guntur–Tenali	Passenger	2 Nov
+67236	Tenali–Guntur	Passenger	3 Nov
+67237	Tenali–Repalle	Passenger	2 Nov
+67238	Repalle–Markapur	Passenger	3 Nov
+67239	Markapur–Tenali	Passenger	3 Nov
+
+This list may not be complete:
+
+Other suspensions: Onmanorama reported that around 32 services through Odisha and the coastal tracks connecting Andhra Pradesh were suspended, with South Central and East Coast Railway also suspending or diverting trains. It didn’t name the trains, and I couldn’t find a list. 
+onmanorama
+
+Cyclone Arnab cancellations: Some trains are still cancelled because of last week’s cyclone. For example, the Visakhapatnam–Kirandul, Kirandul–Visakhapatnam and Rourkela–Jagdalpur Intercity services are off through 4 November. 
+uniindia
+
+More changes are possible: Landfall near Ongole is forecast between 11:30 pm on 2 November and 4 am on 3 November, which is happening about now, so further cancellations could follow. 
+bighaat
+
+
+If you’re travelling, check your train on the National Train Enquiry System (NTES) or call the railway enquiry helpline on 139. Note that 139 is an Indian number and may not work from abroad. 
+nativeplanet
+
+
+Sources:
+
+Deccan Chronicle: SCoR Cancels 9 Trains As Cyclone Murasu Approaches
+Onmanorama: Chennai airport cancels 11 flights, Andhra Pradesh restricts tourism
+UNI India: ECoR cancels 22 train services (Cyclone Arnab)
+BigHaat: Cyclone Murasu landfall forecast
+NativePlanet: Andhra Pradesh train cancellations (Cyclone Arnab)
+
+Create a spreadsheet
+
+
+
+
+
+---END---

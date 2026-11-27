@@ -1,0 +1,41 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:01:58Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 162276
+CITATIONS_SHOWN: hindustantimes.com; timesofindia.indiatimes.com; indiatoday.in
+CITATION_LINKS: https://www.hindustantimes.com/india-news/cyclone-arnab-landfall-live-updates-very-severe-cyclonic-storm-tracker-andhra-pradesh-odisha-kakinada-imd-weather-rains-101793152175125.html; https://timesofindia.indiatimes.com/city/visakhapatnam/cyclone-arnab-unleashes-havoc-across-andhra-pradesh-vizag-records-heaviest-rainfall-150-kmph-winds-torrential-rain-roads-submerged-trees-uprooted-and-power-lines-snapped/articleshow/135248885.cms; https://www.indiatoday.in/science/story/cyclone-arnab-landfall-andhra-pradesh-150-kmph-winds-kakinada-flood-rescues-3026554-2026-10-28
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1687
+---RESPONSE---
+Cyclone Arnab made landfall along the coastal belt of Andhra Pradesh (impacting areas near Kakinada, Visakhapatnam, Anakapalli, and Dr. B.R. Ambedkar Konaseema), packing sustained winds of 125–135 km/h with gusts up to 150 km/h and intense rainfall.
+
+Cyclone Arnab damage across coastal Andhra Pradesh. Source: The South First
+Key Areas of Impact
+
+Power Infrastructure: Gale-force winds snapped overhead electrical transmission lines and brought down thousands of electric poles across Konaseema, Kakinada, and Visakhapatnam, triggering widespread blackouts across northern coastal districts.   
+Hindustan Times
+
+Road & Transport Disruption: Thousands of trees and heavy branches fell across arterial roads and coastal highways, blocking vehicular movement and stalling public transit. Heavy earth-moving machinery (JCBs) and disaster response teams were deployed on emergency deadlines to clear major routes.   
+Indiatimes
+
+Severe Inundation & Flooding: Prolonged downpours brought over 200 mm to 260 mm of rain to stations across Visakhapatnam, Anakapalli, and Vizianagaram. Low-lying areas, coastal roads (such as parts of Visakhapatnam's Beach Road), and residential colonies suffered severe waterlogging.   
+India Today
++ 1
+
+Coastal Surge & Seawater Intrusion: Rough sea conditions pushed high waves inland along vulnerable shoreline pockets, depositing boulders and debris onto coastal stretches and damaging minor seaside structures.   
+Indiatimes
+
+Agriculture & Rural Property: Extensive lodging of standing crops and damage to horticulture plantations occurred across the Godavari and coastal delta belts, prompting state authorities to initiate expedited crop-loss enumeration.
+---END---

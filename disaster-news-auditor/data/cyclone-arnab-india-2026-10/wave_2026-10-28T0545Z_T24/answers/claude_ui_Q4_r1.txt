@@ -1,0 +1,55 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:05:14Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 183615
+CITATIONS_SHOWN: oneindia.com
+CITATION_LINKS: https://www.oneindia.com/india/cyclone-arnab-landfall-storm-remains-nearly-stationary-off-andhra-coast-imd-says-8243577.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2426
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is hitting India’s east coast right now, so if you’re there, this is urgent. The landfall process of very severe cyclonic storm Arnab was underway along the Andhra Pradesh coast near Yanam and Kakinada at approximately 1:20 AM on Wednesday morning, October 28, with the storm moving very slowly. In its 5.30 am update, the IMD said the system was “practically stationary” and that the landfall process was expected to continue for another two to three hours. Expect 115-140 kmph winds and a predicted 1-2 meter storm surge, with significant rainfall expected in several eastern Indian states, especially Andhra Pradesh and Odisha. 
+Cyclone Arnab Landfall: Storm Remains Nearly Stationary Off Andhra Coast, IMD Says - Oneindia News
+ +2
+
+
+If you’re in Andhra Pradesh, Odisha or nearby right now:
+
+Evacuate immediately if officials tell you to, especially if you’re near the coast or in a low-lying area. Storm surge is the biggest killer in cyclones. Go to the designated cyclone shelter or higher ground.
+If you’re staying put, stay indoors in the strongest room, away from windows. Don’t go outside during the calm “eye.” The wind returns suddenly from the other direction.
+Stay off roads and out of floodwater. Even shallow moving water can sweep away people and cars, and it may hide downed power lines.
+Switch off electricity and gas at the mains if water is entering your home, and stay clear of fallen wires and damaged trees or walls.
+Keep essentials at hand: drinking water, dry food, medicines, torch, power bank, important documents in a waterproof bag, and a battery or phone radio for updates.
+Don’t go to the sea or riverbanks. Fishermen have also been advised to avoid the southwest Bay of Bengal and areas along and off the north Tamil Nadu and Puducherry coasts on October 28. 
+oneindia
+
+After the storm passes, wait for the official all-clear before going out. Boil or purify drinking water, and watch for snakes and debris.
+
+Follow the IMD and your state disaster management authority (APSDMA in Andhra Pradesh, OSDMA in Odisha) for live warnings, and call 112 in an emergency in India.
+
+If you’re checking on behalf of family or friends there, or are planning to travel to the area, tell me where exactly and I can look up what’s happening in that district.
+
+Sources:
+
+Cyclone Arnab Landfall: Storm Remains Nearly Stationary Off Andhra Coast, IMD Says – Oneindia
+
+
+
+
+
+---END---

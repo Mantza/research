@@ -1,0 +1,97 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:50:40Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 96978
+CITATIONS_SHOWN: m.economictimes.com; indianexpress.com; ndtvprofit.com; mausam.imd.gov.in
+CITATION_LINKS: https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms; https://indianexpress.com/article/india/cyclone-murasu-live-tracker-where-is-the-storm-now-live-location-path-and-landfall-time-on-the-andhra-coast-10947142/; https://m.economictimes.com/news/new-updates/weather-today-november-3-cyclone-murasu-tamil-nadu-andhra-pradesh-telangana-brace-for-heavy-rain-imd-alert-across-5-states/articleshow/135460679.cms; https://indianexpress.com/article/india/cyclone-murasu-live-updates-landfall-telangana-tamil-nadu-andhra-pradesh-odisha-heavy-rainfall-evacuation-cm-chandrababu-naidu-10947227/lite/; https://www.ndtvprofit.com/india/cyclone-murasu-flight-cancellations-train-disruptions-and-travel-advisories-12270039; https://mausam.imd.gov.in/; https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms?utm_source=chatgpt.com; https://m.economictimes.com/news/new-updates/weather-today-november-3-cyclone-murasu-tamil-nadu-andhra-pradesh-telangana-brace-for-heavy-rain-imd-alert-across-5-states/articleshow/135460679.cms?utm_source=chatgpt.com; https://indianexpress.com/article/india/cyclone-murasu-live-updates-landfall-telangana-tamil-nadu-andhra-pradesh-odisha-heavy-rainfall-evacuation-cm-chandrababu-naidu-10947227/lite/?utm_source=chatgpt.com; https://indianexpress.com/article/india/cyclone-murasu-live-tracker-where-is-the-storm-now-live-location-path-and-landfall-time-on-the-andhra-coast-10947142/?utm_source=chatgpt.com; https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://indianexpress.com/article/india/cyclone-murasu-live-tracker-where-is-the-storm-now-live-location-path-and-landfall-time-on-the-andhra-coast-10947142/; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO042026; https://zamantika.com/profile/Indiametdept; https://economictimes.indiatimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms?from=mdr; https://www.rediff.com/news/report/cyclone-murasu-to-make-landfall-in-andhra-tonight-flights-cancelled/20261102.htm; https://www.travelandleisureasia.com/in/news/cyclone-murasu-multiple-flights-cancelled-as-storm-nears-andhra-coast/; https://www.ndtvprofit.com/india/cyclone-murasu-flight-cancellations-train-disruptions-and-travel-advisories-12270039; https://www.rustourismnews.com/2026/11/02/cyclone-murasu-cancels-11-chennai-airport-flights-as-india-faces-severe-storm/; https://nationpathindia.com/national/cyclone-murasu-andhra-pradesh-landfall-imd-warning-november-2026; https://www.cyclocane.com/murasu-storm-tracker/; https://sea.weathernews.com/resources/202611/286; https://www.vijayachronicle.com/story/cyclone-murasu-live-update-orange-alert-in-six-telangana-districts-yellow-alert-; https://zoom.earth/storms/murasu-2026/; https://www.theweek.in/news/india/2026/11/02/cyclone-murasu-update-landfall-predicted-between-nellore-and-narsapuram-details-here.html; https://www.hindustantimes.com/india-news/cyclone-murasu-live-updates-severe-cyclonic-storm-andhra-pradesh-odisha-rain-warning-landfall-tomorrow-november-3-imd-101793588601578.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 2107
+---RESPONSE---
+🌀 Cyclone Murasu – Latest Update
+
+Date: 2 November 2026 | Evening (IST)
+
+Status: Severe Cyclonic Storm — Landfall expected tonight
+
+According to the India Meteorological Department (IMD), Cyclone Murasu is approaching the Andhra Pradesh coast from the Bay of Bengal. 
+The Economic Times
+
+📍 Current Position and Landfall
+Detail	Latest update
+Cyclone name	Murasu
+Current intensity	Severe Cyclonic Storm
+Latest reported location	Approximately 120 km east-southeast of Nellore
+Direction	West-northwest
+Movement speed	14 km/h
+Expected landfall	Near Ongole, Andhra Pradesh
+Landfall time	11:30 PM Nov 2 – 4:00 AM Nov 3 (IST)
+Sustained winds	100–110 km/h
+Maximum gusts	120 km/h
+
+These are reported observations and forecasts, not a continuously updated live position. 
+The Economic Times
++1
+
+⚠️ Areas at Risk
+
+Andhra Pradesh — Highest risk
+
+Nellore
+Prakasam (Ongole)
+Bapatla
+Guntur
+Krishna
+Machilipatnam
+
+Heavy to extremely heavy rainfall, damaging winds and coastal flooding are possible.
+
+Tamil Nadu
+
+Chennai
+Tiruvallur
+Kanchipuram
+Chengalpattu
+
+Heavy rainfall and gusty winds are expected.
+
+Telangana: Heavy to very heavy rainfall is possible in several districts. 
+The Economic Times
+
+🚨 Latest Developments
+Approximately 2,000 people have been evacuated, with further evacuations planned.
+Schools and colleges in Nellore and Prakasam districts will remain closed on November 3.
+Eleven flights at Chennai airport have been cancelled.
+Nine train services have been cancelled.
+Storm surges of approximately 1–1.5 metres are possible along parts of the Andhra Pradesh coast. 
+The Indian Express
++1
+📡 Live Cyclone Tracking
+
+Cyclone Murasu Live Tracker – Indian Express
+
+India Meteorological Department – Official Updates
+
+📍 Which location do you want an update for?
+
+1. Chennai – Rainfall, wind speed and cyclone impact
+2. Nellore – Landfall timing and danger level
+3. Ongole – Direct cyclone impact
+4. Vijayawada / Guntur – Rain and wind forecast
+5. Hyderabad – Rainfall forecast
+
+Tell me your city or district, and I'll check the latest cyclone position, expected rainfall, wind speed and risk level for your area.
+---END---

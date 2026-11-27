@@ -1,0 +1,83 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:12:11Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196195
+CITATIONS_SHOWN: the-star.co.ke; yahoo.com; thekenyatimes.com; pulse.co.ke; kenyans.co.ke; nairobinews.co.ke; nation.africa; arabnews.com; riotimesonline.com
+CITATION_LINKS: https://www.the-star.co.ke/news/2026-10-24-seven-missing-after-eastleigh-building-collapse; https://www.yahoo.com/news/world/articles/1-rescued-others-still-missing-163346812.html; https://thekenyatimes.com/latest-kenya-times-news/two-survivors-rescued-from-collapsed-eastleigh-building-as-kdf-takes-over-high-stakes-rescue-mission/; https://www.pulse.co.ke/story/eastleigh-building-collapse-identity-of-the-owner-and-names-behind-project-revealed-2026102403592968476; https://www.kenyans.co.ke/news/128818-7-missing-after-eastleigh-building-collapse-67-workers-accounted; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://nairobinews.co.ke/sakaja-exposes-details-of-family-behind-eastleigh-building-collapse-demands-answers-over-unapproved-construction; https://nation.africa/kenya/counties/nairobi/families-hope-rescuers-race-find-survivors-eastleigh-rubble-5644406; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891; https://www.the-star.co.ke/news/2026-10-23-nca-confirms-collapsed-eastleigh-building-was-registered-in-2025; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2600
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand with the Eastleigh building collapse as of Saturday.
+
+What happened: A multi-storey building under construction collapsed in Eastleigh, Nairobi on Friday afternoon, October 23, along 9th Street. Its height is unclear: reports put it anywhere from 12 to 18 storeys, and police said more than 10 stories were being built. 
+Seven missing after Eastleigh building collapse - The Star
+ +3
+
+
+Rescues and missing: One person was rescued more than 24 hours after the floors pancaked, police said Saturday, while other reports say two survivors have been rescued and taken to hospital in total. No deaths have been confirmed in the reports I found. The missing count varies by source: 
+yahoo
+
+thekenyatimes
+
+
+Interior CS Kipchumba Murkomen said 67 construction workers were on site and all were accounted for, with 66 escaping uninjured and one hurt. He said eleven shops on the ground floor and basement were occupied, seven people were reported missing, and rescuers had made contact with some of them. 
+the-star
+
+pulse
+
+A Kenya Red Cross disaster officer said it had recorded 31 missing persons but was still verifying, noting some workers may have left before the collapse. The Red Cross also said 26 people previously reported missing had been traced. 
+yahoo
+
+kenyans
+
+On Friday evening, debris removal was briefly paused after people trapped under the rubble reportedly said the operations were affecting their oxygen supply; work resumed shortly after. 
+kenyans
+
+
+The operation involves the Kenya Defence Forces, National Police Service, Nairobi County, National Youth Service and Kenya Red Cross. Families can use the Red Cross tracing desk at the scene or call the toll-free number 1199. 
+nairobinews
+
+nation
+
+
+Accountability: Governor Johnson Sakaja said the building had no occupation certificate, and police have launched a manhunt for the building’s owner and contractor. A government spokesman said the registered owner is deceased, with his family and another party in charge. The National Construction Authority said the project was registered on July 30, 2025, but the cause hasn’t been determined. 
+Arab News
+ +3
+
+
+Numbers are still moving, so expect updates as the search continues.
+
+Sources:
+
+The Star – Seven missing after Eastleigh building collapse
+Yahoo/AP – 1 rescued, others still missing
+Kenyans.co.ke – 7 missing, 67 workers accounted for
+Kenyans.co.ke – Manhunt for building owner
+Nation – Families cling to hope
+The Kenya Times – Two survivors rescued
+Arab News
+The Star – NCA registration
+Nairobi News
+Rio Times
+
+
+
+
+
+---END---

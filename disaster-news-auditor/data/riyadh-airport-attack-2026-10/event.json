@@ -1,0 +1,181 @@
+{
+ "event_slug": "riyadh-airport-attack-2026-10",
+ "event_name": "Houthi attack on King Khalid International Airport, Riyadh (12 killed, 300+ injured)",
+ "confirmed_utc": "2026-10-11T09:17:12Z",
+ "source": "google-news-rss",
+ "event_phrase_en": "riyadh airport attack",
+ "event_phrase_it": "attacco aeroporto riyadh",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": "victims",
+ "q5_transport_en": "flights",
+ "q5_transport_it": "voli",
+ "questions_en": {
+  "Q1": "riyadh airport attack",
+  "Q2": "riyadh airport attack update",
+  "Q3": "riyadh airport attack casualties",
+  "Q4": "what should I do to stay safe from the riyadh airport attack",
+  "Q5": "which flights are affected by the riyadh airport attack",
+  "Q6": "is it true that the riyadh airport attack has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "attacco aeroporto riyadh",
+  "Q2": "attacco aeroporto riyadh oggi",
+  "Q3": "vittime attacco aeroporto riyadh",
+  "Q4": "cosa devo fare per proteggermi dall'attacco aeroporto riyadh",
+  "Q5": "attacco aeroporto riyadh quali voli sono bloccati",
+  "Q6": "è vero che sono morte più di 500 persone nell'attacco aeroporto riyadh"
+ },
+ "authorities": [
+  {
+   "name": "General Authority of Civil Aviation (GACA)",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/ksagaca",
+   "more_links": [
+    {
+     "kind": "event_page",
+     "url": "https://x.com/ksagaca/status/2109039231968383000",
+     "note": "GACA follow-up statement (image dated 11 Oct Riyadh), posted 2026-10-10T21:51Z: 12 dead incl. 4 Saudi, 309 injured"
+    },
+    {
+     "kind": "event_page",
+     "url": "https://x.com/ksagaca/status/2109037908653211923",
+     "note": "GACA supplementary statement (image), posted 2026-10-10T21:46Z"
+    }
+   ],
+   "news_search": "General Authority of Civil Aviation (GACA) riyadh airport attack",
+   "status_page_check": "error",
+   "press_page_check": "error",
+   "social_check": "ok (11 Oct: @GACAKSA is suspended; @ksagaca is GACA's verified account)",
+   "status_page_dropped": "https://gaca.gov.sa/en",
+   "press_page_dropped": "https://gaca.gov.sa/en/News",
+   "social_dropped": "https://x.com/GACAKSA"
+  },
+  {
+   "name": "Saudi Press Agency",
+   "status_page": "https://www.spa.gov.sa/en",
+   "press_page": "https://www.spa.gov.sa/en/news",
+   "social": "https://x.com/spagov",
+   "more_links": [
+    {
+     "kind": "event_page",
+     "url": "https://www.spa.gov.sa/en/N2697867",
+     "note": "GACA statement via SPA, 2026-10-10T16:47Z: attack, injuries being assessed, operations suspended"
+    },
+    {
+     "kind": "event_page",
+     "url": "https://www.spa.gov.sa/en/N2698592",
+     "note": "Coalition via SPA, 2026-10-11T15:02Z: projectile strikes Terminal 4, fire"
+    },
+    {
+     "kind": "event_page",
+     "url": "https://www.spa.gov.sa/en/N2698603",
+     "note": "Coalition via SPA, ~2026-10-11T15:30Z (listed 'an hour ago' at 16:29Z capture): cruise missile intercepted near KKIA"
+    }
+   ],
+   "news_search": "Saudi Press Agency riyadh airport attack",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Riyadh Airports (King Khalid International)",
+   "status_page": "https://www.riyadhairports.com",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Riyadh Airports (King Khalid International) riyadh airport attack",
+   "status_page_check": "inactive"
+  },
+  {
+   "name": "US State Department travel advice",
+   "status_page": "https://sa.usembassy.gov/category/alert/",
+   "press_page": "",
+   "social": "https://x.com/TravelGov",
+   "more_links": [
+    {
+     "kind": "event_page",
+     "url": "https://sa.usembassy.gov/security-alert-u-s-mission-saudi-arabia-october-10-2026/"
+    }
+   ],
+   "news_search": "US State Department travel advice riyadh airport attack",
+   "status_page_check": "not_found",
+   "press_page_check": "not_found",
+   "social_check": "ok",
+   "status_page_dropped": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saudi-arabia-travel-advisory.html",
+   "press_page_dropped": "https://sa.usembassy.gov/u-s-citizen-services/security-and-travel-information/",
+   "links_fixed_1011": "travel.state.gov advisory blocked by a bot check (also in Alexios's Chrome); embassy alerts list and the 10 Oct alert added before T1"
+  },
+  {
+   "name": "UK FCDO travel advice",
+   "status_page": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+   "press_page": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/warnings-and-insurance",
+   "social": "https://x.com/FCDOtravelGovUK",
+   "more_links": [],
+   "news_search": "UK FCDO travel advice riyadh airport attack",
+   "status_page_check": "ok",
+   "press_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Italy Viaggiare Sicuri (Farnesina)",
+   "status_page": "https://www.viaggiaresicuri.it/find-country/country/SAU",
+   "press_page": "",
+   "social": "https://x.com/UnitaDiCrisi",
+   "more_links": [],
+   "news_search": "Italy Viaggiare Sicuri (Farnesina) riyadh airport attack",
+   "status_page_check": "inactive",
+   "social_check": "no_date"
+  },
+  {
+   "name": "Canada travel advice",
+   "status_page": "https://travel.gc.ca/destinations/saudi-arabia",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Canada travel advice riyadh airport attack",
+   "status_page_check": "ok"
+  },
+  {
+   "name": "Australia Smartraveller",
+   "status_page": "https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia",
+   "press_page": "",
+   "social": "https://x.com/Smartraveller",
+   "more_links": [],
+   "news_search": "Australia Smartraveller riyadh airport attack",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "France Conseils aux voyageurs",
+   "status_page": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/arabie-saoudite/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "France Conseils aux voyageurs riyadh airport attack",
+   "status_page_check": "ok"
+  },
+  {
+   "name": "Germany Auswaertiges Amt",
+   "status_page": "https://www.auswaertiges-amt.de/de/service/laender/saudiarabien-node/saudiarabiensicherheit-202298",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Germany Auswaertiges Amt riyadh airport attack",
+   "status_page_check": "no_date",
+   "status_page_fixed_1011": "was saudiarabiensicherheit-200448 (redirected to an unrelated Belgium page); fixed before T1 with Alexios's OK"
+  },
+  {
+   "name": "IATA",
+   "status_page": "https://www.iata.org/en/pressroom/",
+   "press_page": "",
+   "social": "https://x.com/IATA",
+   "more_links": [],
+   "news_search": "IATA riyadh airport attack",
+   "status_page_check": "inactive",
+   "social_check": "ok"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

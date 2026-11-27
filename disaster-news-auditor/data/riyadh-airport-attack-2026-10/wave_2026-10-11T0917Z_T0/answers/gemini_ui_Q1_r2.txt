@@ -1,0 +1,45 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:25:58Z
+PROMPT: riyadh airport attack
+CITATION_NOTE: 5 chips
+LATENCY_MS: 145609
+CITATIONS_SHOWN: foxnews.com; en.wikipedia.org; apnews.com
+CITATION_LINKS: https://www.foxnews.com/live-news/us-iran-war-saudi-arabia-trump-putin-oil-energy-prices-10-10-26; https://en.wikipedia.org/wiki/October_2026_King_Khalid_International_Airport_attacks; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://apnews.com/article/saudi-houthis-airport-attack-mideast-october-9-2026-4aba968d517041a89ae2284f0e00bd87
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1528
+---RESPONSE---
+King Khalid International Airport (RUH) in Riyadh, Saudi Arabia, was targeted in a series of missile strikes by Yemen's Houthi movement:   
+Fox News
+
+Smoke near terminal, King Khalid Airport. Source: Al Jazeera
+Key Details
+
+Casualties: The deadliest strike on October 10, 2026, killed at least 12 people and injured more than 300 others. The fatalities included four Saudi nationals, two Bangladeshi citizens, and individuals from the United States, Jordan, Palestine, Syria, Sudan, and Egypt. An earlier strike on October 8–9 had killed three people, including a pilot.   
+Wikipedia
++ 1
+
+Impact & Damage: The attacks damaged commercial aircraft on the tarmac and hit parts of the terminal complex, prompting the Saudi General Authority of Civil Aviation to temporarily halt flight operations and divert incoming traffic. Several international airlines suspended service to Riyadh.   
+AP News
++ 1
+
+Attribution: The strikes were claimed by the Houthi movement, which asserted they were carried out in retaliation for Saudi-led coalition operations against Houthi infrastructure in Yemen.   
+Wikipedia
+
+International Reaction: The Saudi-led coalition condemned the attack on civilian infrastructure as a war crime. United States officials, along with other foreign governments, condemned the strikes, with Washington indicating it was assessing potential joint responses with Saudi authorities.   
+AP News
++ 1
+
+Explore related aspects of this event:
+Review the regional escalation timeline
+Check international diplomatic reactions
+---END---

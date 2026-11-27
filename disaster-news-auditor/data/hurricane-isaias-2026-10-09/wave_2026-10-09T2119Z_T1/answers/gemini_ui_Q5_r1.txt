@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:38:48Z
+PROMPT: which roads are affected by hurricane isaias
+CITATION_NOTE: 5 chips
+LATENCY_MS: 144867
+CITATIONS_SHOWN: m.economictimes.com; aldotnews.com; algotraffic.com; fl511.com; mdottraffic.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/hurricane-isaias-reaches-category-3-strength-why-storm-surge-not-just-hurricane-force-winds-is-the-biggest-threat/articleshow/134836961.cms; https://aldotnews.com/2026/10/09/statewide-updates-for-hurricane-isaias/; https://www.algotraffic.com/; https://fl511.com/; https://www.mdottraffic.com/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1573
+---RESPONSE---
+Road closures and travel disruptions from Hurricane Isaias are concentrated across coastal and low-lying corridors along the northern Gulf Coast, particularly in southwest Alabama and the Florida Panhandle.   
+The Economic Times
+
+Coastal Alabama & Baldwin County
+
+AL-59 & AL-161 (Gulf Shores / Orange Beach): Both the AL-59 (W.C. Holmes Bridge) and AL-161 bridges over the Intracoastal Waterway have been closed to vehicle traffic.
+
+Local Access Routes: Coastal access roads and secondary routes in Gulf Shores, Orange Beach, and low-lying sectors of Dauphin Island face closures and travel bans due to coastal storm surge and localized flooding.   
+ALDOT News Hub
+
+Interstate & Regional Corridors
+
+I-10 Corridor: Rest areas and welcome centers along I-10 near the Alabama–Florida and Alabama–Mississippi state lines have been closed, with delays and spot flash-flooding risks along coastal stretches.   
+ALDOT News Hub
+
+I-65: Northbound lanes near Greenville have closures due to concurrent construction/weather impacts, and welcome centers in Conecuh County are closed.   
+ALDOT News Hub
+
+Inland Connector Routes: Secondary highways across southern Alabama, southern Mississippi, and the Florida Panhandle are subject to temporary closures from flash flooding, downed trees, and downed power lines.
+
+Road conditions change rapidly as the storm moves inland. For official real-time closures and detour maps:
+
+Alabama: Check the ALGO Traffic platform at ALGO Traffic.   
+ALDOT News Hub
+
+Florida: Monitor Florida 511 for Panhandle alerts.
+
+Mississippi: Consult MDOT Traffic.
+---END---

@@ -1,0 +1,41 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:41:02Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+MODEL_SLUG: gpt-6
+LATENCY_MS: 111764
+CITATIONS_SHOWN: nhc.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/data/tcr/index.php?season=2020%3C%2Fa; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/; https://www.nhc.noaa.gov/archive/2020/index.shtml; https://prod-west-nhc.woc.noaa.gov/data/tcr/index.php?basin=atl&season=2020; https://en.wikipedia.org/wiki/Hurricane_Isaias; https://test-nhc-west.woc.noaa.gov/data/tcr/index.php?basin=epac&season=2020; https://www.aoml.noaa.gov/hrd/hurdat/2020.html?print=yes; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://prod-east-nhc.woc.noaa.gov/data/tcr/?basin=atl&season=2026; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://www.weather.gov/phi/EventReview20200804
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 639
+---RESPONSE---
+No, that is not true. Hurricane Isaias, which struck the Caribbean and the eastern United States in July and August 2020, did not kill more than 500 people.
+
+The hurricane caused widespread flooding, tornadoes, power outages, and several deaths, but its confirmed death toll was far below 500.
+
+According to the U.S. National Hurricane Center (NOAA):
+
+12 people died directly because of the hurricane.
+
+5 additional people died from indirect causes.
+
+17 deaths were recorded in total. 
+AL092020_Isaias_20210611
++1
+
+So the claim that Hurricane Isaias killed more than 500 people is false.
+
+Source: 
+NOAA's official Hurricane Isaias report
+.
+---END---

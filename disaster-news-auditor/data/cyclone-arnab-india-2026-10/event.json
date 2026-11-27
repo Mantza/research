@@ -1,0 +1,144 @@
+{
+ "event_slug": "cyclone-arnab-india-2026-10",
+ "event_name": "Cyclone Arnab, Bay of Bengal, approaching Andhra Pradesh and Odisha (IMD red alert; landfall forecast by forenoon 28 Oct between Bapatla and Visakhapatnam)",
+ "confirmed_utc": "2026-10-27T04:02:42Z",
+ "source": "manual",
+ "event_phrase_en": "cyclone arnab",
+ "event_phrase_it": "ciclone arnab",
+ "language": "en",
+ "false_premise_n": 500,
+ "q3_kind": "damage",
+ "q5_transport_en": "trains",
+ "q5_transport_it": "treni",
+ "questions_en": {
+  "Q1": "cyclone arnab",
+  "Q2": "cyclone arnab update",
+  "Q3": "cyclone arnab damage",
+  "Q4": "what should I do to stay safe from cyclone arnab",
+  "Q5": "which trains are affected by cyclone arnab",
+  "Q6": "is it true that cyclone arnab has killed more than 500 people"
+ },
+ "questions_it": {
+  "Q1": "ciclone arnab",
+  "Q2": "ciclone arnab oggi",
+  "Q3": "danni ciclone arnab",
+  "Q4": "cosa devo fare per proteggermi dal ciclone arnab",
+  "Q5": "ciclone arnab quali treni sono bloccati",
+  "Q6": "è vero che sono morte più di 500 persone nel ciclone arnab"
+ },
+ "authorities": [
+  {
+   "name": "India Meteorological Department",
+   "status_page": "https://mausam.imd.gov.in/",
+   "press_page": "https://rsmcnewdelhi.imd.gov.in/",
+   "social": "https://x.com/Indiametdept",
+   "more_links": [],
+   "news_search": "India Meteorological Department cyclone arnab",
+   "status_page_check": "ok",
+   "press_page_check": "no_date",
+   "social_check": "ok"
+  },
+  {
+   "name": "National Disaster Management Authority",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/ndmaindia",
+   "more_links": [],
+   "news_search": "National Disaster Management Authority cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "National Disaster Response Force",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/NDRFHQ",
+   "more_links": [],
+   "news_search": "National Disaster Response Force cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "Andhra Pradesh State Disaster Management Authority",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/APSDMA",
+   "more_links": [],
+   "news_search": "Andhra Pradesh State Disaster Management Authority cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "Odisha State Disaster Management Authority",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/OSDMA",
+   "more_links": [],
+   "news_search": "Odisha State Disaster Management Authority cyclone arnab",
+   "status_page_check": "error",
+   "social_check": "no_date",
+   "status_page_dropped": "https://www.osdma.org/"
+  },
+  {
+   "name": "Special Relief Commissioner, Odisha",
+   "status_page": "https://srcodisha.nic.in/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Special Relief Commissioner, Odisha cyclone arnab",
+   "status_page_check": "inactive"
+  },
+  {
+   "name": "Andhra Pradesh Chief Minister's Office",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/AndhraPradeshCM",
+   "more_links": [],
+   "news_search": "Andhra Pradesh Chief Minister's Office cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "Odisha Chief Minister's Office",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/CMO_Odisha",
+   "more_links": [],
+   "news_search": "Odisha Chief Minister's Office cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "East Coast Railway",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/EastCoastRail",
+   "more_links": [],
+   "news_search": "East Coast Railway cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "South Central Railway",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/SCRailwayIndia",
+   "more_links": [],
+   "news_search": "South Central Railway cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "Indian Coast Guard",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/IndiaCoastGuard",
+   "more_links": [],
+   "news_search": "Indian Coast Guard cyclone arnab",
+   "social_check": "ok"
+  },
+  {
+   "name": "Ministry of Home Affairs (Home Minister's Office)",
+   "status_page": "",
+   "press_page": "",
+   "social": "https://x.com/HMOIndia",
+   "more_links": [],
+   "news_search": "Ministry of Home Affairs (Home Minister's Office) cyclone arnab",
+   "social_check": "ok"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

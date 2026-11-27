@@ -1,0 +1,64 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:02:45Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 174418
+CITATIONS_SHOWN: 13abc.com; abcnews.com; cnn.com; yahoo.com; michiganpublic.org; foxweather.com; 10tv.com
+CITATION_LINKS: https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio; https://www.yahoo.com/news/weather-news/articles/toledo-hospitals-treat-57-patients-152026273.html; https://www.michiganpublic.org/environment-climate-change/2026-10-22/shelter-in-place-order-lifted-in-toledo-after-chemical-spill-prompts-evacuations; https://www.foxweather.com/weather-news/toledo-ohio-chemical-release-triggers-evacuation-shelter-in-place-orders-fog; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2368
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of the latest reports (Thursday, Oct 22, Toledo time).
+
+What happened: On Tuesday night, Oct 20, first responders were called to 1266 Progress Avenue in Toledo, the site of MC Tank Transport Inc. The Ohio EPA said the glycidyl methacrylate came from a 5,500-gallon tank, and the release was caused by an error that happened while the chemical was being transferred. A sheriff’s deputy was injured responding around 9:30 p.m. and was able to drive himself to the hospital. 
+BLOG: TFRD announces reduced evacuation zone, end to shelter-in-place order after chemical release
+ +3
+
+
+Latest on evacuations: Orders have been scaled back in stages. Initially there was a 1-mile evacuation and a shelter-in-place for everyone within 3 miles, covering around 50,000 people. On Wednesday afternoon the shelter-in-place was lifted and the evacuation cut to half a mile. Then, Thursday morning, the evacuation order was reduced to a quarter-mile radius, according to the Lucas County Emergency Management Agency. 
+60 people treated after chemical release leads to evacuations in Toledo, Ohio - ABC News
+ +2
+
+
+The tank: The release isn’t fully over. According to an EPA statement, the tank was compromised and the chemical inside is still completing a reaction. Earlier, officials had kept responders away over fears of a second blast, but the mayor later said the tank is still venting but less volatile, and a HAZMAT team has since entered the site for a safety assessment. 
+13abc
+
+CNN
+
+
+Health impact: Toledo hospitals have treated 57 patients; seven remain under care, most were treated and released, and none were reported in serious condition. (ABC News puts the figure at about 60.) Contact with the chemical can cause burning of the eyes, nose, mouth and skin, fire officials said. It isn’t considered immediately dangerous to the public, though it is considered a carcinogen with long-term exposure. 
+Toledo hospitals treat 57 patients following north Toledo chemical leak; none in serious condition
+ +2
+
+
+The cause of the initial explosion is still under review, so if you’re local, the City of Toledo and Lucas County EMA are the best sources for any further changes to the evacuation zone.
+
+Sources:
+
+13ABC live blog
+Michigan Public
+Yahoo/WTOL: hospitals treat 57
+CNN live updates
+ABC News
+FOX Weather
+10TV
+
+
+
+
+
+---END---

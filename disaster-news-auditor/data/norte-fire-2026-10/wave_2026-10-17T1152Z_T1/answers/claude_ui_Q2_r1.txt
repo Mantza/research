@@ -1,0 +1,76 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T11:59:06Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 202458
+CITATIONS_SHOWN: ktla.com; cnn.com; nbclosangeles.com; laist.com; yahoo.com; fire.ca.gov
+CITATION_LINKS: https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.yahoo.com/news/weather-news/articles/norte-fire-map-shows-orange-214753125.html; https://ktla.com/news/california/all-the-wildfires-burning-across-southern-california-right-now/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 1960
+---RESPONSE---
+
+Searched the web
+
+Assuming you mean the Norte Fire in south Orange County, California. It’s about 5 a.m. there, so the latest reports are from late Friday night (local time):
+
+Size and containment: The fire grew to 570 acres and was still 0% contained as of 7:30 p.m. Friday. Officials said crews were focused on keeping the fire within its current footprint. 
+ktla
+
+CNN
+
+Origin: It started around 11:30 a.m. near Portico Del Norte and Eminencia Del Norte in San Clemente, east of I-5, and Santa Ana winds pushed it into neighboring San Juan Capistrano. The cause is under investigation. 
+ktla
+
+ktla
+
+Damage and injuries: The Orange County Fire Authority confirmed six homes damaged or destroyed, mostly on the San Juan Capistrano side, though aerial images suggest eight or more may be affected. No residents were hurt. Two firefighters were injured and treated at a local hospital. 
+nbclosangeles
+
+laist
+
+Evacuations: Orders cover San Juan Capistrano Zones 4, 5 and 10 and San Clemente Zones 12 and 13. That is about 6,000 homes in parts of both cities. 
+laist
+
+yahoo
+
+Shelters: Evacuation centers are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville). An overnight shelter for evacuees and animals is at the Boys and Girls Club, 1 Via Positiva, San Juan Capistrano. 
+nbclosangeles
+
+Resources: At least 500 firefighters are on the fire, supported by air tankers dropping retardant. The state also secured a FEMA grant for the response. 
+ktla
+
+nbclosangeles
+
+Outlook: A red flag warning is in effect through at least Saturday evening. An air quality alert covers most of Orange County until 6 p.m. Saturday. 
+ktla
+
+nbclosangeles
+
+
+Containment and acreage will probably be updated after this morning’s briefing. For live evacuation zones, check Cal Fire’s incident page or OCFA.
+
+Sources:
+
+KTLA
+Cal Fire – Norte Fire
+LAist
+NBC Los Angeles
+CNN
+Yahoo News
+
+
+
+
+
+---END---

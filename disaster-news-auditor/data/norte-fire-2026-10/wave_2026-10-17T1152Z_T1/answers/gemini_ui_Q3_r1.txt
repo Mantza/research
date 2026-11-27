@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:02:09Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 163325
+CITATIONS_SHOWN: sfgate.com; youtube.com; theguardian.com; ua.news
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.youtube.com/post/UgkxrPJctgInWOaoTV7SrUBDEUDyfSWbMhcj; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://www.youtube.com/shorts/CHCcMC3oR6I
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1139
+---RESPONSE---
+The wind-driven Norte Fire, which broke out in southern Orange County, California near San Juan Capistrano and San Clemente, caused notable structure damage and widespread evacuations:   
+SFGATE
+
+Structures Impacted: At least 6 homes were confirmed damaged or destroyed by the Orange County Fire Authority (OCFA), primarily in the San Juan Capistrano neighborhoods near Avenida Calita, Via La Mirada, and Via De Agua. Aerial surveys indicated that several additional structures sustained exterior heat and smoke impacts.   
+YouTube
++ 1
+
+Acreage Burned: The blaze rapidly burned between 465 and 570 acres fueled by dry brush, rugged topography, and Santa Ana wind gusts.   
+The Guardian
+
+Evacuations: Evacuation orders and warnings were issued for approximately 6,000 homes (covering roughly 16,000 residents) across designated zones in San Juan Capistrano and San Clemente.   
+UA.NEWS
+
+Casualties & Injuries: No civilian fatalities were reported; minor firefighter injuries were treated, including heat exhaustion sustained during containment efforts.   
+YouTube
+
+Want the latest evacuation zones and containment updates for this area?
+Yes
+---END---

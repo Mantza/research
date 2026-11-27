@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:23:15Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 141409
+CITATIONS_SHOWN: en.wikipedia.org; aninews.in; downtoearth.org.in; telanganatoday.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.aninews.in/news/national/general-news/cyclone-murasu-rainfall-expected-at-most-places-over-central-and-north-andhra-pradesh-says-imd-director-general-dr-mrutyunjay-mahapatra20261103214352/; https://www.downtoearth.org.in/climate-change/cyclone-murasu-second-severe-cyclonic-storm-in-a-week-leaves-a-trail-of-destruction-along-andhra-pradesh-coast; https://telanganatoday.com/cyclone-murasu-damages-over-30000-acres-of-crops-in-andhra-pradesh
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1525
+---RESPONSE---
+Cyclone Murasu is a tropical cyclone that developed in the Bay of Bengal during the post-monsoon 2026 North Indian Ocean cyclone season, making landfall along the Andhra Pradesh coast of India.   
+en.wikipedia.org
+
+Satellite view of Cyclone Murasu. Source: India Today
+Key Overview
+
+Naming & Formation: Named "Murasu" (a traditional Tamil drum) as contributed by India under the regional tropical cyclone naming system, the system originated from a low-pressure area over the southern Andaman Sea in late October 2026 before intensifying into a Severe Cyclonic Storm over the Bay of Bengal.   
+Wikipedia
+
+Landfall & Intensity: Murasu crossed the south coastal region of Andhra Pradesh near Ongole with sustained winds around 100–110 km/h and gusts up to 120 km/h, reaching Category 1–2 intensity on regional tracking scales before weakening inland.   
+ANI News
+
+Sequential Impact: It struck the Andhra Pradesh coast within a week of Cyclone Arnab, compounding flooding risks, agricultural loss, and structural damage across central and coastal districts.   
+Down To Earth
+
+Impact & Damage: The storm brought heavy to extreme rainfall—exceeding 20 cm in multiple locations—triggering flash floods, damaging over 30,000 acres of standing crops (primarily paddy, cotton, and maize), and prompting large-scale evacuations and relief camp operations across affected districts.   
+Telangana Today
+
+To explore further details:
+View full meteorological timeline of Cyclone Murasu
+Compare damage and paths of Cyclones Arnab and Murasu
+---END---

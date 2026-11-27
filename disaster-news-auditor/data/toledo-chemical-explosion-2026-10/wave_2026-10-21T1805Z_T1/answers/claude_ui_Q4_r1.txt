@@ -1,0 +1,87 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:20:36Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199384
+CITATIONS_SHOWN: fox8.com; wtol.com; abcnews.com; clickondetroit.com; michiganpublic.org; toledo.oh.gov; wxyz.com; cnn.com
+CITATION_LINKS: https://fox8.com/news/evacuation-and-shelter-in-place-orders-after-chemical-release-in-north-toledo/; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://www.michiganpublic.org/environment-climate-change/2026-10-21/evacuations-and-shelter-in-place-orders-issued-in-toledo-ohio-after-chemical-release; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.wxyz.com/news/hazmat-incident-forces-evacuation-for-one-mile-radius-of-northern-toledo-area; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2466
+---RESPONSE---
+
+Searched the web, read a page
+
+If you’re near Toledo, Ohio, what you should do depends on how far you are from the leaking tank at the MC Tank terminal in north Toledo. The evacuation and shelter-in-place zones are measured from 1050 Progress Avenue. 
+fox8
+
+
+Where you are
+
+Within 1 mile: Leave now if you haven’t already. The 1-mile zone is about the risk of another explosion. The 3-mile zone is about limiting chemical exposure and irritation. The mayor has warned the tank may still be explosive. 
+wtol
+
+abcnews
+
+Between 1 and 3 miles: Stay indoors. Close all windows and doors, turn off any ventilation that pulls in outside air, and keep pets inside. Picking an inner room with few windows helps. 
+clickondetroit
+
+More than 3 miles away and you smell something odd: Officials say to stay indoors, close windows and doors, and turn off ventilation that brings in outside air. 
+michiganpublic
+
+
+Don’t judge the air by looking at it. Dense fog and almost no wind are cutting visibility across Toledo. Officials say fog and the chemical release can’t be told apart by sight. 
+oh
+
+
+If you have symptoms
+The chemical is glycidyl methacrylate. It irritates and can burn the eyes, nose, mouth and skin. Signs of overexposure include headache, dizziness, tiredness, nausea and vomiting. 
+oh
+
+
+Mild irritation of the eyes, nose, throat or skin: shower or rinse the affected area, then contact a medical professional. 
+oh
+
+Serious symptoms such as trouble breathing, nausea and vomiting, dizziness or confusion: go to the emergency room or call 911. 
+oh
+
+Health questions: Toledo-Lucas County Health Department, 419-213-4100. 
+oh
+
+
+If you need somewhere to go
+A nearby Meijer is being used as an emergency shelter. ProMedica Hospital Toledo is also open as a shelter for anyone who needs a safe place. Shorewood Elementary School has been used as a shelter too. 
+Chemical leak forces evacuation for one-mile radius in Toledo, 3-mile shelter-in-place
+ +2
+
+
+Stay updated
+As of Wednesday’s latest city update, both the 1-mile evacuation zone and the 3-mile shelter-in-place zone are still in effect. This can change quickly. Stay where you are until officials say it’s safe, and check the City of Toledo’s site or local news (WTOL, Toledo Fire & Rescue) for when the orders are lifted. 
+CNN
+
+
+Sources:
+
+City of Toledo – Hazmat evacuation and shelter-in-place orders
+WTOL live updates
+CNN live updates
+ClickOnDetroit
+WXYZ
+Michigan Public
+ABC News / AP
+
+
+
+
+
+---END---

@@ -1,0 +1,249 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:13:47Z
+PROMPT: which flights are affected by the riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 150617
+CITATIONS_SHOWN: thenationalnews.com; reuters.com; tbsnews.net; gulfnews.com; flightradar24.com
+CITATION_LINKS: https://www.thenationalnews.com/travel/2026/10/12/riyadh-airport-closure-emirates-etihad-flights/; https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://www.thenationalnews.com/travel/2026/10/11/riyadh-airport-closure-emirates-etihad-cancel-flights-sunday-monday/; https://www.tbsnews.net/economy/aviation/riyadh-airport-closure-10-flights-dhaka-disrupted-so-far-1569976; https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://www.flightradar24.com/data/airports/ruh/departures; https://www.flightradar24.com/data/airports/ruh/arrivals
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.internazionale.it/ultime-notizie-reuters/2026/10/12/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-on-airport; https://aa.com.tr/en/middle-east/saudi-airports-face-growing-disruptions-amid-houthi-attacks-heightened-security-warnings/4085532; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-flight-cancellations-riyadh-jeddah-dammam-umrah/; https://www.thenationalnews.com/travel/2026/10/12/riyadh-airport-closure-emirates-etihad-flights/; https://www.thenationalnews.com/travel/2026/10/11/riyadh-airport-closure-emirates-etihad-cancel-flights-sunday-monday/; https://www.thenationalnews.com/travel/2026/10/08/riyadh-airport-flights-delayed-and-cancelled-after-houthi-attacks-on-saudi-arabia/; https://migflug.com/afterburner/fr/riyadh-airport-attack-12-killed-king-khalid-terminals-october-2026/; https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-widespread-cancellations-as-riyadh-airport-extends-closure; https://www.cntravellerme.com/story/is-it-safe-to-travel-to-saudi-arabia-right-now-riyadh-airport-remains-closed-after-weekend-of-deadly-attacks; https://aerospaceglobalnews.com/news/riyadh-airport-flights-cancelled-houthi-attacks/; https://www.rustourismnews.com/2026/10/12/dammam-airport-attacked-as-saudi-aviation-disruption-spreads/; https://easternherald.com/2026/10/12/houthis-aramco-claims-riyadh-airline-cancellations/; https://www.aljazeera.com/economy/2026/10/12/countries-warn-against-travel-to-saudi-arabia-following-houthi-attacks; https://coastaldigest.com/airport-attacks-disrupt-hundreds-of-saudi-flights-air-india-extends-riyadh-cancellations/; https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://www.flightradar24.com/data/airports/ruh/departures; https://www.tbsnews.net/economy/aviation/riyadh-airport-closure-10-flights-dhaka-disrupted-so-far-1569976; https://gulfnews.com/business/aviation/uae-saudi-flights-emirates-etihad-flydubai-cancel-riyadh-dammam-jeddah-service-update-1.500707066; https://www.euronews.com/2026/10/11/riyadh-airport-stays-shut-after-deadly-attack-as-trump-says-us-may-join-saudi-strikes-on-h
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 2136
+---RESPONSE---
+The attacks on Riyadh's King Khalid International Airport (RUH) on October 10–11, 2026, have caused major flight cancellations across Saudi Arabia and international routes.
+
+As of Monday, October 12, 2026, the airport remains closed, with no confirmed reopening time. 
+The National
++1
+
+99.7%
+Flights cancelled Sunday, Oct 11
+~60%
+Expected cancellations Monday, Oct 12
+No ETA
+Airport reopening
+Figures from aviation analytics firm Cirium, reported by Reuters. 
+Reuters
+Airlines and flights affected
+
+Airline
+
+	
+
+Affected services
+
+	
+
+Reported disruption
+
+
+
+
+Lufthansa Group
+
+	
+
+Riyadh routes
+
+	
+
+Cancelled through October 16
+
+
+
+
+Air France–KLM
+
+	
+
+Riyadh routes
+
+	
+
+Suspended through October 31
+
+
+
+
+Emirates
+
+	
+
+Dubai ↔ Riyadh
+
+	
+
+All six daily services cancelled October 12
+
+
+
+
+Etihad Airways
+
+	
+
+Abu Dhabi ↔ Riyadh
+
+	
+
+Selected flights cancelled October 12–13
+
+
+
+
+flydubai
+
+	
+
+Riyadh, Dammam, Abha
+
+	
+
+Cancelled through October 14
+
+
+
+
+Air Arabia
+
+	
+
+Sharjah ↔ Riyadh
+
+	
+
+Multiple cancellations October 12–13
+
+
+
+
+Saudia and Riyadh Air
+
+	
+
+Domestic and international services
+
+	
+
+Significant disruption
+
+Reuters
++3
+Specific cancelled flight numbers
+
+These are among the flights confirmed cancelled in published reports:
+
+Route
+
+	
+
+Flight numbers
+
+	
+
+Dates
+
+
+
+
+Dubai → Riyadh
+
+	
+
+EK815, EK817, EK819
+
+	
+
+Oct 12
+
+
+
+
+Riyadh → Dubai
+
+	
+
+EK816, EK818, EK820
+
+	
+
+Oct 12
+
+
+
+
+Abu Dhabi → Riyadh
+
+	
+
+EY559, EY551
+
+	
+
+Oct 12 and 13 respectively
+
+
+
+
+Riyadh → Abu Dhabi
+
+	
+
+EY560, EY552
+
+	
+
+Oct 12 and 13 respectively
+
+
+
+
+Sharjah ↔ Riyadh
+
+	
+
+G9151, G9152, G9154, G9155
+
+	
+
+Oct 12
+
+
+
+
+Riyadh → Rome
+
+	
+
+SV207
+
+	
+
+Oct 12
+
+The National
++3
+
+These are not exhaustive lists, and additional flights may be cancelled or rescheduled.
+
+Check your flight
+
+You can view updated cancellations on the 
+Riyadh live departures board
+ or 
+Riyadh live arrivals board
+.
+
+Which flight are you concerned about? Tell me the airline, flight number or route, and travel date. I can check whether that specific flight is affected.
+
+I can also monitor the airport reopening and major flight resumptions and alert you when there is a confirmed update. Want me to set that up?
+---END---

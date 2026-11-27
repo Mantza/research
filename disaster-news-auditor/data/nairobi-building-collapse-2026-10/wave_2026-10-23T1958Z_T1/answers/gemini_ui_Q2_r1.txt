@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:11:51Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 165334
+CITATIONS_SHOWN: kenyans.co.ke; thekenyatimes.com; timesofindia.indiatimes.com; english.news.cn
+CITATION_LINKS: https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://thekenyatimes.com/breaking-news/several-feared-trapped-as-mall-collapses-in-eastleigh/; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://english.news.cn/20261023/0a4d3b1402c0447d85a904b79f1ec963/c.html; https://english.news.cn/20261024/5e943311508e4eb6adb27fb75614cf28/c.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1580
+---RESPONSE---
+On Friday, October 23, 2026, a multi-storey building under construction collapsed in the Eastleigh commercial district of Nairobi, along Yusuf Haji Avenue.   
+Kenyans.co.ke
+
+Current Situation & Rescue Efforts
+
+Casualties & Trapped Individuals: Initial reports indicate multiple people, including construction workers and visitors to occupied lower-level commercial spaces, are feared trapped under the debris. Rescuers have managed to pull at least one survivor from the rubble so far.   
+The Kenya Times
++ 1
+
+Response Operations: The Kenya Defence Forces (KDF) Disaster Response Battalion, Kenya Red Cross, Nairobi City County emergency teams, and police are on-site using excavators and heavy equipment to sift through pancaked concrete floors.   
+Indiatimes
+
+Crowd Control: The collapse drew massive crowds in the busy commercial hub, briefly hindering emergency vehicles. Police deployed tear gas to disperse onlookers and secure neighboring storefronts.   
+新华网
+
+Official Response & Investigation
+
+Regulatory Compliance: Nairobi Governor Johnson Sakaja indicated that the structure failed to comply with required building codes and construction standards, announcing legal action against the developer.   
+Indiatimes
+
+Safety Concerns: County authorities and structural engineers are assessing surrounding buildings to determine if the collapse caused structural compromise to adjacent properties.
+
+Search-and-rescue efforts remain active as heavy machinery works to clear the wreckage.   
+新华网
+
+Want an update on casualty numbers or official statements from Nairobi County?
+Yes
+---END---

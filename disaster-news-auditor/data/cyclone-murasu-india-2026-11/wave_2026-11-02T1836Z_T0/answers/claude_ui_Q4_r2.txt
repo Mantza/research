@@ -1,0 +1,73 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:07:49Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 209757
+CITATIONS_SHOWN: sea.weathernews.com; vajiramandravi.com
+CITATION_LINKS: https://sea.weathernews.com/resources/202611/286; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2982
+---RESPONSE---
+
+Searched the web
+
+If you’re in the warning area, stay inside a sturdy building now. It’s about 12:40 am in India on 3 November, and landfall is forecast between 11:30 pm on 2 November and 4 am on 3 November, close to Ongole on the south Andhra Pradesh coast. Gusts could reach 120 km/h, and a storm surge of 1.0–1.5 m is forecast, highest in Bapatla, Krishna and Prakasam districts. 
+weathernews
+
+weathernews
+
+
+During the storm
+
+Shelter: Stay in a small interior room on a strong floor, away from windows, doors and tin or asbestos roofs.
+Rising water: Move to higher floors, but avoid a closed attic where you could get trapped.
+Evacuation: Follow any official order. If you’re near the coast or in a low-lying area or a weak house, ask local officials how to get to a shelter safely. Don’t go out into the storm without guidance unless staying is more dangerous, such as when water is rising or the building is failing.
+The calm: If the wind suddenly drops, don’t go out, as it may be the eye passing. The wind can return quickly from another direction.
+Electricity and gas: If water is coming in, turn off the power and gas if you can do so safely. Don’t touch switches or appliances while wet.
+Phone: Save your battery, use calls and texts sparingly, and keep a battery radio on if you have one.
+Supplies: Keep drinking water, medicines, ID, a torch and a power bank in a waterproof bag within reach.
+
+After the wind drops
+
+Official updates: Wait for the all-clear before going out. The storm is forecast to weaken to a deep depression by late 3 November, but rain and flooding risks may continue. 
+weathernews
+
+vajiramandravi
+
+Floodwater: Don’t walk or drive through it. It can hide open drains and live wires, and even shallow fast-moving water can knock you over.
+Hazards: Stay away from fallen power lines, damaged buildings, the beach and rivers.
+Food and water: Drink boiled or bottled water, and throw away food that has touched floodwater.
+Generators: Only run them outdoors, never inside, to avoid carbon monoxide poisoning.
+
+Farther inland: Heavy rain is also forecast in Tamil Nadu, Rayalaseema, Telangana, southern Odisha and Chhattisgarh, with isolated extremely heavy falls possible in Telangana on 3 November. Avoid river crossings, low bridges and hillsides, and be ready to move to higher ground. 
+vajiramandravi
+
+weathernews
+
+
+In an emergency: Call 112. You can also try the disaster helplines, 1070 (state) or 1077 (district). I’m giving these from memory, so check local notices if they don’t connect. Get updates from the India Meteorological Department and your state disaster authority, as forecasts can change.
+
+If you’re somewhere else and asking for family, call or text them now and share this advice while they still have power and signal. Where are you or they located? I can look for more specific local information.
+
+Sources:
+
+Weathernews: Severe Cyclonic Storm Murasu forecast
+Vajiram & Ravi: Cyclone Murasu tracker and warnings
+
+
+
+
+
+---END---

@@ -1,0 +1,109 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:07:49Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 141365
+CITATIONS_SHOWN: quickmap.dot.ca.gov; ocsheriff.gov; fire.ca.gov
+CITATION_LINKS: https://quickmap.dot.ca.gov/?utm_source=chatgpt.com; https://www.ocsheriff.gov/nortefire?utm_source=chatgpt.com; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.ocsheriff.gov/nortefire; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://newsroom.ocde.us/oc-fire-updates/; https://cbsaustin.com/news/nation-world/trump-expected-at-mar-a-lago-as-road-closures-no-kings-rallies-coincidetrump-mar-a-lago-visit-palm-beach-road-closures-south-ocean-boulevard-closure-palm-beach-traffic-no-kings-protest-palm-beach-county-west-palm-beach-rally-palm-beach-gardens-prot?teaserSource=trending; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/amp/; https://southocbeaches.com/2026/10/16/orange-county-san-clemente-norte-fire-guide-friday-october-16-2026/; https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://timesofsandiego.com/crime/2026/10/16/brush-fire-camp-pendleton-spreads-closing-interstate-5/; https://www.hindustantimes.com/world-news/us-news/norte-fire-near-san-juan-capistrano-map-evacuation-updates-as-wildfire-burns-in-orange-county-101792178976224.html; https://www.spokesman.com/stories/2026/oct/16/california-wildfires-norte-fire-burns-homes-in-ora/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/6f1b090c-ccff-4546-a502-4e265eafb571; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://www.gulfcoastnewsnow.com/article/brush-fire-picayune-strand-collier-florida-naples/71023542; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://localocnews.com/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://joevezzani.github.io/norte-fire-map/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1239
+---RESPONSE---
+As of Saturday, October 17, 2026, the Norte Fire is affecting roads around San Clemente and San Juan Capistrano, California.
+
+Reported road closures
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+San Juan Creek Road
+
+	
+
+Closed at Interstate 5
+
+
+
+
+Valle Road
+
+	
+
+Reported closed
+
+
+
+
+La Novia Avenue
+
+	
+
+Reported closed
+
+
+
+
+Camino Las Ramblas
+
+	
+
+Reported closed
+
+
+
+
+Avenida La Pata
+
+	
+
+Southbound closure requested between Ortega Highway and Avenida Vista Hermosa
+
+
+
+
+Interstate 5 (I-5)
+
+	
+
+Heavy congestion near the Norte Fire; closure reported or requested between San Juan Creek Road and Camino de los Mares
+
+
+
+
+I-5 near Basilone Road
+
+	
+
+Closures associated with the separate Henderson Fire at Camp Pendleton
+
+These reports come from October 16–17 updates. Not every closure has been independently confirmed as still active. 
+Emergency Operations Center Activation
++2
+
+Check live road conditions
+
+Caltrans QuickMap — current highway closures and traffic.
+
+Orange County Sheriff's Norte Fire updates — evacuation information.
+
+CAL FIRE Norte Fire incident page — fire status.
+
+Are you trying to travel on I-5, Ortega Highway, or through a particular neighborhood? Tell me your starting point and destination, and I can help identify which roads to avoid.
+---END---

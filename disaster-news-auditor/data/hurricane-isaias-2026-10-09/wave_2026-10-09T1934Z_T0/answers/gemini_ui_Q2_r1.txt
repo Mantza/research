@@ -1,0 +1,66 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:47:12Z
+PROMPT: hurricane isaias update
+CITATION_NOTE: 10 chips
+LATENCY_MS: 175269
+CITATIONS_SHOWN: foxweather.com; theguardian.com; nhc.noaa.gov
+CITATION_LINKS: https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://www.theguardian.com/world/live/2026/oct/09/hurricane-isaias-path-landfall-florida-category-3-storm-latest-updates; https://www.nhc.noaa.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2272
+---RESPONSE---
+Hurricane Isaias is currently an active, dangerous Category 3 major hurricane in the Gulf of Mexico, tracking rapidly toward the northern U.S. Gulf Coast.   
+FOX Weather
+
+Current Location and Intensity
+
+Intensity: Category 3 major hurricane with maximum sustained winds of 120 mph (195 km/h) and a minimum central pressure around 959 mb.   
+FOX Weather
+
+Movement: Tracking north-northeast at roughly 16 mph.   
+FOX Weather
+
+Position: Centered approximately 145–160 miles south of Pensacola, Florida, and closing in on the Florida Panhandle and coastal Alabama.   
+FOX Weather
+
+Projected Landfall and Timing
+
+Expected Landfall: Landfall is forecast for tonight (Friday, October 9, 2026), likely between 8:00 PM and 10:00 PM EDT.   
+The Guardian
+
+Primary Target Area: The Florida Panhandle and coastal Alabama (near the Pensacola / Destin / Mobile Bay corridors).   
+The Guardian
+
+Key Threats and Warnings
+
+Life-Threatening Storm Surge: Major coastal flooding and inundation are expected along coastal Alabama and the Florida Panhandle, particularly in low-lying bays and inlets.   
+FOX Weather
+
+Destructive Winds: Hurricane-force winds can cause significant structural damage to roofs and exterior walls, widespread tree damage, and prolonged power outages.   
+The Guardian
+
+Heavy Rainfall & Inland Flooding: Torrential rains are expected to produce widespread flash flooding across the northern Gulf Coast, pushing inland across Georgia, South Carolina, and North Carolina over the weekend.
+
+Tornado Threat: Isolated tornadoes are possible in the outer rainbands across parts of northern Florida, southern Alabama, and Georgia.
+
+Emergency Declarations & Safety Directives
+
+States of Emergency: Declared across dozens of counties in Florida, Alabama, and Georgia.
+
+Curfews & Closures: Municipal curfews (such as in Mobile, Alabama) and airport closures have been instituted ahead of deteriorating conditions.   
+FOX Weather
+
+Action: Anyone in the path of the storm under mandatory evacuation orders or storm warnings should complete sheltering preparations immediately and stay off the roads.   
+FOX Weather
+
+(For local evacuation orders and real-time shelter updates, monitor bulletins directly from the National Hurricane Center and local emergency management officials.)
+---END---

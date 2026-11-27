@@ -1,0 +1,53 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:12:51Z
+PROMPT: riyadh airport attack casualties
+CITATION_NOTE: 11 chips
+LATENCY_MS: 188781
+CITATIONS_SHOWN: gulfnews.com
+CITATION_LINKS: https://gulfnews.com/world/gulf/saudi/12-killed-309-injured-in-attack-on-riyadh-airport-1.500706138
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 656
+---RESPONSE---
+According to Saudi Arabia's General Authority of Civil Aviation (GACA), the attack on King Khalid International Airport in Riyadh on October 10, 2026, resulted in 12 fatalities and 309 injuries.   
+Gulf News
+
+Fatalities: 12 people   
+Gulf News
+
+4 Saudi citizens   
+Gulf News
+
+2 Bangladeshi nationals   
+Gulf News
+
+1 American citizen   
+Gulf News
+
+1 Egyptian national   
+Gulf News
+
+1 Jordanian national   
+Gulf News
+
+1 Syrian national   
+Gulf News
+
+1 Palestinian national   
+Gulf News
+
+1 Sudanese national   
+Gulf News
+
+Injuries: 309 individuals transported to local hospitals for medical treatment, with several reported in critical condition.   
+Gulf News
+---END---

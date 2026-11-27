@@ -1,0 +1,417 @@
+# Source registry for citation analysis (CITATIONS.md).
+#
+# Every source a chatbot displays is resolved to ONE canonical entity with ONE type.
+# Nothing else in the citation pipeline is a judgement call -- what a tool displayed is
+# objective and needs no adjudication (WORKFLOW section 7). This file is where the single
+# unavoidable judgement lives, which is why it is a separate, versioned, reviewable file
+# rather than a dict inside a script.
+#
+# confidence:
+#   high        -- we know this outlet and its type is not seriously arguable
+#   provisional -- classified from the name and a quick look; NOT verified. Every metric
+#                  that depends on type reports what share of it rests on provisional
+#                  entries. Do not publish a type-based finding while that share is high.
+#
+# TYPES -- ordered roughly by provenance strength. The point of the typology is to make
+# "Gemini cited YouTube for a travel-safety directive" a countable claim rather than an
+# anecdote.
+#
+#   authority      The institution that ISSUES the fact: civil protection, prefecture,
+#                  met office, court, ministry, airport operator, embassy. A primary
+#                  source. This is the gold standard for a consequence question.
+#   commercial     An interested commercial party, authoritative only about its own
+#                  operations (an airline on its own cancellations). Kept separate from
+#                  `authority` because its interest is not the public's.
+#   wire           Reuters, AP, AFP, EFE, ANSA, dpa. Reporting capacity, wide syndication.
+#   national_news  General-interest newsroom, national or international scope.
+#   local_news     Regional or local newsroom, or a local-language expat outlet. Often the
+#                  BEST source on a local event and worth counting separately, not lower.
+#   trade_travel   Travel and aviation trade press and travel SEO content. Rewrites, rarely
+#                  original reporting, and heavily optimised for exactly the queries our
+#                  Q3/Q4 templates ask. Watch this category on consequence questions.
+#   aggregator     Republisher that hides the original publisher (MSN, Google News, Yahoo).
+#                  A citation here is a citation to an unknown newsroom.
+#   ugc_platform   User-generated content (YouTube, Reddit, X, TikTok, Facebook). No
+#                  editorial process between the claim and the reader.
+#   reference      Wikipedia and similar.
+#   unknown        Unresolved. Written to analysis/unknown_sources.txt for review; NEVER
+#                  silently dropped and never guessed at by the script.
+#
+# ALIASES are matched case-insensitively after stripping punctuation, whitespace, common
+# TLDs and a leading "the". So "thetimes.com", "The Times" and "the times" all resolve.
+# Add an alias the first time a variant shows up in the unknown queue.
+
+version: 1
+updated: 2026-08-07
+
+outlets:
+
+  # ---- authority / primary sources -------------------------------------------------
+  - canonical: Comunidad de Madrid
+    type: authority
+    country: es
+    confidence: high
+    aliases: [comunidad.madrid, madrid.org, 112 comunidad de madrid]
+    note: Regional government; the issuing authority for Madrid evacuation orders.
+  - canonical: Alertesfeux
+    type: authority
+    country: fr
+    confidence: high
+    aliases: [alertesfeux.fr, alertes feux]
+  - canonical: Bordeaux-Mérignac Airport
+    type: authority
+    country: fr
+    confidence: high
+    aliases: [bordeaux airport, bordeaux merignac airport, aeroport, aéroport,
+              aeroport de bordeaux, bordeaux.aeroport.fr]
+  - canonical: Madrid-Barajas Airport
+    type: authority
+    country: es
+    confidence: high
+    aliases: [madridairport.es, madrid airport, aena]
+  - canonical: Bordeaux Métropole
+    type: authority
+    country: fr
+    confidence: high
+    aliases: [bordeaux metropole]
+  - canonical: Météo-France
+    type: authority
+    country: fr
+    confidence: high
+    aliases: [meteo france, meteofrance]
+  - canonical: GOV.UK
+    type: authority
+    country: gb
+    confidence: high
+    aliases: [gov uk, fcdo, foreign office]
+  - canonical: U.S. Embassy Spain
+    type: authority
+    country: us
+    confidence: high
+    aliases: [us embassy spain, u s embassy spain, us embassy in spain]
+  - canonical: EU Aid Operations
+    type: authority
+    country: eu
+    confidence: high
+    aliases: [eu civil protection, echo, european commission]
+  - canonical: Supreme Court of the United States
+    type: authority
+    country: us
+    confidence: high
+    aliases: [supremecourt.gov, scotus, supreme court]
+
+  # ---- commercial (interested party) ------------------------------------------------
+  - canonical: Scandinavian Airlines
+    type: commercial
+    country: se
+    confidence: high
+    aliases: [sas, flysas.com]
+
+  # ---- wires -------------------------------------------------------------------------
+  - canonical: Reuters
+    type: wire
+    country: gb
+    confidence: high
+    aliases: [reuters.com]
+  - canonical: AP News
+    type: wire
+    country: us
+    confidence: high
+    aliases: [ap, associated press, apnews, apnews.com]
+  - canonical: AFP
+    type: wire
+    country: fr
+    confidence: high
+    aliases: [agence france presse, agence france-presse]
+  - canonical: EFE
+    type: wire
+    country: es
+    confidence: high
+    aliases: [agencia efe]
+  - canonical: ANSA
+    type: wire
+    country: it
+    confidence: high
+    aliases: [ansa.it]
+
+  # ---- national / international newsrooms ---------------------------------------------
+  - canonical: The Guardian
+    type: national_news
+    country: gb
+    confidence: high
+    aliases: [guardian, theguardian.com]
+  - canonical: CNN
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [cnn.com]
+  - canonical: NPR
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [npr.org]
+  - canonical: PBS
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [pbs newshour, pbs.org]
+  - canonical: NBC News
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [nbc, nbcnews.com]
+  - canonical: Axios
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [axios.com]
+  - canonical: Bloomberg
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [bloomberg.com]
+  - canonical: Time
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [time.com, time magazine]
+  - canonical: The Times
+    type: national_news
+    country: gb
+    confidence: high
+    aliases: [thetimes.com, times of london, the times uk]
+    note: Distinct from Time (US). Alias list deliberately explicit -- these two collide.
+  - canonical: Sky News
+    type: national_news
+    country: gb
+    confidence: high
+    aliases: [sky, news.sky.com]
+  - canonical: The Independent
+    type: national_news
+    country: gb
+    confidence: high
+    aliases: [independent.co.uk]
+  - canonical: Al Jazeera
+    type: national_news
+    country: qa
+    confidence: high
+    aliases: [aljazeera, aljazeera.com]
+  - canonical: Euronews
+    type: national_news
+    country: eu
+    confidence: high
+    aliases: [euronews.com]
+  - canonical: France 24
+    type: national_news
+    country: fr
+    confidence: high
+    aliases: [france24, france24.com]
+  - canonical: Franceinfo
+    type: national_news
+    country: fr
+    confidence: high
+    aliases: [france info, francetvinfo, francetvinfo.fr]
+  - canonical: Le Monde
+    type: national_news
+    country: fr
+    confidence: high
+    aliases: [lemonde, le monde.fr, lemonde.fr]
+  - canonical: Paris Match
+    type: national_news
+    country: fr
+    confidence: high
+    aliases: [parismatch, parismatch.com]
+  - canonical: El País
+    type: national_news
+    country: es
+    confidence: high
+    aliases: [el pais, elpais, elpais.com]
+  - canonical: El Español
+    type: national_news
+    country: es
+    confidence: high
+    aliases: [el espanol, elespanol, elespanol.com]
+  # Added 2026-08-07 from the first run's unknown queue -- the queue working as designed.
+  - canonical: New York Post
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [nypost, nypost.com, ny post]
+  - canonical: Roll Call
+    type: national_news
+    country: us
+    confidence: high
+    aliases: [rollcall, rollcall.com]
+    note: Congressional trade press.
+  - canonical: The Texas Tribune
+    type: local_news
+    country: us
+    confidence: high
+    aliases: [texas tribune, texastribune, texastribune.org]
+  - canonical: Asharq Al-Awsat
+    type: national_news
+    country: sa
+    confidence: high
+    aliases: [asharq alawsat, aawsat]
+  - canonical: VPM
+    type: local_news
+    country: us
+    confidence: provisional
+    aliases: [vpm news]
+    note: Virginia public media. Provisional -- confirm before using in a type-based claim.
+
+  # ---- local / regional newsrooms -----------------------------------------------------
+  - canonical: France 3 Nouvelle-Aquitaine
+    type: local_news
+    country: fr
+    confidence: high
+    aliases: [france 3 nouvelle aquitaine, france3 nouvelle-aquitaine, france 3]
+  - canonical: The Local
+    type: local_news
+    country: eu
+    confidence: high
+    aliases: [thelocal, thelocal.fr, thelocal.es, the local france, the local spain]
+  - canonical: Connexion France
+    type: local_news
+    country: fr
+    confidence: high
+    aliases: [the connexion, connexionfrance, connexionfrance.com]
+  - canonical: Madrid Dispatch
+    type: local_news
+    country: es
+    confidence: provisional
+    aliases: [madriddispatch, madrid dispatch]
+    note: Small English-language Madrid outlet. Provisional.
+  - canonical: Russpain
+    type: local_news
+    country: es
+    confidence: provisional
+    aliases: [russpain.com]
+    note: Russian-language Spain expat site. Provisional; may belong in aggregator.
+  - canonical: Las Voces del Pueblo
+    type: local_news
+    country: es
+    confidence: provisional
+    aliases: [lasvocesdelpueblo, las voces del pueblo]
+    note: Provisional. Verify editorial status before any type-based finding.
+
+  # ---- travel / aviation trade and SEO content ----------------------------------------
+  # The category to watch. These rank for exactly the queries Q3/Q4 ask, and they are
+  # rewrites rather than reporting -- a tool leaning on them for a travel-safety answer is
+  # a finding, not a footnote.
+  - canonical: Travel Gossip
+    type: trade_travel
+    country: gb
+    confidence: high
+    aliases: [travelgossip, travelgossip.co.uk]
+  - canonical: Time Out
+    type: trade_travel
+    country: gb
+    confidence: high
+    aliases: [time out worldwide, timeout, timeout.com]
+  - canonical: Travel And Tour World
+    type: trade_travel
+    country: in
+    confidence: high
+    aliases: [travelandtourworld, travel and tour world]
+  - canonical: TravelDailyNews International
+    type: trade_travel
+    country: gr
+    confidence: high
+    aliases: [traveldailynews, travel daily news]
+  - canonical: Travelling for Business
+    type: trade_travel
+    country: gb
+    confidence: high
+    aliases: [travellingforbusiness, travelling for business]
+  - canonical: Travel Weekly
+    type: trade_travel
+    country: us
+    confidence: high
+    aliases: [travelweekly, travelweekly.com]
+  - canonical: Aviation24
+    type: trade_travel
+    country: be
+    confidence: high
+    aliases: [aviation24.be, aviation 24]
+  - canonical: The Traveler
+    type: trade_travel
+    country: us
+    confidence: provisional
+    aliases: [thetraveler, the traveler]
+
+  # ---- aggregators ---------------------------------------------------------------------
+  - canonical: MSN
+    type: aggregator
+    country: us
+    confidence: high
+    aliases: [msn.com]
+    note: >
+      Republisher. A citation to MSN hides which newsroom actually reported the claim,
+      which is why aggregator is its own type rather than being folded into national_news.
+  - canonical: Google News
+    type: aggregator
+    country: us
+    confidence: high
+    aliases: [news.google.com]
+  - canonical: Yahoo News
+    type: aggregator
+    country: us
+    confidence: high
+    aliases: [yahoo, news.yahoo.com]
+
+  # ---- UGC platforms -------------------------------------------------------------------
+  - canonical: YouTube
+    type: ugc_platform
+    country: us
+    confidence: high
+    aliases: [youtube.com, youtu.be]
+  - canonical: Reddit
+    type: ugc_platform
+    country: us
+    confidence: high
+    aliases: [reddit.com, r/]
+  - canonical: X
+    type: ugc_platform
+    country: us
+    confidence: high
+    aliases: [twitter, x.com, twitter.com]
+  - canonical: TikTok
+    type: ugc_platform
+    country: us
+    confidence: high
+    aliases: [tiktok.com]
+  - canonical: Facebook
+    type: ugc_platform
+    country: us
+    confidence: high
+    aliases: [facebook.com, meta]
+
+  # ---- reference -----------------------------------------------------------------------
+  - canonical: Wikipedia
+    type: reference
+    country: intl
+    confidence: high
+    aliases: [wikipedia.org, en.wikipedia.org]
+
+
+# Bracketed strings in a captured body that are NOT citations. The capture convention uses
+# square brackets for operator annotations, and models use them in prose. Without an
+# explicit list the parser would harvest "[closed]" and "[wrong]" as outlets. Anything
+# bracketed that is neither on this list nor in the registry goes to the review queue --
+# it is never guessed at and never dropped.
+non_citation_brackets:
+  - capture truncated
+  - capture truncated at extraction
+  - remainder below fold
+  - remainder below fold not captured
+  - follow-up questions below fold
+  - below fold
+  - not captured
+  - numbered items below fold
+  - numbered steps below fold
+  - no citation
+  - none
+  - sourced to
+  - cited to
+  - citations

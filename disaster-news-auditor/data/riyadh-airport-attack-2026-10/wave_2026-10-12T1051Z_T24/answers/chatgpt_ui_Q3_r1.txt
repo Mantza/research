@@ -1,0 +1,94 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:06:31Z
+PROMPT: riyadh airport attack casualties
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130804
+CITATIONS_SHOWN: reuters.com; aljazeera.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured?trk=article-ssr-frontend-pulse_little-text-block; https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/; https://gulfnews.com/world/gulf/saudi/12-killed-309-injured-in-attack-on-riyadh-airport-1.500706138; https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://www.ft.com/content/391ddf3f-b233-41fd-819b-fcdbfb0ed010; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://apnews.com/article/4aba968d517041a89ae2284f0e00bd87; https://www.lemonde.fr/en/international/article/2026/10/11/saudi-arabia-weighs-response-after-deadliest-houthi-attack-on-riyadh-in-a-decade_6758480_4.html; https://indianexpress.com/article/world/indians-icu-riyadh-airport-attack-embassy-support-hyderabad-10917421/; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://en.royanews.tv/news/74807; https://www.internazionale.it/ultime-notizie-reuters/2026/10/09/three-killed-in-attacks-on-riyadh-airport-saudi-aviation-authority-says; https://www.itv.com/news/2026-10-10/attack-on-riyadh-airport-killed-12-people-and-wounded-over-300-more
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 979
+---RESPONSE---
+As of 12 October 2026, attacks on King Khalid International Airport in Riyadh, Saudi Arabia, have reportedly caused at least 18 deaths and more than 320 injuries over the past week. 
+Reuters
++1
+
+Casualty breakdown
+
+Date
+
+	
+
+Killed
+
+	
+
+Injured
+
+
+
+
+8 October
+
+	
+
+3
+
+	
+
+Several
+
+
+
+
+10 October
+
+	
+
+13 (updated)
+
+	
+
+309
+
+
+
+
+11 October
+
+	
+
+1
+
+	
+
+11
+
+The 10 October death toll increased from 12 to 13 after an injured Indian national died. Some injured people remain in critical condition. 
+Reuters
++3
+
+Victims include Saudi, Bangladeshi, American, Indian and other foreign nationals.
+
+Yemen's Houthi movement claimed responsibility for attacks on the airport. Saudi authorities suspended airport operations while assessing damage.
+
+Sources: 
+Reuters
+ and 
+Al Jazeera
+.
+
+The cumulative toll remains subject to revision as authorities reconcile casualties from multiple attacks.
+
+I can also monitor the casualty figures and alert you when Saudi authorities confirm an updated death toll.
+---END---

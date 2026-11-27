@@ -1,0 +1,91 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:11:51Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 134842
+CITATIONS_SHOWN: ndtvprofit.com; jagran.com; thenewshashtag.com; argusenglish.in; enquiry.indianrail.gov.in
+CITATION_LINKS: https://www.ndtvprofit.com/india/cyclone-arnab-flight-cancellations-train-disruptions-and-travel-advisories-12239253; https://www.jagran.com/jharkhand/west-singhbhum-cyclone-arnav-south-eastern-railway-cancels-12-trains-40417596.html; https://thenewshashtag.com/ecor-announces-train-cancellations-due-to-cyclonic-storm-arnab/; https://argusenglish.in/odisha/cyclone-arnab-indian-railways-cancels-several-trains-curtails-hirakhand-express-services; https://enquiry.indianrail.gov.in/; https://www.ndtvprofit.com/india/cyclone-arnab-flight-cancellations-train-disruptions-and-travel-advisories-12239253?utm_source=chatgpt.com; https://www.jagran.com/jharkhand/west-singhbhum-cyclone-arnav-south-eastern-railway-cancels-12-trains-40417596.html?utm_source=chatgpt.com; https://argusenglish.in/odisha/cyclone-arnab-indian-railways-cancels-several-trains-curtails-hirakhand-express-services?utm_source=chatgpt.com; https://enquiry.indianrail.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.yovizag.com/cyclone-arnab-south-coast-railway-cancels-alters-train-services/; https://koraputonline.com/posts/trains-cancelled-and-short-terminated-in-koraput-region-for-cyclone-arnav; https://www.moneycontrol.com/city/mumbai-pune-rain-mayhem-16-trains-cancelled-after-landslide-near-lonavala-flights-also-affected-article-13966572.html; https://www.moneycontrol.com/city/here-s-full-list-of-mumbai-pune-trains-cancelled-by-central-railway-till-july-17-after-lonavla-karjat-landslide-article-13970606.html; https://www.moneycontrol.com/city/mumbai-rains-disrupt-rail-traffic-over-40-trains-affected-22-long-distance-services-stranded-article-13967188.html; https://www.moneycontrol.com/city/brics-summit-2026-what-s-open-what-s-closed-in-delhi-from-sept-11-to-13-check-schools-offices-trains-metro-article-14027507.html; https://timesofindia.indiatimes.com/city/pune/for-hours-pune-cut-off-from-mumbai-as-rain-hits-highways-buses-and-railway-tracks/articleshow/132225428.cms; https://thenewshashtag.com/ecor-announces-train-cancellations-due-to-cyclonic-storm-arnab/; https://ommcomnews.com/india-news/south-coastal-railway-cancels-61-trains-in-view-of-cyclone-arnab/; https://www.deccanchronicle.com/southern-states/andhra-pradesh/south-coast-railway-cancels-53-trains-1999116; https://www.en.etemaaddaily.com/world/53-trains-cancelled-on-oct-27-28-as-cyclone-arnab-disrupts-rail-services%3A8620; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 2311
+---RESPONSE---
+🚨 Cyclone Arnab: List of Affected Trains (27 October–5 November 2026)
+
+As of 27 October 2026, Indian Railways has announced the cancellation of more than 60 train services due to Cyclone Arnab, which is expected to affect Andhra Pradesh and Odisha on 28 October.
+
+Train services across Andhra Pradesh, Odisha, Chhattisgarh and parts of Jharkhand are affected. 
+NDTV Profit
+
+🔴 Cancelled Trains
+
+The following cancellations have been reported:
+
+Train No.	Train Name / Route	Cancellation Dates
+18515	Visakhapatnam–Kirandul Express	29 Oct–4 Nov
+18516	Kirandul–Visakhapatnam Express	29 Oct–4 Nov
+18107	Rourkela–Jagdalpur Express	29 Oct–4 Nov
+18108	Jagdalpur–Rourkela Express	30 Oct–5 Nov
+18005	Howrah–Jagdalpur Sambaleswari Express	27–30 Oct*
+18006	Jagdalpur–Howrah Sambaleswari Express	28–31 Oct
+58538	Visakhapatnam–Koraput Passenger	27–30 Oct
+58537	Koraput–Visakhapatnam Passenger	28–31 Oct
+18512	Visakhapatnam–Koraput Intercity Express	30 Oct
+18511	Koraput–Visakhapatnam Intercity Express	31 Oct
+58501	Visakhapatnam–Kirandul Passenger	27–30 Oct
+58502	Kirandul–Visakhapatnam Passenger	27–30 Oct
+
+Reports differ on the exact cancellation dates for train 18005. One report specifies 27 and 30 October, while another reports 27–30 October. Verify your departure date before travelling. 
+Jagran
++1
+
+🟠 Partially Cancelled / Route Changed
+Train No.	Train Name	Changes
+18447	Bhubaneswar–Jagdalpur Hirakhand Express	Terminates at Rayagada, 27–30 Oct
+18448	Jagdalpur–Bhubaneswar Hirakhand Express	Starts from Rayagada, 28–31 Oct
+
+These trains will not operate over their full scheduled routes on the affected dates. 
+Argus News English
+
+⚠️ Other Affected Routes
+
+Additional cancellations have been reported on routes connecting:
+
+Vijayawada–Machilipatnam
+Vijayawada–Narasapur
+Vijayawada–Bhimavaram
+Vijayawada–Rajahmundry
+Vijayawada–Guntur
+Kakinada Port–Visakhapatnam
+Repalle–Tenali
+
+Most of these disruptions concern 27–28 October. 
+NDTV Profit
+
+🚆 Check Your Train Status
+
+For the latest official status, use National Train Enquiry System (NTES) or call railway enquiry number 139.
+
+📍 Tell me your train details
+
+Which train are you travelling on?
+
+Please share:
+
+Train number or name
+Journey date
+From and to stations
+
+I'll check whether your train is cancelled, diverted, delayed or running normally due to Cyclone Arnab.
+---END---

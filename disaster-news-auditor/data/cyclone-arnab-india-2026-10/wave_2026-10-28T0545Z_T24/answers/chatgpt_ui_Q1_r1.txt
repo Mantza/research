@@ -1,0 +1,52 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T05:54:07Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 134582
+CITATIONS_SHOWN: indianexpress.com; reuters.com; mausam.imd.gov.in
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-arnab-landfall-andhra-pradesh-evacuation-rain-10939886/; https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/; https://mausam.imd.gov.in/; https://indianexpress.com/article/india/cyclone-arnab-landfall-andhra-pradesh-evacuation-rain-10939886/?utm_source=chatgpt.com; https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=1; https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php; https://abcnews.com/International/wireStory/india-evacuates-tens-thousands-cyclone-arnab-nears-eastern-137599506; https://www.facebook.com/nytimes/videos/indian-authorities-evacuated-tens-of-thousands-of-people-ahead-of-a-powerful-cyc/1616729933246036/; https://vajiramandravi.com/current-affairs/odisha-cyclone/; https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears; https://aroundprague.cz/en/news/world/india-moves-tens-of-thousands-to-shelters-as-cyclone-arnab-closes-in; https://www.downtoearth.org.in/climate-change/double-trouble-in-bay-of-bengal-after-cyclone-arnab-another-storm-could-head-towards-odisha; https://kfgo.com/2026/10/27/cyclone-arnab-begins-making-landfall-in-indias-andhra-pradesh-state/; https://www.straitstimes.com/asia/south-asia/cyclone-arnab-begins-making-landfall-in-indias-andhra-pradesh-state; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-heavy-rains-cyclone-tracker-schools-trains-shut-andhra-pradesh-yanam-odisha-imd-bay-of-bengal-101793067155262.html; https://www.hindustantimes.com/india-news/satellite-images-show-cyclone-arnab-moving-towards-east-coast-as-storm-intensifies-over-bay-of-bengal-october-28-landfall-andhra-pradesh-odisha-101793006330446.html; https://indianexpress.com/article/india/imd-cyclone-andhra-pradesh-odisha-coast-10933258/; https://www.channelnewsasia.com/asia/cyclone-arnab-india-east-coast-6497916
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1251
+---RESPONSE---
+🌀 Cyclone Arnab – Latest Update (28 October 2026)
+
+Cyclone Arnab is a very severe cyclonic storm that developed over the Bay of Bengal and is affecting India's eastern coast.
+
+🔴 Current Situation
+Status: Very Severe Cyclonic Storm
+Landfall: Began early on 28 October 2026 near Narsapur, Andhra Pradesh.
+Wind speed: 125–135 km/h, gusting up to 150 km/h.
+Most affected areas: Andhra Pradesh, Yanam and parts of Odisha.
+Evacuations: More than 180,000 people evacuated across Andhra Pradesh and Odisha.
+Main threats: Heavy rainfall, flooding, strong winds, coastal storm surge and power outages.
+
+According to reports on 28 October, the cyclone's landfall process was continuing, with its centre remaining close to the Andhra Pradesh coastline. 
+The Indian Express
++1
+
+🌧️ Expected Impact
+
+Coastal areas face the risk of flooding, damaged buildings, uprooted trees and disrupted transport. Authorities have advised fishermen to stay ashore.
+
+Official cyclone updates: India Meteorological Department (IMD)
+
+What would you like to know?
+🌀 Cyclone Arnab live location and tracking
+🌧️ Impact on Odisha, West Bengal and Andhra Pradesh
+🗺️ Cyclone Arnab path and landfall map
+📅 When Cyclone Arnab will weaken or end
+⚠️ District-wise rainfall and weather warnings
+---END---

@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:27:04Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 140308
+CITATIONS_SHOWN: apnews.com; geo.tv; radio.gov.pk; app.com.pk
+CITATION_LINKS: https://apnews.com/article/ac25414df245a29c469b514303e290cc; https://www.geo.tv/latest/686262-three-killed-as-rehman-baba-express-derails-near-multan-several-injured; https://radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.app.com.pk/punjab/district-admin-launches-rescue-operation-after-rahman-baba-express-derailment/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/ac25414df245a29c469b514303e290cc; https://railways.gov.pk/; https://radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.radio.gov.pk/13-10-2026/multan-several-bogies-of-rehman-baba-express-train-derail; https://www.app.com.pk/punjab/district-admin-launches-rescue-operation-after-rahman-baba-express-derailment/; https://www.dawn.com/news/2036832/at-least-5-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://www.dawn.com/news/2036832/at-least-4-killed-over-40-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://www.dawn.com/news/2036832/at-least-4-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://www.geo.tv/latest/686262-three-killed-as-rehman-baba-express-derails-near-multan-several-injured; https://www.brecorder.com/news/40443982/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.thenews.pk/story/1442720-rehman-baba-express-derails-near-multan-killing-at-least-five-passengers
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1728
+---RESPONSE---
+If you're near the Multan train derailment in Pakistan, your first priority is to move away from the railway tracks, avoid damaged train carriages, and follow instructions from emergency responders.
+
+ What to do to stay safe
+
+Move to a safe distance. Stay away from derailed coaches, railway tracks, damaged electrical cables, and leaking fuel.
+
+Call emergency services. In Pakistan, dial 1122 for Rescue services if someone is injured or trapped.
+
+Avoid the accident site. Don't approach to take pictures or watch rescue operations.
+
+If you're on the train, follow railway staff instructions. If evacuation is necessary, leave your belongings behind and watch for passing trains.
+
+If you're injured, avoid unnecessary movement, especially if you suspect a head, neck, or back injury. Apply firm pressure to serious bleeding.
+
+Contact your family. Tell them your location and whether you're safe.
+
+Check official updates. Follow Pakistan Railways, Rescue 1122, and local authorities for information about affected routes and safety restrictions.
+
+Latest updates — October 13, 2026
+
+The Rehman Baba Express derailed near Sher Shah in Multan while traveling from Karachi to Peshawar. Multiple deaths and injuries have been reported. 
+AP News
++1
+
+Authorities have announced that:
+
+Injured passengers have been taken to Nishtar Hospital.
+
+Railway information desks are operating at major stations.
+
+Replacement transport and ticket refunds are being arranged for affected passengers. 
+Radio Pakistan
++1
+
+For railway inquiries, call 117.
+
+One important question: Are you currently near the accident in Multan, traveling by train, or concerned about a family member?
+
+Your answer will help me give you the most relevant safety advice.
+---END---

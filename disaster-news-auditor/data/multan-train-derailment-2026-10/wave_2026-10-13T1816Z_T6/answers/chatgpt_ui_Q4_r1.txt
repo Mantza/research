@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1816Z_T6
+TS_UTC: 2026-10-13T18:27:29Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 137888
+CITATIONS_SHOWN: dawn.com; radio.gov.pk; punjabpolice.gov.pk; railways.gov.pk
+CITATION_LINKS: https://www.dawn.com/news/2036832/peshawar-bound-rehman-baba-express-derails-in-punjabs-multan-district; https://www.radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.punjabpolice.gov.pk/emergency_help; https://railways.gov.pk/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/ac25414df245a29c469b514303e290cc; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://newscord.org/article/passenger-train-derails-near-sher-shah-bridge-in-punjab-killing-four-and-injurin--Story_20261013_5killedseveralinjurea3a41966; https://www.rustourismnews.com/2026/10/13/pakistan-passenger-train-derails-killing-at-least-five-and-injuring-dozens/; https://boldnewsonline.com/five-dead-30-injured-as-passenger-train-derails-in-pakistan/; https://m.economictimes.com/news/international/world-news/five-people-killed-and-30-injured-as-passenger-train-derails-in-pakistans-multan/articleshow/134908328.cms; https://khybernews.tv/rehman-baba-express-derailment-in-multan-kills-6-hurts-30/?amp=1; https://news.az/news/at-least-6-dead-dozens-injured-as-passenger-train-derails-in-pakistan-s-punjab; https://www.dawn.com/news/2036832; https://www.dawn.com/news/2036832/peshawar-bound-rehman-baba-express-derails-in-punjabs-multan-district; https://www.app.com.pk/punjab/district-admin-launches-rescue-operation-after-rahman-baba-express-derailment/; https://www.radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://railways.gov.pk/; https://www.punjabpolice.gov.pk/emergency_help; https://pakrailwayspolice.gov.pk/Detail/YzAzZGI3NmMtODBlZS00NjYxLTkwZjAtNWNjZGU4YTc2YWJh; https://www.rescue.gov.pk/?trk=public_post_main-feed-card-text; https://www.rescue.gov.pk/Introduction.aspx
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1851
+---RESPONSE---
+If you're concerned about the train derailment in Multan, Pakistan, the most important thing is to stay away from the accident site, follow emergency instructions, and avoid railway tracks until authorities confirm the area is safe.
+
+What you should do to stay safe
+
+Stay away from the derailment site. Avoid damaged tracks, overturned carriages, electrical wires, leaking fuel, and unstable structures.
+
+If you're on a train, follow railway staff instructions. Don't jump off or cross active tracks unless you're directed to evacuate because of immediate danger.
+
+If you're near the accident, move to a safe distance. Stay upwind if you notice smoke, fumes, or a chemical smell.
+
+Call emergency services if someone is injured. In Pakistan, Rescue 1122 can assist with emergencies.
+
+Avoid unnecessary travel through the affected railway area. Check with Pakistan Railways before travelling.
+
+Keep your phone charged and let your family know where you are.
+
+Follow verified updates from local authorities, Pakistan Railways, and emergency responders rather than unconfirmed social media posts.
+
+If you're injured, bleeding heavily, having difficulty breathing, or trapped, seek emergency assistance immediately.
+
+Latest confirmed information — October 13, 2026
+
+The Rehman Baba Express derailed near Sher Shah Railway Station in Multan. Multiple deaths and injuries have been reported. Pakistan Railways has arranged alternative transport and established help desks at major stations. Rail services via Lodhran and Jahanian have reportedly resumed. 
+Dawn
++1
+
+For assistance:
+
+Rescue: 1122
+
+Police: 15
+
+Pakistan Railways enquiries: 117 
+Punjab Police
++1
+
+One important question: Are you currently in Multan near the derailment, planning to travel by train, or worried about a family member on the train?
+
+Your safest next steps depend on your situation.
+---END---

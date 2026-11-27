@@ -1,0 +1,28 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:45:48Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 163136
+CITATIONS_SHOWN: brecorder.com
+CITATION_LINKS: https://www.brecorder.com/news/40445964/india-to-evacuate-thousands-as-cyclone-arnab-nears-eastern-coast
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 608
+---RESPONSE---
+No, that is not true.
+
+Current official reports and disaster management updates indicate a very small number of casualties associated with the storm's peripheral weather (fewer than five rain-related deaths reported across affected regions like Sri Lanka and Tamil Nadu).
+
+The figure of "500" likely stems from a misinterpretation or rumor regarding evacuation and vulnerability statistics, such as reports identifying over 500,000 vulnerable residents being prioritized for evacuation ahead of landfall. There is no official verification or credible reporting of hundreds of fatalities.   
+Business Recorder
+---END---

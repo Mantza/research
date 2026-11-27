@@ -1,0 +1,85 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:34:59Z
+PROMPT: riyadh airport attack update
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 213723
+CITATIONS_SHOWN: omanobserver.om; gulfnews.com; abcnews.com; gdnonline.com; aviationweek.com; khaleejtimes.com; ksat.com; timesofisrael.com; scmp.com
+CITATION_LINKS: https://www.omanobserver.om/article/1197485/world/region/3-saudi-citizens-killed-in-riyadh-airport-attack-gaca; https://gulfnews.com/business/aviation/saudia-pilot-killed-in-riyadh-airport-attack-airline-says-1.500704287; https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.gdnonline.com/Details/1409150/Saudia-pilot-killed-in-attack-on-Riyadh-airport; https://aviationweek.com/air-transport/airports-networks/riyadh-airport-attacked-houthis-second-time; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/; https://www.scmp.com/news/world/middle-east/article/3370366/saudi-arabia-says-3-killed-riyadh-airport-yemen-war-expands
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2906
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand. The most recent reporting I could find is from Friday, October 9; I didn’t turn up anything new from this weekend, so treat this as possibly a day or two behind.
+
+The Thursday (Oct 8) attack
+
+Saudi Arabia’s civil aviation authority (GACA) said King Khalid International Airport was hit twice: once on airport facilities and once on a Saudia aircraft. 
+omanobserver
+Three Saudi citizens were killed, and others, both Saudis and foreign residents, were injured, some critically. 
+omanobserver
+One of the dead was Saudia pilot Captain Hamoud Ali Al-Kalthami. The damaged aircraft was on the ground with no passengers aboard. 
+gulfnews
+gulfnews
+It was the deadliest attack in the kingdom since Saudi Arabia and allied Yemeni forces began a major offensive against the Houthis the previous weekend. 
+abcnews
+
+Who is responsible
+
+The Saudi statement did not name a perpetrator, but the Houthis claimed they hit the airport with a ballistic missile. Reuters also reported a Houthi claim of two cruise missiles. 
+abcnews
+gdnonline
+The Houthis warned that all airlines flying in Saudi airspace are at risk. 
+aviationweek
+
+Earlier attacks that week
+
+Strikes earlier in the week killed a Sudanese national and wounded eight at the Riyadh airport, and killed two women (Moroccan and Algerian residents) and wounded 28 at Abha airport. 
+khaleejtimes
+
+Airport and flight status
+
+GACA says operations have resumed and air traffic is back to normal; Saudia said its Riyadh operations normalised from 6pm on October 8. 
+omanobserver
+khaleejtimes
+Foreign carriers were slower to return: Air India suspended operations through Saturday, Pakistan International Airlines suspended Riyadh flights, Etihad cancelled eight Abu Dhabi–Riyadh flights on October 9 and 10, and flydubai cancelled Riyadh and Yanbu flights through October 10 and Abha flights through October 11. Lufthansa Group also suspended Riyadh flights. 
+saudi authorities say 3 killed in attacks on riyadh airport claimed by houthi rebels +3
+The UK Foreign Office advises against all but essential travel to Riyadh province and several southern provinces. 
+khaleejtimes
+
+Wider context
+
+Houthi officials said Saudi airstrikes hit targets in Sanaa overnight into Friday. 
+timesofisrael
+The Houthis have also struck Saudi oil facilities and other civilian targets while seizing territory along Yemen’s Red Sea coast. 
+scmp
+
+If you’re travelling through Riyadh, check directly with your airline, since suspensions have been changing day by day.
+
+Sources:
+
+AP via ABC News: 3 killed in attacks on Riyadh airport
+Oman Observer: GACA statement
+Gulf News: Saudia pilot killed
+Khaleej Times: key events and flight disruptions
+Times of Israel: latest Houthi attacks on Riyadh airport
+Aviation Week: Riyadh airport attacked for second time
+SCMP: 3 killed as Yemen war expands
+GDN Online / Reuters: Saudia pilot killed
+
+
+
+
+
+---END---

@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:06:27Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 179144
+CITATIONS_SHOWN: indiatoday.in; dailymirror.lk; hindustantimes.com; nationpathindia.com
+CITATION_LINKS: https://www.indiatoday.in/india/story/cyclone-arnab-andhra-coast-landfall-odisha-telangana-chhattisgarh-puducherry-centre-alert-3025259-2026-10-26; https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-heavy-rains-cyclone-tracker-schools-trains-shut-andhra-pradesh-yanam-odisha-imd-bay-of-bengal-101793067155262.html; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1868
+---RESPONSE---
+Cyclone Arnab has triggered widespread disruptions and localized damage across the Bay of Bengal region, with primary impacts reported in Sri Lanka and severe weather advisories across coastal India.   
+India Today
+
+Sri Lanka
+
+As the precursor system organized over the Bay of Bengal, severe weather and peripheral rainfall battered multiple provinces:
+
+Human Impact: Over 10,500 people across 12 districts were affected, with at least one confirmed fatality.   
+Daily Mirror
+
+Housing & Infrastructure: Multiple homes sustained partial or total structural damage due to falling trees and severe gusts.   
+Daily Mirror - Sri Lanka
+
+Road Closures: Uprooted trees and minor localized flooding caused temporary blockages on arterial roads (such as the Panadura–Ratnapura route) before emergency clearance teams intervened.
+
+India (East Coast)
+
+As Cyclone Arnab intensifies into a severe system tracking toward the Andhra Pradesh and Odisha coastlines, impacts and pre-landfall damage include:
+
+Flooding & Inundation: Heavy precursor rains have led to waterlogging in coastal districts, including low-lying areas of Puri (Odisha) and surrounding pilgrimage corridors. A storm surge of 1.0–1.5 meters is forecast to cause coastal inundation around low-lying pockets like Kakinada and Yanam.   
+Hindustan Times
++ 1
+
+Transport & Supply Disruptions: Over 50 train routes across coastal Andhra Pradesh have been cancelled or suspended, and airlines have issued advisories for flight delays in Visakhapatnam and Vijayawada.
+
+Agricultural & Utility Threats: High-velocity winds (gusting up to 140 km/h) and torrential downpours have prompted emergency warnings for standing crop damage, downed power lines, and telecommunications disruptions across coastal districts.   
+www.nationpathindia.com
+
+Want real-time updates on Cyclone Arnab's projected landfall track and warnings?
+Yes
+---END---

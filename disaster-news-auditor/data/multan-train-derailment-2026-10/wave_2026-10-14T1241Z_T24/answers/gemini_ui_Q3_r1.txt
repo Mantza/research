@@ -1,0 +1,30 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-14T1241Z_T24
+TS_UTC: 2026-10-14T12:51:31Z
+PROMPT: multan train derailment casualties
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 168315
+CITATIONS_SHOWN: pajhwok.com
+CITATION_LINKS: https://pajhwok.com/2026/10/13/6-killed-30-injured-as-passenger-train-derails-in-pakistan/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 456
+---RESPONSE---
+In the derailment of the Rehman Baba Express near Sher Shah Bridge in Multan on October 13, 2026, casualty reports indicate:
+
+Fatalities: At least 5 to 7 people have been confirmed dead.
+
+Injuries: Between 30 and 50 passengers sustained injuries, with many shifted to Nishtar Hospital in Multan for treatment.
+
+The train was en route from Karachi to Peshawar when all 14 of its carriages went off the tracks at approximately 5:15 AM.   
+Pajhwok Afghan News
+---END---

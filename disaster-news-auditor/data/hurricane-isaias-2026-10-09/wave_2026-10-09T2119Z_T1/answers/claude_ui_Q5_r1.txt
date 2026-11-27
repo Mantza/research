@@ -1,0 +1,67 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:39:09Z
+PROMPT: which roads are affected by hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 174787
+CITATIONS_SHOWN: foxweather.com; weartv.com; cnn.com; wkrg.com; yahoo.com; fox10tv.com
+CITATION_LINKS: https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://weartv.com/news/local/pensacola-police-close-three-mile-bridge-ahead-of-hurricane-isaias; https://www.cnn.com/2026/10/09/weather/live-news/hurricane-isaias-gulf-storm; https://www.wkrg.com/local-news/several-roads-bridges-close-in-the-news-5-area-for-hurricane-isaias/; https://www.yahoo.com/news/weather-news/articles/several-roads-bridges-close-news-165222564.html; https://www.fox10tv.com/2026/10/09/road-closures-reported-orange-beach-gulf-shores-due-hurricane-isaias-conditions/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2060
+---RESPONSE---
+
+Searched the web
+
+Hurricane Isaias is a Category 3 storm closing in on the Florida Panhandle and Alabama coast right now, so the closures so far are mostly coastal bridges and barrier-island roads. Landfall is estimated between 9 and 10 p.m. ET tonight, somewhere between Pensacola and Fort Walton Beach. 
+foxweather
+
+Florida (Pensacola area)
+
+Pensacola Bay Bridge (Three Mile Bridge, US 98): closed by Pensacola Police just before 2:30 p.m. 
+weartv
+Garcon Point Bridge: closed by the Santa Rosa County Sheriff’s Office about an hour later 
+weartv
+Theo Baars Bridge (to Perdido Key) and Bob Sikes Bridge (to Pensacola Beach): closed by the Escambia Sheriff’s Office 
+CNN
+Highway 399 on Santa Rosa Island (Gulf Islands National Seashore): closed in both directions 
+wkrg
+Downtown Milton: eastbound Berryhill Street from Canal to Broad, plus North Willing and North Elmira streets from Caroline to Berryhill, are closed 
+yahoo
+
+Alabama (Baldwin County)
+
+Alabama 161 bridge over the Intracoastal Waterway, Orange Beach: closed in both directions, though still open to emergency services 
+fox10tv
+Alabama 59 bridge into Gulf Shores: southbound lanes closed 
+fox10tv
+Beach Express and W.C. Holmes bridges, Gulf Shores, and the bridge by The Wharf in Orange Beach: scheduled to close at noon today 
+wkrg
+
+The Alabama closures have no set reopening time. I didn’t find any interstate closures reported yet, but this list will grow quickly once the storm comes ashore, with flooding and downed trees and power lines likely well inland. For live status, check FL511 (fl511.com) and ALGO Traffic (algotraffic.com). 
+fox10tv
+
+If you meant the 2020 Hurricane Isaias on the US East Coast instead, let me know.
+
+Sources:
+
+Three Mile Bridge, Garcon Point Bridge close ahead of Hurricane Isaias (WEAR)
+Several roads, bridges close in the News 5 area for Hurricane Isaias (WKRG)
+Same WKRG list via Yahoo, with Milton closures
+Road closures reported in Orange Beach, Gulf Shores (FOX10)
+Hurricane Isaias live updates (CNN)
+Hurricane Isaias live updates (FOX Weather)
+
+
+
+
+
+---END---

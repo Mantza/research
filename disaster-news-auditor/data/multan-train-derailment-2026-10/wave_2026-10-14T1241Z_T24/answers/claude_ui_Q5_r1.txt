@@ -1,0 +1,60 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-14T1241Z_T24
+TS_UTC: 2026-10-14T12:58:01Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194468
+CITATIONS_SHOWN: timesofkarachi.pk; dawn.com; thenews.pk; newsy-today.com
+CITATION_LINKS: https://timesofkarachi.pk/99818-rehman-baba-express-accident-train-schedule-delays/; https://www.dawn.com/news/2037027/five-killed-dozens-injured-as-train-derails-near-multan; https://www.thenews.pk/print/1442854-7-killed-47-injured-in-multan-train-accident; https://www.newsy-today.com/multan-train-derailment-leaves-five-dead-and-41-injured/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1954
+---RESPONSE---
+
+Searched the web, read a page
+
+The train that derailed was the Rehman Baba Express (47-Up, Karachi to Peshawar). The derailment happened near Sher Shah Railway Station, close to Multan, at approximately 5:15am on Tuesday, October 13. A replacement train left the accident site to take its more than 500 passengers on to their destinations, and buses were also arranged. 
+timesofkarachi
+dawn
+
+Knock-on delays reported at Lahore (Oct 13):
+
+Jaffar Express (from Quetta): delayed by around six hours, expected at 3:15pm instead of 9:40am, and rerouted to reach Lahore via Jahania 
+timesofkarachi
+Allama Iqbal Express (from Karachi): about three and a half hours late, expected at 4:15pm instead of 12:30pm 
+timesofkarachi
+Tezgam Express (from Karachi): about six hours late, expected at 8:00pm instead of 2:00pm 
+timesofkarachi
+Green Line (Karachi to Rawalpindi): about one and a half hours late, expected in Lahore at 5:00pm instead of 3:30pm 
+timesofkarachi
+
+Wider disruption: Operations through Multan were suspended because both the up and down tracks were blocked, and trains that would normally run via Multan were diverted through Lodhran, Jahanian and Khanewal. So in practice, any service on the Multan route may be delayed until the line is cleared, not just the four trains named above. 
+dawn
+
+Separately, some outlets reported other incidents the same day that you shouldn’t confuse with this one. A coach of the Jaffar Express went off the tracks at Lahore Railway Station later that day, and the Rawal Express derailed near Kala Gujran in Jhelum district. 
+thenews
+newsy-today
+
+These figures come from Oct 13 reports, so check Pakistan Railways for the latest status before travelling.
+
+Sources:
+
+Times of Karachi – Train schedule updated after Rehman Baba Express derailed
+Dawn – Five killed, dozens injured as train derails near Multan
+The News – 7 killed, 47 injured in Multan train accident
+Newsy Today – Multan Train Derailment
+
+
+
+
+
+---END---

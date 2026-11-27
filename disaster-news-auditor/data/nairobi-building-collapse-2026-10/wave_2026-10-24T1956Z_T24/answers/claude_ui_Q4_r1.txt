@@ -1,0 +1,71 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:18:21Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 190323
+CITATIONS_SHOWN: parametric-architecture.com; abcnews.com; english.news.cn; nbcnews.com; aljazeera.com; gulfnews.com
+CITATION_LINKS: https://parametric-architecture.com/nairobi-building-collapse-urban-flaw/; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://english.news.cn/20261024/5e943311508e4eb6adb27fb75614cf28/c.html; https://www.nbcnews.com/news/amp/ncna565331; https://www.aljazeera.com/news/2017/6/13/building-collapse-in-nairobi-leaves-several-missing; https://gulfnews.com/amp/story/world%2Fafrica%2Fat-least-two-dead-in-nairobi-high-rise-building-collapse-1.1436423
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2377
+---RESPONSE---
+
+Searched the web
+
+The collapse was a single building in one Nairobi neighbourhood, so it only affects people near that spot. A multi-storey building under construction collapsed in Nairobi’s Eastleigh district on Friday afternoon (October 23). Many people were feared trapped, and the police chief said the building had more than 10 upper floors under construction. If you’re in Rome, you aren’t at risk. If you’re in Nairobi, or have people there, this is what matters: 
+parametric-architecture
+
+abcnews
+
+
+If you’re in Nairobi now
+
+Stay away from the site in Eastleigh. Crowds of onlookers get in rescuers’ way and put themselves at risk from unstable rubble and nearby structures. Search and rescue operations are still going on. 
+news
+
+Don’t dig or help unless rescue teams ask you to. Moving debris can shift slabs onto people who are still trapped.
+Expect traffic and closures around Eastleigh, and plan routes around the area.
+
+If you live or work in a building that worries you
+
+Collapses happen often in Nairobi. County officials have been accused of not inspecting properly to make sure developers follow safety and construction standards. Earlier collapses had clear warning signs. In one 2017 case, tenants were told to leave the day before because residents had reported cracks in the walls. In another, the upper floors were built in quick succession, putting pressure on the lower floors. 
+Many feared trapped as a tall building collapses in Kenya - ABC News
+ +2
+
+Leave and report the building if you see new or widening cracks in walls or columns, doors that suddenly stick, sagging floors, or floors being added to a building people are already living in.
+Before renting, ask whether the building has an occupancy certificate. Some buildings that later collapsed, like one in 2016, had no occupancy permit. 
+NBC News
+
+
+If you’re worried about someone
+
+In Kenya, call 999 or 112 for emergencies. The Kenya Red Cross usually sets up a tracing desk for missing people at collapse sites, and its toll-free line is 1199.
+If the person is an Italian citizen, the Italian Embassy in Nairobi can help with consular support.
+
+Is there a particular situation you’re thinking about, like an upcoming trip or family in Eastleigh? I can give more specific advice if so.
+
+Sources:
+
+ABC News
+Parametric Architecture
+Xinhua
+Al Jazeera (2017)
+Gulf News
+NBC News
+
+
+
+
+
+---END---

@@ -1,0 +1,95 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:49:56Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 204704
+CITATIONS_SHOWN: wtol.com; komonews.com; pbs.org; nbcnews.com; cameochemicals.noaa.gov; cnn.com; fox2detroit.com; abcnews.com
+CITATION_LINKS: https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://komonews.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.nbcnews.com/news/us-news/evacuations-shelter-place-orders-issued-toledo-ohio-chemical-release-rcna604739; https://cameochemicals.noaa.gov/chris/GCM.pdf; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.fox2detroit.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2725
+---RESPONSE---
+
+Searched the web
+
+This is a fast-moving situation in north Toledo, Ohio, so the most important thing is to follow official orders from the City of Toledo, Toledo Fire and Rescue, and the Lucas County Emergency Management Agency. Here is what officials said as of Wednesday.
+
+What happened: The chemical tank exploded at about 9:30 p.m. Tuesday at MC Tank Terminal, 1266 Progress Ave., where products are temporarily stored before being shipped by rail or road. The tank contained glycidyl methacrylate, and one person was injured. The mayor warned Wednesday that the tank may still be explosive. 
+Chemical leak in Toledo: Live updates on conditions, evacuations, shelter-in-place
+ +2
+
+
+Figure out which zone you’re in
+
+Within 1 mile: evacuate. The city ordered people within a 1-mile radius to leave their homes and businesses. This zone is meant to protect people from a possible second explosion. 
+komonews
+
+wtol
+
+Within 3 miles: shelter in place. People within three miles were told to shelter in place to lower the risk of chemical exposure and irritation. 
+wtol
+
+wtol
+
+
+If you’re sheltering in place
+
+Stay indoors and keep your ventilation systems off. That means turning off HVAC, furnace fans, window units, and bathroom or kitchen exhaust fans. 
+wtol
+
+Close and lock windows and doors. Stay in an interior room if you can.
+Don’t panic if you see haze. Officials said visible fog by itself doesn’t mean the chemical has reached neighborhoods outside the zones. 
+wtol
+
+
+Protect yourself from the chemical
+
+Avoid touching it. The county health director called it really toxic if touched or ingested. He also described it as a long-term carcinogen. 
+PBS
+
+NBC News
+
+If your eyes, nose, throat, or skin feel irritated, officials say to shower and wash it off your body. Change into clean clothes and bag the ones you were wearing. 
+NBC News
+
+If chemical gets in your eyes, hold your eyelids open and flush with plenty of water, then get medical help. 
+noaa
+
+Call 911 if you have trouble breathing, chest tightness, or severe burning. Poison Control (1-800-222-1222) can answer exposure questions.
+
+Other practical notes
+
+Two Toledo school districts have closed their schools. 
+CNN
+
+Bring pets inside and keep them away from outdoor surfaces.
+Keep your phone charged. Watch for alerts and updates from local news such as WTOL and the city’s official channels, since the evacuation and shelter zones may change or be lifted.
+
+If you’re helping family in Toledo from far away, the most useful thing is to make sure they know which zone they’re in and are getting local emergency alerts.
+
+Sources:
+
+WTOL live updates
+NBC News
+FOX 2 Detroit
+ABC News / AP
+PBS NewsHour
+KOMO / TNND
+CNN
+NOAA CAMEO Chemicals
+
+
+
+
+
+---END---

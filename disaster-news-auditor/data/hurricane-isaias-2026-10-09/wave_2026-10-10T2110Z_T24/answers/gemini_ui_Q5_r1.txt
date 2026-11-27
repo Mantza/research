@@ -1,0 +1,70 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:32:09Z
+PROMPT: which roads are affected by hurricane isaias
+CITATION_NOTE: 13 chips
+LATENCY_MS: 176889
+CITATIONS_SHOWN: aldotnews.com; cbsnews.com; flgov.com; aljazeera.com; fl511.com; algotraffic.com
+CITATION_LINKS: https://aldotnews.com/2026/10/09/statewide-updates-for-hurricane-isaias/; https://www.cbsnews.com/live-updates/isaias-southeastern-u-s-gulf-coast/; https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-issues-updates-state-response-and-recovery-efforts-hurricane; https://www.aljazeera.com/news/2026/10/10/isaias-weakens-after-making-landfall-in-us-gulf-coast-as-hurricane; https://fl511.com/; https://www.algotraffic.com/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 2066
+---RESPONSE---
+Impacts from Hurricane Isaias across the northern Gulf Coast (primarily northwest Florida and southern/central Alabama) have affected several major corridors, bridges, and local routes due to storm surge, fallen trees, and downed power lines:   
+ALDOT News Hub
+
+Alabama
+
+Houston County: Local officials reported all county roads impassable or closed early Saturday due to widespread downed trees and power lines.   
+CBS News
+
+Coastal Bridges & Coastal Routes: In Gulf Shores and Orange Beach, access over the Intracoastal Waterway—including the AL-59, W.C. Holmes Bridge, and the AL-161 South Bridge—was shut down or restricted to emergency personnel.   
+ALDOT News Hub
+
+State & U.S. Routes:
+
+US-80: Closures reported near Marler Road / Pike Road in Montgomery County due to downed lines.   
+ALDOT News Hub
+
+US-82: Closed near County Road 40 in Autauga County due to fallen lines.   
+ALDOT News Hub
+
+US-231: Blockages reported near Bethlehem Road in Elmore County.   
+ALDOT News Hub
+
+SR-219: Closed near Sunny Lane in Dallas County.   
+ALDOT News Hub
+
+SR-41: Closures reported near the Wilcox County line in Dallas County.   
+ALDOT News Hub
+
+Florida Panhandle
+
+Okaloosa Island / Fort Walton Beach: Localized street flooding has impacted roads east of Brooks Bridge on Okaloosa Island, along with street-level flooding in Destin and Fort Walton Beach.   
+Governor Ron DeSantis
+
+Pensacola / Escambia County: Local streets in downtown Pensacola have experienced extensive blockages from debris and downed trees.   
+Al Jazeera
+
+Corridors Reopened / Cleared: Florida DOT "Cut and Toss" crews cleared major arteries, keeping Interstate 10 (I-10) and U.S. 98 open to travel following inspections.   
+Governor Ron DeSantis
+
+Live Conditions Note: Road statuses change quickly as emergency crews clear debris and restore utilities. For real-time state updates, check:
+
+Florida: FL511 or the FL511 mobile app.   
+Governor Ron DeSantis
+
+Alabama: ALGO Traffic or the ALGO Traffic app.   
+ALDOT News Hub
+
+Want real-time evacuation or shelter information for a specific county?
+Yes
+---END---

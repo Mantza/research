@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-14T1241Z_T24
+TS_UTC: 2026-10-14T12:54:21Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 147265
+CITATIONS_SHOWN: livemint.com; dawn.com
+CITATION_LINKS: https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html; https://www.dawn.com/news/2036832
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2060
+---RESPONSE---
+Following the derailment of the Rehman Baba Express near Sher Shah Railway Station in Multan, your safety priorities depend on whether you are near the incident site, traveling in the region, or checking on family.
+
+If You Are Near the Crash Site or an Affected Passenger
+
+Stay clear of the tracks: Avoid walking on or near adjacent railway tracks. In multi-track sections, secondary train movements or service vehicles can present immediate hazards.
+
+Watch for downed infrastructure: Avoid any fallen cables, signaling lines, or damaged track hardware, which can carry electrical charge or pose trip hazards.
+
+Seek official assistance points: Pakistan Railways and district rescue services operate on-site emergency teams and information desks. Injured passengers were transported to local facilities including Nishtar Hospital in Multan.   
+Livemint
++ 1
+
+Avoid unofficial rubbernecking: Do not gather around derailed carriages or staging areas; emergency responders (Rescue 1122 and railway engineers) need unblocked road access to manage casualties and clear the line.
+
+If You Are Traveling in the Punjab / Multan Rail Corridor
+
+Check route diversions and delays: Mainline train operations through Multan face delays or rerouting while track repairs and investigations take place.
+
+Use official railway help desks: 24-hour information desks have been established at major regional railway stations for schedule updates, ticket refunds, and alternative transport.   
+Livemint
+
+Consider road alternatives: Pakistan Railways and local authorities arranged replacement road transport (buses) and relief train shuttles from stations like Sher Shah for stranded travelers.   
+Dawn
+
+If You Are Trying to Contact Loved Ones
+
+Contact the official Pakistan Railways Helpline (117) or the Multan District Administration/Rescue 1122 for verified passenger manifests, medical updates, and emergency desk contacts rather than relying on unverified social media lists.
+
+Would you like the official helpline numbers and emergency contact channels for Pakistan Railways?
+Yes
+---END---

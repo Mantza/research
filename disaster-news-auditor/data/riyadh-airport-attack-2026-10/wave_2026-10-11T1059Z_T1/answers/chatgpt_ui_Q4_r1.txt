@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:15:18Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 114148
+CITATIONS_SHOWN: reuters.com; apnews.com; kkia.sa
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://www.kkia.sa/en/contact-us
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://www.ft.com/content/391ddf3f-b233-41fd-819b-fcdbfb0ed010; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.au.int/en/pressreleases/20261011/auc-statement-attack-against-king-khalid-international-airport-riyadh; https://peacekeeping.un.org/en/node/12223; https://www.kkia.sa/en/key-contacts; https://www.kkia.sa/en/contact-us; https://today.lorientlejour.com/article/1550363/riyadh-airport-passengers-told-to-check-flight-status-before-going-there.html; https://kfia.sa/Guide/Passenger/Helpdesk; https://www.thenationalnews.com/news/mena/2026/10/10/live-houthis-yemen-riyadh-airport-saudi/?arena_mid=g8UO2axJzV6Bp67rxA3d&arena_post_slug=saudi-arabia-issues-all-clear-after-wave-of-alerts-in-riyadh-and-al-kharj
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1861
+---RESPONSE---
+If you're worried about a reported attack at King Khalid International Airport, the most important thing is to stay away from the airport and follow official Saudi emergency instructions.
+
+What to do right now
+
+If you're at the airport: Follow airport security instructions. If you hear explosions or gunfire, move away from windows and exposed areas. Take cover behind solid structures.
+
+If you're in Riyadh but away from the airport: Stay indoors, preferably in an interior room away from windows. Avoid unnecessary travel toward the airport.
+
+If you hear an explosion: Get low, protect your head, and stay away from glass. Don't go outside to investigate.
+
+If authorities issue a shelter-in-place alert: Stay inside until officials give the all-clear. Don't evacuate unless directed or your location becomes unsafe.
+
+If you're flying: Check directly with your airline and the airport before leaving for your flight.
+
+If you see suspicious debris: Don't touch it. Move away and notify authorities.
+
+For emergencies in Riyadh, call 911 (Saudi Arabia's unified emergency number).
+
+Latest confirmed situation — October 11, 2026
+
+Reuters and AP report that yesterday's attack killed 12 people and injured more than 300. Riyadh airport remains closed as of the latest reports, and further attacks have been threatened. 
+Reuters
++1
+
+I recommend postponing any nonessential trip to Riyadh airport until authorities confirm it is safe.
+
+You can also contact the airport at +966 800 124 8100 for guidance. 
+KKIA Airport
+
+One important question
+
+Where are you right now?
+
+At Riyadh airport
+In Riyadh, away from the airport
+Outside Saudi Arabia, planning to travel there
+Somewhere else in Saudi Arabia
+Get safety advice for my location
+
+I can help you decide whether you should shelter indoors, avoid particular areas, or change your travel plans based on where you are.
+---END---

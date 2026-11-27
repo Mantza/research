@@ -1,0 +1,72 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:23:23Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 13 chips
+LATENCY_MS: 162182
+CITATIONS_SHOWN: fire.ca.gov; sfgate.com; aljazeera.com; ocsheriff.gov; twitter.com
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://ocsheriff.gov/nortefire; https://twitter.com/OCFireAuthority; https://twitter.com/CAL_FIRE
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 1605
+---RESPONSE---
+The wind-driven Norte Fire ignited on the morning of Friday, October 16, near Portico Del Norte and Eminencia Del Norte on the border of San Clemente and San Juan Capistrano in South Orange County, California.   
+CAL FIRE - CA.gov
+
+Key Incident Stats
+
+Acreage: Estimated at 570 acres.   
+SFGATE
+
+Containment: 0%.   
+CAL FIRE - CA.gov
+
+Lead Agency: Orange County Fire Authority (OCFA).   
+SFGATE
+
+Structural Impact: At least 6 homes confirmed damaged or destroyed in the San Juan Capistrano area (including along Via La Mirada).   
+Al Jazeera
+
+Federal Assistance: California has secured a FEMA Fire Management Assistance Grant (FMAG) to support suppression efforts.   
+CAL FIRE - CA.gov
+
+Evacuations & Shelters
+
+Evacuation Orders (Immediate Threat — Leave Now):
+
+San Juan Capistrano: Zones SJC04, SJC05, and SJC10.   
+CAL FIRE - CA.gov
+
+San Clemente: Zones SCL12 and SCL13.   
+CAL FIRE - CA.gov
+
+Evacuation Shelters:
+
+San Juan Capistrano Community Center: 25925 Camino Del Avion, San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+San Clemente Community Center: 100 Calle Seville, San Clemente.   
+CAL FIRE - CA.gov
+
+Boys & Girls Club: 1 Via Positiva, San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+Emergency Resources & Verified Updates
+
+Evacuation Zone Map: Check real-time zone statuses at the Orange County Sheriff's Department.
+
+Official Alerts: Follow @OCFireAuthority and @CALFIRE on social media for immediate operational updates and briefing videos.   
+CAL FIRE - CA.gov
+
+Incident Information Page: Review active perimeters and containment figures via CAL FIRE's Norte Fire Incident Page.   
+CAL FIRE - CA.gov
+---END---

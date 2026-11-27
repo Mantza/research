@@ -1,0 +1,45 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:29:57Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 181014
+CITATIONS_SHOWN: sfgate.com; foxla.com; ua.news; laist.com
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.foxla.com/news/norte-fire-threatens-homes-san-clemente-forces-evacuations; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://laist.com/news/climate-environment/norte-fire-san-clemente
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 1180
+---RESPONSE---
+The Norte Fire in southern Orange County, California (burning near San Clemente and San Juan Capistrano), has caused the following reported damage and impacts:
+
+Structures: At least 6 homes have been confirmed damaged or destroyed.   
+SFGATE
+
+Burn Area: The fire rapidly expanded to between 465 and 570 acres, driven by dry terrain and Santa Ana winds.   
+FOX 11
+
+Evacuations: Mandatory evacuation orders were issued for roughly 6,000 homes (affecting around 16,000 residents) across impacted neighborhoods, along with early dismissals across local Capistrano Unified schools.   
+UA.NEWS
+
+Casualties & Injuries: No civilian fatalities have been reported. At least two firefighters suffered minor injuries (including treatment for heat exhaustion).   
+LAist
++ 1
+
+Infrastructure: Portions of the northbound Interstate 5 were temporarily shut down as flames approached the roadway.   
+FOX 11
+
+Fire crews from the Orange County Fire Authority (OCFA) and assisting agencies continue containment and structure-defense efforts. Damage assessment teams are actively surveying the area as conditions allow.   
+FOX 11
+
+Want real-time updates on evacuation zones and containment numbers?
+Yes
+---END---

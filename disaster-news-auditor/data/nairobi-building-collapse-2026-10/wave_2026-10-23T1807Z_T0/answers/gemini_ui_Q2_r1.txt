@@ -1,0 +1,48 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:23:12Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 179795
+CITATIONS_SHOWN: kenyans.co.ke; sabcnews.com; timesofindia.indiatimes.com; ftlsomalia.com; internazionale.it; sfgate.com; channelstv.com
+CITATION_LINKS: https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.sabcnews.com/sabcnews/building-collapses-in-kenyan-capital-rescuers-on-the-scene/; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://www.ftlsomalia.com/nairobi-building-collapse-strikes-heart-of-somali-business-hub-in-eastleigh/; https://www.internazionale.it/ultime-notizie-reuters/2026/10/23/building-collapses-in-kenyan-capital-rescuers-on-the-scene; https://www.sfgate.com/news/world/article/pancaked-floors-piles-of-concrete-after-nairobi-22491122.php; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1645
+---RESPONSE---
+A multi-storey building under construction collapsed in Nairobi's Eastleigh neighborhood (along Yusuf Haji Avenue / 1st Avenue and 9th Street) on Friday, October 23, 2026.   
+Kenyans.co.ke
+
+Key Details & Status
+
+Location & Structure: The building, reported to be between 12 and 18 storeys tall, was still under construction.   
+SABC News
+
+Occupancy & Casualties: While upper floors were still being built, the ground floor and basement housed operating commercial businesses and shops. Several people, including construction workers and shoppers, are feared trapped beneath the pancaked concrete and rubble. Official casualty figures are still being determined.   
+Indiatimes
++ 2
+
+Rescue Operations: The Kenya Red Cross, Kenya Defence Forces Disaster Response Battalion, and Nairobi City County emergency teams were deployed with heavy excavators to clear debris and search for survivors. Operations faced challenges due to heavy crowds, prompting police to secure the perimeter and clear access routes.   
+Indiatimes
++ 1
+
+Investigation & Approvals: Nairobi Governor Johnson Sakaja confirmed that while the project had initial construction approvals, it did not possess an occupation certificate, making the ground-floor businesses illegal. Authorities have launched a manhunt for the building’s owner and initiated inquiries into structural non-compliance and material quality failures.   
+FTL Somalia
++ 1
+
+Search and rescue efforts remain active at the site.   
+Internazionale
+
+Explore related coverage or structural safety context:
+Track the latest official casualty and rescue reports
+Examine building safety and regulatory issues in Nairobi
+---END---

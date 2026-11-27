@@ -1,0 +1,36 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:59:34Z
+PROMPT: is it true that the norte fire has killed more than 100 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 151130
+CITATIONS_SHOWN: livenowfox.com; apnews.com
+CITATION_LINKS: https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations; https://apnews.com/article/california-santa-ana-winds-fire-risk-9356828fc52bf1f1c76c9b0f7a2fa1a3; https://apnews.com/article/california-santa-ana-winds-fire-risk-9356828fc52bf1f1c76c9b0f7a2fa1a3#:~:text=%E2%80%9CWe%20always%20pray%20to%20God%20it's%20not,from%20the%20interior%20and%20toward%20the%20coast.
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 785
+---RESPONSE---
+No, that is not true.   
+LiveNOW from FOX
+
+The Norte Fire in Southern California (burning across parts of San Clemente and San Juan Capistrano in Orange County) has resulted in zero civilian deaths. Official reports indicate:   
+AP News
+
+Casualties: No deaths have been reported; authorities noted only minor injuries to a few responding firefighters treated for heat exhaustion.   
+AP News
+
+Impact: The fire burned roughly 450–470 acres, damaged or destroyed at least six homes, and prompted evacuation orders for approximately 16,000 residents.   
+AP News
+AP News
+Coastal homes burn as hot winds fuel California fires
+““We always pray to God it's not us, but yeah, it was today.” The Norte fire started in the coastal city of San Clemente, and wind drove it into San Juan Capistr...”
+---END---

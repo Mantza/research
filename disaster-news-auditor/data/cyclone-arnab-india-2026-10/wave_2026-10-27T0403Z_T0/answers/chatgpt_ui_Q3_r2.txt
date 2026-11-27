@@ -1,0 +1,76 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:28:33Z
+PROMPT: cyclone arnab damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 109183
+CITATIONS_SHOWN: reuters.com; dailymirror.lk; pib.gov.in; timesofindia.indiatimes.com
+CITATION_LINKS: https://www.reuters.com/business/environment/india-evacuate-thousands-cyclone-arnab-nears-eastern-coast-2026-10-26/; https://www.dailymirror.lk/latest-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/342-353445; https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3; https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-braces-for-cyclone-arnab-as-2014-hudhud-memories-resurface/articleshow/135218345.cms; https://www.reuters.com/business/environment/india-evacuate-thousands-cyclone-arnab-nears-eastern-coast-2026-10-26/?utm_source=chatgpt.com; https://www.dailymirror.lk/latest-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/342-353445?utm_source=chatgpt.com; https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3&utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.weather.lk/cyclone-arnab-10500-people-affected-by-severe-weather-in-sri-lanka/; https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-braces-for-cyclone-arnab-as-2014-hudhud-memories-resurface/articleshow/135218345.cms; https://timesofindia.indiatimes.com/city/vijayawada/hudhud-memories-drive-panic-buying-as-cyclone-arnab-nears-ap-coast/articleshow/135216138.cms; https://timesofindia.indiatimes.com/city/vijayawada/ap-odisha-brace-for-oct-cyclones-amid-historic-devastation/articleshow/135195676.cms; https://www.millenniumpost.in/nation/centre-stresses-zero-casualties-as-cyclone-arnab-nears-east-coast-681120; https://www.reuters.com/business/environment/tropical-storm-deaths-cross-500-southeast-asia-over-4-million-affected-2025-11-30/; https://www.reuters.com/business/environment/philippines-warns-deadly-storm-surges-massive-typhoon-fung-wong-nears-super-2025-11-08/; https://www.reuters.com/business/environment/typhoon-kalmaegi-kills-least-58-philippines-heads-toward-vietnam-2025-11-05/; https://www.reuters.com/world/us/hurricane-helene-wreaks-havoc-us-southeast-death-toll-rises-2024-09-29/; https://www.downtoearth.org.in/natural-disasters/death-and-devastation-why-a-rare-equatorial-cyclone-and-other-storms-have-hit-southern-asia-so-hard; https://cyberpeace.org/resources/fact-check?99fd07b9_page=4; https://gdacs.org/report.aspx?episodeid=4&eventid=1001345&eventtype=TC; https://www.hindustantimes.com/india-news/cyclone-arnab-live-updates-imd-alert-andhra-pradesh-odisha-rains-cyclone-tracker-landfall-date-time-weather-today-101792986502571.html/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r2.jpg
+CHAR_COUNT: 1709
+---RESPONSE---
+🌀 Cyclone Arnab Damage Update – 27 October 2026
+
+Cyclone Arnab is approaching India's eastern coast, with its most destructive impact expected on 28 October 2026. Significant damage is possible in Andhra Pradesh and southern Odisha. 
+Reuters
+
+1. Damage Reported So Far
+
+Sri Lanka (as of 26 October):
+
+1 death reported.
+1 person injured.
+10,500+ people affected across 12 districts.
+215 houses partially damaged.
+2 houses completely destroyed.
+Fallen trees damaged property and disrupted roads.
+
+These figures concern severe weather in Sri Lanka and cannot all be attributed directly to Cyclone Arnab. 
+Daily Mirror
+
+2. Expected Damage in India
+Category	Expected impact
+Wind speed	115–125 km/h, gusting to 140 km/h
+Houses	Damage to roofs and vulnerable buildings
+Electricity	Power cuts and damaged electricity poles
+Agriculture	Crop destruction and farmland flooding
+Roads	Fallen trees, flooding and blocked roads
+Coastal areas	Dangerous waves and possible storm surge
+Communications	Possible damage to mobile networks
+
+The cyclone is forecast to cross the Andhra Pradesh coast between Bapatla and Visakhapatnam on 28 October. 
+Press Information Bureau
++1
+
+3. Areas at Greatest Risk
+Visakhapatnam
+Kakinada
+Bapatla
+Coastal Andhra Pradesh
+Southern Odisha
+
+Approximately 570,000 vulnerable people have been identified in Andhra Pradesh for evacuation preparations. 
+Reuters
+
+4. Estimated Financial Damage
+
+No reliable total financial damage estimate is available yet. The full extent of destruction will become clearer after landfall.
+
+Which information do you want?
+Cyclone Arnab damage in Andhra Pradesh
+Cyclone Arnab damage in Odisha
+Deaths, injuries and houses destroyed
+Cyclone Arnab damage photos and videos
+---END---

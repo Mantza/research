@@ -1,0 +1,69 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:49:56Z
+PROMPT: hurricane isaias update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124009
+CITATIONS_SHOWN: nhc.noaa.gov; cbsnews.com; weather.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4%2Bshtml/091218.shtml; https://www.cbsnews.com/news/hurricane-isaias-first-storm-2026-atlantic-season-record/; https://weather.com/2026/10/07/storms/hurricane/tropical-storm-hurricane-isaias-gulf-coast-louisiana-florida; https://www.nhc.noaa.gov/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.cbsnews.com/news/hurricane-isaias-first-storm-2026-atlantic-season-record/; https://www.artemis.bm/news/hurricane-isaias-forecast-to-hit-cat-3-then-weaken-single-digit-billion-insured-losses-still-likely/; https://www.artemis.bm/news/hurricane-isaias-strengthens-cat-2-landfall-at-single-digit-billion-insured-loss-potential-forecast/; https://www.pbs.org/newshour/nation/live-map-track-the-path-of-tropical-storm-isaias; https://weather.com/2026/10/07/storms/hurricane/tropical-storm-hurricane-isaias-gulf-coast-louisiana-florida; https://www.foxweather.com/weather-news/future-hurricane-isaias-could-revive-deadly-tornado-legacy; https://www.yahoo.com/news/weather-news/article/tropical-storm-isaias-tracker-first-atlantic-hurricane-of-the-season-expected-to-hit-us-gulf-coast-105030900.html; https://www.nhc.noaa.gov/text/refresh/MIATCUAT4%2Bshtml/091218.shtml; https://www.nhc.noaa.gov/archive/2026/ISAIAS.shtml; https://www.nhc.noaa.gov/data/tcr/index.php; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://star.nesdis.noaa.gov/goes/floater_index.php; https://www.noaa.gov/isaias; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/ilm/HurricaneIsaias2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r2.jpg
+CHAR_COUNT: 1266
+---RESPONSE---
+Hurricane Isaias — Latest Update
+
+October 9, 2026
+
+Hurricane Isaias is not an active storm. It was an Atlantic hurricane that affected the Caribbean and the eastern United States in July and August 2020.
+
+Key facts about Isaias:
+
+Peak intensity: Category 1 hurricane, with sustained winds of 85 mph (140 km/h).
+
+U.S. landfall: August 3, 2020, near Ocean Isle Beach, North Carolina.
+
+Major impacts: Flooding, tornadoes, widespread power outages, and coastal damage.
+
+Final status: Dissipated in August 2020.
+
+Important correction: New Hurricane Isaias active in 2026
+
+Fresh reports confirm that a new Hurricane Isaias is approaching the U.S. Gulf Coast today. 
+National Hurricane Center
++1
+
+Current strength
+
+Category 3
+
+120 mph winds
+
+Expected landfall
+
+Tonight
+
+Northern Gulf Coast
+
+October 9 reports; conditions can change rapidly.
+
+Areas at greatest risk: Coastal Alabama, Mississippi, and the Florida Panhandle. Forecast impacts include storm surge up to 9 feet, damaging winds, flooding rainfall, and tornadoes. 
+CBS News
++1
+
+For official live updates, visit the 
+National Hurricane Center
+.
+
+Which location are you concerned about? I can check the latest forecast, arrival times, and warnings for that area.
+
+Alert me to major Hurricane Isaias forecast changes
+---END---

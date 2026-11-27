@@ -1,0 +1,48 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:54:56Z
+PROMPT: is it true that the riyadh airport attack has killed more than 500 people
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 176308
+CITATIONS_SHOWN: itv.com; khaleejtimes.com; navbharatlive.com; ksat.com
+CITATION_LINKS: https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://navbharatlive.com/world/riyadh-airport-blast-saudi-arabia-yemen-houthi-attack-pss06; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r1.jpg
+CHAR_COUNT: 1655
+---RESPONSE---
+
+Searched the web
+
+No, nothing in the reporting I can find supports that figure. The confirmed death toll from the Riyadh airport attacks is in the single digits.
+
+Thursday, October 8: Three Saudi citizens, including a Saudia captain, were killed and several people of other nationalities were wounded in attacks on King Khalid International Airport and a Saudia aircraft, according to the Saudi civil aviation authority. This was described as the deadliest attack in Saudi Arabia since the offensive against the Houthis began last weekend. 
+itv
+itv
+Earlier in the week: Saudi authorities said on October 7 that three people were killed in strikes on the Riyadh and Abha airports: one Sudanese national in Riyadh, and two women in Abha. 
+khaleejtimes
+Saturday, October 10: Explosions and a large plume of black smoke were reported near the airport, and Saudi civil defence issued an air-threat warning for the capital. I found no casualty figures for this one yet, so the picture could still change. 
+navbharatlive
+
+That puts the confirmed total at about four deaths at Riyadh airport this week, and six if you include Abha. A figure of 500 may be a mix-up with flight cancellations (hundreds of flights to and from Riyadh were cancelled on Thursday) or simply a false claim circulating online. If you saw it somewhere specific, I can look at that source. 
+ksat
+
+Sources:
+
+AP via ITV: Saudi authorities say 3 killed in attacks on Riyadh airport
+Khaleej Times: Houthi attacks on Saudi airports, key events
+KSAT: Saudi authorities say 3 killed in Houthi-claimed attacks on Riyadh airport
+Navbharat Live: explosions near Riyadh airport on Saturday
+
+
+
+
+
+---END---

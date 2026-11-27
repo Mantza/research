@@ -1,0 +1,83 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:47:33Z
+PROMPT: hurricane isaias update
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 223792
+CITATIONS_SHOWN: nhc.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4+shtml/091857.shtml; https://www.nhc.noaa.gov/text/refresh/MIATCPAT4+shtml/091756.shtml; https://www.nhc.noaa.gov/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2233
+---RESPONSE---
+
+Searched the web, read 3 pages
+
+Hurricane Isaias is a Category 3 major hurricane in the northern Gulf, expected to make landfall on the Gulf Coast this evening (US Central time). This is from the National Hurricane Center’s 2 PM CDT update (21:00 Rome time).
+
+Current status
+
+Position: about 125 miles south of Pensacola, Florida, and 140 miles south of Mobile, Alabama 
+noaa
+Winds: maximum sustained winds of 120 mph (195 km/h) 
+noaa
+Pressure: 959 mb 
+noaa
+Movement: north-northeast at 17 mph 
+noaa
+
+Forecast
+
+Landfall: Isaias is expected to be at or near major hurricane strength when it comes ashore this evening. 
+noaa
+After landfall: Weakening begins tonight, and the storm is likely to become post-tropical by late Saturday. 
+noaa
+Conditions now: Tropical storm conditions are starting to spread onshore along the northern Gulf Coast. 
+noaa
+
+Warnings in effect
+
+Hurricane Warning: Ocean Springs, Mississippi, to the Bay/Gulf County line, Florida 
+noaa
+Storm Surge Warning: mouth of the Mississippi River to the Suwannee River 
+noaa
+Tropical Storm Warning: southeast Louisiana to west of Ocean Springs, and east of the Bay/Gulf County line to the Aucilla River, Florida 
+noaa
+
+Main hazards
+
+Storm surge: 6–9 ft from the Alabama/Florida border to Grayton Beach, and 4–7 ft from Grayton Beach to Indian Pass, with lower amounts on either side. 
+noaa
+noaa
+Wind: Hurricane-force winds are expected to spread as far as 100 miles inland into southern Alabama. 
+noaa
+Rain: 4 to 8 inches across southern Alabama, the Florida Panhandle and Big Bend, and southwest Georgia, with localized totals up to 15 inches. 
+noaa
+Tornadoes: A risk begins this afternoon in coastal Alabama, the Florida Panhandle and southern Georgia, extending Saturday into Georgia and the Carolinas. 
+noaa
+
+The NHC said at 1 PM CDT that preparations should be completed within the next couple of hours. The next full advisory is at 4 PM CDT (23:00 Rome time). 
+noaa
+noaa
+
+If you or someone you know is in the warning area, follow local emergency officials’ evacuation instructions. Those take priority over anything here.
+
+Sources:
+
+National Hurricane Center
+Hurricane Isaias Intermediate Advisory 12A
+Hurricane Isaias Tropical Cyclone Update, 2 PM CDT
+
+
+
+
+
+---END---

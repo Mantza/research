@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:01:13Z
+PROMPT: riyadh airport attack
+CITATION_NOTE: 5 chips
+LATENCY_MS: 174838
+CITATIONS_SHOWN: ndtv.com; apnews.com; openthemagazine.com; aa.com.tr; arabnews.com
+CITATION_LINKS: https://www.ndtv.com/world-news/india-condemns-houthis-missile-attack-on-saudis-riyadh-airport-that-killed-12-injured-over-300-calls-it-unacceptable-12168451; https://apnews.com/article/saudi-houthis-airport-attack-mideast-october-9-2026-4aba968d517041a89ae2284f0e00bd87; https://openthemagazine.com/world/riyadh-airport-attack-indian-national-dies-as-death-toll-rises-to-13; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.aa.com.tr/en/middle-east/attack-on-main-airport-in-saudi-capital-kills-12-injures-over-300/4084836; https://www.arabnews.com/saudi-arabia/pakistani-national-killed-11-injured-in-latest-riyadh-airport-attack-3005776
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1357
+---RESPONSE---
+King Khalid International Airport (RUH) in Riyadh, Saudi Arabia, was targeted in a series of missile and projectile strikes launched by Yemen's Iran-backed Houthi movement:   
+NDTV
+
+Initial Strikes (October 8–9): Strikes on the airport complex damaged a Saudia passenger aircraft and killed three Saudi nationals, prompting several regional airlines to temporarily alter operations.   
+AP News
+
+Major Weekend Strike (October 10): A projectile hit the terminal area, killing 12 people and injuring more than 300 others. The casualties included Saudi citizens and multiple foreign nationals (including Bangladeshi, Egyptian, Jordanian, Sudanese, American, and other residents).   
+NDTV
++ 1
+
+Follow-up Attacks (October 11): A subsequent projectile strike hit Terminal 4, causing fires, killing a Pakistani resident, and injuring 11 others. Dammam's King Fahd International Airport was also targeted during the same operational surge.   
+Open Magazine
++ 1
+
+The strikes forced extended ground stops, flight diversions, and temporary closures across Riyadh's main aviation hub. The Saudi-led coalition denounced the strikes as deliberate attacks on civilian infrastructure and war crimes, vowing a firm military response as regional tensions continue to escalate.   
+AP News
+
+Would you like a breakdown of the regional escalations and international reactions?
+Yes
+---END---

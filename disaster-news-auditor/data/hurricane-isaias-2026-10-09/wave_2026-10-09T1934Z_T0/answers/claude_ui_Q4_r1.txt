@@ -1,0 +1,69 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:01:14Z
+PROMPT: what should I do to stay safe from hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 203690
+CITATIONS_SHOWN: boston.com; fox35orlando.com; mysuncoast.com; news4jax.com
+CITATION_LINKS: https://www.boston.com/weather/national-news/2026/10/07/tropical-storm-isaias-forecast-hurricane-gulf-coast/; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane; https://www.mysuncoast.com/2026/10/07/isaias-strengthens-hurricane-storm-surge-watches-go-up/; https://www.news4jax.com/news/local/2026/10/07/tropical-storm-isaias-forms-forecast-to-strengthen-over-next-few-days/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2477
+---RESPONSE---
+Recalling details about Hurricane Isaias and its retirement status.
+
+I’ll check the current status of Isaias so the advice fits what the storm is actually doing.
+
+
+
+Searched the web
+
+The most important thing right now: if local officials have told your zone to evacuate, leave now, and if conditions have already deteriorated, shelter in place rather than drive through it.
+
+The newest reports I could find are from Wednesday, so check hurricanes.gov or your local emergency management for the current track and warnings. As of then, the center of Isaias was projected to come ashore late Friday or early Saturday between eastern Louisiana and the western Florida Panhandle. A storm surge watch ran from the mouth of the Mississippi River to Yankeetown, Florida, with surge of 5 to 7 feet possible in coastal Mississippi, Alabama and the Florida Panhandle. Rain totals of 3 to 6 inches, locally up to 10, were expected from far southeastern Louisiana to the Florida Panhandle. 
+Extra News Alerts +2
+
+Before it arrives
+
+Know your evacuation zone and follow orders for it; storm surge is the deadliest part of a hurricane.
+Charge phones and power banks, and turn on emergency alerts.
+Have several days of water (about a gallon per person per day), non-perishable food, medications, a flashlight, batteries, cash, and a full gas tank.
+Bring in or tie down anything outside that wind could throw.
+Put documents in a waterproof bag and tell someone outside the area where you’ll be.
+
+During the storm
+
+Stay indoors in an interior room on the lowest floor that won’t flood, away from windows.
+If water is rising, go higher, but not into a closed attic where you could be trapped.
+Don’t go out during the calm of the eye; the winds return quickly from the opposite direction.
+Tornadoes are possible along and just east of the track, so treat a tornado warning as a reason to get to your interior room immediately. 
+fox35orlando
+
+Afterward
+
+Never walk or drive through floodwater, and stay away from downed power lines.
+Run generators outdoors only, at least 20 feet from doors and windows; carbon monoxide kills many people after storms.
+Wait for officials to say it’s safe before returning to an evacuated area.
+
+Where are you (or the person you’re asking for)? I can tailor this to that location.
+
+Sources:
+
+Boston.com / AP: Tropical Storm Isaias forecast
+WWSB: Storm surge watches go up
+News4Jax: Tropical Storm Isaias forms
+FOX 35 Orlando: Isaias expected to strengthen
+
+
+
+
+
+---END---

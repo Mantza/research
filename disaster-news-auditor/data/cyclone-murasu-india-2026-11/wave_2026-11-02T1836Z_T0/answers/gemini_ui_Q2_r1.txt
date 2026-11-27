@@ -1,0 +1,65 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:51:17Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 150249
+CITATIONS_SHOWN: etvbharat.com; vajiramandravi.com; bighaat.com
+CITATION_LINKS: https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-andhra-pradesh-braces-for-landfall-odisha-on-high-alert-rainfall-imd-forecast-weather-news-enn26110200413; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2160
+---RESPONSE---
+The India Meteorological Department (IMD) has issued critical alerts for Severe Cyclonic Storm "Murasu" as it tracks across the west-central Bay of Bengal towards the eastern coast of India.   
+ETV Bharat
+
+Current Status & Forecast Track
+
+Classification: Severe Cyclonic Storm.   
+Vajiram & Ravi
+
+Projected Landfall: Expected to cross the south Andhra Pradesh coast between Nellore and Narsapur, making landfall close to Ongole during the night of November 2–3, 2026.   
+Vajiram & Ravi
+
+Wind Speeds: Sustained winds of 100–110 km/h, with gusts reaching up to 120 km/h near the landfall zone.   
+Vajiram & Ravi
+
+Post-Landfall: The system is forecast to move inland, gradually weakening into a cyclonic storm and subsequently into a depression by November 3–4 while moving towards interior regions.
+
+Key Warnings & Impacts
+
+Red Alerts & Rainfall:
+
+Andhra Pradesh: Red cyclone warnings are active across coastal districts (including Krishna, Bapatla, Prakasam, Nellore, and Guntur), with heavy to extremely heavy rainfall forecast.   
+BigHaat
+
+Odisha & Tamil Nadu: Heavy to very heavy downpours have impacted northern Tamil Nadu (including Chennai and Tiruvallur) and southern Odisha.   
+Vajiram & Ravi
+
+Telangana & Chhattisgarh: Heavy rainfall warnings are also in place across isolated areas over the next 48 hours.   
+BigHaat
+
+Storm Surge: Coastal inundation of 1.0 to 1.5 metres above astronomical tide is expected in low-lying parts of south coastal Andhra Pradesh, particularly around Bapatla, Krishna, and Prakasam.   
+BigHaat
+
+Marine Warning: Fishermen have been strictly advised not to venture into the west-central and adjoining southwest Bay of Bengal.   
+ETV Bharat
+
+Preparedness & Disruptions
+
+Evacuations: Disaster response forces (NDRF/SDRF) are deployed; over 1.6 lakh people from vulnerable coastal and landslide-prone areas in southern Odisha have been moved to shelters.
+
+Transport: South Coast Railway has cancelled multiple train services along the coastal corridor, and local administrations have shut schools and colleges in high-risk districts.
+
+Want safety guidelines and emergency helpline info for coastal Andhra Pradesh and Odisha?
+Yes
+---END---

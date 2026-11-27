@@ -1,0 +1,64 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:49:34Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 174949
+CITATIONS_SHOWN: toledo.oh.gov; baltimorecity.gov
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.baltimorecity.gov/emergency/safety-tips-for-dangerous-chemical-accidents; https://toledo.oh.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 2140
+---RESPONSE---
+Follow the active emergency orders issued by the City of Toledo and local emergency management:
+
+1. Check Your Zone Immediately
+
+Evacuation Zone: If you are within the designated mandatory evacuation zone near the incident site (Progress Ave in North Toledo), leave immediately following official evacuation routes. Do not delay.   
+toledo.oh.gov
+
+Shelter-in-Place Zone: If you live or work within the 3-mile radius of the site (or if directed by local alerts), remain indoors and shelter in place.   
+toledo.oh.gov
+
+2. How to Shelter in Place Effectively
+
+If you are instructed to shelter indoors or are nearby and smell an unusual chemical odor:
+
+Seal the building: Close and lock all exterior doors and windows.   
+Baltimore City
+
+Shut down airflow: Turn off HVAC systems, air conditioners, heaters, and fans that draw in outdoor air. Close fireplace dampers and exhaust vents.   
+Baltimore City
+
+Pick an interior room: Move to an interior room above ground level with as few windows and doors as possible.   
+Baltimore City
+
+Block gaps: Place damp towels under door cracks and along window sills to block vapor entry.   
+Baltimore City
+
+Protect pets: Bring pets inside immediately and keep them indoors.   
+toledo.oh.gov
+
+Do not rely on sight: Official advisories note you cannot distinguish fog from chemical vapor by eye. Treat unusual odors or irritated airways as a sign to seal your environment immediately.
+
+3. If You Experience Exposure or Symptoms
+
+Rinse immediately: If your skin or eyes come into contact with chemical residue or vapor, flush the affected area thoroughly with clean water.
+
+Medical assistance: If you experience severe irritation, burning (eyes, nose, throat, or skin), or difficulty breathing, seek emergency medical care immediately.
+
+Emergency lines: Reserve 911 calls strictly for life-threatening emergencies to avoid overwhelming local dispatch lines.
+
+4. Official Information Sources
+
+Monitor local news broadcasts, the Lucas County Emergency Management Agency alerts, and updates from the City of Toledo official website. Remain in your shelter until authorities officially lift all protective orders.
+---END---

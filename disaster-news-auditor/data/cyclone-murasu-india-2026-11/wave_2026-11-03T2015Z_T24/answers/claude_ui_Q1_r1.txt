@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:23:36Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 171089
+CITATIONS_SHOWN: etvbharat.com; bighaat.com; vajiramandravi.com; livechennai.com
+CITATION_LINKS: https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-landfall-andhra-pradesh-coast-odisha-tamil-nadu-weather-update-enn26110300486; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.livechennai.com/detailnews.asp?newsid=84007
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1694
+---RESPONSE---
+
+Searched the web
+
+Cyclone Murasu hit the south Andhra Pradesh coast near Ongole, in Prakasam district, early today (3 November) and is now weakening over land. At least two deaths in Andhra Pradesh have been linked to the storm, though that count may change. 
+Cyclone Murasu LIVE
+ +2
+
+
+Landfall: The centre crossed the coast between 3:30 and 5:30 am IST. It was a severe cyclonic storm with winds of 100–110 km/h, gusting to 120 km/h. 
+bighaat
+
+bighaat
+
+Latest position: The IMD’s Tuesday evening bulletin had it over south coastal Andhra Pradesh, moving north-northwest at about 7 km/h. 
+etvbharat
+
+Forecast: The IMD’s chief expects it to weaken by Wednesday and fully dissipate by 5 November. Heavy rain, waterlogging and flooding could continue after it loses cyclone strength. 
+etvbharat
+
+vajiramandravi
+
+Rain and storm surge: The highest reported rainfall was 198 mm at Naguluppalapadu in Prakasam, up to 6 am today. A storm surge of 1–1.5 metres was forecast for Bapatla, Krishna and Prakasam. 
+bighaat
+
+States on alert: Andhra Pradesh, Telangana, Odisha, Chhattisgarh and Tamil Nadu. 
+bighaat
+
+
+Murasu is the North Indian Ocean’s second cyclonic storm of 2026 and struck Andhra Pradesh less than a week after Cyclone Arnab. Its name was proposed by India and refers to a traditional Tamil drum once used to announce royal proclamations and news. 
+bighaat
+
+livechennai
+
+
+If you or someone you know is in the affected area, follow IMD and local Andhra Pradesh disaster authority alerts, as conditions can change quickly.
+
+Sources:
+
+ETV Bharat live updates
+BigHaat: Landfall and States on Alert
+Vajiram & Ravi: Cyclone Murasu 2026
+LiveChennai: What Does the Name Mean?
+
+
+
+
+
+---END---

@@ -1,0 +1,38 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1252Z_T1
+TS_UTC: 2026-10-13T13:07:44Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 161708
+CITATIONS_SHOWN: tribune.com.pk; radio.gov.pk; dawn.com
+CITATION_LINKS: https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://www.radio.gov.pk/13-10-2026/multan-several-bogies-of-rehman-baba-express-train-derail; https://www.dawn.com/news/2036832
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1257
+---RESPONSE---
+The derailment near Multan involved the Rehman Baba Express (travelling from Karachi to Peshawar), which had 14 coaches derail near Sher Shah.   
+The Express Tribune
+
+Operational Impact on Rail Traffic
+
+Derailed Service: The Rehman Baba Express (Karachi to Peshawar) bore the direct impact, halting its run as rescue and clearance operations were initiated.   
+RADIO PAKISTAN
+
+Up and Down ML-1 Traffic: Main Line 1 (ML-1) services passing through the Sher Shah/Multan corridor experienced significant delays, temporary halts, and rerouting while the main track was blocked.
+
+Alternative Route Diversions: Pakistan Railways directed passenger train traffic via the alternative Lodhran – Jahanian – Khanewal chord line to bypass the blocked Sher Shah section before operations began returning to schedule.
+
+Ticketing & Refunds: Divisional commercial officers (DCOs) were directed to issue ticket refunds and arrange alternate transit options for stranded passengers affected along the Karachi–Lahore–Peshawar routes.   
+Dawn
+
+If you are scheduled to travel through the Multan/Khanewal railway division today, check real-time departure and arrival schedules through Pakistan Railways' helpline (117) or local divisional inquiry desks for specific train delays.
+---END---

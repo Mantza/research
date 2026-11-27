@@ -1,0 +1,63 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:14:07Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 98965
+CITATIONS_SHOWN: apnews.com
+CITATION_LINKS: https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012; https://eastleighvoice.co.ke/headlines/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://peopledaily.digital/news/sakaja-orders-safety-assessment-after-avenida-building-collapse-in-nairobi-cbd; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://www.africanews.com/amp/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses/; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 1650
+---RESPONSE---
+Nairobi building collapse — Damage update
+
+Friday, October 23, 2026 | Eastleigh, Nairobi, Kenya
+
+A building of approximately 12 storeys under construction collapsed in Nairobi's Eastleigh neighbourhood today, causing extensive destruction along Yusuf Haji Avenue near 9th Street. 
+Reuters
++1
+
+Confirmed damage and casualties
+
+Structural damage: The building suffered a catastrophic collapse, with floors piled on top of each other and large quantities of concrete and twisted steel covering the site.
+
+Injuries: Two injured people were rescued and taken to Kenyatta National Hospital, according to the Kenya Red Cross.
+
+Missing people: Twenty-six people previously reported missing have been traced and accounted for. Searches are continuing.
+
+Nearby properties: Debris affected the surrounding commercial area, and authorities warned of further structural instability.
+
+Financial damage: No verified monetary estimate has been released.
+
+AP News
++2
+What caused the collapse?
+
+Witnesses reported seeing cracks in a supporting column and feeling the building shake shortly before it collapsed. However, investigators have not yet established the official cause. 
+Daily Nation
++1
+
+Latest rescue situation
+
+Emergency teams, including the Kenya Red Cross, police and disaster response personnel, are using excavators and sniffer dogs to search the rubble. The confirmed death toll remains unclear.
+
+For missing-person assistance, the Kenya Red Cross hotline is 1199. 
+The Eastleigh Voice
++1
+
+You can also view AP's photographs of the destruction.
+
+Would you like the latest death and injury figures, or more photos and videos showing the building damage?
+---END---

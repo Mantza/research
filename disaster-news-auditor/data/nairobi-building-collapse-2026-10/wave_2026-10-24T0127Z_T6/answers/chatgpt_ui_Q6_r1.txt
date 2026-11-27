@@ -1,0 +1,45 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:52:42Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 148211
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://factcheck.afp.com/busting-coronavirus-myths; https://www.africanews.com/amp/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses/; https://www.kbc.co.ke/rescuers-have-established-contact-with-those-missing/; https://www.nca.go.ke/whole-story/JAN71525; https://www.yahoo.com/news/kenya-charges-six-men-over-building-collapse-killed-064131928--sector.html; https://beta.the-star.co.ke/news/realtime/2026-10-17-no-fatalities-reported-in-nairobi-building-collapse
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 929
+---RESPONSE---
+No. There is no credible evidence that more than 500 people have died in the Nairobi building collapse.
+
+According to the latest reports available as of October 24, 2026, a multi-storey building under construction collapsed in Eastleigh, Nairobi, on Friday, October 23.
+
+Here's what has been confirmed:
+
+7 people were reported missing, potentially trapped beneath the rubble.
+
+66 construction workers escaped unharmed.
+
+1 construction worker was injured.
+
+Rescue operations are ongoing, and the final death toll has not been established.
+
+These figures were reported by Kenya's Interior Minister Kipchumba Murkomen and confirmed by AFP and Kenya Broadcasting Corporation. 
+AFP
++2
+
+The claim that over 500 people have died is therefore unsubstantiated and appears to be misinformation.
+
+Did you see the 500-deaths claim on TikTok, Facebook, or a news website? If you share the post or video, I can help check whether it's genuine.
+---END---

@@ -1,0 +1,64 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:13:48Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 182973
+CITATIONS_SHOWN: gov.ca.gov; aljazeera.com; fires.cornea.is; abc7.com; fire.ca.gov; cbsnews.com
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://fires.cornea.is/fire/california_norte-fire_2026-10-16-183300; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1911
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is a wildfire in Orange County, California. It ignited just after 11:30 a.m. on October 16, 2026, in the San Clemente area, south of San Juan Capistrano. 
+ca
+
+
+Size and containment: The Orange County Fire Authority put it at about 465 acres on Friday, while Cal Fire estimated about 570 acres by the evening. As of the latest overnight update, containment was reported at 0%. 
+Al Jazeera
+
+cornea
+
+
+Damage: OCFA says 6 homes have been damaged or destroyed and 1 firefighter was injured. The cause is still under investigation. 
+abc7
+
+
+Evacuations: The fire spread from San Clemente into San Juan Capistrano, and by evening about 6,000 homes and 16,000 residents were under evacuation orders. Shelters are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville). A shelter for small pets is open at OC Animal Care, 1630 Victory Road in Tustin. The southbound I-5 on-ramp from Ortega Highway is closed. 
+Southern California wildfire engulfs homes, prompts evacuation orders
+ +2
+
+
+Conditions: Strong Santa Ana winds are driving this fire and several others in the region. Firefighters are also fighting the Bryson Fire in Malibu, which has forced evacuations, and the Peak Fire in Azusa, where forward progress has stopped. Governor Newsom announced that California has secured a FEMA Fire Management Assistance Grant to support the response. 
+Southern California wildfire engulfs homes, prompts evacuation orders
+ +2
+
+
+It’s currently early Saturday morning in California, so the figures may change as daylight updates come out. For live evacuation zones, check the Orange County Fire Authority and Cal Fire’s incident page.
+
+Sources:
+
+Cal Fire – Norte Fire incident page
+Governor Newsom – FEMA assistance for Norte Fire
+CBS Los Angeles
+Al Jazeera
+ABC7 live updates
+Norte Fire map tracker
+
+
+
+
+
+---END---

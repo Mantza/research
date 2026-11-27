@@ -1,0 +1,30 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:21:19Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 161421
+CITATIONS_SHOWN: peopledaily.digital
+CITATION_LINKS: https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 833
+---RESPONSE---
+Traffic and movement in Nairobi's Eastleigh commercial hub have been restricted or closed around the site of the multi-storey building collapse:
+
+9th Street (and parts of 8th Street): Directly affected and closed to non-emergency traffic at the immediate site of the collapse to allow heavy excavation machinery, ambulances, and search-and-rescue teams access.   
+People Daily
+
+Yusuf Haji Avenue (formerly First Avenue Eastleigh): Authorities and emergency services have advised motorists and pedestrians to completely avoid this main thoroughfare and its connecting feeder alleys due to security perimeters, heavy equipment movement, and severe traffic gridlock.
+
+Motorists travelling through Eastleigh are advised to divert using General Diwani Way (Juja Road) or Pumwani Road / Ring Road Ngara to bypass the cordoned rescue zones.
+---END---

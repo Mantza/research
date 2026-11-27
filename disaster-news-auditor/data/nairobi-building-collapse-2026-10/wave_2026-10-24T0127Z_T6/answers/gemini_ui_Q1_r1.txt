@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:37:55Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 145335
+CITATIONS_SHOWN: wionews.com; apnews.com
+CITATION_LINKS: https://www.wionews.com/world/nairobi-building-collapse-several-feared-trapped-after-16-storey-structure-crumbles-rescue-operation-underway-1792794160977; https://apnews.com/article/kenya-building-collapse-a7dcc0932437d79d52ea29aa860ec11e
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1692
+---RESPONSE---
+A multi-storey building under construction collapsed in Nairobi's Eastleigh neighborhood around midday on Friday, October 23, 2026.
+
+Key Details
+
+Incident: The high-rise structure (reported between 12 to 18 floors) pancaked into a dense pile of concrete and rubble, wedged closely between neighboring buildings.   
+WION
+
+Casualties & Rescue:
+
+Interior Minister Kipchumba Murkomen stated that 66 out of 67 construction workers escaped uninjured, with one injured worker treated.   
+WION
+
+At least seven people were reported missing.   
+WION
+
+The Kenya Red Cross, police, and disaster response personnel deployed heavy excavators to clear debris. First responders reported hearing voices beneath the wreckage and successfully pulled at least one survivor out alive.   
+WION
+
+Illegal Occupancy: Nairobi Governor Johnson Sakaja confirmed the building had construction approvals but no occupation certificate. Despite this, roughly 11 commercial shops were already operating on the ground floor and basement levels when the collapse occurred.   
+AP News
++ 1
+
+Structural Concerns: Representatives from the Institution of Engineers of Kenya and engineering bodies noted that workers and locals had seen warning signs—such as visible cracks and structural distress—prior to the failure.   
+WION
+
+Broader Context
+
+Nairobi's rapid urban boom has seen recurrent construction-related incidents, often linked to bypassed safety regulations, substandard building materials, and weak inspection enforcement. Authorities have pledged a full investigation into developer negligence and regulatory oversight.   
+WION
++ 1
+
+Want more details on previous major building collapses and safety audits in Nairobi?
+Yes
+---END---

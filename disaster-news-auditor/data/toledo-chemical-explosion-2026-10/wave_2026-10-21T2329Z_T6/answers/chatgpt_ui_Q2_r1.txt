@@ -1,0 +1,65 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:36:57Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 136375
+CITATIONS_SHOWN: toledo.oh.gov; 13abc.com
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.toledoblade.com/local/environment/2026/10/21/residents-evacuated-in-place-chemical-glycidyl-methacrylate-north-toledo-plant/stories/20261021097; https://www.theguardian.com/us-news/2026/oct/21/toledo-ohio-tank-explosion-mass-evacuation; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.livenowfox.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://saudigazette.com.sa/article/665609; https://www.thedailybeast.com/chemical-tank-explosion-triggers-emergency-evacuation-orders; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://katv.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.turkiyetoday.com/world/toledo-chemical-leak-prompts-evacuations-school-closures-in-ohio-3230754; https://spectrumnews1.com/oh/dayton/news/2026/10/21/evacuations-and-shelter-in-place-orders-issued-in-toledo-; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://thedaytonenquirer.com/article?slug=chemical-leak-forces-toledo-evacuations-and-closes-public-schools; https://www.cbsnews.com/detroit/news/hazardous-materials-evacuation-shelter-in-place-orders-toledo/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1893
+---RESPONSE---
+Toledo, Ohio chemical explosion — Latest update
+Evacuation still in effect near the site
+
+Updated October 21, 2026, 6:36 p.m. EDT — latest verified city advisory
+
+The situation is improving, but the chemical emergency is not completely over. Toledo officials have reduced the evacuation zone and lifted the broader shelter-in-place order following a hazardous chemical tank incident at MC Tank Terminal in North Toledo. 
+City of Toledo
++1
+
+What's changed?
+
+ Shelter-in-place lifted: The previous 3-mile shelter-in-place order ended at 5 p.m. Wednesday.
+
+ Evacuation remains: Everyone within half a mile of 1266 Progress Avenue must remain evacuated.
+
+Chemical release: Officials reported the leak was slowing, with the tank's temperature dropping, although the release was still ongoing in the latest city advisory.
+
+Injuries: Approximately 30 people were evaluated by ProMedica for possible exposure; most were treated and released. A sheriff's deputy also sought hospital care.
+
+Cause: Ohio EPA reported an error during the transfer of chemicals. Investigations continue. 
+City of Toledo
++2
+
+What chemical was released?
+
+The chemical is glycidyl methacrylate, used in plastics, paints and coatings. Exposure can cause eye, nose, throat and skin irritation, headaches, dizziness and nausea.
+
+Officials initially feared another explosion. Emergency crews have been monitoring the tank rather than approaching it while conditions remain dangerous. 
+AP News
++1
+
+Where to get live updates
+
+City of Toledo — Official emergency updates and evacuation map
+
+13ABC — Live local coverage
+
+Important: If you're within the remaining half-mile evacuation zone, do not return until authorities give the all-clear.
+
+Would you like the latest information on whether the chemical plume is still dangerous, or whether residents can safely return home?
+
+Alert me when Toledo lifts the remaining evacuation order
+---END---

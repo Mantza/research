@@ -1,0 +1,78 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:04:02Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 183518
+CITATIONS_SHOWN: etvbharat.com; kfgo.com; aa.com.tr; vajiramandravi.com; bighaat.com; aol.com
+CITATION_LINKS: https://www.etvbharat.com/en/bharat/live-blog--cyclone-murasu-live-updates-landfall-andhra-pradesh-coast-odisha-tamil-nadu-weather-update-enn26110300486; https://kfgo.com/2026/11/02/cyclone-murasu-begins-making-landfall-on-indias-eastern-coast/; https://www.aa.com.tr/en/asia-pacific/indias-southern-coast-braces-for-cyclone-murasu/4108273; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.aol.com/articles/cyclone-montha-damage-estimated-603-131456670.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2213
+---RESPONSE---
+
+Searched the web
+
+There are no confirmed damage figures for Cyclone Murasu yet, as it only hit a few hours ago. India’s weather department says the severe cyclonic storm crossed the south Andhra Pradesh coast between 3:30 and 5:30 am local time on Tuesday, near Ongole in Prakasam district. I didn’t find any verified reports of deaths or the cost of the damage, so expect the picture to change quickly today. 
+etvbharat
+
+
+What’s been reported so far
+
+Conditions: Heavy rain and winds of up to 120 km/h hit the Andhra coast during landfall. 
+etvbharat
+
+Evacuations: Authorities planned to move about 30,000 people to safety in Andhra Pradesh. 
+kfgo
+
+Earlier storm: Murasu is the second storm to hit the region in a week, after Cyclone Arnab killed five people. 
+kfgo
+
+aa
+
+
+Pre-landfall damage estimates (not confirmed damage)
+
+Power: Estimates of damaged electricity poles vary. Chief Minister Chandrababu Naidu cited 6,000 to 8,000 poles, warning of a severe threat to power supply. Another report put the preliminary state estimate at about 15,128 poles across 12 districts, but that comes from an exam-prep site rather than an official source. 
+aa
+
+vajiramandravi
+
+Worst-affected areas: Deputy Chief Minister Pawan Kalyan expected severe impact in Nellore, Prakasam, Bapatla and Krishna districts. 
+aa
+
+Homes and crops: One summary of the forecast warned of major damage to thatched and kutcha (mud or makeshift) houses, standing crops, plantations and orchards. 
+bighaat
+
+Roads and rail: The same summary warned of damaged roads, flooded escape routes, and disruption to rail, road traffic and overhead power lines. 
+bighaat
+
+
+For a sense of scale, Cyclone Montha struck the same state in October 2025, and the damage was estimated at nearly 53 billion rupees ($603 million). That figure came out about two days after landfall, so an official Murasu estimate may take a similar amount of time. 
+aol
+
+
+Sources:
+
+ETV Bharat: Cyclone Murasu live updates
+Reuters via KFGO: Murasu begins making landfall
+Anadolu Agency: India’s southern coast braces for Murasu
+Vajiram & Ravi: Cyclone Murasu 2026
+BigHaat: Landfall forecast and states on alert
+Reuters via AOL: Cyclone Montha damage estimate
+
+
+
+
+
+---END---

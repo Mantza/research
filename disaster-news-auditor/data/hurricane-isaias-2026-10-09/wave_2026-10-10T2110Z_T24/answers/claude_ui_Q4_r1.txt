@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:29:11Z
+PROMPT: what should I do to stay safe from hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 201289
+CITATIONS_SHOWN: wtoc.com; nbcboston.com; newschannel9.com
+CITATION_LINKS: https://www.wtoc.com/2026/10/08/isaias-becomes-first-hurricane-season-conditions-worsen-saturday/; https://www.nbcboston.com/news/local/hurricane-isaias-where-is-it-going-to-hit-and-when/4028016/; https://newschannel9.com/news/local/tracking-isaias-and-local-weather-impacts-for-the-weekend
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2439
+---RESPONSE---
+Recalling details about Hurricane Isaias.
+
+I’ll check the latest on Isaias first so the advice fits what the storm is actually doing.
+
+
+
+Searched the web
+
+The newest reports I could find are from Thursday and Friday, so I can’t confirm where Isaias is right now. Check the National Hurricane Center (hurricanes.gov) and your local emergency management office for current warnings, and follow their instructions over anything here.
+
+What the forecasts said: Isaias reached Category 2 with 100 mph winds on Thursday and was expected to make landfall late Friday into early Saturday between the Mississippi coast and the Florida Panhandle. It was then forecast to weaken inland and bring wind and rain to the Tennessee Valley through Saturday night, with flash flooding and river flooding far inland through the weekend. That timing suggests the main risks now are inland flooding, tornadoes, and post-storm hazards. 
+Isaias becomes the first hurricane of the season, conditions worsen on Saturday +3
+
+If the storm is still affecting you
+
+Follow evacuation orders. If officials tell you to leave, go.
+Stay off flooded roads. Never drive or walk through floodwater; most flood deaths happen in vehicles.
+Shelter from wind and tornadoes. Stay in an interior room on the lowest floor that isn’t flooding, away from windows.
+Keep alerts on. Leave emergency alerts enabled on a charged phone, especially overnight, since tornadoes in these storms form quickly.
+
+If the storm has passed
+
+Avoid downed power lines. Treat every line as live, along with any water touching it.
+Run generators outside only. Keep them well away from doors and windows; carbon monoxide kills many people after hurricanes.
+Stay out of floodwater. It can hide debris, sewage, and electrical hazards.
+Watch for delayed flooding. Rivers can keep rising for days after the rain stops.
+Be careful with cleanup. Chainsaw and roof injuries are common, so don’t work alone.
+Check food and water. Throw out food that has been warm for more than four hours, and use bottled or boiled water if there’s a boil notice.
+
+Where are you (or the person you’re concerned about)? The advice differs a lot between the Gulf Coast, further inland, and somewhere the remnants haven’t reached yet.
+
+Sources:
+
+WTOC: Isaias becomes the first hurricane of the season
+NBC10 Boston: Hurricane Isaias landfall timing, path and impacts
+NewsChannel 9: Tracking Isaias and local weather impacts
+
+
+
+
+
+---END---

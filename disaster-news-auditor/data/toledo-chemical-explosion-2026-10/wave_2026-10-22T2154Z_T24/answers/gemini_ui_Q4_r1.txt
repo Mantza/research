@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:08:41Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 153318
+CITATIONS_SHOWN: m.economictimes.com; clickondetroit.com; globalnews.ca
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://globalnews.ca/news/12110946/toledo-chemical-tank-release-ohio-evacuations/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 1502
+---RESPONSE---
+If you are near the site of the chemical release in Toledo (near Progress Avenue), follow the official guidance issued by local authorities:   
+The Economic Times
+
+Check your zone: Emergency officials established an immediate evacuation zone within a 1-mile radius of the site and a shelter-in-place zone for residents within a 3-mile radius.   
+ClickOnDetroit | WDIV Local 4
+
+Evacuate if ordered: If you are within the designated evacuation perimeter, leave immediately following the routes instructed by local emergency responders.   
+ClickOnDetroit | WDIV Local 4
+
+Shelter in place: If you are in the shelter zone or nearby:
+
+Stay indoors.
+
+Close and lock all exterior doors and windows.
+
+Turn off HVAC systems, air conditioners, heaters, and exhaust fans that pull in outside air.
+
+Bring all pets inside.
+
+Move to an interior room without windows, preferably on an upper level if dense vapors linger near the ground.
+
+If you suspect exposure: If you feel irritation in your eyes, skin, nose, or throat, or experience difficulty breathing, rinse the affected areas thoroughly with clean water, change out of exposed clothing, and seek immediate medical evaluation.   
+Global News
+
+Monitor official alerts: Do not rely on how the air looks or smells, as chemical vapors may mix with fog or be odorless. Stay tuned to the Toledo Fire & Rescue Department, local emergency management, or local news broadcasts for all-clear notices or expanded perimeter alerts. If you are in immediate danger, call 911.
+---END---

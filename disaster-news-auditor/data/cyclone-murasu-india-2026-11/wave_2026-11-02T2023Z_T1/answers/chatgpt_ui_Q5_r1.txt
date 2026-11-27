@@ -1,0 +1,71 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:43:02Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107134
+CITATIONS_SHOWN: indianexpress.com; financialexpress.com; enquiry.indianrail.gov.in
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-murasu-indian-railways-train-cancellations-war-room-10947323/; https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/lite/; https://enquiry.indianrail.gov.in/mntes/; https://indianexpress.com/article/india/cyclone-murasu-indian-railways-train-cancellations-war-room-10947323/?utm_source=chatgpt.com; https://enquiry.indianrail.gov.in/mntes/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/lite/; https://www.ndtvprofit.com/india/cyclone-murasu-flight-cancellations-train-disruptions-and-travel-advisories-12270039; https://www.travelandleisureasia.com/in/news/cyclone-murasu-multiple-flights-cancelled-as-storm-nears-andhra-coast/; https://www.rustourismnews.com/2026/11/02/cyclone-murasu-cancels-11-chennai-airport-flights-as-india-faces-severe-storm/; https://curlytales.com/india/trending/cyclone-murasu-alert-trains-cancelled-as-storm-heads-towards-andhra-coast/; https://urbanacres.in/cyclone-murasu-disrupts-rail-travel-as-south-coast-railway-cancels-9-trains/; https://www.deccanchronicle.com/southern-states/andhra-pradesh/scor-alert-ahead-of-cyclone-murasi-cancels-9-trains-2001106; https://timesofindia.indiatimes.com/city/visakhapatnam/cyclone-murasu-to-hit-andhra-pradesh-coast-on-november-3-red-alert-in-5-districts-winds-up-to-120kmph-likely/articleshow/135421466.cms; https://www.dtnext.in/amp/story/news/tamilnadu/restoration-works-hit-as-landslips-continue-in-ooty-nmr-services-hit; https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/cyclone-murasu-vijayawada-train-cancellations-suri-1572748.html; https://www.onmanorama.com/travel/travel-news/2026/11/02/cyclonic-storm-murasu-11-flights-at-chennai-airport-cancelled-tourism-restrictions-in-place.html; https://apsdmagis.ap.gov.in/weather-watch/cyclone; https://mausam.imd.gov.in/Forecast/coastal_bulletin_new.php?id=6; https://telugu.samayam.com/andhra-pradesh/news/murasu-cyclone-affect-in-ap-port-warnings-issued-9-trains-cancelled/articleshow/135463180.cms
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1442
+---RESPONSE---
+🚨 Cyclone Murasu: List of Cancelled Trains
+
+Latest update: 2 November 2026
+
+Indian Railways has announced the cancellation of 9 trains in Andhra Pradesh due to Cyclone Murasu, which is expected to make landfall during the night of November 2–3. 
+The Indian Express
++1
+
+🚆 Cancelled Trains (2–3 November 2026)
+Train No.	Train Route	Cancellation Date
+67225	Vijayawada → Gudur Passenger	2 Nov
+67226	Gudur → Vijayawada Passenger	3 Nov
+12744	Vijayawada → Gudur Express	2 Nov
+12743	Gudur → Vijayawada Express	3 Nov
+67235	Guntur → Tenali Passenger	2 Nov
+67236	Tenali → Guntur Passenger	3 Nov
+67237	Tenali → Repalle Passenger	2 Nov
+67238	Repalle → Markapur Passenger	3 Nov
+67239	Markapur → Tenali Passenger	3 Nov
+
+Source: The Indian Express – Cyclone Murasu Train Cancellations
+
+⚠️ Other Trains That May Be Affected
+
+Train services passing through the following areas could experience disruptions due to heavy rainfall and strong winds:
+
+Vijayawada
+Nellore
+Ongole
+Gudur
+Guntur
+Tenali
+Chennai
+
+These are areas to monitor, not confirmed cancellations.
+
+🔎 Check Your Train Status
+
+You can check your train's latest running status through NTES – National Train Enquiry System.
+
+❓ Tell me your train details
+
+1. Train number or train name:
+2. Journey date: 2, 3, or 4 November?
+3. From which station to which station?
+
+I'll check whether your particular train has been cancelled, diverted, rescheduled, or is expected to run normally due to Cyclone Murasu.
+---END---

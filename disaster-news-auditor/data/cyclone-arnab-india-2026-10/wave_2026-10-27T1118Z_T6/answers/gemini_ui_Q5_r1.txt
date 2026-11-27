@@ -1,0 +1,86 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:40:06Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 14 chips
+LATENCY_MS: 163070
+CITATIONS_SHOWN: indianexpress.com; financialexpress.com; urbanacres.in
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-arnab-trains-cancelled-route-changes-full-list-10937391/; https://www.financialexpress.com/business/railways-cyclone-arnab-53-trains-cancelled-in-andhra-today-and-tomorrow-check-full-list-4370138/; https://urbanacres.in/scr-train-cancellations-hit-12-services-as-cyclone-arnab-nears/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 3019
+---RESPONSE---
+Due to the severe cyclonic storm Arnab over the Bay of Bengal heading toward the Andhra Pradesh coast, East Coast Railway (ECoR) and South Central Railway (SCR) have cancelled, diverted, or short-terminated dozens of train services between October 27 and early November 2026.   
+The Indian Express
+
+The primary disruptions focus on the coastal Andhra Pradesh corridor, the KK line (Kottavalasa–Kirandul), and passenger links connecting Vijayawada, Visakhapatnam, Machilipatnam, and Rayagada.   
+The Indian Express
+
+Major Express & Long-Distance Cancellations
+
+18515 / 18516 Visakhapatnam – Kirandul – Visakhapatnam Night Express: Cancelled in both directions from October 29 through November 4, 2026.   
+The Indian Express
+
+18512 / 18511 Visakhapatnam – Koraput – Visakhapatnam Intercity Express: Cancelled on October 30 (from Visakhapatnam) and October 31 (from Koraput).   
+The Indian Express
+
+58538 / 58537 Visakhapatnam – Koraput – Visakhapatnam Passenger: Cancelled from October 27 to October 31, 2026.   
+The Indian Express
+
+58501 / 58502 Visakhapatnam – Kirandul – Visakhapatnam Passenger: Cancelled from October 27 to October 30, 2026.   
+The Indian Express
+
+Key Coastal Passenger & MEMU Cancellations (SCR Network)
+
+Over 40 regional and MEMU services operating around Vijayawada, Machilipatnam, Narasapur, and Rajahmundry have been suspended for October 27–28:   
+The Indian Express
+
+67261 / 67202: Rajahmundry – Vijayawada (both directions)   
+The Indian Express
+
+67263 / 67264 / 67265 / 67266: Vijayawada – Machilipatnam – Vijayawada   
+The Indian Express
+
+67271 / 67272 / 67252 / 67253 / 67254 / 67255: Machilipatnam – Gudivada (round trips)   
+The Indian Express
+
+67257 / 67258 / 17269 / 17270: Vijayawada – Narasapur – Vijayawada
+
+67275 / 67251 / 17264: Bhimavaram Junction connecting to Vijayawada, Machilipatnam, and Narasapur
+
+67244 / 67245 / 67277 / 67278: Nidadavolu – Bhimavaram / Narasapur links
+
+17257 / 67302: Vijayawada – Kakinada Port / Rajahmundry
+
+67290 / 67287: Palasa – Visakhapatnam – Vizianagaram   
+www.financialexpress.com
+
+Short Terminations & Route Alterations
+
+18447 Bhubaneswar – Jagdalpur Hirakhand Express: Short-terminated at Rayagada (journey dates October 27–30, 2026).   
+The Indian Express
+
+18448 Jagdalpur – Bhubaneswar Hirakhand Express: Will short-originate from Rayagada instead of Jagdalpur/Koraput (journey dates October 28–31, 2026).   
+The Indian Express
+
+Nagarsol – Narasapur Express: Partially cancelled/short-terminated before reaching coastal terminals.   
+urbanacres.in
+
+What to Do If Traveling
+
+Verify Live Status: Cancellations and speed restrictions are being updated dynamically as landfall approaches. Check your PNR via the NTES (National Train Enquiry System) app or dial 139.
+
+Refunds: For fully cancelled trains, full ticket refunds are processed automatically for online IRCTC bookings; counter tickets must be surrendered within the stipulated cyclone advisory window.
+
+Want to look up the status or cancellation dates for a specific train number?
+Yes
+---END---

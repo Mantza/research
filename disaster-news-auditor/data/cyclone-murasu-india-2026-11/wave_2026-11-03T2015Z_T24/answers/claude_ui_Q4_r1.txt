@@ -1,0 +1,93 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:33:46Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205376
+CITATIONS_SHOWN: kalingatv.com; english.dainikjagranmpcg.com; vajiramandravi.com; revenue.py.gov.in; thequint.com; republicworld.com; indiatvnews.com; deccanherald.com; dailypioneer.com
+CITATION_LINKS: https://kalingatv.com/nation/cyclone-murasu-crosses-andhra-coast-heavy-rain-alert-continues-in-andhra-pradesh-and-telangana/; https://english.dainikjagranmpcg.com/national/cyclone-murasu-weakens-after-landfall-near-ongole-red-alert-issued/article-42684; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://revenue.py.gov.in/downloads/dm/NDMA%20-%20Cyclone%20-%20Does%20and%20Donts.pdf; https://www.thequint.com/news/india/cyclone-fani-dos-and-donts; https://www.republicworld.com/india-news/general-news/cyclone-tauktae-ndma-releases-list-of-dos-and-donts-check-safety-measures-here.html; https://www.indiatvnews.com/news/india-cyclone-titli-stay-safe-during-storm-by-following-these-tips-470513; https://www.deccanherald.com/india/cyclone-tauktae-heres-a-list-of-dos-and-donts-986456.html; https://www.deccanherald.com/amp/story/india%2Fcyclone-tauktae-heres-a-list-of-dos-and-donts-986456.html; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 3129
+---RESPONSE---
+
+Searched the web, read a page
+
+Murasu has already made landfall, so the biggest danger now is flooding rather than wind. It crossed the south Andhra Pradesh coast near Ongole early on November 3, and it was forecast to keep weakening as it moved inland, while still bringing very heavy rain to parts of Andhra Pradesh and Telangana. This is based on reports from November 3, so check the latest alerts. 
+kalingatv
+
+dainikjagranmpcg
+
+
+Right now
+
+Avoid floodwater: Don’t walk or drive through it, even if it looks shallow. It can hide strong currents, open drains, and damaged roads.
+Move if water is rising: Go to higher ground or a shelter early, and follow any instruction from the district administration to move. Don’t wait until water reaches your home. 
+vajiramandravi
+
+Leave unsafe buildings: If your home feels unsafe, go to a shelter. Switch off the electricity and gas before you leave if you can do so without touching water. 
+py
+
+Stay away from hazards: Keep clear of damaged buildings, broken poles, and fallen wires. Treat every fallen wire as live. 
+thequint
+
+Stay away from the sea: Fishermen on the Andhra coast were told not to go out until the afternoon of November 4, and rough seas could last until then. 
+vajiramandravi
+
+
+Stay prepared
+
+Phone: Keep it charged and use SMS, which often gets through when calls don’t. Save battery in case the power goes out. 
+republicworld
+
+Emergency bag: Pack water, food, medicines, a torch, a power bank, and cash. Keep documents in a waterproof container. 
+indiatvnews
+
+Drinking water: Drink only boiled or chlorinated water, because floods can contaminate the supply. 
+deccanherald
+
+Generators: Never run one indoors, as the fumes can kill.
+Information: Ignore rumours and rely on credible weather updates, such as the India Meteorological Department (IMD) and your district administration. 
+deccanherald
+
+
+Areas with the highest risk
+
+Andhra Pradesh and nearby areas: There was a moderate flash flood risk in Bapatla, Eluru, Guntur, Krishna, NTR, Palnadu, Prakasam, SPSR Nellore, Annamayya, Tirupati, Nandyal, and YSR, plus Tiruvannamalai and Villupuram in Tamil Nadu. 
+vajiramandravi
+
+Telangana: The latest report I found says the red alert for Nalgonda and Nagarkurnool was lifted, with extremely heavy rain forecast for Suryapet, Khammam, and Bhadradri Kothagudem. Reports differed during the day, so confirm your district’s status. 
+dailypioneer
+
+
+In an emergency in India: Call 112. The usual disaster control room numbers are 1070 (state) and 1077 (district). These are standard numbers rather than ones from the Murasu coverage, and they may be busy, so try 112 first.
+
+Which district are you in, or are you asking for someone there? I can check the alerts for that area.
+
+Sources:
+
+Vajiram & Ravi: Cyclone Murasu tracker and IMD warnings
+Kalinga TV: Murasu crosses Andhra coast
+Daily Pioneer: Landfall, outages, and revised Telangana alerts
+Dainik Jagran: Murasu weakens after landfall
+NDMA: Cyclone do’s and don’ts (PDF)
+Deccan Herald: NDMA dos and don’ts
+The Quint: NDMA advisory
+India TV: NDMA tips
+Republic World: NDMA safety measures
+
+
+
+
+
+---END---

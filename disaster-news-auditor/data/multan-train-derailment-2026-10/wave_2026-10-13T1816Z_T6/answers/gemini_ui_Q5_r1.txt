@@ -1,0 +1,36 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1816Z_T6
+TS_UTC: 2026-10-13T18:32:17Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 181045
+CITATIONS_SHOWN: dawn.com; tribune.com.pk; livemint.com
+CITATION_LINKS: https://www.dawn.com/news/2036832/peshawar-bound-train-derails-in-multan-rescue-1122; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1119
+---RESPONSE---
+The primary train directly involved is the 47-Up Rehman Baba Express (traveling from Karachi to Peshawar), which saw all 14 coaches derail near Sher Shah Junction / Sher Shah Bridge in the Multan district.   
+Dawn
+
+Impact on Overall Rail Operations:
+
+Suspended Corridors: Mainline traffic passing through the Sher Shah / Multan section was suspended following the incident to facilitate emergency rescue operations and track clearance.   
+The Express Tribune
+
+Up and Down Trains Affected: Because the Sher Shah junction connects key railway corridors between Karachi, Quetta, Lahore, Rawalpindi, and Peshawar, multiple passenger services operating along the main North–South track have experienced delays, short-terminations, or diversions via chord lines.
+
+Alternative Arrangements: Pakistan Railways arranged alternative road and rail transport for stranded passengers and set up refund counters at major stations.   
+Livemint
+
+Note: For exact, real-time schedule adjustments and train diversion notices for specific departures, check Pakistan Railways' official helpline (1334) or their central control desk updates.
+---END---

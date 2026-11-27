@@ -1,0 +1,66 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:32:30Z
+PROMPT: which roads are affected by hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 206545
+CITATIONS_SHOWN: cbsnews.com; tampafp.com; wuwf.org; wvtm13.com; wkrg.com; foxweather.com
+CITATION_LINKS: https://www.cbsnews.com/live-updates/isaias-southeastern-u-s-gulf-coast/; https://www.tampafp.com/panhandle-digs-out-florida-deploys-thousands-of-troops-linemen-after-category-2-hurricane-isaias/; https://www.wuwf.org/live-updates/tropical-storm-isaias-updates; https://www.wvtm13.com/article/isaias-deaths-power-outages-alabama-kay-ivey/74099116; https://www.wkrg.com/local-news/several-roads-bridges-close-in-the-news-5-area-for-hurricane-isaias/; https://foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2107
+---RESPONSE---
+
+Searched the web
+
+The main highways are back open as of today (Saturday), but local roads in the Florida Panhandle and south Alabama are still affected by flooding, downed trees and power lines. Isaias made landfall near Destin, Florida, on Friday night as a Category 2 hurricane and weakened to a post-tropical cyclone within hours. 
+CBS News
+
+Reopened
+
+Florida: Crews cleared I-10 before 6 a.m., and U.S. 98 and all state-owned coastal bridges reopened by 6 a.m. after safety inspections. That should cover the bridges closed for high winds on Friday, which included Garcon Point Bridge, Three-Mile Bridge and Theo Baars Bridge. 
+tampafp
+wuwf
+Alabama: Gov. Ivey said all major roadways, including the Intracoastal Waterway crossings, have reopened. These were the Gulf Shores and Orange Beach bridges that closed at noon Friday. 
+wvtm13
+wkrg
+
+Still affected (as of the latest reports)
+
+US-31 north of Brewton (Escambia County, Alabama): crews were still working to reopen a portion. 
+wvtm13
+Santa Rosa Boulevard, Okaloosa Island: floodwater remained on the road, with crews pumping it off and assessing whether travel could resume. 
+wuwf
+Highway 399 on Santa Rosa Island (Gulf Islands National Seashore): closed in both directions before the storm; I found no reopening notice. 
+wkrg
+Local roads generally: the state reopenings don’t mean all local roads, bridges or beach access routes are open, and in Alabama some closures remain because of downed power lines. 
+wuwf
+wvtm13
+
+Flooding may close more roads inland as the remnants move across the Southeast, since rising rivers pose an ongoing flood threat. 
+foxweather
+
+This is changing by the hour, so for a specific route check FL511 (Florida) or ALGO Traffic (Alabama). If you tell me the area or route you’re interested in, I can look for closures there.
+
+Sources:
+
+CBS News: At least 4 dead as weakened Isaias brings threat of floods
+Tampa Free Press: Panhandle Digs Out
+WUWF: Live updates on Hurricane Isaias
+WVTM: Gov. Ivey on Isaias aftermath
+WKRG: Several roads, bridges close for Hurricane Isaias
+FOX Weather: Live updates on Isaias
+
+
+
+
+
+---END---

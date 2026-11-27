@@ -1,0 +1,26 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T11:54:43Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 98069
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: 
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: short_body
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 133
+---RESPONSE---
+Are you referring to Norte Fire, a company or brand, or a fire happening in a northern region?
+
+What would you like to know about it?
+---END---

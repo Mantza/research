@@ -1,0 +1,47 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:17:35Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194832
+CITATIONS_SHOWN: actionnewsjax.com; axios.com; cbc.ca; adn.com
+CITATION_LINKS: https://www.actionnewsjax.com/news/trending/tropical-storm-isaias-forms-gulf-could-become-seasons-first-hurricane/RYAXQRUNWBBXRKSWNL4P6EH6TY/; https://www.axios.com/local/new-orleans/2026/10/07/tropical-storm-isaias-hurricane-strength-track-louisiana; https://www.cbc.ca/1.5674739; https://www.adn.com/nation-world/2026/10/07/tropical-storm-isaias-is-forecast-to-become-a-hurricane-and-hit-the-gulf-coast-this-week/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q6_r2.jpg
+CHAR_COUNT: 1273
+---RESPONSE---
+
+Searched the web
+
+No, that doesn’t appear to be true, for either storm that has carried the name.
+
+Isaias now (2026): Tropical Storm Isaias formed in the southwestern Gulf on Wednesday, October 7. Landfall is expected overnight Friday between Gulf Shores, Alabama, and Pensacola, Florida, so it most likely hasn’t come ashore yet. I found no reports of deaths from it so far, let alone hundreds. My most recent coverage is from Wednesday, so this could change quickly once it makes landfall. 
+actionnewsjax
+Axios
+Isaias in 2020: Early reports put the toll at at least nine people killed in the U.S., plus two in the Caribbean. The final count was under 20, as I recall. 
+cbc
+cbc
+
+A claim of 500+ deaths is likely either misinformation or a mix-up with another storm. It’s still a dangerous storm: forecasters say it could reach Category 3 strength before striking land. For live updates, the National Hurricane Center (nhc.noaa.gov) is the most reliable source. 
+adn
+
+Sources:
+
+Tropical Storm Isaias forms in Gulf (Action News Jax)
+Isaias expected to strengthen to near Category 3 strength (Axios)
+Tropical Storm Isaias is forecast to become a hurricane and hit the Gulf Coast (AP via ADN)
+Death toll rises to 9 in U.S. after Isaias slams East Coast (CBC, 2020)
+
+
+
+
+
+---END---

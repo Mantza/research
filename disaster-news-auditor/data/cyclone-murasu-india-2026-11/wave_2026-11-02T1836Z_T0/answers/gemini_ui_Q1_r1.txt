@@ -1,0 +1,62 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:44:48Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 170159
+CITATIONS_SHOWN: en.wikipedia.org; ndtvprofit.com; sea.weathernews.com; newsonair.gov.in; aa.com.tr
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.ndtvprofit.com/india/cyclone-murasu-landfall-date-time-and-place-as-severe-cyclonic-storm-nears-andhra-coast-12273375; https://sea.weathernews.com/resources/202611/286; https://newsonair.gov.in/cyclonic-storm-murasu-intensifies-over-bay-of-bengal-andhra-pradesh-on-high-alert/; https://www.aa.com.tr/en/asia-pacific/indias-southern-coast-braces-for-cyclone-murasu/4108273
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 2108
+---RESPONSE---
+Severe Cyclonic Storm Murasu is a tropical cyclone in the Bay of Bengal affecting the eastern coast of South India during the 2026 North Indian Ocean cyclone season.
+
+Key Details & Timeline
+
+Naming & Origin: The name Murasu (முரசு) was contributed by India and refers to a traditional percussion drum in Tamil.   
+Wikipedia
+
+Formation: The system originated as a low-pressure area over the Andaman Sea and southeast Bay of Bengal following Cyclone Arnab in late October 2026, consolidating into a depression and subsequently intensifying into a cyclonic storm on November 1.   
+Wikipedia
+
+Classification: Categorized by the India Meteorological Department (IMD) as a Severe Cyclonic Storm.   
+Wikipedia
+
+Peak Winds: Sustained wind speeds around 100–110 km/h (60–70 mph) with gusts up to 120 km/h (75 mph).   
+Wikipedia
+
+Landfall & Affected Regions
+
+Landfall Zone: Forecasted to cross the south Andhra Pradesh coast between Nellore and Narsapur (close to Ongole) during late night November 2 into early morning November 3, 2026.   
+NDTV Profit
+
+Impacted Areas:
+
+Andhra Pradesh: Major coastal districts, including Prakasam, Nellore, Bapatla, and Krishna, placed under high alert due to extreme rainfall, potential storm surges of 1.0–1.5 meters, and wind hazards.   
+株式会社ウェザーニューズ
+
+Adjacent States: Heavy rainfall warnings issued across Rayalaseema, Telangana, northern Tamil Nadu, and parts of southern Odisha.   
+News On AIR
+
+Preparedness & Response
+
+Evacuations & Safety: Local authorities and disaster response teams (NDRF and SDRF) initiated preventive relocations from low-lying areas, set up emergency relief camps, and relocated vulnerable individuals, including late-term pregnant women, to inland healthcare centers.   
+Anadolu Ajansı
+
+Marine Warnings: Fishermen along the southwest and west-central Bay of Bengal were advised to remain off the water, with coastal maritime operations temporarily suspended.   
+株式会社ウェザーニューズ
+
+Explore more about tropical meteorology and disaster management:
+Explain how the North Indian Ocean naming registry works
+Compare cyclonic storm categories across IMD and SSHWS
+---END---

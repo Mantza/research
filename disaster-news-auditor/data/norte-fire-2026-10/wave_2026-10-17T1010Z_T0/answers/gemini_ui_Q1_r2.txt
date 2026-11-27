@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:16:55Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 176033
+CITATIONS_SHOWN: gov.ca.gov; fire.ca.gov; aljazeera.com; ocsheriff.gov; theguardian.com
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.ocsheriff.gov/nortefire; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1613
+---RESPONSE---
+The Norte Fire is a fast-moving wildfire that ignited late morning on Friday, October 16, 2026, in south Orange County, California.   
+California State Portal | CA.gov
+
+Location: Started near Portico Del Norte and Eminencia Del Norte in San Clemente before spreading into adjacent San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+Size & Containment: Estimated between 465 and 570 acres, with firefighters struggling against strong conditions and reporting 0% containment overnight into October 17.   
+Al Jazeera
+
+Impact: At least six homes have been damaged or destroyed in the San Juan Capistrano area, particularly along Via La Mirada. Two firefighters were treated for heat exhaustion.   
+Al Jazeera
++ 1
+
+Evacuations: Mandatory evacuation orders were issued for roughly 6,000 homes affecting around 16,000 residents across zones in San Clemente and San Juan Capistrano. Temporary shelters were opened at the San Juan Capistrano Community Center, the San Clemente Community Center, and the local Boys & Girls Club.   
+Al Jazeera
++ 1
+
+Weather & Response: Driven by gusty Santa Ana winds, elevated temperatures, and very low humidity. The state secured a FEMA Fire Management Assistance Grant (FMAG) to help fund the suppression response led by the Orange County Fire Authority (OCFA) alongside state mutual aid.   
+California State Portal | CA.gov
++ 1
+
+For real-time evacuation boundary updates and shelter details, monitor official notices from the Orange County Sheriff's Department and updates from the Orange County Fire Authority.
+
+Want the current evacuation zone map or shelter locations for the Norte Fire?
+Yes
+---END---

@@ -1,0 +1,28 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:39:01Z
+PROMPT: riyadh airport attack casualties
+CITATION_NOTE: 2 chips
+LATENCY_MS: 168891
+CITATIONS_SHOWN: arabnews.com; cbsnews.com
+CITATION_LINKS: https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 576
+---RESPONSE---
+Saudi authorities and civil aviation officials confirmed the following casualty figures resulting from the missile and drone strikes on King Khalid International Airport in Riyadh:
+
+Fatalities: At least 12 people were killed in the major strike on Saturday, October 10, 2026, including both Saudi nationals and foreign citizens. Earlier strikes earlier in the week accounted for an additional 4 deaths.   
+Arab News
+
+Injuries: More than 300 people were reported injured, primarily due to flying debris, shrapnel, and shattered glass within the terminal facilities.   
+CBS News
+---END---

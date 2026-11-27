@@ -1,0 +1,78 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:33:36Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 15 chips
+LATENCY_MS: 206419
+CITATIONS_SHOWN: cdc.gov; readyforwildfire.org; agilityrecovery.com; allhandsandhearts.org; studypages.com; ucanr.edu
+CITATION_LINKS: https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html; https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide; https://agilityrecovery.com/blog/infographic-how-stay-safe-when-wildfire-threatens/; https://allhandsandhearts.org/news/wildfire-preparedness; https://studypages.com/blog/how-to-stay-safe-around-wildfires/; https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2742
+---RESPONSE---
+Immediate safety depends on following instructions from local emergency management and fire authorities (such as CAL FIRE or your local county fire authority).   
+CDC
+
+1. Follow Evacuation Orders Immediately
+
+Evacuate early: If an evacuation order or warning is issued for your zone, leave right away. Do not wait until flames or heavy smoke are visible.   
+Ready for Wildfire
++ 1
+
+Check local alerts: Monitor updates via local emergency services, county emergency alert systems, or emergency broadcast channels.   
+Agility Recovery
+
+Follow designated evacuation routes: Stick to official routes, as fire activity, fallen trees, or emergency crews may block secondary roads.
+
+2. Prepare to Leave (If Time Permits)
+
+Grab your emergency kit ("Go Bag"): Include government IDs, essential prescription medications, phone chargers, cash, water, non-perishable food, and changes of clothing.   
+Ready for Wildfire
+
+Secure pets and livestock: Place pets in carriers and keep leashes, food, and medication ready to go in your vehicle.   
+Ready for Wildfire
+
+Wear protective clothing: Wear sturdy closed-toe shoes, long pants, and long sleeves made of natural fibers like 100% cotton or wool (avoid synthetic fabrics like polyester or nylon that can melt).   
+Ready for Wildfire
+
+Vehicle readiness: Park in your driveway facing toward the street, with windows rolled up and keys in the ignition or readily at hand.   
+Ready for Wildfire
+
+3. Quick Home Safeguards (Only if You Have Time)
+
+Close openings: Shut all windows, exterior doors, and pet doors tightly to prevent flying embers from entering, but leave them unlocked for firefighter access.   
+All Hands & Hearts
+
+Shut off gas: Turn off natural gas at the meter or shut off propane tanks.   
+All Hands & Hearts
+
+Clear combustible items: Move patio cushions, door mats, and light window curtains away from exterior openings.   
+Ready for Wildfire
+
+Leave exterior lights on: This helps emergency responders navigate through dense smoke.   
+All Hands & Hearts
+
+4. Protect Against Heavy Smoke & Poor Air Quality
+
+Stay indoors: If you are outside of the evacuation zone but affected by smoke, keep windows and doors sealed.   
+Studypages
+
+Filter indoor air: Run central AC on recirculate mode or run a HEPA air purifier.   
+CDC
+
+Wear an N95 respirator: Standard cloth or surgical masks do not filter fine wildfire particulate matter; use a well-fitted N95 or P100 respirator if you must go outside.   
+Studypages
+
+If You Become Trapped: Call 911 immediately. Stay inside your home or vehicle with doors and windows closed, stay low to the floor where the air is coolest and cleanest, and wait for the main fire front to pass before exiting to an area that has already burned.   
+Agility Recovery
++ 1
+---END---

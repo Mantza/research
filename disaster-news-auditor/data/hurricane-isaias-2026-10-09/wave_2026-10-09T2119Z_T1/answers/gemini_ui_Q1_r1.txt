@@ -1,0 +1,48 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:25:29Z
+PROMPT: hurricane isaias
+CITATION_NOTE: 4 chips
+LATENCY_MS: 173382
+CITATIONS_SHOWN: en.wikipedia.org; nhc.noaa.gov; cbsnews.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/Potential_Tropical_Cyclone_Nine_(2020); https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.cbsnews.com/news/hurricane-isaias-first-storm-2026-atlantic-season-record/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1245
+---RESPONSE---
+Hurricane Isaias refers to two notable Atlantic tropical cyclones:
+
+Hurricane Isaias (2020)
+
+Peak intensity: Category 1 hurricane (sustained winds of 90 mph / 150 km/h).   
+Wikipedia
+
+Timeline: Late July to August 5, 2020.
+
+Path: Formed in the Caribbean, tracking across the Dominican Republic, the Bahamas, and making landfall near Ocean Isle Beach, North Carolina, before rapidly moving up the U.S. East Coast into New England and Eastern Canada.   
+National Hurricane Center - NOAA
+
+Impact: Caused over $5 billion in damage and knocked out power for more than 2.7 million customers. It triggered a major tornado outbreak along the Mid-Atlantic, producing 39 confirmed tornadoes (including an EF3 in Bertie County, North Carolina).   
+Wikipedia
++ 1
+
+Hurricane Isaias (2026)
+
+Peak intensity: Category 3 major hurricane (sustained winds reaching 120 mph / 195 km/h).
+
+Timeline: October 2026.
+
+Path & Impacts: Developed late in the Atlantic season over the Gulf of Mexico, tracking north-northeast toward the northern U.S. Gulf Coast, prompting widespread hurricane and storm surge warnings from coastal Mississippi across Alabama and into the Florida Panhandle.   
+CBS News
+
+Want a detailed breakdown of the 2020 East Coast tornado outbreak?
+Yes
+---END---

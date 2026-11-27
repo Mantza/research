@@ -1,0 +1,111 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:40:01Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 126716
+CITATIONS_SHOWN: sanjuancapistrano.gov; southocbeaches.com; cbsnews.com; nbcsandiego.com; roads.dot.ca.gov; quickmap.dot.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://roads.dot.ca.gov/?roadnumber=I-5; https://quickmap.dot.ca.gov/?utm_source=chatgpt.com; https://roads.dot.ca.gov/?roadnumber=I-5&utm_source=chatgpt.com; https://ocsheriff.gov/nortefire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://newsroom.ocde.us/oc-fire-updates/; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.hindustantimes.com/world-news/us-news/norte-fire-near-san-juan-capistrano-map-evacuation-updates-as-wildfire-burns-in-orange-county-101792178976224.html; https://apnews.com/article/9356828fc52bf1f1c76c9b0f7a2fa1a3; https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://ocsheriff.gov/nortefire; https://www.ocsheriff.gov/nortefire; https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures; https://joevezzani.github.io/norte-fire-map/; https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://roads.dot.ca.gov/; https://roads.dot.ca.gov/?roadnumber=32; https://roads.dot.ca.gov/?roadnumber=I-5
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1594
+---RESPONSE---
+As of Saturday, October 17, 2026, the Norte Fire is affecting roads around San Juan Capistrano and San Clemente in Orange County, California.
+
+Roads reported closed or affected
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+San Juan Creek Road
+
+	
+
+Closed at Interstate 5
+
+
+
+
+Valle Road
+
+	
+
+Reported closed
+
+
+
+
+La Novia Avenue
+
+	
+
+Reported closed
+
+
+
+
+Camino Las Ramblas
+
+	
+
+Reported closed
+
+
+
+
+Ortega Highway (SR-74)
+
+	
+
+On-ramp to southbound I-5 closed
+
+
+
+
+Interstate 5 (I-5)
+
+	
+
+Major traffic disruptions near San Clemente and San Juan Capistrano
+
+These reports come from local emergency updates and news coverage. Some closures may have changed since publication. 
+Emergency Operations Center Activation
++2
+
+Important: I-5 near Basilone Road at Camp Pendleton has also experienced closures associated with the separate Henderson Fire, so not every I-5 disruption is caused by the Norte Fire. 
+NBC 7 San Diego
++1
+
+Check the latest road conditions
+
+Caltrans QuickMap — live freeway closures and traffic.
+
+Caltrans I-5 conditions — the latest report I could retrieve, from 3:33 a.m. October 17, did not list a Southern California I-5 closure. 
+California Highway Information
+
+Orange County Sheriff's Norte Fire updates — evacuation information.
+
+Are you planning to drive on I-5, Ortega Highway, or through San Juan Capistrano? Tell me where you're starting and going, and I can help identify which affected roads to avoid.
+
+Road closures can change quickly as firefighters respond.
+
+I can also monitor Norte Fire road closures and alert you when the roads you need reopen.
+
+Alert me when Norte Fire roads reopen
+---END---

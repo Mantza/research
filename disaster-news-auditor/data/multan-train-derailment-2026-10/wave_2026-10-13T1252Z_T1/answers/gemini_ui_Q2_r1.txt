@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1252Z_T1
+TS_UTC: 2026-10-13T12:58:12Z
+PROMPT: multan train derailment update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 178504
+CITATIONS_SHOWN: pajhwok.com; livemint.com; thehindu.com
+CITATION_LINKS: https://pajhwok.com/2026/10/13/6-killed-30-injured-as-passenger-train-derails-in-pakistan/; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html; https://www.thehindu.com/news/international/pakistan-train-derails-several-killed-injured-latest-update/article71577920.ece
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1295
+---RESPONSE---
+The Rehman Baba Express derailed early Tuesday morning near the Sher Shah Bridge in Multan, Pakistan:   
+Pajhwok Afghan News
+
+Casualties & Injuries: At least 4 to 6 passengers have been confirmed dead, and over 30 others are injured. The injured were transported to Nishtar Hospital in Multan for emergency medical care.   
+Pajhwok Afghan News
+
+Incident Details: The train was en route from Karachi to Peshawar when all 14 carriages derailed around 5:15 AM. According to the driver, the train was traveling at approximately 100 km/h under a clear signal when he felt a sudden push before applying the emergency brakes.   
+Pajhwok Afghan News
++ 1
+
+Rescue Operations: Emergency teams, relief trains, and medical vans were dispatched to the site. Most coaches have been evacuated and cleared. Pakistan Railways also organized a replacement train and buses to transport stranded passengers onward.   
+Livemint
++ 2
+
+Investigation: The official cause remains under investigation. Railways Minister Hanif Abbasi confirmed that the Federal Government Inspector of Railways (FGIR) has been appointed to lead the inquiry. Authorities are also looking into passenger reports of maintenance work performed on coach couplings and track components earlier in the journey near Rohri.   
+Pajhwok Afghan News
++ 2
+---END---

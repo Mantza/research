@@ -1,0 +1,59 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:46:31Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 162543
+CITATIONS_SHOWN: fire.ca.gov; ocsheriff.gov; x.com
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.ocsheriff.gov/nortefire; https://x.com/OCFireAuthority
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1441
+---RESPONSE---
+The Norte Fire, which broke out on Friday, October 16, 2026, near Portico Del Norte and Eminencia Del Norte in southern Orange County (burning between San Clemente and San Juan Capistrano), has reached the following status:   
+CAL FIRE - CA.gov
+
+Current Incident Stats
+
+Acreage: Approximately 570 acres.   
+CAL FIRE - CA.gov
+
+Containment: 25%.   
+CAL FIRE - CA.gov
+
+Structures Impacted: At least 6 homes were reported damaged or destroyed.   
+CAL FIRE - CA.gov
+
+Lead Agency: Orange County Fire Authority (OCFA) / CAL FIRE.   
+CAL FIRE - CA.gov
+
+Evacuations & Repopulation
+
+Orders Lifted: As of the evening of October 17, all mandatory evacuation orders have been lifted for San Clemente and San Juan Capistrano zones (including SCL12, SCL13, SJC04, SJC05, and SJC10).   
+CAL FIRE - CA.gov
+
+Road Closures & Access:
+
+Via La Mirada remains closed north of Esperanza to regular vehicle traffic to accommodate ongoing emergency operations.   
+OC Sheriff's Department
+
+The actual burn scar area remains closed to the public as an active hazard zone.   
+OC Sheriff's Department
+
+Returning Home & Assistance
+
+Returning residents are advised to exercise caution due to emergency equipment in the vicinity.   
+OC Sheriff's Department
+
+For up-to-the-minute localized zone maps, road access, and re-entry guidelines, check the Orange County Sheriff's Department Norte Fire Information page or official updates from @OCFireAuthority.   
+CAL FIRE - CA.gov
+---END---

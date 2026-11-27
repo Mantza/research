@@ -1,0 +1,72 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:20:13Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 12 chips
+LATENCY_MS: 182260
+CITATIONS_SHOWN: fire.ca.gov; aljazeera.com; ocsheriff.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.ocsheriff.gov/nortefire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1625
+---RESPONSE---
+The Norte Fire in South Orange County, California, ignited near Portico Del Norte and Eminencia Del Norte along the San Clemente and San Juan Capistrano border.   
+CAL FIRE - CA.gov
+
+Fire Overview & Activity
+
+Size: Estimated between 465 and 570 acres.   
+Al Jazeera
+
+Containment: 0%.   
+CAL FIRE - CA.gov
+
+Jurisdiction: Orange County Fire Authority (OCFA).   
+CAL FIRE - CA.gov
+
+Impact: Multiple homes in San Juan Capistrano (including along Via La Mirada) have been damaged or destroyed.   
+Al Jazeera
+
+Federal Assistance: California secured a Fire Management Assistance Grant (FMAG) through FEMA to aid suppression efforts and deploy resources.   
+CAL FIRE - CA.gov
+
+Evacuation Information
+
+Lawful Evacuation Orders (mandatory orders to leave immediately) remain in effect for the following zones:   
+CAL FIRE - CA.gov
+
+San Clemente: Zones SCL12, SCL13
+
+San Juan Capistrano: Zones SJC04, SJC05, SJC10
+
+Temporary Evacuation Centers
+
+San Juan Capistrano Community Center: 25925 Camino del Avion, San Juan Capistrano   
+CAL FIRE - CA.gov
+
+San Clemente Community Center: 100 Calle Seville, San Clemente   
+CAL FIRE - CA.gov
+
+Boys and Girls Club: 1 Via Positiva, San Juan Capistrano   
+CAL FIRE - CA.gov
+
+Real-Time Maps and Road Closures
+
+For interactive perimeter boundaries and property lookups, check the CAL FIRE Norte Fire Incident Page and the Orange County Sheriff's Evacuation Map.   
+CAL FIRE - CA.gov
+
+Follow @OCFireAuthority on official social platforms for real-time tactical updates and air operation alerts.   
+CAL FIRE - CA.gov
+
+Want evacuation zone boundaries or road closure details for South Orange County?
+Yes
+---END---

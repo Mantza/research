@@ -1,0 +1,61 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:28:44Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 134108
+CITATIONS_SHOWN: fire.ca.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/476216d9-35e8-427e-8808-2ab88fccb8fe; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://osfm.fire.ca.gov/Home; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945901/; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945937/; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://www.nbcsandiego.com/video/videos/norte-fire-in-san-clemente-injures-two-firefighters-damages-at-least-six-homes/4088574/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://abc7news.com/story/evacuation-orders-issued-wildfire-burns-orange-county-california/19945260/; https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.foxla.com/video/fmc-ch95zc8j4rqve7l2; https://newsroom.ocde.us/oc-fire-updates/; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://www.latimes.com/000001a1-47ba-d7d4-a9f5-c7bf53e30000-123; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates?lctg=65206d53720486302908e978&sfmc_id=65206d53720486302908e978&skey_id=c4cf9f70f876b14acfb4fd198f9227d5e915656141052258d5c64b49b0a434d5; https://www.spokesman.com/stories/2026/oct/16/california-wildfires-norte-fire-burns-homes-in-ora/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r2.jpg
+CHAR_COUNT: 989
+---RESPONSE---
+Norte Fire damage update — October 17, 2026
+
+The Norte Fire in Orange County, California, has damaged or destroyed at least 6 homes, primarily in San Juan Capistrano near San Clemente. 
+ABC News
++1
+
+Homes damaged or destroyed
+
+6+
+
+Acres burned (reported)
+
+570
+
+Containment (last confirmed)
+
+0%
+
+Firefighter injuries
+
+2
+Figures from October 16–17 reports; acreage and containment may have changed. 
+SFGATE
++2
+Where the damage occurred
+5
+
+The most significant confirmed residential damage is around Via La Mirada, Calle Esperanza, and nearby hillside streets in San Juan Capistrano. Approximately 16,000 residents were affected by evacuation orders as of Friday evening. 
+ABC7 Los Angeles
++1
+
+For ongoing updates, see the CAL FIRE incident page.
+
+Are you looking for a map of the homes destroyed, the latest fire perimeter, or damage to a particular neighborhood or street?
+
+I can also check for new damage reports as firefighters complete their assessments.
+
+ Show the Norte Fire damage map
+---END---

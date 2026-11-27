@@ -1,0 +1,60 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:39:21Z
+PROMPT: riyadh airport attack casualties
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 198104
+CITATIONS_SHOWN: kuwaittimes.com; itv.com; gdnonline.com; openthemagazine.com; ksat.com; aljazeera.com
+CITATION_LINKS: https://kuwaittimes.com/article/51282/world/attacks-on-riyadh-airport-kill-3-saudis/; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.gdnonline.com/Details/1409150/Saudia-pilot-killed-in-attack-on-Riyadh-airport; https://openthemagazine.com/world/three-killed-in-riyadh-airport-attacks-saudia-employee-among-victims; https://www.ksat.com/news/world/2026/10/09/saudi-authorities-say-3-killed-in-attacks-on-riyadh-airport-claimed-by-houthi-rebels/; https://www.aljazeera.com/amp/news/2026/10/7/saudi-arabia-says-three-foreign-nationals-killed-in-attacks-on-airports; https://www.aljazeera.com/news/2026/10/7/saudi-arabia-says-three-foreign-nationals-killed-in-attacks-on-airports
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r2.jpg
+CHAR_COUNT: 1581
+---RESPONSE---
+Riyadh airport attack casualties
+
+
+
+The deadliest attack was Thursday, October 8: two attacks hit facilities at King Khalid International Airport and a Saudia aircraft, killing three Saudi citizens and injuring several others, according to the Saudi civil aviation authority (GACA). 
+kuwaittimes
+
+Killed: three Saudi citizens, including Saudia pilot Capt. Hamoud Ali Alkalthami. The aircraft was on the ground with no passengers aboard. 
+itv
+kuwaittimes
+Injured: no exact figure has been given. Several people of different nationalities were wounded, with injuries ranging from mild to severe. 
+itv
+kuwaittimes
+Responsibility: GACA did not name those responsible, though the Houthis claimed to have targeted the airport with a ballistic missile. Another report says the Houthis said they used two cruise missiles. 
+itv
+gdnonline
+Airport status: Saudia said operations returned to normal at 6 pm local time on Thursday, though hundreds of flights were cancelled that day and several foreign airlines suspended Riyadh service. 
+openthemagazine
+ksat
+
+There was also an earlier strike on the same airport this week, which killed a Sudanese citizen and injured eight residents, including five Saudi citizens. That brings the Riyadh airport toll for the week to four dead. A separate attack on Abha airport killed two women, a Moroccan and an Algerian, and injured 28 others. 
+Al Jazeera
+Al Jazeera
+
+These figures are from reports dated October 7–9, so they may have been updated since.
+
+Sources:
+
+AP via ITV
+Kuwait Times / KUNA
+Al Jazeera
+GDN Online
+Open Magazine
+AP via KSAT
+
+
+
+
+
+---END---

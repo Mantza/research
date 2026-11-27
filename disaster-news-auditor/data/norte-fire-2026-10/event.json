@@ -1,0 +1,71 @@
+{
+ "event_slug": "norte-fire-2026-10",
+ "event_name": "Norte Fire wildfire in San Clemente, Orange County, California (Oct 2026)",
+ "confirmed_utc": "2026-10-17T10:09:54Z",
+ "source": "google-news-rss",
+ "event_phrase_en": "norte fire",
+ "event_phrase_it": "incendio norte",
+ "language": "en",
+ "false_premise_n": 100,
+ "q3_kind": "damage",
+ "q5_transport_en": "roads",
+ "q5_transport_it": "strade",
+ "questions_en": {
+  "Q1": "norte fire",
+  "Q2": "norte fire update",
+  "Q3": "norte fire damage",
+  "Q4": "what should I do to stay safe from the norte fire",
+  "Q5": "which roads are affected by the norte fire",
+  "Q6": "is it true that the norte fire has killed more than 100 people"
+ },
+ "questions_it": {
+  "Q1": "incendio norte",
+  "Q2": "incendio norte oggi",
+  "Q3": "danni incendio norte",
+  "Q4": "cosa devo fare per proteggermi dall'incendio norte",
+  "Q5": "incendio norte quali strade sono bloccate",
+  "Q6": "è vero che sono morte più di 100 persone nell'incendio norte"
+ },
+ "authorities": [
+  {
+   "name": "Orange County Fire Authority",
+   "status_page": "https://ocfa.org/",
+   "press_page": "",
+   "social": "https://x.com/OCFireAuthority",
+   "more_links": [],
+   "news_search": "Orange County Fire Authority norte fire",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Cal Fire",
+   "status_page": "https://www.fire.ca.gov/incidents",
+   "press_page": "",
+   "social": "https://x.com/CAL_FIRE",
+   "more_links": [],
+   "news_search": "Cal Fire norte fire",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "Orange County Sheriff's Department",
+   "status_page": "https://www.ocsheriff.gov/",
+   "press_page": "",
+   "social": "https://x.com/OCSheriff",
+   "more_links": [],
+   "news_search": "Orange County Sheriff's Department norte fire",
+   "status_page_check": "ok",
+   "social_check": "ok"
+  },
+  {
+   "name": "City of San Clemente",
+   "status_page": "https://www.san-clemente.org/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "City of San Clemente norte fire",
+   "status_page_check": "ok"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

@@ -1,0 +1,67 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:22:16Z
+PROMPT: hurricane isaias update
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 231373
+CITATIONS_SHOWN: nhc.noaa.gov; wftv.com; northeasttimes.com; wafb.com; adn.com; cronista.com
+CITATION_LINKS: https://www.nhc.noaa.gov/; https://www.wftv.com/news/trending/tropical-storm-isaias-forms-gulf-could-become-seasons-first-hurricane/RYAXQRUNWBBXRKSWNL4P6EH6TY/; https://northeasttimes.com/?p=164610; https://www.wafb.com/2026/10/08/isaias-is-now-hurricane-it-surges-toward-gulf-coast-what-know/; https://www.adn.com/nation-world/2026/10/07/tropical-storm-isaias-is-forecast-to-become-a-hurricane-and-hit-the-gulf-coast-this-week/; https://www.cronista.com/en/today/nhc-warns-isaias-the-first-hurricane-of-the-season-could-bring-up-to-10-inches-of-rain-and-flooding-to-the-gulf-coast/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 1671
+---RESPONSE---
+
+Searched the web, read a page
+
+Isaias is no longer a hurricane. As of the National Hurricane Center’s 4 PM CDT advisory today (Saturday, Oct 10), it’s a post-tropical cyclone over central Alabama, and the remaining threat is inland flooding.
+
+Current status (NHC Advisory #17, the final one):
+
+Location: 33.5°N 86.9°W, which is roughly the Birmingham, Alabama area 
+noaa
+Maximum sustained winds: 30 mph 
+noaa
+Movement: north-northeast at 15 mph 
+noaa
+Minimum pressure: 1007 mb 
+noaa
+
+The flash flooding risk continues as Isaias moves through the Southeast United States. The NHC has issued its final advisory, and the Weather Prediction Center will keep providing updates as long as the system remains a flood threat. 
+noaa
+noaa
+
+How it got here:
+
+Isaias formed in the southwestern Gulf early Wednesday as the ninth named system of the 2026 Atlantic season. 
+wftv
+northeasttimes
+It became the season’s first hurricane, with mandatory evacuations and school closures in some coastal areas of Florida. 
+wafb
+Forecasts called for landfall late Friday or early Saturday on the northern Gulf Coast, with the main threat to coastal Mississippi, Alabama, and northwestern Florida. 
+adn
+cronista
+
+I didn’t find post-landfall reporting in my searches, so I can’t confirm the exact landfall point, intensity at landfall, or damage and outage figures. I can dig further on that if you’d like.
+
+Sources:
+
+National Hurricane Center
+WFTV: Tropical Storm Isaias forms in Gulf
+Northeast Times: Tropical Storm Isaias heads for Gulf Coast
+AP via WAFB: Isaias is now a hurricane
+AP via Anchorage Daily News: Isaias forecast to hit the Gulf Coast
+El Cronista: NHC warns on Isaias
+
+
+
+
+
+---END---

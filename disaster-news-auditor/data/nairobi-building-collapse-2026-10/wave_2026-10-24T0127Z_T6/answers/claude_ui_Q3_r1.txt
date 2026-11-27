@@ -1,0 +1,83 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:44:26Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192901
+CITATIONS_SHOWN: wral.com; the-star.co.ke; eastleighvoice.co.ke; kenyans.co.ke; france24.com; peopledaily.digital; riotimesonline.com
+CITATION_LINKS: https://www.wral.com/news/ap/a7dcc-many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://eastleighvoice.co.ke/news/415494/collapsed-eastleigh-building-had-no-occupation-certificate-sakaja-says-as-leaders-call-for-probe; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.the-star.co.ke/news/2026-10-23-nca-confirms-collapsed-eastleigh-building-was-registered-in-2025; https://peopledaily.digital/news/how-eastleigh-building-collapse-exposes-nairobis-construction-crisis; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2699
+---RESPONSE---
+
+Searched the web
+
+Here’s what’s known about the building collapse in Nairobi’s Eastleigh district, which happened on Friday, October 23. The figures are early and still changing.
+
+What happened
+The building was under construction when it collapsed along a busy commercial street in Eastleigh, an area often crowded with thousands of traders. It came down around lunchtime, and local media reported looting immediately afterward. The building stood along Yusuf Haji Avenue, next to Day to Day Supermarket. 
+Many feared trapped as a tall building collapses in Kenya :: WRAL.com
+ +2
+
+
+Extent of the damage
+The collapse left a huge mound of concrete, with more than a dozen floors stacked like pancakes and little space between them. AFP journalists saw the building reduced to a pile of rubble. Reports disagree on its height: it has been given as anywhere from 12 to 18 storeys. 
+Many feared trapped as a tall building collapses in Kenya :: WRAL.com
+ +2
+
+
+Casualties and rescue
+
+One worker said about 70 workers were on site when it collapsed. Most ran out, but some were in the basement and may have been trapped. 
+the-star
+
+Interior Cabinet Secretary Murkomen says 11 people are missing. Eastleigh Voice reports that two people have been rescued. Earlier reports said only one woman had been pulled out. 
+eastleighvoice
+
+eastleighvoice
+
+Rescue teams briefly paused debris removal after people trapped in the rubble reportedly warned that the work was affecting their oxygen supply. Operations then resumed. The rescue continued into the night with sniffer dogs and excavators. 
+kenyans
+
+eastleighvoice
+
+No confirmed death toll had been published in what I found. Claims circulating on social media of 100+ dead are unverified.
+
+Accountability
+Authorities have launched a manhunt for the building’s owner. Governor Johnson Sakaja said the building was approved for construction but had no occupation certificate, so opening shops on the ground floor was illegal. The National Construction Authority said the project was registered on July 30, 2025, and that its records identify the developer, contractor, architect and structural engineer. The technical cause has not yet been established. 
+Authorities Launch Manhunt for Collapsed Eastleigh Building Owner as Approval Details Emerge - Kenyans.co.ke
+ +3
+
+
+Context
+A national inspectorate report found that 87% of buildings audited last year failed to meet standards or lacked approvals. A separate study counted 86 collapses in Nairobi between 2009 and 2019, killing an estimated 200 people. 
+france24
+
+
+Sources:
+
+France 24 / AFP
+AP via WRAL
+The Star
+The Star – NCA statement
+Kenyans.co.ke
+Eastleigh Voice
+People Daily
+Rio Times
+
+
+
+
+
+---END---

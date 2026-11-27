@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:28:52Z
+PROMPT: hurricane isaias update
+CITATION_NOTE: 11 chips
+LATENCY_MS: 165763
+CITATIONS_SHOWN: fox13news.com; nbaa.org; fox5atlanta.com; apnews.com; nhc.noaa.gov
+CITATION_LINKS: https://www.fox13news.com/live-blog/news/hurricane-isaias-category-3-storm-headed-towards-florida-coast; https://nbaa.org/aircraft-operations/airspace/hurricane/hurricane-isaias-2026/hurricane-isaias-update-oct-9-2026-1300z/; https://www.fox5atlanta.com/live-blog/news/hurricane-isaias-latest-updates-alerts-cancellations-more; https://apnews.com/article/hurricane-isaias-gulf-atlantic-alabama-florida-mississippi-8244ca45b8d4c292350f00adfabb0967; https://www.nhc.noaa.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2298
+---RESPONSE---
+Hurricane Isaias is a Category 3 major hurricane tracking toward the northern U.S. Gulf Coast, with landfall expected tonight.   
+FOX 13 Tampa Bay
+
+Current Stats & Location
+
+Maximum Sustained Winds: 120 mph (Category 3)   
+FOX 13 Tampa Bay
+
+Movement: North-northeast at roughly 15–16 mph   
+FOX 13 Tampa Bay
+
+Location: Positioned over the northeastern Gulf of Mexico, roughly 145 miles south of Pensacola, Florida   
+FOX 13 Tampa Bay
+
+Minimum Central Pressure: 959 mb   
+NBAA - National Business Aviation Association
+
+Expected Hazards & Impacts
+
+Landfall Timing: The center is forecast to make landfall along the northern Gulf Coast (targeting the Florida Panhandle / Alabama coastline area) this evening or overnight.   
+FOX 13 Tampa Bay
+
+Storm Surge: Life-threatening storm surge of 6 to 9 feet is anticipated, particularly around Pensacola Bay and vulnerable coastal barrier islands such as Dauphin Island.   
+FOX 5 Atlanta
+
+Rainfall & Inland Flooding: Widespread totals of 8 to 15 inches are forecast across coastal sections of Alabama, the Florida Panhandle, and parts of Mississippi and southwest Georgia, creating significant flash flooding risks.
+
+Damaging Winds & Power Outages: Hurricane-force winds extend outward up to 30 miles, with tropical-storm-force winds reaching up to 185 miles. Widespread, long-duration power outages and structural damage to roofs, trees, and power lines are expected.   
+NBAA - National Business Aviation Association
++ 1
+
+Tornadoes: An isolated tornado threat will persist through tonight across the Florida Panhandle, southern Alabama, and into southwestern Georgia.   
+AP News
+
+Key Advisories & Preparations
+
+States of Emergency: Active declarations cover dozens of counties across Alabama, Florida, and portions of Georgia.   
+AP News
+
+Evacuations: Mandatory and voluntary evacuations have been issued for low-lying barrier islands and vulnerable coastal areas, including Pensacola Beach, Gulf Shores, and Dauphin Island.   
+AP News
+
+Guidance: Residents in warning areas should remain sheltered in place until conditions improve, follow directives from local emergency managers, and monitor real-time updates via the National Hurricane Center.
+
+Explore local details:
+View local evacuation orders and storm surge map
+Check inland track and rainfall totals
+---END---

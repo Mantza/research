@@ -1,0 +1,59 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:31:00Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 196570
+CITATIONS_SHOWN: abc7.com; cbsnews.com; npr.org; aljazeera.com
+CITATION_LINKS: https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.npr.org/2026/10/17/g-s1-148569/coastal-homes-burn-in-california-fires; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2352
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is burning in south Orange County, California, on the border of San Clemente and San Juan Capistrano. As of Saturday morning it was 5% contained after burning 570 acres, and about 6,000 homes and 16,000 residents were under evacuation orders by Friday evening, with an evacuation shelter open in each city. Santa Ana winds are driving it, so conditions can change fast. 
+Brush fires erupt amid red flag warnings, strong winds across Los Angeles area; power shutoffs underway - ABC7 Los Angeles
+ +2
+
+
+If you’re in or near the area:
+
+Check your evacuation zone now. Use the official OCFA updates (ocfa.org and its social accounts) and the Genasys Protect evacuation map. Sign up for AlertOC to get emergency texts.
+If you’re under an evacuation order, leave right away. Don’t wait to see the flames, and don’t come back until officials say it’s safe. Go to the shelter in your city or stay with friends outside the zone.
+If you’re under a warning, get ready to leave on short notice. Park your car facing out with a full tank. Pack medications, IDs and documents, phone chargers, water, N95 masks, and supplies for any pets. Wear long sleeves and sturdy shoes.
+Before you go, if there’s time: close all windows and doors without locking them, turn off the gas, and move flammable items such as patio furniture away from the house.
+Protect yourself from smoke. Smoke is expected to make air unhealthy for sensitive groups in San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. Stay indoors with windows closed and run an air purifier if you have one. Use the car’s recirculate setting, and wear an N95 if you have to go outside. Take extra care with kids, older adults, and anyone with asthma or heart conditions. 
+CBS News
+
+Plan for power outages. More than 118,000 customers in California were without power as of Friday, so charge your devices and keep a flashlight and a battery radio handy. 
+NPR
+
+Stay off the roads near the fire, including the I-5 corridor, unless you’re evacuating. This keeps routes clear for firefighters.
+
+If you see fire near you or you’re trapped, call 911.
+
+If you’re checking on someone who lives there, send them the evacuation map link and AlertOC so they get the official alerts directly.
+
+Sources:
+
+CBS Los Angeles
+ABC7 Los Angeles live updates
+Al Jazeera
+NPR
+
+
+
+
+
+---END---

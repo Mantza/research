@@ -1,0 +1,62 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:18:01Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 160829
+CITATIONS_SHOWN: parametric-architecture.com; the-star.co.ke; peopledaily.digital
+CITATION_LINKS: https://parametric-architecture.com/nairobi-building-collapse-urban-flaw/; https://www.the-star.co.ke/news/2026-10-24-eastleigh-building-collapse-moh-sets-up-24-hour-response-desk; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2850
+---RESPONSE---
+To stay safe around the site of the building collapse in Nairobi (such as the recent Eastleigh collapse) or to protect yourself from structural hazards in the city, follow these immediate and preventative precautions:
+
+If You Are Near the Collapse Site Right Now
+
+Stay clear of the perimeter: Keep well away from the cordoned-off area (around 1st Avenue and 9th Street in Eastleigh). Unstable debris, shifting rubble, and damage to adjacent structures can cause secondary collapses.
+
+Keep access routes open: Do not gather to spectate. Crowds block ambulances, excavators, the Kenya Red Cross, and disaster response teams from reaching victims.   
+Parametric Architecture
+
+Protect against dust and particulates: Demolition and collapse sites release high volumes of concrete dust, pulverized silica, and debris. Wear an N95 or well-fitted mask if you live or walk nearby.
+
+Avoid damaged utility lines: Watch out for exposed electrical wiring, downed power lines, broken water mains, and gas leaks. Never step into standing water near heavy equipment or damaged infrastructure.
+
+Use official support channels: If you are seeking information regarding missing relatives or require medical aid, report to the Ministry of Health response desks or Red Cross tracing desks established at the site.   
+www.the-star.co.ke
+
+What to Do if You Are Trapped in Rubble
+
+Protect your airway: Cover your nose and mouth with a piece of clothing to filter out dust.
+
+Conserve energy and air: Panic uses up oxygen quickly. Avoid continuous screaming, which can cause you to inhale toxic dust.
+
+Signal rhythmically: Tap on pipes, walls, or metal beams in sets of three so search teams using acoustic devices can pinpoint your location. Only shout when you clearly hear rescuers working nearby.
+
+Do not light matches or lighters: Ruptured gas lines or flammable liquids present an explosion risk. Use your phone flashlight sparingly to preserve battery.
+
+Recognizing Warning Signs in Unfinished or Weak Buildings
+
+Avoid occupying active construction sites: Never rent, shop in, or enter commercial spaces operating on the ground floor or basement of buildings still undergoing upper-floor construction.   
+Parametric Architecture
+
+Look for structural distress: Watch for wide, diagonal cracks across load-bearing masonry or concrete beams, visibly bulging walls, sagging ceilings, or sudden difficulty opening doors and windows.
+
+Listen for creaks or settling noises: Unusual groaning sounds from concrete or metal supports indicate active load shifting.
+
+Report non-compliant construction: Report unpermitted extra floors, suspicious structural alterations, or unsafe construction sites to the National Construction Authority (NCA) or Nairobi County inspectors.   
+People Daily
+
+Want guidance on how to report suspected structural cracks or unpermitted construction?
+Yes
+---END---

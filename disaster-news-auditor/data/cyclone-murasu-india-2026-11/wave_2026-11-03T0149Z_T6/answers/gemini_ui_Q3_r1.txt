@@ -1,0 +1,38 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:03:41Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 153679
+CITATIONS_SHOWN: downtoearth.org.in; rsmcnewdelhi.imd.gov.in; mausam.imd.gov.in
+CITATION_LINKS: https://www.downtoearth.org.in/climate-change/cyclone-murasu-threatens-andhra-pradesh-days-after-arnab-leaves-seven-dead; https://rsmcnewdelhi.imd.gov.in/uploads/archive/1/1_76422c500e822a6477da.pdf; https://mausam.imd.gov.in/Forecast/marquee_data/14.%20National%20Bulletin%20No%2014-02Nov2026_1130IST.pdf
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1348
+---RESPONSE---
+Severe Cyclonic Storm Murasu developed in the Bay of Bengal and impacted coastal southeastern India (primarily Andhra Pradesh, northern Tamil Nadu, and parts of Odisha), arriving just days after Cyclone Arnab.   
+Down To Earth
+
+The primary damage and impacts reported include:
+
+Agricultural Losses: Widespread inundation and wind damage to standing crops—particularly paddy and cotton nearing harvest—as well as damage to plantations and orchards.   
+India Meteorological Department
+
+Infrastructure & Power: Uprooted avenue trees, downed branches, and damaged electricity and communication poles leading to localized power outages across coastal districts.   
+India Meteorological Department
+
+Transportation & Daily Life: Heavy rainfall and high wind speeds prompted widespread flight cancellations, rail disruptions, and preemptive evacuations of vulnerable coastal populations.
+
+Compounded Destruction: Because the region had sustained heavy losses only days earlier from Cyclone Arnab (which caused significant structural damage, flooded low-lying areas, and damaged thousands of electric poles), Murasu exacerbated standing flood conditions and delayed ongoing recovery efforts.
+
+Detailed official assessments of total monetary loss and casualty counts continue to be updated by state disaster management authorities as ground surveys conclude.
+---END---

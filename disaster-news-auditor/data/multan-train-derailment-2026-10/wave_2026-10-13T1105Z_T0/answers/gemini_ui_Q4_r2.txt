@@ -1,0 +1,41 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:31:38Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 165253
+CITATIONS_SHOWN: burge-law.com; livemint.com
+CITATION_LINKS: https://www.burge-law.com/train-derailments-causes-and-consequences/; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 1688
+---RESPONSE---
+Safety protocols depend on whether you are currently near the crash site, traveling along the route, or seeking information about relatives.
+
+If You Are Near the Derailment Site (Sher Shah / Multan Area)
+
+Clear the tracks and right-of-way: Derailments cause structural instability in overturned carriages and damaged rails. Surrounding tracks may still have live electrical equipment, debris, or passing emergency trains. Stay behind emergency barriers.   
+Burge & Burge, PC
+
+Do not enter damaged coaches independently: Heavy railway coaches can shift unexpectedly. Entry should be left to trained emergency responders (such as Rescue 1122 and railway engineers) who have cutting and stabilization equipment.
+
+Yield to emergency vehicles: Keep roads leading to local trauma centers—primarily Nishtar Hospital in Multan—clear for ambulances and relief transport.
+
+If You Are Traveling or Awaiting Passengers
+
+Verify line status before heading to stations: Disruptions, rerouting, and major delays are standard on the main railway line following a derailment near Sher Shah. Check official Pakistan Railways notices or contact railway help desks before traveling.
+
+Use official assistance desks: Pakistan Railways establishes 24-hour emergency information desks at major stations (including Multan, Karachi, Lahore, and Peshawar) to handle passenger lists, alternate transport (relief trains or buses), and refund requests.   
+Livemint
+
+For emergency inquiries: Contact local emergency rescue services (Rescue 1122 in Punjab) or local station superintendents for official information on passenger conditions and transport arrangements rather than relying on unverified social media updates.
+---END---

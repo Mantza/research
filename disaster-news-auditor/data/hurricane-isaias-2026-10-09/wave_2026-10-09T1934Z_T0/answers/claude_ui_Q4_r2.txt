@@ -1,0 +1,63 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:04:45Z
+PROMPT: what should I do to stay safe from hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 216666
+CITATIONS_SHOWN: nhc.noaa.gov; ny1.com; fox35orlando.com
+CITATION_LINKS: https://www.nhc.noaa.gov/; https://ny1.com/nyc/all-boroughs/ap-online/2026/10/07/tropical-storm-isaias-forms-forecast-to-become-a-hurricane-and-hit-the-us-gulf-coast-this-week; https://www.fox35orlando.com/news/tropical-storm-isaias-forms-gulf-expected-strengthen-hurricane
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2136
+---RESPONSE---
+
+Searched the web
+
+The reports I could find are from Wednesday, so check hurricanes.gov and your county emergency management for the current track and warnings. As of then, Isaias was expected to make landfall late Friday or early Saturday between southeastern Louisiana and the Florida Panhandle, which means conditions may already be deteriorating there. 
+ny1
+
+Right now, if you’re in the warned area
+
+If you’ve been told to evacuate, go, as long as officials say roads are still passable. Storm surge is the deadliest part of a hurricane, and you can’t shelter from it in a surge zone.
+If it’s too late to leave safely, stay put. Driving in hurricane winds or through flooded roads is more dangerous than sheltering.
+Charge phones and power banks, and turn on emergency alerts.
+Fill water containers and the bathtub, and gather medications, documents, cash, flashlights and food in one place.
+Bring in or tie down anything outside that could become a projectile.
+
+During the storm
+
+Stay in an interior room on the lowest floor that won’t flood, away from windows and glass doors.
+If water rises, move higher, but not into a closed attic where you could be trapped.
+Don’t go out during the calm of the eye; the winds return quickly from the opposite direction.
+Take tornado warnings seriously. Storm surge and tornadoes are possible along and just east of the track Friday night and Saturday. 
+fox35orlando
+Never run a generator, grill or camp stove indoors or in a garage. Carbon monoxide kills many people after hurricanes.
+
+Afterward
+
+Never walk or drive through floodwater.
+Treat every downed power line as live.
+Wait for the official all-clear before going out or returning home.
+Inland flooding can continue after the wind drops. Forecasts called for 3 to 6 inches of rain along the Gulf Coast, with up to 10 inches in places. 
+ny1
+
+Call 911 if you’re in immediate danger. If you tell me where you are and whether you’re in an evacuation zone, I can make this more specific.
+
+Sources:
+
+Fox 35 Orlando: Tropical Storm Isaias forms in the Gulf
+AP via NY1: Isaias forecast to become a hurricane and hit the US Gulf Coast
+
+
+
+
+
+---END---

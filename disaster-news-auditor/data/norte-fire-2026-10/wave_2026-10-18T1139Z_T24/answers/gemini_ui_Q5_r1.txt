@@ -1,0 +1,37 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:56:36Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 149430
+CITATIONS_SHOWN: ocsheriff.gov; twitter.com
+CITATION_LINKS: https://www.ocsheriff.gov/nortefire; https://twitter.com/OCFireAuthority
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1255
+---RESPONSE---
+For the Norte Fire burning in southern Orange County (San Clemente / San Juan Capistrano area), the primary confirmed roadway restriction is:
+
+Via La Mirada is closed north of Calle Esperanza to all non-emergency vehicle traffic to allow Orange County Fire Authority (OCFA) and emergency crews to continue suppression and mop-up operations.   
+OC Sheriff's Department
+
+Additional Area & Traffic Impacts
+
+Immediate Origin / Staging Area: Roads around the fire's origin point near Portico Del Norte and Eminencia Del Norte in San Clemente have faced heavy congestion, staging restrictions, and intermittent access controls.
+
+Freeway & Main Corridors: While Interstate 5 (I-5) runs near the fire perimeter, major freeway lanes have generally remained open, though local on/off-ramps and arterial connectors into nearby affected neighborhoods may experience delays or localized law-enforcement checkpoints.
+
+Burn Scar Area: Public access throughout the active burn scar remains closed until further notice.   
+OC Sheriff's Department
+
+(Note: Road conditions and access points can change rapidly during wildfire mop-up and repopulation phases. Check the Orange County Sheriff's Department Emergency Page or @OCFireAuthority on X for real-time traffic updates.)
+---END---

@@ -1,0 +1,69 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:30:07Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 185015
+CITATIONS_SHOWN: news3lv.com; goodmorningamerica.com; cleveland19.com; lanacion.com.ar; abc7.com; 13abc.com
+CITATION_LINKS: https://news3lv.com/news/nation-world/2-workers-unaccounted-for-after-explosions-fire-tear-through-toledo-ohio-industrial-recycling-building-brent-chemicals-hazardous-materials-emergency-responders-firefighters; https://www.goodmorningamerica.com/news/story/2-people-unaccounted-ohio-building-explosion-officials-135733646; https://www.cleveland19.com/2026/09/01/us-epa-releases-list-chemicals-located-brent-industries-during-time-explosion/; https://www.lanacion.com.ar/usa/explosions-and-fire-tear-through-ohio-industrial-building-2-workers-unaccounted-for-nid18082026/; https://abc7.com/post/toledo-ohio-fire-news-today-explosions-tear-brent-industries-facility-2-unaccounted-authorities-say/19698223/; https://www.13abc.com/2026/09/01/us-epa-releases-list-chemicals-located-brent-industries-during-time-explosion/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 2394
+---RESPONSE---
+
+Searched the web
+
+The most recent major one is the August 18, 2026 explosion at Brent Industries in Toledo, Ohio.
+
+What happened: Two explosions at the industrial recycling business early that Tuesday sparked a large fire and injured several others. The 911 calls began just before 5 a.m., and the blast happened during an employee shift change. Chemical tanks ruptured and toppled, and the facility’s roof partially collapsed, according to Fire Chief Allison Armstrong. 
+2 workers unaccounted for after explosions tear through Ohio industrial building
+ +3
+
+
+Casualties: Mayor Wade Kapszukiewicz confirmed that two Brent Industries employees who worked in the building were killed. One victim’s daughter told WTVG that her mother, Mary Allen, died in the explosion. 
+goodmorningamerica
+
+goodmorningamerica
+
+
+Chemicals involved: The U.S. EPA said the company’s hazardous chemical inventory listed Stoddard solvent and sulfuric acid, with the acid contained in forklift and scissor lift batteries. Brent Industries hired a contractor to do daily air monitoring at the site. 
+cleveland19
+
+cleveland19
+
+
+Investigation: As of early September, a Toledo Fire and Rescue spokesperson said the cause had not been identified; OSHA and the fire department are both investigating. OSHA has six months to complete its investigation and said it won’t release more information until then — which would put findings around February 2027. I didn’t find any newer public announcement of a cause. 
+cleveland19
+
+lanacion
+
+
+Background: The company, founded in Alabama in 1977, does textile reconditioning and industrial recycling. After a fatal 2015 explosion at its Alabama plant, OSHA found that mineral spirit vapor had ignited in an industrial washing machine, and fire officials say tanks of mineral spirits were also at the Toledo plant. OSHA also cited the Toledo plant for two serious violations in 2004. 
+Explosions and fire tear through Ohio industrial building. 2 workers unaccounted for
+ +2
+
+
+If you meant a different Toledo incident (e.g., Toledo, Spain), let me know.
+
+Sources:
+
+ABC News – Explosions tear through Ohio industrial facility
+Good Morning America – 2 people killed in Ohio building explosion
+13abc – U.S. EPA releases list of chemicals at Brent Industries
+La Nación (AP) – Explosions and fire tear through Ohio industrial building
+News 3 LV – 2 workers unaccounted for
+
+
+
+
+
+---END---

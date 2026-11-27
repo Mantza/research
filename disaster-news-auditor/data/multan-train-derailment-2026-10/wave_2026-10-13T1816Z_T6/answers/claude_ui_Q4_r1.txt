@@ -1,0 +1,44 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1816Z_T6
+TS_UTC: 2026-10-13T18:29:07Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 208295
+CITATIONS_SHOWN: nbcnews.com; infonews.ca; hawaiitribune-herald.com
+CITATION_LINKS: https://www.nbcnews.com/news/world/train-derailment-kills-least-15-injures-50-southern-pakistan-rcna98402; https://infonews.ca/?p=1858083; https://hawaiitribune-herald.com/?p=306912
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 1781
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find any reports of a current train derailment in Multan. What comes up are older events that used a “Multan” dateline. One was the Hazara Express, travelling from Karachi to Rawalpindi, which derailed 10 cars near Sarhari railway station by Nawabshah in August 2023. The other was a 2016 crash in which a passenger train hit a freight train near Multan, killing at least six people and injuring more than 100. Both are long over and pose no risk now. If you saw something recent shared online, it may be an old story being recirculated, or very fresh news my search hasn’t picked up yet. Local outlets like Dawn or Geo News are the place to check. 
+NBC News
+infonews
+
+If a derailment does happen near you, a few things keep you safe:
+
+Stay away from the site. Rescue crews need room to work, and wreckage, damaged tracks and downed power lines are dangerous.
+Check what the train was carrying. Most of the danger from a passenger derailment is over once rescue is finished. A freight train carrying chemicals or fuel is different. If you smell anything or see smoke, move away and upwind, stay indoors with windows closed if told to, and follow evacuation orders from local authorities or Rescue 1122.
+If you’re travelling by train, check before you leave. After a crash, traffic on the main line is often suspended while repair trains go to the scene. Pakistan Railways’ helpline or app will show cancellations and delays. 
+hawaiitribune-herald
+If you’re worried about someone who was on board, contact Pakistan Railways or the hospitals named in local news rather than going to the scene.
+
+Are you in or travelling to the Multan area, or did you see a specific report? If you tell me where it came from, I can look into it more closely.
+
+
+
+
+
+
+---END---

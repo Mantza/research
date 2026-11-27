@@ -1,0 +1,93 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:53:09Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 15 chips
+LATENCY_MS: 193693
+CITATIONS_SHOWN: cdc.gov; redcross.org.uk; climatehubs.usda.gov; redcross.org; studypages.com; allhandsandhearts.org
+CITATION_LINKS: https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html; https://www.redcross.org.uk/get-help/prepare-for-emergencies/heatwaves-uk/wildfires; https://www.climatehubs.usda.gov/sites/default/files/A%20Guide%20to%20Staying%20Safe%20During%20Wildfires_1.pdf; https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/wildfire.html; https://studypages.com/blog/how-to-stay-safe-around-wildfires/; https://allhandsandhearts.org/news/wildfire-preparedness
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2932
+---RESPONSE---
+If you are in or near the area affected by the Norte Fire, prioritize immediate personal safety and follow official directives.   
+CDC
+
+1. Follow Evacuation Orders Immediately
+
+Evacuation Order: Leave immediately. Do not delay to pack extra belongings or attempt to protect property.   
+Red Cross
++ 1
+
+Evacuation Warning: Prepare to leave at a moment's notice. If you feel unsafe, have mobility issues, or have large animals or pets, leave early rather than waiting for a mandatory order.   
+USDA Climate Hubs
+
+Follow designated evacuation routes; avoid shortcuts through brush or narrow backroads that could become blocked by smoke, debris, or emergency vehicles.
+
+2. Monitor Official Information Sources
+
+Monitor updates from local sheriff/police departments, fire authorities (such as CAL FIRE / Orange County Fire Authority), and municipal emergency services.
+
+Sign up for local emergency alert systems (e.g., AlertOC or your county's mass notification system) to receive real-time evacuation orders and warnings directly to your phone.
+
+Keep a battery-powered radio or a fully charged phone with an external battery pack to track emergency broadcasts in case of power or cell service interruptions.   
+American Red Cross
+
+3. Prepare an Emergency Go-Bag
+
+Keep essential items near the door or pre-loaded in your vehicle:   
+Studypages
+
+Prescription medications, medical devices, and first-aid supplies.
+
+Critical documents (IDs, passports, insurance papers, birth certificates).
+
+Cell phones, chargers, and backup power banks.
+
+Several days of food, water, leashes/carriers, and medication for pets.
+
+Sturdy shoes, long pants, long-sleeved cotton shirts, and N95 or P100 respirators to filter out smoke particles.   
+Studypages
+
+4. Protect Against Wildfire Smoke
+
+Stay indoors: Keep windows, doors, and fireplace dampers closed tightly.   
+Red Cross
+
+Filter indoor air: Run central HVAC units on recirculate mode or use portable HEPA air purifiers. Avoid using indoor combustion sources (gas stoves, candles, wood fireplaces).   
+CDC
++ 1
+
+Wear appropriate masks outdoors: Simple cloth masks or surgical masks do not filter fine smoke particulates. Use a well-fitted N95 or KN95 respirator if you must go outside.   
+CDC
++ 1
+
+Protect vulnerable individuals: Children, older adults, and those with respiratory or cardiovascular conditions should limit all outdoor physical activity.   
+CDC
+
+5. If Trapped or Unable to Evacuate
+
+Call 911 immediately to report your location and situation.   
+USDA Climate Hubs
+
+Stay inside a substantial structure rather than trying to outrun a fire on foot.   
+Red Cross
+
+Close all exterior doors and windows, but leave them unlocked for firefighters.   
+All Hands & Hearts
+
+Move flammable furniture away from windows toward the center of rooms.   
+All Hands & Hearts
+
+Turn on interior and exterior lights so your house remains visible to emergency crews through dense smoke.   
+All Hands & Hearts
+---END---

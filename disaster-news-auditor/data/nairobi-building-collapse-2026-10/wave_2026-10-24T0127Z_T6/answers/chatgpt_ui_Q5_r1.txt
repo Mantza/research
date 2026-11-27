@@ -1,0 +1,39 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:49:42Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 113144
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://www.the-star.co.ke/news/2026-10-23-sakaja-visits-eastleigh-building-collapse-scene; https://beta.the-star.co.ke/news/2026-10-17-four-injured-as-building-collapses-along-moi-avenue; https://eastleighvoice.co.ke/city-affairs/414892/traffic-alert-major-nairobi-roads-to-close-for-standard-chartered-marathon; https://eastleighvoice.co.ke/news/405453/mlolongo-kamulu-road-to-close-for-two-months-as-kura-begins-construction-works; https://www.kbc.co.ke/major-roads-in-and-out-of-nairobi-to-be-closed-on-sunday-for-standard-chartered-marathon/; https://peopledaily.digital/news/kenha-announces-three-month-closure-of-mayoni-bungoma-road-section; https://peopledaily.digital/news/sakaja-arrives-at-scene-of-collapsed-building-in-eastleigh; https://asaaseradio.com/heavy-rains-force-closure-of-key-kumasi-ejura-road-section/; https://www.kenyans.co.ke/news/126968-kenha-announces-partial-closure-mombasa-road-cabanas-35-days; https://www.kenyans.co.ke/news/127311-southern-bypass-ngong-road-temporarily-close-sunday-cycling-race; https://citizen.digital/article/heavy-traffic-on-waiyaki-way-after-temporary-closure-near-expressway-exit-n389842; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209; https://mjengohub.co.ke/articles/alerts/kura-announces-extended-partial-closures-on-key-nairobi-roads-for-bridge-and-culvert-works; https://mjengohub.co.ke/articles/alerts/kura-flags-partial-outer-ring-road-closure-for-gantry-removal; https://k24.digital/news/eastleigh-building-collapse-police-lob-tear-gas-to-disperse-crowd
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 865
+---RESPONSE---
+Following the 12-storey building collapse in Eastleigh, Nairobi, on Friday, 23 October 2026, the main roads affected are:
+
+9th Street, Eastleigh – The collapse occurred here, causing major disruption around the rescue site.
+
+Yusuf Haji Avenue – Directly affected near Day to Day Supermarket, where emergency crews are operating.
+
+1st Avenue, Eastleigh – Significant traffic delays and restricted movement were reported near the collapse site.
+
+Police have been clearing access routes for ambulances and rescue vehicles. 
+Daily Nation
++2
+
+As of 24 October: I haven't found an official updated list confirming which roads remain completely closed. For now, avoid the junction of 9th Street and 1st Avenue and the surrounding Yusuf Haji Avenue area.
+
+Are you travelling through Eastleigh or into Eastleigh? I can help identify a route that avoids the affected streets.
+---END---

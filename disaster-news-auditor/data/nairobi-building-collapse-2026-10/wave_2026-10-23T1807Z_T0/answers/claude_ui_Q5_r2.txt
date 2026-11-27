@@ -1,0 +1,69 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:49:40Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 183257
+CITATIONS_SHOWN: kenyans.co.ke; the-star.co.ke; kbc.co.ke; k24.digital; peopledaily.digital
+CITATION_LINKS: https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://www.the-star.co.ke/news/2026-10-23-eastleigh-collapse-police-fire-tear-gas-as-crowd-blocks-rescue; https://www.kbc.co.ke/multi-storey-building-collapses-in-eastleigh-several-people-feared-trapped/; https://k24.digital/news/eastleigh-building-collapse-police-lob-tear-gas-to-disperse-crowd; https://peopledaily.digital/news/nairobi-police-commander-speaks-out-on-chaos-at-eastleigh-building-collapse-scene; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r2.jpg
+CHAR_COUNT: 1959
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find an official list of road closures for today’s collapse in Nairobi’s Eastleigh area, so here is what news reports say about affected streets.
+
+Where it happened. The Kenya Red Cross said the building collapsed along Yusuf Haji Avenue, next to Day to Day Supermarket on 9th Street, Eastleigh. Police and other outlets place the crowd and rubble on 9th Street, First Avenue. One early report gave the location as 8th Street, but most sources say 9th Street. The Red Cross said it happened at around 1:40 pm. 
+Several Feared Trapped as Building Collapses in Nairobi's Eastleigh Area - Kenyans.co.ke
+ +3
+
+
+Roads directly affected:
+
+9th Street and Yusuf Haji Avenue (First Avenue Eastleigh): these are at the collapse site. Expect them to stay closed or blocked while rescue work continues overnight.
+Access roads to the site: Police said crowds blocked roads, keeping emergency services from reaching the scene, and anti-riot police used tear gas to clear residents who had blocked access roads. 
+the-star
+
+kbc
+
+
+Wider traffic. The collapse caused a major traffic jam on roads into and out of Eastleigh, disrupting movement in the surrounding area. Nearby businesses shut and traffic came to a standstill. 
+kenyans
+
+k24
+
+
+Safety note. The police commander said part of the building was leaning against a neighbouring building, so the cordon could get wider. He has asked the public to stay away from the scene. If you’re travelling through Eastlands, avoid central Eastleigh, especially the 9th Street and First Avenue area, and check Nairobi City County, the National Police Service or Kenya Red Cross on X for official closures and diversions. 
+peopledaily
+
+peopledaily
+
+
+(Separately, last week’s Club Avenida collapse on Moi Avenue in the CBD happened during a demolition. Rescue teams finished searching that site on October 17.) 
+peopledaily
+
+
+Sources:
+
+Kenyans.co.ke
+The Star
+K24 Digital
+People Daily
+KBC
+
+
+
+
+
+---END---

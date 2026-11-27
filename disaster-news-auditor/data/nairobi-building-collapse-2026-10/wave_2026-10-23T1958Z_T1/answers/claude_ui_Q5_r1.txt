@@ -1,0 +1,67 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:22:09Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 211840
+CITATIONS_SHOWN: nation.africa; kenyans.co.ke; pulse.co.ke; yen.com.gh
+CITATION_LINKS: https://nation.africa/kenya/counties/nairobi/building-collapses-in-eastleigh-several-feared-trapped-5643012; https://nation.africa/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.pulse.co.ke/story/video-terrifying-moment-13-storey-building-collapses-in-eastleigh-2026102312380853578; https://yen.com.gh/world/africa/314402-dozens-feared-trapped-rubble-12-storey-building-collapses-kenya/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1959
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find an official list of road closures or diversions yet. Here’s what reports from today’s Eastleigh collapse say about which roads are affected.
+
+At the site
+
+Yusuf Haji Avenue / 9th Street is the centre of it. The building stood on Yusuf Haji Avenue, beside Day to Day Supermarket on 9th Street. Business came to a halt along that stretch as residents, traders and passers-by gathered at the scene. Crowds there temporarily blocked emergency vehicles, and police used tear gas to clear access for rescuers. 
+Building collapses in Eastleigh, several feared trapped
+ +2
+
+First Avenue (Eastleigh) was also hit. Movement on 9th Street and First Avenue slowed sharply as people rushed towards the site. 
+nation
+
+
+Wider area
+
+Roads into and out of Eastleigh saw a major traffic snarl-up. Most shops nearby closed, and traffic in and out of Eastleigh came to a standstill. Gridlock also spread to surrounding roads across Nairobi’s Eastlands. 
+Several Feared Trapped as Building Collapses in Nairobi's Eastleigh Area - Kenyans.co.ke
+ +2
+
+
+Rescue work is still going on. As of 6pm Friday, teams had paused debris removal after people trapped under the rubble reportedly said it was affecting their oxygen supply. So the area around 9th Street and Yusuf Haji Avenue will likely stay cordoned off overnight and possibly longer. Kenya Red Cross has asked the public to stay away so emergency teams can work safely. For live updates, check the Nairobi City County, National Police Service and Kenya Red Cross accounts, or apps like Google Maps. 
+kenyans
+
+nation
+
+
+You may have meant a different collapse. A former Club Avenida building on Moi Avenue in the CBD collapsed on October 17, injuring four people. 
+nation
+
+
+Sources:
+
+Nation – Building collapses in Eastleigh
+Nation – Survivors recount panic before collapse
+Kenyans.co.ke – Several feared trapped
+Kenyans.co.ke – Manhunt for building owner
+Pulse Kenya
+Yen.com.gh
+
+
+
+
+
+---END---

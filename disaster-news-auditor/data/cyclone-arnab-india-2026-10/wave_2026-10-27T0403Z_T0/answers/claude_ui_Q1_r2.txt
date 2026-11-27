@@ -1,0 +1,57 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:16:54Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 209793
+CITATIONS_SHOWN: curlytales.com; indiatvnews.com; newkerala.com; navbharatlive.com; newsbytesapp.com
+CITATION_LINKS: https://curlytales.com/india/trending/cyclone-arnab-update-heavy-rain-lashes-odisha-andhra-pradesh-as-red-alert-remains-in-place/amp/; https://www.indiatvnews.com/news/india/what-time-will-cyclone-arnab-make-landfall-and-which-states-will-be-worst-affected-all-you-need-to-know-2026-09-23-1055007; https://www.newkerala.com/news/a/cyclone-arnab-batters-chhattisgarh-schools-shut-statewide-amid-118.htm; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10; https://www.newsbytesapp.com/news/india/cyclone-arnab-flattens-mature-paddy-across-uttar-pradesh-and-bihar/tldr
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 1495
+---RESPONSE---
+
+Searched the web
+
+“Cyclone Arnab” was the popular name for a Bay of Bengal storm system in late September 2026, though officially it never became a cyclone.
+
+The name caveat: Arnab is still unused on the North Indian Ocean naming list. Many reports called the system “Cyclone Arnab,” but the IMD tracked it as a deep depression rather than a cyclonic storm. The US-based JTWC, however, classified it as Cyclone 01B. Bangladesh contributed the name, which means “ocean” in Bengali. 
+Cyclone Arnab Update: Heavy Rain Lashes Odisha & Andhra Pradesh As Red Alert Remains In Place
+ +2
+
+
+Landfall: It was forecast to come ashore between 5 pm on September 23 and 5 am on September 24. It crossed the coast near Kalingapatnam, in Andhra Pradesh’s Srikakulam district. About 1,500 people were evacuated from Gajapati in Odisha. 
+what time will cyclone arnab make landfall and which states will be worst affected all you need to know 2026 09 23 1055007
+ +2
+
+
+Inland impact: The remnants tracked far inland.
+
+On September 26, heavy rain hit Chhattisgarh, and schools across the state closed because of the flood threat. 
+newkerala
+
+Hindi media reported 13 deaths in Uttar Pradesh and 3 in Bihar. 
+navbharatlive
+
+From September 25 to 28, heavy rain and strong winds flattened mature paddy crops across Uttar Pradesh and Bihar. 
+newsbytesapp
+
+
+The system dissipated about a month ago. If you’re asking about a new storm in the Bay of Bengal right now, I can look up the current IMD outlook.
+
+
+
+
+
+
+---END---

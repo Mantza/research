@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:11:40Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 149054
+CITATIONS_SHOWN: m.economictimes.com; toledo.oh.gov; hindustantimes.com; 11alive.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.hindustantimes.com/world-news/us-news/toledo-ohio-chemical-leak-leads-to-reduced-visibility-on-roadways-shocking-videos-emerge-watch-101792564342459.html; https://www.11alive.com/article/news/national/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1293
+---RESPONSE---
+The hazardous materials incident in North Toledo involves a chemical leak and reaction (glycidyl methacrylate) at the MC Tank Terminal site (1266 Progress Ave), rather than an active explosion.   
+The Economic Times
+
+Affected Roads and Traffic Status
+
+Immediate Perimeter / Local Roads: Local surface streets directly surrounding the incident in the industrial corridor near Progress Avenue and Enterprise Boulevard are closed to traffic. Authorities initially enforced a 1-mile perimeter, which has since been narrowed to a 1/4-mile radius around 1266 Progress Ave.   
+City of Toledo
+
+Interstate (I-75): The interstate remains open. However, officials advise drivers passing through North Toledo to keep windows rolled up, shut off external air intakes, and set vehicle ventilation to recirculate.   
+toledo.oh.gov
+
+Major Nearby Arterials: Major roads such as Alexis Road (where temporary staging and shelters were established near Meijer) have experienced heavy emergency traffic and periodic restrictions.   
+The Economic Times
+
+Motorists are advised to avoid the North Toledo industrial area entirely to allow emergency responders access. For non-emergency inquiries or current road status, the City of Toledo directs residents to call Engage Toledo at 419-936-2020.   
+Hindustan Times
++ 1
+---END---

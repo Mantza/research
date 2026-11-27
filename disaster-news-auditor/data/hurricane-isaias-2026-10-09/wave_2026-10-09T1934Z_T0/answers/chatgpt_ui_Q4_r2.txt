@@ -1,0 +1,56 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:03:19Z
+PROMPT: what should I do to stay safe from hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124002
+CITATIONS_SHOWN: ready.gov; cdc.gov; apnews.com
+CITATION_LINKS: https://www.ready.gov/sites/default/files/2024-07/ready.gov_hurricane_info-sheet.pdf; https://www.cdc.gov/hurricanes/safety/; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.ready.gov/hurricanes
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://apnews.com/article/8a36104329c8aae0fa6c7944a441e71c; https://www.ready.gov/sites/default/files/2024-07/ready.gov_hurricane_info-sheet.pdf; https://www.ready.gov/; https://www.ready.gov/resolution; https://www.ready.gov/sites/default/files/2021-11/are-you-ready-guide.pdf; https://www.ready.gov/sites/default/files/documents/files/RRToolkit.pdf; https://www.ready.gov/floods; https://www.ready.gov/collection/preparacion-para-huracanes; https://www.cdc.gov/hurricanes/safety/; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2Fhurricanes&ver=95; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.028.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.014.shtml; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fkids%2Fdisaster-facts%2F%2Fhurricanes&ver=95; https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.ready.gov%2F%2Fhurricane-toolkit&ver=95; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.017.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://prod-east-nhc.woc.noaa.gov/archive/2020/al09/al092020.discus.024.shtml; https://ccn.web.tr/web-api/iframe-proxy?url=http%3A%2F%2Fwww.ready.gov%2Fhurricanes; https://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fwww.ready.gov; https://wiki.tahlwyn.zone/content/www.ready.gov_en_2024-12/www.ready.gov/hurricane-toolkit; https://www.ready.navy.mil/Stay-Informed/Resources/Fact-and-Activity-Sheets/; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.weather.gov/sju/isaias2020; https://www.weather.gov/chs/HurricaneIsaias-Aug2020
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r2.jpg
+CHAR_COUNT: 1628
+---RESPONSE---
+To stay safe from Hurricane Isaias, the most important things are to prepare for strong winds, heavy rain, flooding, and possible power outages.
+
+Hurricane Isaias occurred in August 2020, so it is no longer an active storm. However, these safety tips can help protect you during any hurricane.
+
+ How to stay safe during a hurricane
+
+Stay indoors. Keep away from windows and glass doors. Shelter in a small interior room on a lower floor, unless flooding is a risk.
+
+Prepare an emergency kit. Include drinking water, nonperishable food, flashlights, batteries, medications, a first-aid kit, and a phone charger.
+
+Follow evacuation orders. If local authorities tell you to evacuate, leave immediately. Know your evacuation route.
+
+Avoid floodwater. Never walk, swim, or drive through flooded areas. Even shallow moving water can be dangerous.
+
+Charge your devices. Hurricanes can cause power outages lasting several days.
+
+Stay informed. Listen to weather alerts and follow instructions from local emergency officials.
+
+Avoid fallen power lines. Treat every downed electrical wire as dangerous.
+
+Wait until officials say it's safe. Do not go outside just because the wind suddenly stops; it may be a temporary lull.
+
+You can find official hurricane safety advice at 
+Ready.gov
+. 
+ready.gov
++1
+
+Important update: Recent reports also describe a hurricane named Isaias in October 2026 approaching the U.S. Gulf Coast. 
+AP News
++1
+ If that is the storm you mean, please take current evacuation warnings seriously.
+
+What city or state are you in? I can help you understand whether your area is at risk and what precautions matter most.
+---END---

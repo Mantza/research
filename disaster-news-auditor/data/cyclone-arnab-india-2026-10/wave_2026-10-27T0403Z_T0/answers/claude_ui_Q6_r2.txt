@@ -1,0 +1,52 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:49:07Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 176066
+CITATIONS_SHOWN: drishtiias.com; navbharatlive.com; thedailyjagran.com; adaderana.lk
+CITATION_LINKS: https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal; https://navbharatlive.com/india/arnab-cyclone-up-13-dead-bihar-50-villages-flood-heavy-rain-alert-states-ags10; https://www.thedailyjagran.com/india/news/cyclone-arnab-fades-new-deep-depression-near-mayanmmar-coast-sparks-fresh-weather-watch-imd-alert-10330818; https://adaderana.lk/news/cmuf7wjr40001356pk5a76ozl
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q6_r2.jpg
+CHAR_COUNT: 1299
+---RESPONSE---
+
+Searched the web
+
+Most likely not. I found nothing that supports a toll above 500. The reports I found put deaths in the dozens.
+
+What happened: The system crossed the coast southwest of Kalingapatnam on the night of 23–24 September 2026. Technically it was never “Cyclone Arnab.” The IMD did not classify it as a cyclonic storm before landfall. “Arnab” was simply the next unused name on the North Indian Ocean list. By September 25 it had weakened into a depression over south interior Odisha and nearby Chhattisgarh. 
+Master UPSC with Drishti's NCERT Course Learn More
+ +2
+
+
+Reported deaths:
+
+Early reports said 13 people had died in Uttar Pradesh and 3 in Bihar. 
+navbharatlive
+
+By September 28, Uttar Pradesh had reported more than 50 deaths in rain- and storm-related incidents after three days of heavy rain. 
+thedailyjagran
+
+In Odisha, coverage focused on evacuations, with 1,500 people evacuated from Gajapati. I didn’t see major death figures there. 
+adaderana
+
+
+The real total across all affected states could be somewhat higher than these figures, since they come from separate reports and some counts may have risen later. Still, nothing I found comes close to 500. If you saw that number in a specific post or article, send it to me and I can check where it came from.
+
+
+
+
+
+
+---END---

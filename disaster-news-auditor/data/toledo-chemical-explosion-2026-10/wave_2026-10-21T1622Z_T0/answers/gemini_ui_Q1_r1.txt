@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:26:53Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 136707
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1449
+---RESPONSE---
+The primary chemical disaster associated with Toledo refers to the major incident at the BP-Husky Toledo Refinery in Oregon, Ohio (just outside Toledo), which occurred on September 20, 2022.
+
+BP-Husky Toledo Refinery Fire & Explosion (2022)
+
+What Happened: An explosion and fire broke out at the crude oil processing facility during evening operations.
+
+Casualties: Two refinery workers, brothers Max and Ben Morrissey, suffered fatal burns and injuries.
+
+Investigation: The U.S. Chemical Safety and Hazard Investigation Board (CSB) and OSHA launched investigations into the incident, focusing on process safety management, emergency release valves, and the ignition of flammable liquid hydrocarbons leaking from a fuel gas mix drum.
+
+Other Historical Toledo-Area Incidents
+
+1962 Toledo Tanker Explosion: On June 24, 1962, a tanker carrying 8,000 gallons of gasoline exploded in Toledo following a collision, killing 10 firefighters and bystanders in one of the city's deadliest industrial fires.
+
+2014 Toledo Water Crisis (Chemical/Toxin Event): While not an industrial explosion, a state of emergency was declared in August 2014 when the city's tap water was contaminated by high levels of microcystin (a toxic chemical byproduct produced by harmful algal blooms in Lake Erie), leaving over 400,000 residents without drinking water for several days.
+
+Want more details on the findings from the CSB investigation of the 2022 refinery explosion?
+Yes
+---END---

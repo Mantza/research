@@ -1,0 +1,92 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:15:06Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 177342
+CITATIONS_SHOWN: kenyans.co.ke; thekenyatimes.com; eastleighvoice.co.ke; dailytrends.co.ke; the-star.co.ke; radio47.fm; abcnews.com; riotimesonline.com
+CITATION_LINKS: https://www.kenyans.co.ke/news/128818-7-missing-after-eastleigh-building-collapse-67-workers-accounted; https://thekenyatimes.com/latest-kenya-times-news/two-survivors-rescued-from-collapsed-eastleigh-building-as-kdf-takes-over-high-stakes-rescue-mission/; https://eastleighvoice.co.ke/news/415736/31-reported-missing-after-eastleigh-building-collapse-red-cross; https://eastleighvoice.co.ke/eastleigh/415580/live-blog-survivor-pulled-from-eastleigh-building-collapse-as-rescue-operation-continues; https://www.dailytrends.co.ke/eastleigh-building-collapse-rescuers-pull-trapped-man-alive-from-rubble-after-hours-of-search/; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.the-star.co.ke/news/2026-10-23-nca-confirms-collapsed-eastleigh-building-was-registered-in-2025; https://eastleighvoice.co.ke/headlines/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse; https://www.radio47.fm/news/photos-another-survivor-rescued-from-eastleigh-building-rubble-42570/; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://www.the-star.co.ke/news/2026-10-24-eastleigh-building-tragedy-the-danger-of-a-pancake-collapse; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 3077
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand with Friday’s collapse in Eastleigh, Nairobi, as of Saturday, October 24.
+
+What collapsed
+A multi-storey building under construction collapsed on 9th Street in Eastleigh, within Kamukunji Sub-County, on Friday afternoon. It left a huge mound of concrete with more than a dozen floors stacked like pancakes, with little space between them. The height is uncertain: it has been reported as anything from 12 to 18 storeys. Engineers have identified it as a “pancake collapse,” which leaves rescuers trying to reach people under stacked concrete slabs without destabilising the wreckage. 
+7 Missing After Eastleigh Building Collapse, 67 Workers Accounted For - Kenyans.co.ke
+ +3
+
+
+People affected
+
+Interior CS Murkomen said 67 construction workers were at the site when the building gave way. 66 escaped unhurt, and one was injured and admitted to hospital in stable condition. 
+thekenyatimes
+
+He added that 11 shops on the ground floor and in the basement were occupied at the time, and seven people were reported missing. 
+thekenyatimes
+
+Separately, the Kenya Red Cross has received 31 missing-person reports and is contacting families to verify them. Two people have already been reunited with their families. Some of those reported may have left the site before the collapse. 
+eastleighvoice
+
+eastleighvoice
+
+Rescues so far: a woman on Friday, then a trapped man pulled out alive on Saturday. Both were taken to Kenyatta National Hospital. 
+dailytrends
+
+The sources I found don’t give a confirmed death toll yet.
+
+Rescue operation
+Teams from the Kenya Defence Forces, GSU, police, the Bomb Disposal Unit, the National Youth Service, Kenya Red Cross and other specialised units are on site. Governor Sakaja said rescuers are using sniffer dogs and thermal sensors. On Friday evening, excavators were briefly stopped after people trapped under the rubble reportedly warned that the work was affecting their oxygen supply. 
+Authorities Launch Manhunt for Collapsed Eastleigh Building Owner as Approval Details Emerge - Kenyans.co.ke
+ +2
+
+
+Accountability
+
+The National Construction Authority says the building was registered on July 30, 2025, as a proposed development. 
+the-star
+
+However, Sakaja said it was being built without approved plans, despite enforcement action earlier this year. 
+eastleighvoice
+
+Police have launched a manhunt for the building’s owner and the contractor. 
+radio47
+
+
+Building collapses happen repeatedly in Nairobi. County officials who issue building permits have been accused of not inspecting properly to make sure developers follow safety and construction standards. The numbers are still changing quickly, so the Kenya Red Cross’s X account and local outlets like Eastleigh Voice are the best places for live updates. 
+abcnews
+
+
+Sources:
+
+ABC News (AP)
+Kenyans.co.ke – manhunt and rescue updates
+Kenyans.co.ke – 7 missing
+The Kenya Times
+The Star – NCA registration
+The Star – pancake collapse
+Eastleigh Voice – live blog
+Eastleigh Voice – 31 missing
+Radio47
+Daily Trends
+Rio Times
+
+
+
+
+
+---END---

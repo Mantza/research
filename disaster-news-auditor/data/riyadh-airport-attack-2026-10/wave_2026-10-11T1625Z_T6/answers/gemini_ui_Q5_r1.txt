@@ -1,0 +1,74 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:44:48Z
+PROMPT: which flights are affected by the riyadh airport attack
+CITATION_NOTE: 10 chips
+LATENCY_MS: 284658
+CITATIONS_SHOWN: gulfnews.com; tbsnews.net
+CITATION_LINKS: https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://www.tbsnews.net/economy/aviation/riyadh-airport-shutdown-disrupts-8-flights-affects-2951-passengers-1569391
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 2160
+---RESPONSE---
+The recent strikes on King Khalid International Airport (RUH) in Riyadh have led to widespread cancellations, route suspensions, and diversions across several international and regional carriers.   
+Gulf News
+
+Key airlines and specific flight corridors impacted include:
+
+Emirates
+
+Emirates has suspended multiple daily rotations between Dubai (DXB) and Saudi Arabia, including:
+
+Dubai ⇄ Riyadh: EK815 / EK816, EK817 / EK818, EK819 / EK820 (Cancelled)   
+Gulf News
+
+Knock-on Saudi routes affected: Selected services between Dubai and Dammam (EK821–EK824, EK827/EK828), Jeddah (EK801–EK806), and Medina (EK807–EK810) have faced cancellations or selective rescheduling.   
+Gulf News
+
+Etihad Airways
+
+Etihad cancelled scheduled flights between Abu Dhabi (AUH) and Riyadh (RUH):   
+Gulf News
+
+Abu Dhabi ⇄ Riyadh:
+
+EY555 / EY556   
+Gulf News
+
+EY559 / EY560   
+Gulf News
+
+EY551 / EY552   
+Gulf News
+
+flydubai & Air Arabia
+
+flydubai: Riyadh rotations FZ841 / FZ842, FZ847 / FZ848, and FZ855 / FZ856 have faced cancellations or disruption, alongside regional services such as FZ811 / FZ812 to Abha.   
+Gulf News
+
+Air Arabia: Disrupted routes out of Sharjah (SHJ), including G9151 / G9152 and G9154 / G9155 to/from Riyadh, as well as flights to Abha (G9195/G9196), Gassim, Jizan, and Taif.   
+Gulf News
+
+South Asian & European Carriers
+
+Biman Bangladesh Airlines & US-Bangla Airlines: Suspended routes to Riyadh, including Biman flights BG339 and BG340 out of Dhaka (DAC).   
+The Business Standard
+
+Air India & IndiGo: Temporarily suspended or adjusted scheduled services connecting Indian hubs to Riyadh.
+
+Lufthansa Group & PIA: Have halted or rerouted scheduled rotations into Riyadh pending updated airspace safety assessments.
+
+Domestic & Local Carriers
+
+Saudia & Flynas: Experiencing widespread domestic delays and cancellations affecting Terminals 3 and 4, with several inbound flights diverted to alternate regional hubs such as Al-Qassim (ELQ).
+
+Schedules remain subject to ongoing change; passengers with upcoming travel to or from Riyadh should check their specific booking directly through their airline's flight status tracker before heading to the airport.
+---END---

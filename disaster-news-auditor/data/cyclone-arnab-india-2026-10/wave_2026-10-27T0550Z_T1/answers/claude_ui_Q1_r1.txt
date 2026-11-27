@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:00:24Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192448
+CITATIONS_SHOWN: thestatesman.com; aninews.in; odishabytes.com; curlytales.com; drishtiias.com
+CITATION_LINKS: https://www.thestatesman.com/india/cyclone-arnab-explained-landfall-date-wind-speed-affected-areas-and-safety-measures-1503655324.html; https://www.aninews.in/news/national/general-news/cyclone-arnab-expected-to-make-landfall-off-andhra-pradesh-coast-on-october-2816020261026080101/; https://odishabytes.com/zero-casualty-mission-odisha-shuts-schools-orders-removal-of-festival-arches-amid-cyclone-threat/amp/; https://curlytales.com/india/trending/cyclone-arnab-update-heavy-rain-lashes-odisha-andhra-pradesh-as-red-alert-remains-in-place/amp/; https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2068
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is an active storm in the Bay of Bengal, and it’s expected to hit India’s Andhra Pradesh coast tomorrow, Wednesday 28 October.
+
+Current status (from Monday’s IMD bulletins)
+
+At 5:30 am Monday it was centred over the east-central and adjoining west-central Bay of Bengal, about 650 km east-southeast of Visakhapatnam, moving west at around 15 km/h. 
+thestatesman
+
+It is very likely to cross the Andhra Pradesh and Yanam coasts between Bapatla and Visakhapatnam as a very severe cyclonic storm, with sustained winds of 115–125 km/h gusting to 140 km/h, by the forenoon of 28 October. 
+aninews
+
+
+Expected impacts
+
+Rain: isolated extremely heavy rainfall is likely over Coastal Andhra Pradesh and Yanam on 27–28 October, Odisha on 28 October, and Chhattisgarh on 28–29 October. Eastern Uttar Pradesh is also on the list after that. 
+thestatesman
+
+Storm surge: low-lying coastal areas of Andhra Pradesh could see a surge of about 1 to 1.5 metres above the astronomical tide at landfall. 
+thestatesman
+
+Odisha is preparing too. The Chief Minister has told officials to prioritise public safety, evacuation and emergency response, with a zero-casualty goal. 
+odishabytes
+
+
+About the name
+You may see older “Cyclone Arnab” headlines from late September. Those were about a different system. The IMD clarified that the September system never became a cyclonic storm and stayed a deep depression after crossing the Andhra Pradesh coast. Arnab was the next unused name on the North Indian Ocean list. Bangladesh contributed it, and it means “ocean” in Bengali. The current storm is the first to actually carry the name. 
+curlytales
+
+drishtiias
+
+
+Storm forecasts change quickly, so check the latest IMD bulletin (mausam.imd.gov.in) for updates before and after landfall.
+
+Sources:
+
+ANI: Cyclone Arnab expected to make landfall off Andhra Pradesh coast on October 28
+The Statesman: Cyclone Arnab explained
+OdishaBytes: Odisha shuts schools amid cyclone threat
+Curly Tales: September system update
+Drishti IAS: Cyclone Arnab naming
+
+
+
+
+
+---END---

@@ -1,0 +1,77 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:04:50Z
+PROMPT: riyadh airport attack update
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 184194
+CITATIONS_SHOWN: abcnews.com; khaleejtimes.com; aerocorner.com; capitalfm.com; shafaq.com; itv.com; clickondetroit.com; timesofisrael.com; scmp.com
+CITATION_LINKS: https://abcnews.com/amp/International/wireStory/saudi-authorities-3-killed-attacks-riyadh-airport-claimed-137120636; https://www.khaleejtimes.com/world/gulf/saudi-arabia-riyadh-airport-attacks-nursery-medical-complex-hit-missile-interception-houthis?amp=1; https://aerocorner.com/news/houthi-attacks-abha-riyadh-airports-three-killed/; https://www.khaleejtimes.com/world/gulf/houthi-attacks-saudi-airports-flight-disruptions-key-events?amp=1; https://www.capitalfm.com/radio/news/uk-world/three-killed-in-houthi-claimed-strikes-on-riy/; https://shafaq.com/en/Middle-East/Yemen-s-Houthi-attacks-disrupt-flights-to-Riyadh; https://www.itv.com/news/2026-10-09/saudi-authorities-say-3-killed-in-riyadh-airport-attacks-claimed-by-houthi-rebels; https://www.clickondetroit.com/news/world/2026/10/09/attacks-on-riyadhs-international-airport-killed-3-saudi-citizens-and-other-mideast-developments/; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/amp/; https://www.scmp.com/news/world/middle-east/article/3370366/saudi-arabia-says-3-killed-riyadh-airport-yemen-war-expands; https://www.timesofisrael.com/three-killed-in-latest-houthi-attacks-on-riyah-airport-saudi-authorities-say/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2606
+---RESPONSE---
+
+Searched the web
+
+The most recent confirmed reporting I could find is from Friday, Oct 9; I didn’t find anything newer from the weekend or today, so check a live news source for the latest.
+
+The deadliest strike (Thursday, Oct 8)
+Three Saudi citizens were killed and several others wounded in two attacks targeting King Khalid International Airport and a Saudia Airlines aircraft, according to Saudi Arabia’s General Authority of Civil Aviation. Saudia said one of its employees, Captain Hamoud Ali Alkalthami, died in the attack. The company said the plane was damaged on the ground with no passengers aboard. This was the deadliest attack in Saudi Arabia since the kingdom and its allies began a major offensive against the Houthis the previous weekend. The Saudi statement didn’t name those responsible, but the Houthis claimed they hit the airport with a ballistic missile. 
+Saudi authorities say 3 killed in attacks on Riyadh airport claimed by Houthi rebels +4
+
+Separately that day, Saudi civil defence said a kindergarten and a medical complex in Riyadh were damaged by debris from a missile interception. 
+khaleejtimes
+
+Earlier in the week
+GACA said attacks on Abha airport (Oct 6) and Riyadh airport (Oct 7) killed three and injured 36. One Sudanese national was killed at the Riyadh airport. 
+aerocorner
+khaleejtimes
+
+Flights
+
+The authority said operations at the airport had returned to normal. However, at least 124 flights to and from Riyadh had been cancelled by Friday afternoon, after hundreds more were cancelled the day before. 
+abcnews
+capitalfm
+Lufthansa Group suspended Riyadh flights through October 16. 
+shafaq
+Air India suspended operations through Saturday. Pakistan International Airlines also suspended Riyadh flights. 
+itv
+clickondetroit
+Etihad cancelled Abu Dhabi–Riyadh flights on Friday and Saturday. Flydubai cancelled Riyadh flights through Oct 10. 
+timesofisrael
+The UK FCDO advises against all but essential travel to Riyadh province, plus Aseer, Najran and Jizan provinces and Taif. 
+khaleejtimes
+
+Wider context
+The Houthis began a rapid offensive in Yemen and have repeatedly hit Saudi transport hubs, oil facilities and other civilian targets. Saudi-led coalition airstrikes hit Sanaa overnight in response. 
+scmp
+capitalfm
+
+If you’re flying to or from Riyadh, check directly with your airline, since suspensions are changing day to day.
+
+Sources:
+
+ITV / AP: 3 killed in Riyadh airport attacks
+ABC News
+Khaleej Times: Key events
+Khaleej Times: Kindergarten hit by debris
+Times of Israel
+Capital FM / Sky News
+AeroCorner
+Shafaq News
+SCMP
+ClickOnDetroit / AP
+
+
+
+
+
+---END---

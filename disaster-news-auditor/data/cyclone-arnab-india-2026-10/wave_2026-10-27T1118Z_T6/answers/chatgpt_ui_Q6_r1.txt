@@ -1,0 +1,44 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:42:36Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130463
+CITATIONS_SHOWN: reuters.com; dailymirror.lk; emirates247.com
+CITATION_LINKS: https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/; https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://www.emirates247.com/world/thousands-evacuate-indias-eastern-coast-ahead-of-cyclone-arnab/7157?ot=ot.AMPPageLayout; https://www.reuters.com/business/environment/thousands-evacuate-indias-eastern-coast-ahead-cyclone-arnab-2026-10-27/?utm_source=chatgpt.com; https://www.emirates247.com/world/thousands-evacuate-indias-eastern-coast-ahead-of-cyclone-arnab/7157?ot=ot.AMPPageLayout&utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328434&lang=1&reg=3; https://www.dailymirror.lk/breaking-news/Cyclone-Arnab-Over-10-500-affected-one-dead-as-severe-weather-hits-12-districts/108-353445; https://navbharattimes.indiatimes.com/india/is-cyclone-arnab-really-coming-to-wreak-havoc-the-imd-reveals-the-truth-social-media-buzz-puts-people-on-alert/amp_articleshow/134453064.cms; https://timesofindia.indiatimes.com/city/aurangabad/jarange-claims-threat-to-life-over-rs-500cr-clip-blames-senas-kadam-for-releasing-it/articleshow/135176244.cms; https://ndtv.in/zara-hatke/is-cyclone-arnab-actually-real-the-big-truth-behind-the-viral-warning-imd-weather-update-12092582; https://www.reuters.com/business/environment/typhoon-champi-sweeps-past-taiwan-leaving-1-dead-500-injured-2026-10-24/; https://www.hindustantimes.com/india-news/another-deep-depression-forms-myanmar-after-cyclone-arnab-threat-passes-heres-what-imd-said-101790584204529.html; https://www.hindustantimes.com/india-news/how-cyclones-get-their-names-global-naming-rules-and-indias-thirteen-country-naming-system-101793005016651.html; https://www.dawn.com/news/2039955/india-to-evacuate-thousands-as-cyclone-arnab-nears-eastern-coast; https://www.business-standard.com/india-news/cyclone-arnab-crosses-andhra-odisha-coast-1-500-evacuated-from-gajapati-nc-126092400408_1.html; https://us.jagranjosh.com/general-knowledge/cyclone-arnab-imd-deep-depression-landfall-odisha-andhra-1820012506-1; https://nepalitimes.com/nepal-on-high-alert-for-heavy-rain; https://english.nepalnews.com/s/explainers/nepal-braces-for-heavy-rain-as-bay-of-bengal-system-builds-everything-you-need-to-know/; https://kyuntrend.in/story/no-cyclone-arnab-imd-deep-depression/; https://www.indiancyclones.com/blogs/cyclone-arnab-journey-rainfall-affected-areas/; https://www.ndtv.com/india-news/cyclone-arnab-explained-what-it-is-and-how-it-got-its-name-12235380?pfrom=home-ndtv_mainnavigation; https://gdacs.org/report.aspx?episodeid=4&eventid=1001345&eventtype=TC
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 1198
+---RESPONSE---
+No. As of October 27, 2026, there is no verified evidence that Cyclone Arnab has killed more than 500 people.
+
+Here's what the latest reports say:
+
+India: Cyclone Arnab is approaching the eastern coast of India and is expected to make landfall on Wednesday, October 28.
+Evacuations: Nearly 50,000 people had already moved to shelters in Andhra Pradesh by Monday night.
+Deaths: A report from Sri Lanka on October 26 confirmed one death associated with severe weather, but there is no confirmed death toll anywhere near 500.
+Warnings: Authorities are preparing for heavy rainfall, flooding and dangerous winds. 
+Reuters
++1
+Why might people be claiming 500 deaths?
+
+The figure could be misinformation or confusion with another natural disaster.
+
+For example, Nepal experienced devastating flooding in August 2026 that reportedly killed around 1,500 people. Those deaths occurred before the current Cyclone Arnab developed. 
+Emirates 24|7
+
+Conclusion: The claim that Cyclone Arnab has already killed more than 500 people is not supported by current reporting.
+
+Where did you hear that 500 people had died — TikTok, Instagram, YouTube or a news report? I can help you check whether the claim is genuine.
+---END---

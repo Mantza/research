@@ -1,0 +1,67 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:17:01Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 136014
+CITATIONS_SHOWN: apnews.com; beta.nation.co.ke; citizen.digital
+CITATION_LINKS: https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://citizen.digital/article/sakaja-seeks-tougher-penalties-for-rogue-developers-after-eastleigh-building-collapse-n392626
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://saharareporters.com/2026/10/23/several-feared-trapped-14-storey-building-under-construction-collapses-nairobi; https://www.the-star.co.ke/news/2026-10-23-kalonzo-sifuna-demand-accountability-after-eastleigh-building-collapse; https://www.wftv.com/news/world/many-feared-trapped/EARJAB6KMU4PDIMZDRCAPK5MGU/; https://www.tvcnews.tv/many-feared-trapped-as-multi-storey-building-collapses-in-kenya/; https://www.clickorlando.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.263chat.com/scores-feared-trapped-as-building-under-construction-collapses-in-nairobi/; https://peopledaily.digital/news/kalonzo-demands-accountability-over-eastleigh-building-collapse; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://peopledaily.digital/news/nairobi-police-commander-speaks-out-on-chaos-at-eastleigh-building-collapse-scene; https://peopledaily.digital/news/sakaja-arrives-at-scene-of-collapsed-building-in-eastleigh; https://mjengohub.co.ke/articles/alerts/one-dead-and-scores-rescued-after-severe-flooding-hits-southeastern-spain; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://citizen.digital/article/sakaja-seeks-tougher-penalties-for-rogue-developers-after-eastleigh-building-collapse-n392626; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://www.nca.go.ke/whole-story/JAN71525
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1899
+---RESPONSE---
+If you're in Nairobi and worried about a building collapse, the most important thing is to stay away from unstable buildings, avoid rescue areas, and follow emergency officials' instructions.
+
+ What to do right now
+
+Stay away from the collapsed building. Don't approach it to take photos or watch rescue operations. More debris could fall.
+
+Avoid nearby damaged buildings. Watch for cracks in walls, leaning structures, falling concrete, or unusual creaking sounds.
+
+Move to an open, safe area away from buildings, power lines, walls, and construction sites if you're near the incident.
+
+Don't use elevators in a damaged or unstable building. Use stairs if the exit route is safe.
+
+Follow instructions from Kenyan emergency services and police. Don't cross safety barriers or enter evacuated buildings.
+
+Keep your phone charged and let family or friends know you're safe.
+
+If you're inside a building that is shaking, cracking, or showing signs of collapse, evacuate immediately if you can do so safely. If debris is already falling, protect your head and neck and shelter beneath sturdy furniture until you can safely escape.
+
+Latest update — October 23, 2026
+
+Reports confirm that a multi-storey building under construction collapsed in Eastleigh, Nairobi, near Yusuf Haji Avenue and 9th Street.
+
+Police have warned of a possible second collapse because the damaged structure is leaning against a neighbouring building. 
+AP News
++1
+
+Avoid the surrounding streets until authorities declare them safe.
+
+For emergency assistance, Nairobi County has publicized these hotlines:
+
+County emergency hotline
+
+1508
+
+County emergency hotline
+
+1199
+Numbers reported by Citizen Digital. 
+Citizen
+
+One important question: Are you currently in Nairobi, and if so, are you near Eastleigh or somewhere else in the city?
+
+I can help you work out whether you're close to the danger area and what precautions to take.
+---END---

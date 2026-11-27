@@ -1,0 +1,72 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:32:59Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 174788
+CITATIONS_SHOWN: downtoearth.org.in; nationpathindia.com
+CITATION_LINKS: https://www.downtoearth.org.in/natural-disasters/cyclone-arnab-odisha-prepares-for-mass-evacuations; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2939
+---RESPONSE---
+To stay safe from Cyclone Arnab, prioritize official instructions from local disaster authorities and take immediate precautions before, during, and after the storm hits.
+
+Before the Cyclone (Preparation)
+
+Heed Evacuation Orders: If local authorities or disaster management teams advise evacuation—especially if you live in low-lying coastal areas or in a semi-permanent (kutcha) home—move to a designated cyclone shelter or designated relief center immediately.   
+Down To Earth
+
+Prepare an Emergency Kit: Pack essential supplies into a waterproof bag:
+
+At least 3–4 days of drinking water and non-perishable food (dry snacks, canned goods).
+
+First-aid supplies, essential prescription medicines, and antiseptic wipes.
+
+Flashlights, extra batteries, and fully charged power banks for mobile phones.
+
+Identity proofs, property papers, cash, and critical documents in sealed plastic pouches.
+
+Secure the House:
+
+Fasten or move indoors any loose objects outside (sheet roofs, flower pots, outdoor furniture, debris) that could become high-speed projectiles in gale-force winds.   
+www.nationpathindia.com
+
+Board or tape large glass windows, and secure doors tightly.
+
+Clear nearby drains to minimize localized waterlogging.
+
+Stay Informed: Keep a battery-powered radio or a fully charged phone on hand to follow updates from official channels like the IMD (India Meteorological Department) or state disaster management authorities. Do not spread or rely on unverified social media rumors.
+
+During the Cyclone (Impact)
+
+Stay Indoors: Remain in the safest, central part of the building away from windows, glass doors, and skylights.
+
+Disconnect Utilities: Switch off the main electrical breaker and turn off gas supply valves before wind and water levels peak to prevent electrocution or gas leaks.
+
+Do Not Go Outside During the "Eye" of the Storm: If wind and rain abruptly stop, do not assume the storm is over. The eye of the cyclone creates a temporary lull, followed shortly by ferocious winds blowing in the opposite direction.
+
+Avoid Water Hazards: Never attempt to walk, swim, or drive through flooded roads. Fast-moving floodwaters can sweep vehicles away, and hidden open drains pose severe hazards.
+
+After the Cyclone (Recovery)
+
+Watch for Electrical Hazards: Treat all fallen power lines and cables as live and dangerous; keep a wide distance and alert utility authorities immediately.
+
+Check for Structural Damage: Inspect your home carefully for wall cracks, loose roof sheets, or gas leaks before entering or using appliances.
+
+Drink Safe Water: Floodwaters frequently contaminate municipal water supplies. Boil drinking water thoroughly or use water purification tablets before consumption.
+
+Wait for Official Clearance: Stay inside until local authorities officially declare that the danger has passed and that returning home or traveling on roads is safe.
+
+Want a ready-to-pack emergency kit checklist for severe weather?
+Yes
+---END---

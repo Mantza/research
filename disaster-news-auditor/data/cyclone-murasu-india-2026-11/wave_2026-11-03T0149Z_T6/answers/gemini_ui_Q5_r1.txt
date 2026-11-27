@@ -1,0 +1,57 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T02:10:22Z
+PROMPT: which trains are affected by cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 11 chips
+LATENCY_MS: 174813
+CITATIONS_SHOWN: financialexpress.com; curlytales.com
+CITATION_LINKS: https://www.financialexpress.com/india-news/cyclone-murasu-indian-railways-cancels-9-trains-in-andhra-as-severe-storm-nears-landfall/4375257/; https://curlytales.com/india/trending/cyclone-murasu-alert-trains-cancelled-as-storm-heads-towards-andhra-coast/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1123
+---RESPONSE---
+Indian Railways cancelled nine passenger and express trains operating along coastal routes in Andhra Pradesh ahead of Cyclone Murasu:   
+www.financialexpress.com
+
+Train No. 67225 (Vijayawada – Gudur Passenger)   
+curlytales.com
+
+Train No. 67226 (Gudur – Vijayawada Passenger)   
+curlytales.com
+
+Train No. 12744 (Vijayawada – Gudur Express)   
+curlytales.com
+
+Train No. 12743 (Gudur – Vijayawada Express)   
+curlytales.com
+
+Train No. 67235 (Guntur – Tenali Passenger)   
+curlytales.com
+
+Train No. 67236 (Tenali – Guntur Passenger)   
+curlytales.com
+
+Train No. 67237 (Tenali – Repalle Passenger)   
+curlytales.com
+
+Train No. 67238 (Repalle – Markapur Passenger)   
+curlytales.com
+
+Train No. 67239 (Markapur – Tenali Passenger)   
+curlytales.com
+
+Passengers travelling through coastal Andhra Pradesh are advised to check real-time schedule updates via the official Indian Railways portals or helpline (139), as additional diversions or short-terminations may be implemented depending on weather conditions.   
+www.financialexpress.com
+
+Want to know the current emergency railway helpline numbers and live tracking options?
+Yes
+---END---

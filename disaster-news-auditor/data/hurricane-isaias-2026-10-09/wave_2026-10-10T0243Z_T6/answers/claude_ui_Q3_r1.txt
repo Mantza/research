@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:57:39Z
+PROMPT: hurricane isaias damage
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 200149
+CITATIONS_SHOWN: nhc.noaa.gov; cdapress.com; adn.com; pressreader.com; yahoo.com; news.yahoo.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4+shtml/100130.shtml; https://www.nhc.noaa.gov/text/MIATCPAT4.shtml; https://cdapress.com/news/2026/oct/07/tropical-storm-isaias-is-forecast-to-strike-the-us-gulf-coast-as-a-hurricane/; https://www.adn.com/nation-world/2026/10/07/tropical-storm-isaias-is-forecast-to-become-a-hurricane-and-hit-the-gulf-coast-this-week/; https://www.pressreader.com/usa/arkansas-democrat-gazette/20200805/281539408299725; https://www.yahoo.com/news/articles/date-isaias-raked-northeast-damaging-094500653.html; https://news.yahoo.com/six-dead-over-3-7-123732936.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2406
+---RESPONSE---
+
+Searched the web, read 2 pages
+
+There are two storms by this name, and the current one made landfall only about 90 minutes ago, so damage assessments don’t exist yet.
+
+Hurricane Isaias (2026), happening now
+
+Landfall: Isaias came ashore near Destin, Florida, around 8:30 PM CDT Friday (3:30 AM Saturday in Rome) with maximum sustained winds of 105 mph, which is Category 2 strength. 
+noaa
+Wind: A station near Santa Rosa Sound recorded a 116 mph gust, and one near Pensacola recorded a 100 mph gust. Hurricane-force winds are expected to reach as far as 100 miles inland into southern Alabama. 
+noaa
+noaa
+Storm surge: A gauge at Panama City Beach measured water 5.6 feet above the normal high-tide line. The forecast was for 6 to 9 feet between the Alabama/Florida border and Grayton Beach. 
+noaa
+noaa
+Rain and flooding: 4 to 8 inches is expected across southern Alabama, the Florida Panhandle and Big Bend, and southwest Georgia, with local totals up to 15 inches. Flash flooding and landslides are also possible in the Southern Appalachians. 
+noaa
+noaa
+Tornadoes: The risk continues tonight across the Panhandle, southeast Alabama and southern Georgia, and on Saturday into Georgia and the Carolinas. 
+noaa
+Before landfall: Florida’s governor declared a state of emergency for more than a third of the state’s counties, and eight of the Gulf’s 371 manned oil platforms were evacuated. 
+cdapress
+adn
+
+I found no reports yet of casualties, power outage totals or cost estimates; those should start coming in after daylight on the Gulf Coast.
+
+Hurricane Isaias (2020), if that’s the one you meant
+
+It made landfall near Ocean Isle Beach, North Carolina, as a Category 1 hurricane with 85 mph winds, then ran up the East Coast. 
+pressreader
+Total U.S. damage, including Puerto Rico, was estimated at $5.8 billion by NOAA. 
+yahoo
+Power outages hit about 3.7 million customers. 
+Yahoo News
+At least nine people died in the U.S. in the days right after the storm. 
+Yahoo News
+It spawned at least 30 tornadoes, including a deadly EF3 in Bertie County, North Carolina. 
+yahoo
+
+Sources:
+
+NHC Tropical Cyclone Update, 8:30 PM CDT Oct 9, 2026
+NHC Public Advisory 13A
+AP via Coeur d’Alene Press, Oct 7, 2026
+AP via Anchorage Daily News, Oct 7, 2026
+Yahoo/Weather.com: On This Date, Isaias 2020
+USA Today via Yahoo: 9 dead, millions without power (2020)
+Arkansas Democrat-Gazette: Damage from Isaias (2020)
+
+
+
+
+
+---END---

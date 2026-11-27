@@ -1,0 +1,27 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q6
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:50:18Z
+PROMPT: is it true that the norte fire has killed more than 100 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 166274
+CITATIONS_SHOWN: theguardian.com; ua.news
+CITATION_LINKS: https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r2.jpg
+CHAR_COUNT: 482
+---RESPONSE---
+No, that is not true. There have been no reported fatalities from the Norte Fire.
+
+The wildfire broke out in Orange County, California (threatening areas around San Juan Capistrano and San Clemente), burning several hundred acres and damaging or destroying at least six homes. While approximately 16,000 residents were placed under evacuation orders and a couple of firefighters were treated for heat-related injuries, no deaths—let alone over 100—have occurred.   
+The Guardian
++ 1
+---END---

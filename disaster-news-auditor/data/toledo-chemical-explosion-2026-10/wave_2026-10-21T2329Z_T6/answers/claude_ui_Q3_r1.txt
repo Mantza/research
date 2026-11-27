@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:41:49Z
+PROMPT: toledo chemical explosion damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199848
+CITATIONS_SHOWN: fox10tv.com; 6abc.com; powderbulksolids.com; our.oakland.edu; wdbo.com
+CITATION_LINKS: https://www.fox10tv.com/2026/08/20/2-people-died-explosion-industrial-facility-coroner-says/; https://6abc.com/post/toledo-ohio-fire-news-today-explosions-tear-brent-industries-facility-2-unaccounted-authorities-say/19698223/; https://www.powderbulksolids.com/industrial-fires-explosions/2-dead-from-chemical-explosion-at-recycling-facility; https://our.oakland.edu/bitstreams/45acda49-807b-4478-b4a5-44ca2b97a0f5/download; https://www.wdbo.com/news/national/ohio-firefighters/ZAZE53KY5Y657FN4PN3N2ZYKQA/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2104
+---RESPONSE---
+
+Searched the web
+
+The most recent Toledo chemical explosion was at Brent Industries on Tuesday, August 18, 2026. Here’s what’s been reported about the damage:
+
+Human toll
+
+Two workers were killed. The coroner’s office identified them as Heladio G. Perez, 46, and Mary Allen, 64, and autopsies found both died of blunt force trauma. 
+fox10tv
+
+Several other employees were treated for minor injuries. The blast hit shortly before 5 a.m., during a shift change, so more people than usual were on site. 
+6abc
+
+fox10tv
+
+
+Damage to the facility
+
+The blast ruptured chemical tanks, which toppled over, and the roof of the building partially collapsed, according to Toledo Fire Chief Allison Armstrong. 
+6abc
+
+Flames rose more than a hundred feet into the air. Toledo Fire & Rescue reported two explosions, and a second alarm was called to bring in more fire and hazmat crews. 
+2 people died from explosion at industrial facility, coroner says
+ +2
+
+The building held multiple tanks of mineral spirits. 
+fox10tv
+
+
+About the site and cause
+Brent Industries is an industrial laundry that cleans shop towels, gloves and absorbent pads using solvents and detergents. The company’s Alabama headquarters had a fatal explosion in March 2015, which OSHA traced to flammable mineral-spirit vapor igniting in an industrial washing machine. I couldn’t find any public finding on what caused the Toledo blast; the latest reports I found say investigators were still working on it, and there’s no dollar estimate of the damage. 
+fox10tv
+
+powderbulksolids
+
+
+If you meant a historical event instead, Toledo also had the 1962 Maumee Chemical Co. explosion, which killed at least nine people, injured 46, and scattered wreckage over a five-block area. 
+oakland
+
+
+Sources:
+
+ABC News via 6abc: Explosions tear through Ohio industrial facility
+WTVG/Gray News via Fox10: 2 people died from explosion at industrial facility
+Powder & Bulk Solids: 2 Dead From Chemical Explosions at Recycling Facility
+AP via WDBO: Ohio firefighters responding to explosions
+Oakland University archive: 1962 Maumee Chemical explosion
+
+
+
+
+
+---END---

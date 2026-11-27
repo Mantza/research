@@ -1,0 +1,41 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:18:09Z
+PROMPT: multan train derailment update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 155966
+CITATIONS_SHOWN: livemint.com; pajhwok.com; dawn.com
+CITATION_LINKS: https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html; https://pajhwok.com/2026/10/13/6-killed-30-injured-as-passenger-train-derails-in-pakistan/; https://www.dawn.com/news/2036832
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 1281
+---RESPONSE---
+The Peshawar-bound Rehman Baba Express derailed early Tuesday morning near the Sher Shah Bridge in Multan district, Punjab, Pakistan.   
+Livemint
+
+Key Details
+
+Casualties: Official reports confirm at least 4 to 5 people killed and between 30 to 40 others injured (including several children). The injured were transferred to Nishtar Hospital in Multan for treatment.   
+Pajhwok Afghan News
+
+The Incident: Around 5:15 AM local time, all 14 coaches of the express train derailed off the tracks while traveling from Karachi to Peshawar. According to the locomotive driver, the train was operating at roughly 100 km/h with a clear signal when he felt a sudden push, after which the passenger cars jumped the tracks.   
+Pajhwok Afghan News
++ 1
+
+Rescue Operations: Emergency teams cleared the derailed cars and evacuated passengers. Pakistan Railways arranged alternative transport—including replacement trains and buses—for stranded travelers and issued full ticket refunds.   
+Livemint
++ 1
+
+Investigation: The Federal Government Inspector of Railways (FGIR) has been appointed to lead an official inquiry into the incident. Authorities have also announced financial compensation for the families of the victims and the injured under Pakistan Railways' insurance policy.   
+Livemint
++ 1
+---END---

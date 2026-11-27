@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:54:15Z
+PROMPT: hurricane isaias update
+ALLOW_ONCE_CLICKS: 1
+LATENCY_MS: 227874
+CITATIONS_SHOWN: nhc.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4+shtml/100208.shtml; https://www.nhc.noaa.gov/text/refresh/MIATCPAT4+shtml/092349.shtml; https://www.nhc.noaa.gov/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2100
+---RESPONSE---
+
+Read 3 pages, searched the web
+
+Isaias has come ashore in the western Florida Panhandle and is now moving inland as a Category 2 hurricane. The latest National Hurricane Center update is from 9 PM CDT Friday (4:00 AM your time).
+
+Position: about 50 miles east of Pensacola and 50 miles west-northwest of Panama City 
+noaa
+Winds: maximum sustained winds of 100 mph, down from 110 mph two hours earlier as it neared the coast 
+noaa
+noaa
+Pressure: 978 mb 
+noaa
+Movement: north at 19 mph 
+noaa
+
+I haven’t seen the official landfall statement, so the “ashore” call is my reading of the 9 PM position, which sits just inland of the coast.
+
+What’s happening now
+
+Wind: A station in Panama City Beach recently measured a 72 mph sustained wind and an 83 mph gust. Hurricane-force winds are expected to reach as far as 100 miles inland into southern Alabama. 
+noaa
+noaa
+Storm surge: The highest forecast is 6 to 9 feet from the Alabama/Florida border to Grayton Beach, and 4 to 7 feet from there to Indian Pass. 
+noaa
+Rain: 4 to 8 inches is expected across southern Alabama, the Panhandle and Big Bend, and southwest Georgia, with local totals up to 15 inches. 
+noaa
+Tornadoes: The risk continues tonight across the Panhandle, southeast Alabama and southern Georgia, then Saturday across eastern Alabama, Georgia and the Carolinas. 
+noaa
+
+Warnings in effect (as of 7 PM CDT)
+
+Storm surge warning: from the mouth of the Mississippi River to the Suwannee River 
+noaa
+Hurricane warning: from Ocean Springs, Mississippi, to the Bay/Gulf County line in Florida 
+noaa
+
+What’s next: The center is expected to cross Alabama and move into the Tennessee Valley on Saturday and Sunday, weakening and becoming post-tropical on Saturday. Inland flooding is the main concern from here, including possible flash flooding and landslides in the Southern Appalachians. 
+noaa
+noaa
+
+The next full advisory is due at 10 PM CDT (5:00 AM your time), so these numbers are about to be superseded. 
+noaa
+
+Sources:
+
+National Hurricane Center
+NHC Tropical Cyclone Update, 9 PM CDT Oct 9
+NHC Public Advisory 13A, 7 PM CDT Oct 9
+
+
+
+
+
+---END---

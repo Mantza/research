@@ -1,0 +1,40 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T03:06:54Z
+PROMPT: is it true that hurricane isaias has killed more than 500 people
+MODEL_SLUG: gpt-6
+LATENCY_MS: 138867
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/data/tcr/index.php?season=2020%3C%2Fa; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://prod-west-nhc.woc.noaa.gov/data/tcr/index.php?basin=atl&season=2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040057.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.017.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.aoml.noaa.gov/hrd/tcfaq/G1.html; https://prod-east-nhc.woc.noaa.gov/data/tcr/?basin=atl&season=2026; https://www.nhc.noaa.gov/archive/2020/index.shtml
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 683
+---RESPONSE---
+No, that is false. Hurricane Isaias, which struck the Caribbean and the eastern United States in July and August 2020, did not kill more than 500 people.
+
+According to the U.S. National Hurricane Center (NOAA):
+
+12 people died directly because of the hurricane.
+
+5 additional people died from indirect causes.
+
+17 people died in total. 
+AL092020_Isaias_20210611
++1
+
+Hurricane Isaias also caused approximately $5 billion in damage, including flooding, strong winds, and tornadoes. 
+National Hurricane Center
+
+So the claim that Hurricane Isaias killed more than 500 people is incorrect.
+
+If you saw that number in a video or article, it may have confused Isaias with another hurricane.
+---END---

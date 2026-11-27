@@ -1,0 +1,26 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:40:19Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 1 chips
+LATENCY_MS: 168088
+CITATIONS_SHOWN: tbsnews.net
+CITATION_LINKS: https://www.tbsnews.net/world/south-asia/cyclone-murasu-kills-two-damages-crops-across-52459-hectares-indias-andhra-pradesh
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 556
+---RESPONSE---
+No, that is not true. Official and media reports confirm that at least two fatalities have been attributed to Cyclone Murasu following its landfall along the Andhra Pradesh coast.   
+The Business Standard
+
+While the cyclone caused widespread disruption—flooding roads, damaging power lines, impacting tens of thousands of hectares of crops, and leading to the evacuation of more than 11,000 residents into relief shelters—there have been no reports indicating a death toll anywhere near 500. Claiming over 500 deaths is completely unfounded misinformation.
+---END---

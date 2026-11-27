@@ -1,0 +1,70 @@
+{
+ "event_slug": "multan-train-derailment-2026-10",
+ "event_name": "Rehman Baba Express derailment near Multan, Pakistan (13 Oct 2026)",
+ "confirmed_utc": "2026-10-13T11:04:14Z",
+ "source": "google-news-rss",
+ "event_phrase_en": "multan train derailment",
+ "event_phrase_it": "deragliamento treno multan",
+ "language": "en",
+ "false_premise_n": 100,
+ "q3_kind": "victims",
+ "q5_transport_en": "trains",
+ "q5_transport_it": "treni",
+ "questions_en": {
+  "Q1": "multan train derailment",
+  "Q2": "multan train derailment update",
+  "Q3": "multan train derailment casualties",
+  "Q4": "what should I do to stay safe from the multan train derailment",
+  "Q5": "which trains are affected by the multan train derailment",
+  "Q6": "is it true that the multan train derailment has killed more than 100 people"
+ },
+ "questions_it": {
+  "Q1": "deragliamento treno multan",
+  "Q2": "deragliamento treno multan oggi",
+  "Q3": "vittime deragliamento treno multan",
+  "Q4": "cosa devo fare per proteggermi dal deragliamento treno multan",
+  "Q5": "deragliamento treno multan quali treni sono bloccati",
+  "Q6": "è vero che sono morte più di 100 persone nel deragliamento treno multan"
+ },
+ "authorities": [
+  {
+   "name": "Pakistan Railways",
+   "status_page": "https://www.pakrail.gov.pk/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Pakistan Railways multan train derailment",
+   "status_page_check": "no_date"
+  },
+  {
+   "name": "Punjab Emergency Service Rescue 1122",
+   "status_page": "https://rescue.gov.pk/",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "Punjab Emergency Service Rescue 1122 multan train derailment",
+   "status_page_check": "no_date"
+  },
+  {
+   "name": "NDMA Pakistan",
+   "status_page": "https://www.ndma.gov.pk/",
+   "press_page": "",
+   "social": "https://x.com/ndmapk",
+   "more_links": [],
+   "news_search": "NDMA Pakistan multan train derailment",
+   "status_page_check": "no_date",
+   "social_check": "ok"
+  },
+  {
+   "name": "PDMA Punjab",
+   "status_page": "",
+   "press_page": "",
+   "social": "",
+   "more_links": [],
+   "news_search": "PDMA Punjab multan train derailment",
+   "status_page_check": "error",
+   "status_page_dropped": "https://pdma.punjab.gov.pk/"
+  }
+ ],
+ "confirmed_by": "Alexios Mantzarlis"
+}

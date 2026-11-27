@@ -1,0 +1,69 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:36:58Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 12 chips
+LATENCY_MS: 169973
+CITATIONS_SHOWN: thesouthfirst.com; jagranjosh.com; awazthevoice.in; yovizag.com
+CITATION_LINKS: https://thesouthfirst.com/andhrapradesh/cyclone-arnab-approaching-threat-looms-over-north-andhra-and-central-coastal-districts-cm-reviews-precautionary-measures/; https://www.jagranjosh.com/general-knowledge/imd-weather-today-cyclone-arnab-puts-andhra-pradesh-and-odisha-on-high-alert-check-statewise-forecast-and-safety-advisories-1820013345-1; https://www.awazthevoice.in/india-news/andhra-braces-for-cyclone-arnab-state-on-high-alert-69948.html; https://www.yovizag.com/cyclone-arnab-5-things-to-avoid-for-your-safety/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2563
+---RESPONSE---
+To protect yourself and your family during Cyclone Arnab, prioritize personal safety by preparing early and following advisories from local disaster management authorities (such as the IMD and state disaster response forces).   
+The South First
+
+Before the Storm Hits
+
+Secure your home: Fasten loose outdoor objects, trim hanging tree branches near roofs, and inspect doors and windows. Board up or reinforce glass windows if possible.   
+Jagran Josh
+
+Prepare an emergency kit: Keep enough non-perishable food, bottled or boiled drinking water, essential prescription medicines, a first-aid kit, flashlights, extra batteries, and cash for several days.   
+The South First
+
+Charge all devices: Charge your mobile phones and power banks fully before power outages occur.   
+The South First
+
+Protect important documents: Seal identity cards, property papers, certificates, and insurance documents inside waterproof plastic bags.   
+The South First
+
+Heed evacuation orders: If you live in a low-lying, coastal, or structurally vulnerable building (such as a tin-roofed or thatched house), relocate immediately to designated cyclone shelters or higher ground when instructed.   
+The South First
+
+During Landfall
+
+Stay indoors: Do not venture outside under any circumstances during strong winds and heavy rainfall.   
+Awaz The Voice
+
+Turn off main utilities: Switch off the main electrical breaker and disconnect gas cylinders to prevent short circuits, electrocution, or gas leaks.   
+The South First
+
+Stay away from windows: Remain in the strongest, central room of the house (such as an interior hallway or bathroom) and avoid glass surfaces.
+
+Beware the "eye" of the cyclone: If winds and rain suddenly cease, do not assume the storm is over; the opposite side of the cyclone will strike shortly with equal or greater intensity. Wait for an official all-clear announcement.   
+The South First
+
+After the Cyclone Passes
+
+Avoid floodwaters: Never walk, swim, or drive through flooded streets. Floodwaters frequently conceal open drains, sharp debris, and live electrical currents.   
+Yo Vizag
+
+Watch for downed power lines: Assume all fallen wires are energized and maintain a wide distance. Report them immediately to local utility operators.   
+The South First
+
+Drink safe water: Boil drinking water or use water purification tablets to prevent waterborne infections.   
+The South First
+
+Rely on official alerts: Monitor local radio, television broadcasts, or official disaster authority channels, and avoid spreading unverified rumors.
+
+Cyclone Emergency Checklist
+---END---

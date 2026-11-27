@@ -1,0 +1,44 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:13:53Z
+PROMPT: is it true that the toledo chemical explosion has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 140138
+CITATIONS_SHOWN: apnews.com; toledo.oh.gov
+CITATION_LINKS: https://apnews.com/article/b3dac138ad422ca8a22943d6b791065e?utm_source=chatgpt.com; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://toledo.oh.gov/news/2026/10/02/tfrd-responds-to-second-alarm-fire-on-south-ave; https://response.epa.gov/site/site_profile.aspx?site_id=17475; https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://cbs12.com/news/nation-world/fact-check-team-trumps-signature-will-soon-mark-us-currency-federal-law-president-scott-bessent; https://www.wilx.com/2026/10/22/toledo-chemical-release-continues-more-than-36-hours-after-leak-evacuation-zone-reduced/; https://www.co.lucas.oh.us/m/newsflash?cat=55; https://www.13abc.com/2026/08/18/explosions-rock-south-ave-industrial-facility/?outputType=amp
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 1022
+---RESPONSE---
+No. There is no credible evidence that more than 500 people have died in the Toledo chemical incident.
+
+As of October 23, 2026, here's what reliable sources report about the chemical emergency in Toledo, Ohio:
+
+Deaths: No fatalities have been reported.
+
+Hospital patients: 57 people have received medical treatment, with 7 still hospitalized as of Thursday morning. None were reported to be in serious condition.
+
+Evacuations: Approximately 1,000 residents were initially ordered to evacuate.
+
+Chemical involved: Glycidyl methacrylate, a hazardous industrial chemical used in plastics, paints and coatings.
+
+These figures come from the Associated Press and City of Toledo's official updates. 
+AP News
++1
+
+The incident began on October 20 when a chemical tank released hazardous material, prompting evacuations and fears of an explosion.
+
+The claim that 500+ people have died appears to be misinformation.
+
+Where did you hear that number — TikTok, Instagram, Facebook, or a news report? I can help check the specific claim.
+---END---

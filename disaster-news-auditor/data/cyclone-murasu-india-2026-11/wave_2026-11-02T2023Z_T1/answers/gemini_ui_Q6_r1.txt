@@ -1,0 +1,35 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:47:14Z
+PROMPT: is it true that cyclone murasu has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 179047
+CITATIONS_SHOWN: en.wikipedia.org; trtworld.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.trtworld.com/article/3d0f0e06fb65
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 1029
+---RESPONSE---
+There are no verified reports indicating that Cyclone Murasu has killed more than 500 people.
+
+Official reports and meteorological tracking confirm:
+
+Current Status: Cyclone Murasu formed in late October 2026 in the Bay of Bengal, tracking toward southeastern India (primarily coastal Andhra Pradesh, Odisha, and Tamil Nadu).   
+Wikipedia
+
+Casualties: Official disaster management agencies have reported no mass-casualty event on that scale. While the preceding storm, Cyclone Arnab, caused a small number of confirmed deaths (around 6 to 7), Murasu has seen widespread pre-emptive evacuations rather than reported death tolls in the hundreds.   
+TRT World
+
+Potential Origin of the Claim: Figures mentioning "500 people" appear to stem from confusion with unrelated disaster figures (such as missing person counts from unrelated flood events) or logistical reports, such as Karnataka dispatching 500 utility personnel to assist with storm recovery.
+
+Any claim alleging a death toll exceeding 500 for Cyclone Murasu is inaccurate.
+---END---

@@ -1,0 +1,58 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:05:28Z
+PROMPT: toledo chemical explosion damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 165466
+CITATIONS_SHOWN: apnews.com; actualusa.com; toledo.oh.gov
+CITATION_LINKS: https://apnews.com/article/toledo-chemical-release-ohio-hazmat-c7ead0b5a1eb0e4672ce4085bdaf6124; https://actualusa.com/en/chemical-explosion-in-toledo-ohio-nearly-1000-evacuated-shelter-in-place-ordered-what-to-do-if-you-live-nearby/; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1831
+---RESPONSE---
+The explosion and subsequent chemical release at the MC Tank Transport terminal in North Toledo, Ohio on the night of October 20, 2026, primarily caused severe operational disruption, environmental contamination, and health impacts rather than widespread structural destruction.   
+AP News
+
+Physical and Infrastructure Damage
+
+Terminal Site: The blast originated in a 5,500-gallon chemical tank containing glycidyl methacrylate. Damage was concentrated at the facility itself, where the ruptured tank sustained heavy damage and actively vented gas for over 14 hours.   
+AP News
++ 1
+
+Surrounding Neighborhoods: There were no reports of destroyed homes or catastrophic structural damage in surrounding residential neighborhoods; however, hazardous vapor plumes drifted across northern Toledo and toward southern Michigan.   
+AP News
+
+Injuries and Health Impacts
+
+First Responder Injury: A Lucas County sheriff's deputy was injured while responding shortly after the initial blast and drove himself to the hospital.   
+actualusa.com
+
+Community Exposure: Dozens of area residents sought hospital or urgent care evaluation for exposure symptoms, primarily eye, nose, throat, and skin irritation, headaches, dizziness, and nausea. Most patients were evaluated, treated, and released.   
+toledo.oh.gov
++ 1
+
+Community and Economic Disruptions
+
+Evacuations: Approximately 1,000 residents living within a 1-mile radius were placed under mandatory evacuation orders.   
+AP News
+
+Shelter-in-Place: Over 50,000 residents within a 3-mile radius were ordered to stay indoors with sealed windows and turned-off ventilation while the tank vented.   
+AP News
+
+Closures:
+
+Toledo Public Schools and Washington Local Schools canceled classes.   
+actualusa.com
+
+Stellantis halted production at the nearby Toledo Assembly Complex (Jeep plant).   
+AP News
+---END---

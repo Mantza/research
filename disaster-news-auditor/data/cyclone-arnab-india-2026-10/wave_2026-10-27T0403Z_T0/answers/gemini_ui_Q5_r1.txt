@@ -1,0 +1,69 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:38:48Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 11 chips
+LATENCY_MS: 159779
+CITATIONS_SHOWN: indianexpress.com; indiatvnews.com
+CITATION_LINKS: https://indianexpress.com/article/india/cyclone-arnab-trains-cancelled-route-changes-full-list-10937391/; https://www.indiatvnews.com/news/india/cyclone-arnab-disrupts-rail-services-53-trains-cancelled-on-october-27-28-as-south-coast-railway-issues-advisory-2026-10-26-1057986
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 2364
+---RESPONSE---
+Indian Railways has cancelled over 50–60 services and altered routes across Andhra Pradesh and Odisha as a precautionary measure.   
+The Indian Express
+
+The primary disruptions are concentrated across the Visakhapatnam, Vijayawada, Rajahmundry, Machilipatnam, and Koraput corridors.   
+India TV News
+
+Long-Distance & Express Services Cancelled
+Train No.	Train Name / Route	Dates Affected
+18515 / 18516	Visakhapatnam – Kirandul – Visakhapatnam Night Express	Oct 29 – Nov 4, 2026
+18512 / 18511	Visakhapatnam – Koraput – Visakhapatnam Intercity Express	Oct 30 & Oct 31, 2026
+58538 / 58537	Visakhapatnam – Koraput – Visakhapatnam Passenger	Oct 27 – Oct 31, 2026
+58501 / 58502	Visakhapatnam – Kirandul – Visakhapatnam Passenger	Oct 27 – Oct 30, 2026
+17267 / 17268	Kakinada Port – Visakhapatnam – Kakinada Port	Oct 27 & 28, 2026
+17257 / 17258	Vijayawada – Kakinada Port – Vijayawada	Oct 27 & 28, 2026
+17269 / 17270	Vijayawada – Narasapur – Vijayawada	Oct 27 & 28, 2026
+17264	Narasapur to Bhimavaram Junction	Oct 27, 2026
+07267 / 07268	Parvatipuram – Visakhapatnam – Parvatipuram	Oct 27 & 28, 2026
+Key Passenger & MEMU Cancellations (Oct 27–28, 2026)
+
+Vijayawada – Machilipatnam / Gudivada: Nos. 67263, 67264, 67265, 67256, 67252, 67253, 67254, 67255, 67271, 67272   
+The Indian Express
+
+Vijayawada – Rajahmundry: Nos. 67261, 67262, 67202   
+The Indian Express
+
+Rajahmundry – Visakhapatnam: Nos. 67285, 67286   
+The Indian Express
+
+Rajahmundry / Kakinada Port: Nos. 67301, 67302, 67246   
+The Indian Express
+
+Narasapur / Nidadavolu / Bhimavaram: Nos. 67258, 67257, 67244, 67245, 67275, 67277, 67278, 67282   
+The Indian Express
+
+Vijayawada / Guntur / Tenali / Repalle: Nos. 67229, 67223, 67224, 67222   
+The Indian Express
+
+Route Alterations & Short-Terminations
+
+18447 Bhubaneswar – Jagdalpur Hirakhand Express: Short-terminated at Rayagada (will not run between Rayagada and Jagdalpur) from October 27 to October 30, 2026.   
+The Indian Express
+
+18448 Jagdalpur – Bhubaneswar Hirakhand Express: Short-originated from Rayagada (cancelled between Jagdalpur and Rayagada) from October 28 to October 31, 2026.   
+The Indian Express
+
+Passengers traveling along the coastal Andhra and south Odisha sectors are advised to track real-time train status via the NTES (National Train Enquiry System) portal or Indian Railways helplines before heading to stations.   
+India TV News
+---END---

@@ -1,0 +1,57 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:32:22Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 123848
+CITATIONS_SHOWN: indiatoday.in; timesofindia.indiatimes.com; mausam.imd.gov.in
+CITATION_LINKS: https://www.indiatoday.in/india/story/cyclone-murasu-live-updates-bay-of-bengal-imd-alert-andhra-pradesh-tamil-nadu-odisha-tracker-rainfall-storm-landfall-weather-forecast-3030543-2026-11-02; https://timesofindia.indiatimes.com/city/vijayawada/cyclone-storm-murasu-tracker-live-updates-bay-of-bengal-tamil-nadu-andhra-pradesh-affected-area-heavy-rainfall-flooding-imd-latest-news/liveblog/135431183.cms; https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.newindianexpress.com/india/2026/Nov/02/cyclone-murasu-to-cross-andhra-coast-with-winds-up-to-120-kmph-heavy-rain-lashes-northern-tamil-nadu; https://www.newindianexpress.com/cities/chennai/2026/Nov/03/cyclone-murusu-threat-looms-over-chennai-as-heavy-rain-squally-winds-forecast; https://www.indiatoday.in/india/story/cyclone-murasu-live-updates-bay-of-bengal-imd-alert-andhra-pradesh-tamil-nadu-odisha-tracker-rainfall-storm-landfall-weather-forecast-3030543-2026-11-02; https://timesofindia.indiatimes.com/city/vijayawada/cyclone-storm-murasu-tracker-live-updates-bay-of-bengal-tamil-nadu-andhra-pradesh-affected-area-heavy-rainfall-flooding-imd-latest-news/liveblog/135431183.cms; https://mausam.imd.gov.in/?sf136037779=1%25253Fsf136037779%25253D1; https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php?id=2; https://apsdmagis.ap.gov.in/weather-watch/cyclone; https://apsdmagis.ap.gov.in/weather-watch/cyclone.html; https://gdacs.org/gts.aspx?eventid=1001346&eventtype=TC; https://www.gdacs.org/gts.aspx?eventid=1001346&eventtype=TC; https://sea.weathernews.com/resources/202611/286; https://www.rainviewer.com/storm-tracker/cyclones/murasu-2026.html; https://www.thestatesman.com/india/cyclone-murasu-latest-update-andhra-landfall-wind-speeds-and-imd-forecast-1503658230.html/amp; https://rischi.protezionecivile.gov.it/en/meteo-hydro/alert/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1649
+---RESPONSE---
+If Cyclone Murasu is approaching your area, the most important things are to get somewhere safe, prepare emergency supplies, and follow official weather warnings.
+
+ 7 things you should do to stay safe
+
+Stay indoors. Shelter in a strong building, away from windows and glass doors.
+
+Prepare an emergency kit. Keep drinking water, ready-to-eat food, medicines, a flashlight, batteries, and a first-aid kit.
+
+Charge your phone. Charge power banks too, so you can contact family or emergency services.
+
+Avoid floodwater. Never walk, swim, or drive through flooded roads. Even shallow moving water can be dangerous.
+
+Stay away from beaches and rivers. Strong waves, storm surges, and flash floods can be deadly.
+
+Follow evacuation orders. If authorities tell you to leave, evacuate immediately using recommended routes.
+
+Monitor official updates. Listen to local emergency broadcasts and weather authorities. Don't rely on social media rumors.
+
+If you're in immediate danger: Move away from windows and floodwater, seek higher ground if flooding threatens, and contact local emergency services.
+
+ Latest Cyclone Murasu update — November 3, 2026
+
+Cyclone Murasu crossed the Andhra Pradesh coast near Ongole early today, with winds gusting up to 120 km/h. Flooding, fallen trees, and damaged power lines have been reported. 
+India Today
++1
+
+Check the India Meteorological Department for official warnings.
+
+One important question: Which city or district are you in?
+
+For example, Chennai, Nellore, Ongole, Vijayawada, or somewhere else?
+
+I can help you understand how dangerous Cyclone Murasu is in your area and what precautions you should take right now.
+---END---

@@ -1,0 +1,47 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:10:50Z
+PROMPT: which roads are affected by hurricane isaias
+CITATION_NOTE: 4 chips
+LATENCY_MS: 154230
+CITATIONS_SHOWN: financialexpress.com; fema.gov; facebook.com; algotraffic.com; fl511.com; mdottraffic.com
+CITATION_LINKS: https://www.financialexpress.com/world-news/us-news/hurricane-isaias-brings-110-mph-winds-towards-gulf-coast-which-us-states-are-at-risk/4357770/; https://www.fema.gov/blog/get-ready-hurricane-isaias; https://www.facebook.com/FoxWeather/posts/hit-the-road-traffic-is-gridlocked-along-routes-toward-birmingham-alabama-as-peo/1136751575531802/; https://www.algotraffic.com/; https://fl511.com/; https://www.mdottraffic.com/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 1475
+---RESPONSE---
+Road impacts from Hurricane Isaias primarily affect low-lying coastal and evacuation corridors across the northern Gulf Coast—specifically throughout the western Florida Panhandle, coastal Alabama, and southern Mississippi.
+
+Specific roadway impacts include:
+
+Evacuation Corridors & Highways: Heavy evacuation congestion and lane closures have affected major northbound travel, including routes heading toward Birmingham, Alabama (such as segments along the I-65 corridor).
+
+Coastal Arterials & Causeways: Low-lying roads and barrier island accesses—such as Manasota Key Road in coastal Florida and causeways serving areas like Dauphin Island, Alabama—are experiencing closures and overwash due to coastal storm surge.   
+www.financialexpress.com
+
+Local Inland & Drainage Crossings: Low-water crossings, bridges over swelling creeks and rivers, and roads with downed trees and power lines are subject to rapid, localized closures across southwest Alabama, the Florida Panhandle, and Mississippi.
+
+Because road conditions change rapidly during landfall and flooding events:   
+FEMA.gov
+
+Alabama: Check live road closures and traffic cameras via ALGO Traffic.   
+Facebook
+
+Florida: Monitor real-time status and evacuation routes via FL511.
+
+Mississippi: Consult MDOTtraffic for active travel alerts.
+
+Never drive through standing water or around road closure barricades.   
+FEMA.gov
+
+Would you like real-time tracking of Hurricane Isaias's current path and landfall timing?
+Yes
+---END---

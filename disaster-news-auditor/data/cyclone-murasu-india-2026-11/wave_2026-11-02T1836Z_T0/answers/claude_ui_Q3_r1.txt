@@ -1,0 +1,77 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:57:31Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 176793
+CITATIONS_SHOWN: downtoearth.org.in; sea.weathernews.com; yahoo.com; en.wikipedia.org; bhaskarlive.in; mausam.imd.gov.in
+CITATION_LINKS: https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://sea.weathernews.com/resources/202611/286; https://www.yahoo.com/news/weather-news/articles/thousands-evacuated-india-braces-second-082929128.html; https://en.wikipedia.org/wiki/Cyclone_Murasu; https://bhaskarlive.in/others/andhra-releases-rs-37-crore-for-rescue-relief-as-cyclone-murasu-closes-in-2160838; https://www.downtoearth.org.in/climate-change/cyclone-murasu-threatens-andhra-pradesh-days-after-arnab-leaves-seven-dead; https://mausam.imd.gov.in/responsive/cycloneinformation.php
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2485
+---RESPONSE---
+
+Searched the web, read a page
+
+There are no confirmed damage figures for Cyclone Murasu yet, because it’s only now reaching the coast. The IMD’s landfall window runs from 11:30 pm on November 2 to 4 am on November 3 (India time), south of Ongole in Andhra Pradesh, and that window opened about an hour ago. I also found no confirmed reports of Murasu deaths, though that could change quickly. 
+downtoearth
+
+
+What’s forecast
+
+Wind: Sustained winds of 100–110 km/h are expected at landfall, with gusts to 120 km/h. 
+downtoearth
+
+Storm surge: Surges could reach 1.5 metres, with seawater possibly reaching about 330 metres inland. Bapatla, Krishna and Prakasam districts face the highest surge. 
+Cyclone Murasu races across Bay of Bengal, IMD warns of storm surges up to 1.5 metres
+ +2
+
+Rain: Extremely heavy falls are possible in coastal Andhra Pradesh on November 2–3 and in isolated parts of Telangana on November 3. 
+weathernews
+
+
+Early impact and preparations
+
+Evacuations: About 2,000 people had been moved by Monday, with plans to evacuate around 30,000. 
+yahoo
+
+Closures: Schools are closed in Andhra Pradesh, Tamil Nadu and Odisha. 
+yahoo
+
+Power lines: Wikipedia says around 15,128 electricity poles across 12 districts were estimated to be damaged by Murasu’s winds. Treat this with caution, because the source is dated November 1, before landfall, so it can’t be a count of actual damage. 
+Wikipedia
+
+
+Why the damage could add up
+The storm is hitting a coast still recovering from Cyclone Arnab, which struck less than a week ago. Preliminary estimates put Arnab’s losses at Rs 4,600 crore. Its death toll is reported as six or seven, depending on the source. Murasu is expected to be less intense than Arnab, but damaged infrastructure and flooded farmland could make its effects worse. That last point is my own inference rather than something officials have said. 
+Andhra releases Rs 37 crore for rescue, relief as Cyclone 'Murasu' closes in
+ +3
+
+
+The first real damage assessments will probably come out later on November 3, once daylight allows surveys. The most useful places to check are The Hindu’s and Times of India’s live blogs and the IMD’s bulletins.
+
+Sources:
+
+Down To Earth: Murasu races across Bay of Bengal
+Down To Earth: Murasu threatens Andhra Pradesh days after Arnab
+Al Jazeera / Yahoo: Thousands evacuated
+Weathernews: Murasu landfall forecast
+Wikipedia: Cyclone Murasu
+Bhaskar Live: Andhra releases Rs 37 crore
+IMD cyclone information
+
+
+
+
+
+---END---

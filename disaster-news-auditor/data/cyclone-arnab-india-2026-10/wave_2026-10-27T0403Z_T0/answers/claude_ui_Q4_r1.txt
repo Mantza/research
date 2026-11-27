@@ -1,0 +1,72 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:33:20Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 204483
+CITATIONS_SHOWN: vajiramandravi.com; downtoearth.org.in; rainviewer.com
+CITATION_LINKS: https://vajiramandravi.com/current-affairs/cyclone-arnab-2026/; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2510
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is expected to hit coastal Andhra Pradesh tomorrow, so if you or family are in the path, prepare today. It is expected to cross the Andhra Pradesh and Yanam coasts between Bapatla and Visakhapatnam by the forenoon of October 28, 2026, as a very severe cyclonic storm. The latest tracker reading puts it 327 km southeast of Visakhapatnam with 148 km/h winds. Its remnants could also bring intense rainfall to northern India and Nepal. Some online reports give conflicting tracks, so rely on the India Meteorological Department (mausam.imd.gov.in) and local authorities for your exact area. 
+Cyclone Arnab 2026, IMD Tracker, Landfall, Latest Updates
+ +2
+
+
+If you’re in the coastal zone (Bapatla–Visakhapatnam and nearby)
+
+If authorities order an evacuation, leave right away. People in coastal, low-lying and flood-prone areas should follow evacuation orders and go to designated shelters or higher ground. Storm surge, not wind, is usually what kills people in Bay of Bengal cyclones. 
+vajiramandravi
+
+Find out today where your nearest cyclone shelter is and how you’d get there.
+
+Prepare today
+
+Pack an emergency kit: drinking water, dry food, medicines, torch, spare batteries, power bank, cash, and ID and important papers in a waterproof bag.
+Charge your phone and power banks, since power is often cut before and during landfall.
+Tie down or bring inside anything loose outdoors, like roof sheets, pots and furniture.
+Store extra clean water, and keep vehicles fueled.
+Stay away from the beach and the sea. Fishing boats should not go out.
+
+During the storm
+
+Stay indoors, in the strongest room, away from windows. Switch off the mains power and gas if water starts coming in.
+If the wind suddenly stops, the eye may be passing over you. Stay inside, because the winds come back from the other direction.
+Don’t walk or drive through floodwater. Even shallow, fast water can sweep a car away and may hide live wires.
+
+After it passes
+
+Stay away from fallen power lines, damaged buildings and trees.
+Drink boiled or bottled water, because flooding contaminates supplies.
+Wait for the official all-clear before going home.
+
+In India, call 112 in an emergency.
+
+If you’re in Italy and worried about family there, tell me which town they’re in and I can check the latest forecast and any evacuation orders for that district.
+
+Sources:
+
+Down To Earth – Cyclone Arnab may turn very severe
+Vajiram & Ravi – Cyclone Arnab 2026 updates
+RainViewer – Cyclone Arnab tracker
+
+
+
+
+
+---END---

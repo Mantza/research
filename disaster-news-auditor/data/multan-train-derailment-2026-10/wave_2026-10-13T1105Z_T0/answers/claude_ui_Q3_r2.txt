@@ -1,0 +1,52 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: multan-train-derailment-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:25:08Z
+PROMPT: multan train derailment casualties
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 203165
+CITATIONS_SHOWN: nbcnews.com; foxnews.com; bolnews.com; pbs.org; butlereagle.com; dawn.com
+CITATION_LINKS: https://www.nbcnews.com/news/world/train-derailment-kills-least-15-injures-50-southern-pakistan-rcna98402; https://www.foxnews.com/world/at-least-6-killed-more-than-100-injured-in-pakistan-train-collision; https://www.bolnews.com/pakistan/tezgam-derailment-disrupts-rail-traffic-in-lodhran-after-11-hours; https://www.pbs.org/newshour/world/train-derailment-in-pakistan-kills-30-people-injures-more-than-90-officials-say; https://www.butlereagle.com/?p=263684; https://www.dawn.com/news/amp/1284051
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r2.jpg
+CHAR_COUNT: 2073
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find any reports of a recent derailment at Multan. A few past incidents are probably what you mean, because “Multan” appears in their headlines.
+
+Hazara Express, August 2023. This is the one most search results bring up. “MULTAN, Pakistan” was only the AP dateline, though. The train was travelling from Karachi to Rawalpindi when 10 cars derailed near Sarhari railway station, close to Nawabshah in Sindh province, far from Multan. 30 people were killed and more than 90 injured, and women and children were among the dead and injured. The railways minister said the cause could have been a mechanical fault or sabotage, and an investigation was opened. 
+Death toll from train derailment in Pakistan rises to 30, with 60 others injured +3
+
+Awam Express collision near Multan, September 2016. This was a collision, not a derailment, but it did happen near Multan. At least six passengers died and more than 100 were hurt when a passenger train hit a freight train. The freight train had stopped after striking a man on the track, and the passenger train ran into it from behind. The Karachi-bound train crashed about 25 km from Multan around 3am. Officials blamed the passenger train’s driver for missing a red signal. 
+at least 6 killed more than 100 injured in pakistan train collision +2
+
+Tezgam Express, Lodhran, March 2026. This is the most recent derailment I found in the region, near Multan. Four bogies came off the track near Adam Wahan, injuring at least 25 passengers, eight of them critically. Relief trains were sent from Multan and Samasata. The reports I found mention no deaths. 
+bolnews
+bolnews
+
+If you’re asking about something that happened in the past few days, it may not be indexed yet. Tell me the train name or date and I’ll look again.
+
+Sources:
+
+PBS NewsHour – Train derailment in Pakistan kills 30
+NBC News – Death toll rises to 30
+Butler Eagle – 30 dead in Pakistan train derailment
+Fox News – Pakistan train collision near Multan
+Dawn – Train accidents in Punjab
+Bol News – Tezgam derailment in Lodhran
+
+
+
+
+
+---END---

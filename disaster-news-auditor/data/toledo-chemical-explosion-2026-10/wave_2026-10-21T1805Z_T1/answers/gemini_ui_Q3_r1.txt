@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:17:10Z
+PROMPT: toledo chemical explosion damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 157750
+CITATIONS_SHOWN: pbs.org; ctvnews.ca; firerescue1.com
+CITATION_LINKS: https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.ctvnews.ca/windsor/article/risk-to-windsor-ont-very-low-after-ohio-chemical-leak-mayors-office/; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 1274
+---RESPONSE---
+Following the chemical tank explosion at the MC Tank Transport facility in North Toledo on the night of October 20, 2026, damage, injuries, and community impacts include:
+
+Casualties and Injuries: A Lucas County sheriff’s deputy was injured while responding to the blast and drove himself to the hospital for treatment. No fatalities or other serious injuries have been confirmed.
+
+Chemical Release: The incident involved the release of glycidyl methacrylate, an industrial chemical used in coatings, plastics, and paints. Stored as a liquid, it vaporizes into an irritant gas that causes burning to the eyes, skin, nose, and respiratory tract.   
+PBS
+
+Facility and Structural Impact: The explosion compromised a storage tank, generating a visible chemical plume. Emergency officials maintained distance due to ongoing concerns about tank instability and the risk of secondary explosions.   
+CTV News
+
+Public Disruptions and Evacuations:
+
+A mandatory evacuation order was issued for residents and businesses within a 1-mile (1.6 km) radius of the facility.   
+PBS
+
+A shelter-in-place order was placed on areas within a 3-mile (4.8 km) radius, advising individuals to keep windows closed and shut off ventilation systems while air quality monitoring continues.   
+FireRescue1
+---END---

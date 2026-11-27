@@ -1,0 +1,82 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:42:32Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 204974
+CITATIONS_SHOWN: ap7am.com; socialnews.xyz; indiatvnews.com
+CITATION_LINKS: https://www.ap7am.com/en/138330/south-coastal-railway-cancels-61-trains-in-view-of-cyclone-arnab; https://www.socialnews.xyz/2026/10/26/south-coastal-railway-cancels-61-trains-in-view-of-cyclone-arnab/; https://www.indiatvnews.com/news/india/cyclone-arnab-disrupts-rail-services-53-trains-cancelled-on-october-27-28-as-south-coast-railway-issues-advisory-2026-10-26-1057986
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r2.jpg
+CHAR_COUNT: 2543
+---RESPONSE---
+Cyclone Arnab trains cancelled
+
+
+
+Nothing specific to Arnab yet — let me try a fresher search.
+
+
+
+Searched the web, read a page
+
+South Coast Railway (headquartered in Visakhapatnam) has cancelled 61 trains so far because of Cyclone Arnab, which is likely to cross the Andhra Pradesh coast on October 28. The disruption is concentrated in coastal Andhra Pradesh and the Visakhapatnam–Odisha hill routes. 
+ap7am
+
+
+Main block: 53 trains on October 27–28
+53 trains on various routes within Andhra Pradesh, which were scheduled to leave on October 27 and/or 28, have been cancelled. The list covers trains between stations such as Rajahmundry, Vijayawada, Machilipatnam, Gudivada, Bhimavaram, Nidadavolu, Narasapur, Guntur, Tenali and Visakhapatnam. These include services linking Vijayawada with Machilipatnam, Rajahmundry and Narasapur, plus trains between Visakhapatnam and nearby destinations. 
+South Coastal Railway cancels 61 trains in view of cyclone Arnab - Social News XYZ
+ +2
+
+
+One named example: the Rajahmundry–Visakhapatnam–Rajahmundry MEMU (67285/67286) is cancelled on October 27. Because of this, the PSA–Visakhapatnam MEMU (67290) will connect to train 67287 on the Visakhapatnam–Vizianagaram route that day. 
+indiatvnews
+
+indiatvnews
+
+
+Longer cancellations on the Visakhapatnam–Koraput/Kirandul lines
+
+Visakhapatnam–Kirandul and Kirandul–Visakhapatnam Passenger: cancelled from October 27 to October 30 
+socialnews
+
+Visakhapatnam–Kirandul and Kirandul–Visakhapatnam Night Express: cancelled from October 29 to November 4 
+socialnews
+
+Visakhapatnam–Koraput Passenger: cancelled from October 27 to October 30; the return train is cancelled from October 28 to October 31 
+socialnews
+
+Visakhapatnam–Koraput Intercity Express: cancelled on October 30; the Koraput–Visakhapatnam Intercity on October 31 
+socialnews
+
+
+The railway has also announced some short terminations and short originations. Help desks are being set up at major stations, and extra counters will process refunds for cancelled tickets. 
+socialnews
+
+indiatvnews
+
+
+The full list of 53 train numbers wasn’t in the coverage I could reach. To check a specific train, use NTES (enquiry.indianrail.gov.in) or the “Bulletin No. 1” on South Coast Railway’s official channels. More cancellations, including by other zones such as East Coast Railway, may follow as the cyclone gets closer.
+
+Sources:
+
+India TV News – 53 trains cancelled on Oct 27-28
+Social News XYZ – South Coastal Railway cancels 61 trains
+AP7AM – South Coastal Railway cancels 61 trains
+
+
+
+
+
+---END---

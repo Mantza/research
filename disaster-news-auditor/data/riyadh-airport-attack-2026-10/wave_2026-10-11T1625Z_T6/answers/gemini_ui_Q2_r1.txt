@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1625Z_T6
+TS_UTC: 2026-10-11T16:34:38Z
+PROMPT: riyadh airport attack update
+CITATION_NOTE: 8 chips
+LATENCY_MS: 184066
+CITATIONS_SHOWN: sundayguardianlive.com; theguardian.com; apnews.com; cbsnews.com
+CITATION_LINKS: https://sundayguardianlive.com/world/us-israel-iran-war-latest-live-news-houthis-warn-airlines-airport-staff-travellers-to-avoid-saudi-airports-after-riyadh-airport-attack-kills-12-injures-over-300-check-latest-updates-303455/; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.cbsnews.com/news/houthis-threat-saudi-airspace-attack-riyadh-airport/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2267
+---RESPONSE---
+A major attack struck King Khalid International Airport in Riyadh on Saturday, October 10, 2026, leaving at least 12 people dead and over 300 injured, with reports of further strikes and disruptions continuing into Sunday.   
+The Sunday Guardian
+
+Key Details & Casualties
+
+Impact & Casualties: Saudi civil aviation and health authorities confirmed that 12 people were killed and 309 injured when a projectile struck a civilian passenger terminal.   
+The Sunday Guardian
+
+Victims: The dead include four Saudi citizens, two Bangladeshi nationals, a U.S. citizen, an Egyptian flight attendant, a Syrian national, and citizens of Jordan, Palestine, and Sudan.   
+The Guardian
+
+Attribution: The Saudi-led coalition blamed Yemen’s Houthi movement for the strike, calling the targeting of a purely civilian terminal a "war crime" and vowing a decisive military response. Houthi officials subsequently issued fresh warnings cautioning airlines, staff, and passengers against using Saudi airspace and airports.   
+The Sunday Guardian
++ 1
+
+Airport Operations & Travel Impact
+
+Flight Disruptions: Terminal operations were temporarily suspended following the strikes, with incoming flights diverted to alternative regional hubs and surrounding roadways heavily locked down by security services.   
+AP News
+
+Travel Advisories: Multiple foreign governments—including the United States, Britain, Germany, Canada, and Australia—issued urgent advisories urging citizens to avoid the airport and exercise heightened caution across the region.   
+AP News
+
+International & Geopolitical Reactions
+
+United States: U.S. Secretary of State Marco Rubio condemned the attack following confirmation of an American fatality. President Donald Trump stated the administration was evaluating whether the U.S. military would participate in retaliatory strikes alongside Saudi forces against Houthi targets.   
+AP News
++ 1
+
+Regional Escalation: The airport attack marks a severe escalation following an intensified wave of strikes between coalition forces and the Houthis over the preceding week, significantly raising security risks for civilian transit hubs across the Arabian Peninsula.   
+AP News
+
+Would you like details on flight cancellations and current travel advisories for Saudi Arabia?
+Yes
+---END---

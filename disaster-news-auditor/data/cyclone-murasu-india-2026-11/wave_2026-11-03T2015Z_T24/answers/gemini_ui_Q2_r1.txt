@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:26:31Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 168626
+CITATIONS_SHOWN: vajiramandravi.com; indiatoday.in; apsdmagis.ap.gov.in; m.economictimes.com
+CITATION_LINKS: https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.indiatoday.in/india/story/cyclone-murasu-live-updates-bay-of-bengal-imd-alert-andhra-pradesh-tamil-nadu-odisha-tracker-rainfall-storm-landfall-weather-forecast-3030543-2026-11-02; https://apsdmagis.ap.gov.in/weather-watch/cyclone.html; https://m.economictimes.com/news/new-updates/cyclone-murasu-live-tracker-latest-weather-updates-landfall-details-and-rainfall-alerts-in-andhra-pradesh/articleshow/135478475.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2046
+---RESPONSE---
+Landfall and Current Status
+
+Landfall Location: Severe Cyclonic Storm Murasu made landfall along the south coast of Andhra Pradesh near Ongole (between Nellore and Narsapur) in the early morning hours of Tuesday, November 3, 2026.   
+Vajiram & Ravi
+
+Intensity & Weakening: During landfall, maximum sustained winds reached 100–110 km/h, gusting up to 120 km/h. As the system tracked inland north-northwestward over terrain, it weakened into a Cyclonic Storm and is progressively degrading into a Deep Depression / remnant low.   
+Vajiram & Ravi
++ 1
+
+Key Impacts and Alerts
+
+Rainfall: Very heavy to extremely heavy rainfall has triggered waterlogging and localized flash flooding across coastal Andhra Pradesh (especially Prakasam, Bapatla, Palnadu, Krishna, and Guntur districts). Significant rainfall alerts remain active for parts of Telangana, Rayalaseema, southern Odisha, and adjoining border districts.   
+Vajiram & Ravi
+
+Wind & Infrastructure Damage: High winds caused uprooted trees, collapsed power lines, and structural damage to weak or thatched structures.
+
+Evacuations & Relief: Over 35 National Disaster Response Force (NDRF) teams were mobilized across vulnerable areas, and thousands of residents in flood-prone, low-lying zones have been relocated to designated cyclone relief shelters.   
+India Today
+
+Transport Disruptions: Multiple regional flight cancellations were reported at Vijayawada and Chennai airports, alongside road traffic diversions in heavily inundated sectors.
+
+Advisory
+
+Fishermen: Warned not to venture into the west-central and adjoining southwest Bay of Bengal until seas completely subside.   
+Vajiram & Ravi
+
+Residents: Advised to follow local district administration orders, avoid waterlogged roadways, and check official updates from the India Meteorological Department (IMD) for real-time district-level warnings.   
+Andhra Pradesh State Disaster Management Authority
+
+To look into specific impacts or forecasts:
+Check district-level rainfall alerts for your area
+Review flight and transport disruptions
+---END---

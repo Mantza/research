@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:09:10Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 188354
+CITATIONS_SHOWN: sfgate.com; cbsnews.com; fire.ca.gov
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1715
+---RESPONSE---
+For the Norte Fire burning between San Juan Capistrano and San Clemente in southern Orange County, California, several major corridors and local surface streets have experienced direct closures, ramp shut-downs, or heavy traffic restrictions:
+
+Major Highways & Connectors
+
+Interstate 5 (I-5):
+
+Heavy gridlock and intermittent impacts throughout South Orange County.   
+SFGATE
+
+Note that while the main lanes through San Juan Capistrano experienced severe congestion rather than full freeway closure, the southbound I-5 corridor near Camp Pendleton/Basilone Road to the south was shut down due to the concurrent Henderson Fire, complicating regional traffic flow.   
+SFGATE
+
+State Route 74 (Ortega Highway):
+
+The on-ramp to southbound Interstate 5 was closed by the California Highway Patrol (CHP).   
+CBS News
+
+Heavy backup and gridlock have affected stretches around the junction.
+
+Local Streets in Evacuation Zones
+
+Access restrictions, emergency vehicle staging, and localized road closures are active in evacuation zones SJC04, SJC05, SJC10 (San Juan Capistrano) and SCL12, SCL13 (San Clemente):   
+CAL FIRE - CA.gov
+
+Portico Del Norte & Eminencia Del Norte: Fire origin area and emergency staging location.   
+CAL FIRE - CA.gov
+
+Via La Mirada: Directly impacted residential streets off Camino Del Avion / San Juan Capistrano.   
+CAL FIRE - CA.gov
+
+La Pata / Vista Hermosa / surrounding connector routes: Subject to intermittent closures and restricted access to non-residents and non-emergency personnel.
+
+(Conditions evolve rapidly during active wind-driven wildfires. For real-time highway updates, check the Caltrans QuickMap or monitor the Orange County Fire Authority (OCFA) and local CHP incident feeds.)
+---END---

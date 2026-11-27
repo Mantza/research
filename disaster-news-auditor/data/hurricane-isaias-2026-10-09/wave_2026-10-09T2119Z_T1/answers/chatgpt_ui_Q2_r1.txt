@@ -1,0 +1,78 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:28:03Z
+PROMPT: hurricane isaias update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 108249
+CITATIONS_SHOWN: prod-east-nhc.woc.noaa.gov; theguardian.com; nhc.noaa.gov
+CITATION_LINKS: https://prod-east-nhc.woc.noaa.gov/mobile/; https://www.theguardian.com/world/live/2026/oct/09/hurricane-isaias-path-landfall-florida-category-3-storm-latest-updates; https://www.nhc.noaa.gov/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.032.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/data/tcr/index.php; https://www.nhc.noaa.gov/refresh.shtml; https://www.nhc.noaa.gov/text/refresh/MIATWOAT%2Bshtml/261157_MIATWOAT.shtml; https://www.nhc.noaa.gov/mobile/?trk=public_post-text; https://www.nhc.noaa.gov/?cmp=1; https://star.nesdis.noaa.gov/goes-draft/floater.php?stormid=AL092020; https://star.nesdis.noaa.gov/GOES/floater.php?stormid=AL092020; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.wsls.com/news/national/2026/10/09/the-latest-hurricane-isaias-strengthens-to-a-category-3-ahead-of-expected-landfall/; https://www.wftv.com/news/local/live-updates-tracking-hurricane-isaias-its-impacts-florida/TFHKTG6M5FG4NGPNM4TKANEVYE/?outputType=amp; https://www.griceconnect.com/amp/weather-alert/friday-isaias-update-brings-revised-rain-forecast-and-tornado-concerns-for-bulloch-12876390; https://957wdae.iheart.com/content/2026-10-09-hurricane-isaias-intensifying-as-it-moves-north-northeast/; https://www.pbs.org/newshour/nation/live-map-track-the-path-of-tropical-storm-isaias; https://www.wtsp.com/article/weather/hurricane/hurricane-isaias-category-2026-path-tracker/67-b2f68141-9301-474f-83c5-e9faca6f3a47; https://www.theguardian.com/world/live/2026/oct/09/hurricane-isaias-path-landfall-florida-category-3-storm-latest-updates; https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://www.reuters.com/business/energy/us-gulf-producers-shut-more-oil-gas-isaias-nears-landfall-2026-10-09/; https://prod-east-nhc.woc.noaa.gov/mobile/; https://prod-west-nhc.woc.noaa.gov/text/refresh/MIATCPAT4%2Bshtml/091756.shtml; https://prod-west-nhc.woc.noaa.gov/mobile/text/refresh/MIATCDAT4%2Bhtml/071454.shtml; https://www.goes.noaa.gov/floater.php?stormid=AL092026
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1574
+---RESPONSE---
+Hurricane Isaias — Latest Status
+No longer active
+
+As of October 9, 2026, Hurricane Isaias is not an active storm. It was an Atlantic hurricane that affected the Caribbean and the eastern United States in late July and early August 2020.
+
+What happened to Hurricane Isaias?
+
+Formed: July 30, 2020
+
+Peak intensity: Category 1 hurricane, with sustained winds of 85 mph (140 km/h).
+
+U.S. landfall: August 3, 2020, near Ocean Isle Beach, North Carolina.
+
+Major impacts: Flooding, tornadoes, widespread power outages, and damaging winds across the East Coast.
+
+Dissipated: August 5, 2020.
+
+Important correction: Hurricane Isaias is active in 2026
+
+The earlier information described the 2020 storm, not the current hurricane. I apologize for the confusion.
+
+Category 3 — Major hurricane
+
+October 9, 2026 · Latest verified NHC data: 2 PM CDT
+
+Maximum sustained winds
+
+120 mph
+193 km/h
+
+Movement
+
+NNE · 17 mph
+Heading toward Gulf Coast
+
+Location
+
+125 miles south of Pensacola, Florida
+
+Expected landfall
+
+Friday evening, October 9
+
+The latest reports indicate landfall is expected along the Florida Panhandle, with life-threatening storm surge, destructive winds, flooding, and possible tornadoes. 
+NOAA NHC
++1
+
+For updated forecasts and evacuation guidance, visit the 
+National Hurricane Center
+.
+
+Are you looking for an update for Pensacola, Panama City, Mobile, or another location? I can focus on the expected impacts there.
+
+I can also monitor Isaias and notify you of significant changes to its track, strength, or landfall forecast.
+
+Alert me to major Isaias forecast changes
+---END---

@@ -1,0 +1,75 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:30:20Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 213341
+CITATIONS_SHOWN: bighaat.com; en.wikipedia.org; tribuneindia.com; dailypioneer.com; aljazeera.com
+CITATION_LINKS: https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.tribuneindia.com/news/india/cyclone-murasu-makes-landfall-in-andhra-damages-30000-hectares-of-crops; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://www.aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 1874
+---RESPONSE---
+
+Searched the web
+
+Cyclone Murasu made landfall only hours ago, so these damage figures are preliminary. It crossed the south Andhra Pradesh coast near Ongole early on 3 November, and I didn’t find a total cost estimate. Wikipedia still lists both fatalities and damage as unknown. 
+bighaat
+
+Wikipedia
+
+
+Damage reported so far
+
+Casualties: Andhra Pradesh’s disaster management authority said no deaths or injuries had been reported so far. 
+tribuneindia
+
+People affected: India’s National Disaster Response Force said about 175,000 people in coastal Andhra Pradesh were affected. 
+dailypioneer
+
+Crops: Paddy, cotton and maize were hit hardest across 15 districts, especially Krishna, Bapatla and Nandyal. The area is still unclear, as The Tribune’s report gives both 30,000 hectares and 30,661 acres. A separate report gives a higher estimate of potential damage: about 30,661 hectares of paddy, 21,474 of cotton and 605 of maize. 
+Cyclone Murasu makes landfall in Andhra, damages 30,000 hectares of crops - The Tribune
+ +2
+
+Trees and power: The Press Trust of India reported thousands of trees felled and hundreds of power poles damaged in Prakasam and Bapatla. However, officials said damage to power infrastructure was less severe than feared. 
+Al Jazeera
+
+dailypioneer
+
+Homes and flooding: Several thatched houses collapsed in Ongole, and low-lying parts of the Godavari districts flooded. 
+dailypioneer
+
+Fishing boats: Fishing boats were also wrecked in Prakasam and Bapatla. 
+Al Jazeera
+
+Tamil Nadu: In Chennai, 12 uprooted trees damaged two houses, more than 10 cars and three two-wheelers. 
+Wikipedia
+
+
+The losses may be hard to separate from those of the previous storm, because Cyclone Arnab caused heavy damage in Andhra Pradesh and Odisha only days earlier. 
+Al Jazeera
+
+
+Sources:
+
+Al Jazeera
+The Tribune
+The Daily Pioneer
+BigHaat
+Wikipedia
+
+
+
+
+
+---END---

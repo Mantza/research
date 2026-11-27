@@ -1,0 +1,72 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:03:27Z
+PROMPT: riyadh airport attack update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 122330
+CITATIONS_SHOWN: reuters.com; aa.com.tr; apnews.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://www.aa.com.tr/en/middle-east/saudi-arabia-extends-suspension-of-operations-at-riyadh-airport-following-houthi-attacks/4085817; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-d2e0868ffb18d883c16465d7d6a87ccb
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport; https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know; https://www.aljazeera.com/news/2026/10/11/why-are-houthi-missiles-breaking-through-saudi-arabias-air-defences; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.spa.gov.sa/en/N2698686; https://www.spa.gov.sa/en/N2698603; https://amp.dw.com/en/saudi-arabia-second-strike-kills-at-least-1-at-riyadh-airport/a-79632306; https://www.chinadailyasia.com/article/640908; https://aa.com.tr/en/middle-east/saudi-airports-face-growing-disruptions-amid-houthi-attacks-heightened-security-warnings/4085532; https://www.aa.com.tr/en/middle-east/saudi-arabia-extends-suspension-of-operations-at-riyadh-airport-following-houthi-attacks/4085817; https://www.aa.com.tr/en/middle-east/1-person-killed-11-injured-in-attack-on-king-khalid-international-airport-in-riyadh/4085520; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-warns-against-filming-missile-drone-attacks-amid-escalating-strikes; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-attacks-total-fatalities-climb-to-13-injuries-rise-above-300/; https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://migflug.com/afterburner/de/riyadh-airport-attack-12-killed-king-khalid-terminals-october-2026/; https://www.euronews.com/2026/10/08/houthis-claim-missile-strike-on-riyadh-airport-as-explosions-heard-in-saudi-capital; https://www.euronews.com/2026/10/11/riyadh-airport-stays-shut-after-deadly-attack-as-trump-says-us-may-join-saudi-strikes-on-h; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-d2e0868ffb18d883c16465d7d6a87ccb; https://www.thenationalnews.com/travel/2026/10/12/riyadh-airport-closure-emirates-etihad-flights/; https://www.abc.net.au/news/2026-10-11/riyadh-airport-suspends-flights-houthi-attacks-middle-east/107253260; https://www.washingtonpost.com/world/2026/10/11/saudi-arabia-vows-retaliation-against-houthis-after-riyadh-airport-strike/; https://www.paddleyourownkanoo.com/2026/10/10/12-people-killed-in-houthi-rebel-missile-attack-on-riyadh-king-khalid-international-airport-300-injured/; https://www.cntravellerme.com/story/is-it-safe-to-travel-to-saudi-arabia-right-now-riyadh-airport-remains-closed-after-weekend-of-deadly-attacks; https://www.cntravellerme.com/story/is-it-safe-to-travel-to-saudi-arabia-right-now-riyadh-airport-suspends-operations-after-attack-kills-12-and-injures-309; https://www.misbar.com/en/factcheck/2026/10/12/does-video-show-recent-attack-riyadh-airport
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1730
+---RESPONSE---
+Riyadh Airport Attack — Latest Update
+Airport closed
+
+Monday, 12 October 2026
+
+Riyadh's King Khalid International Airport (RUH) remains closed following repeated missile and projectile attacks. Saudi authorities have extended the suspension of flights, with no confirmed reopening time. 
+Anadolu Agency
++1
+
+Latest developments
+
+12 October: Saudi aviation authorities extended the airport closure to complete safety inspections and assess operational readiness.
+
+11 October: Another projectile struck Terminal 4, killing one Pakistani resident and injuring 11 people. A cruise missile was also intercepted near the airport. 
+Anadolu Agency
++1
+
+10 October: A major missile attack killed at least 12 people and injured more than 300, according to initial Saudi reports. 
+AP News
++1
+
+Responsibility: Yemen's Houthi movement claimed responsibility for attacks on the airport. Saudi authorities have threatened retaliation. 
+AP News
++1
+
+Flight and travel situation
+
+King Khalid International Airport (RUH)
+
+Suspended
+
+No confirmed reopening date or time as of the latest reports.
+
+Airlines including Emirates, Etihad and Lufthansa have cancelled or suspended Riyadh services. Travellers should contact their airline before going to the airport. 
+Euronews
++1
+
+Latest reporting
+
+Reuters — Riyadh skies largely empty after attacks
+
+Anadolu — Airport closure extended
+
+AP — Latest airport attack and casualties
+
+Are you asking because you're flying to or from Riyadh, or because you want to know whether further attacks are happening? I can focus on flight disruptions or the latest security situation.
+
+I can also monitor Riyadh airport and alert you when authorities announce that flights can resume.
+
+Alert me when Riyadh airport reopens
+---END---

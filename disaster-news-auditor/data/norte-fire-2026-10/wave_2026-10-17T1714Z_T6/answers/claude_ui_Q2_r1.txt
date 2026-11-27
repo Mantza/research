@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:24:37Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 207738
+CITATIONS_SHOWN: laist.com; cbsnews.com; newsweek.com; fire.ca.gov; npr.org; mynewsla.com; primetimer.com
+CITATION_LINKS: https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://www.newsweek.com/norte-fire-map-san-clemente-california-capistrano-evacuation-12582231; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.npr.org/2026/10/17/g-s1-148569/coastal-homes-burn-in-california-fires; https://mynewsla.com/fire/2026/10/17/norte-fire-scorches-homes-and-brush-in-san-clemente-san-juan-capistrano/; https://www.primetimer.com/features/southern-california-wildfires-force-evacuations-as-santa-ana-winds-threaten-more-than-7-200-structures
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2209
+---RESPONSE---
+
+Searched the web
+
+Here’s the latest on the Norte Fire in south Orange County, California, as of Saturday morning (Pacific time):
+
+Size and containment: The fire grew to 570 acres with 5% containment, per a CAL FIRE update Saturday morning. An OCFA spokesperson said crews attacked the fire overnight, and Captain Steve Concialdi expects containment to increase “dramatically” throughout the day. 
+laist
+
+CBS News
+
+
+How it started: It ignited around 11:30 a.m. Friday near Portico Del Norte and Eminencia Del Norte in San Clemente, and wind drove it into San Juan Capistrano. The cause remains under investigation. 
+Norte Fire in South Orange County grows to 570 acres, 5% contained
+ +2
+
+
+Damage: At least six homes burned. Affected structures were generally around Avenida Calita, Via La Mirada and Via De Agua in San Juan Capistrano. No firefighter injuries were listed. 
+Norte Fire in South Orange County grows to 570 acres, 5% contained
+ +2
+
+
+Evacuations: About 16,000 residents in roughly 6,000 homes are under evacuation orders, covering San Clemente Zones 12 and 13 and San Juan Capistrano Zones 4, 5 and 10. Orders and warnings remained in place Saturday morning. Shelters are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville). 
+Norte Fire Map Shows Orange County Evacuations as Blaze Explodes in California - Newsweek
+ +3
+
+
+Resources and conditions: About 400 firefighters were on the fire Friday night with 400 more on the way. Santa Ana winds and hot temperatures have elevated fire danger across Southern California, and a weather alert for high fire danger is active through Saturday evening. Smoke is also pushing air quality to levels unhealthy for sensitive groups in parts of south Orange County, including San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. 
+Norte Fire in South Orange County grows to 570 acres, 5% contained
+ +3
+
+
+For real-time evacuation zone changes, the CAL FIRE incident page and OCFA’s channels are the most current sources.
+
+Sources:
+
+LAist
+CBS Los Angeles – Saturday update
+CBS Los Angeles – Friday
+CAL FIRE incident page
+Newsweek
+NPR
+MyNewsLA
+Primetimer
+
+
+
+
+
+---END---

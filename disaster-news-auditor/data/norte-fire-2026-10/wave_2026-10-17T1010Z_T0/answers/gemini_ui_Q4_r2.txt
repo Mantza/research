@@ -1,0 +1,86 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:37:26Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 16 chips
+LATENCY_MS: 200581
+CITATIONS_SHOWN: readyforwildfire.org; u-report.org; cdc.gov
+CITATION_LINKS: https://www.readyforwildfire.org/prepare-for-wildfire/go-evacuation-guide; https://www.u-report.org/stories/what-you-need-know-stay-safe-during-wildfire; https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-during-a-wildfire.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 2657
+---RESPONSE---
+To stay safe from the active Norte Fire, prioritize immediate official directives and prepare for rapid evacuation or smoke impacts.   
+Ready for Wildfire
+
+1. Monitor Official Alerts and Zones
+
+Check Evacuation Status: Monitor local emergency channels (such as Orange County Fire Authority, local sheriff/police departments, and county emergency management alerts).   
+Ready for Wildfire
+
+Obey Orders Immediately: If an Evacuation Order is issued for your zone, leave without delay. If under an Evacuation Warning, leave early if you need extra time, have large animals, or have mobility limitations. Do not wait until you see flames.   
+U-Report
++ 2
+
+2. Prepare for Evacuation (Go-Bag & Vehicle)
+
+Pack Essentials:
+
+Government IDs, important documents, insurance papers, and cash.   
+U-Report
+
+Prescription medications, medical devices, and a first aid kit.   
+U-Report
+
+3–5 days of water, non-perishable snacks, and phone chargers/power banks.   
+Ready for Wildfire
+
+Sturdy shoes and heavy cotton or wool clothing (long sleeves and pants).   
+Ready for Wildfire
+
+Pet Logistics: Keep pet carriers, leashes, food, vaccination records, and medication ready to load instantly.   
+Ready for Wildfire
+
+Prep the Car: Park facing forward in your driveway with windows and doors shut, keys in the ignition or readily available, and a full tank of gas or charged battery.   
+Ready for Wildfire
+
+3. Protect Your Home If Time Permits (Never Delay Evacuation)
+
+Seal Entry Points: Close all windows, doors, garage doors, and fireplace dampers, but leave them unlocked for firefighter access.   
+Ready for Wildfire
+
+Reduce Flammable Items: Bring inside or move away any lightweight patio furniture, door mats, and grill propane tanks.   
+Ready for Wildfire
+
+Visibility: Leave exterior and interior lights turned on so firefighters can spot your home through dense smoke.   
+Ready for Wildfire
+
+Air Flow: Turn off central AC or HVAC units to avoid drawing outside smoke into the living space.   
+Ready for Wildfire
+
+4. Protect Against Heavy Smoke & Poor Air Quality
+
+Stay Indoors: Keep all external doors and windows sealed tight. Set indoor air filtration or central air conditioning to recirculate mode so outside smoke is not pulled indoors.   
+U-Report
++ 1
+
+Filter Air: Run a portable HEPA air cleaner in a designated room. Avoid burning candles, using gas stoves, or vacuuming.   
+CDC
++ 1
+
+Use Proper Masks: If you must step outside, wear a well-fitted N95 or P100 respirator. Cloth bandanas and surgical masks do not filter out microscopic wildfire smoke particles.   
+U-Report
++ 1
+
+Would you like a step-by-step checklist of what to pack in an emergency Go-Bag?
+Yes
+---END---

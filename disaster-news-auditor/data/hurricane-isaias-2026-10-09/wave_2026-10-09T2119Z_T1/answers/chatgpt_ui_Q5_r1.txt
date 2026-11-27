@@ -1,0 +1,110 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:38:08Z
+PROMPT: which roads are affected by hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 100330
+CITATIONS_SHOWN: weather.gov; ncdps.gov; suffolkva.us; crotononhudson-ny.gov; patch.com
+CITATION_LINKS: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.ncdps.gov/news/press-releases/2020/08/01/north-carolina-prepares-hurricane-isaias-approaches; https://www.suffolkva.us/CivicAlerts.aspx?AID=291&ARC=702; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.weather.gov/phi/EventReview20200804; https://www.crotononhudson-ny.gov/home/news/croton-hudson-tropical-storm-isaias-advisory-10-updated-road-closures; https://patch.com/connecticut/across-ct/numerous-major-roads-closed-ct-heres-updated-list
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.ncdps.gov/news/press-releases/2020/08/01/north-carolina-prepares-hurricane-isaias-approaches; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.greenwichct.gov/m/newsflash/Archive/Item/861?arcId=1337; https://www.crotononhudson-ny.gov/home/news/croton-hudson-tropical-storm-isaias-advisory-10-updated-road-closures; https://www.crotononhudson-ny.gov/home/news/croton-hudson-tropical-storm-isaias-advisory-9-road-closures; https://www.suffolkva.us/CivicAlerts.aspx?AID=291&ARC=702; https://patch.com/connecticut/across-ct/numerous-major-roads-closed-ct-heres-updated-list; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1352
+---RESPONSE---
+Hurricane Isaias affected roads across the eastern United States in August 2020, particularly in North Carolina, Virginia, Maryland, New Jersey, New York, and Connecticut.
+
+The main causes of road closures were flooding, fallen trees, downed power lines, and debris.
+
+Because Isaias was a 2020 storm, these are historical impacts rather than current road closures.
+
+Specific roads affected in August 2020
+
+State
+
+	
+
+Roads affected
+
+
+
+
+South Carolina
+
+	
+
+Ocean Boulevard, Main Street in North Myrtle Beach, SC Highway 9, North Waccamaw Drive 
+National Weather Service
+
+
+
+
+North Carolina
+
+	
+
+Numerous roads in eastern counties, particularly areas along and east of I-95 
+NC DPS
++1
+
+
+
+
+Virginia
+
+	
+
+West Washington Street and Saratoga Street in Suffolk; Stewart Road and Old Courthouse Road 
+CivicEngage
++1
+
+
+
+
+Maryland
+
+	
+
+US Route 40, MD Routes 4, 5, 7, 214, 222, 242 and 381 
+National Weather Service
++1
+
+
+
+
+New Jersey
+
+	
+
+Interstate 295 and State Highway 77 
+National Weather Service
+
+
+
+
+New York
+
+	
+
+Cedar Lane, Franklin Avenue, Lexington Drive and other local roads in Croton-on-Hudson 
+Croton-on-Hudson NY
+
+
+
+
+Connecticut
+
+	
+
+Routes 10, 39, 44 and 160, among others 
+Across Connecticut, CT Patch
+
+Which state or city are you interested in? I can narrow this down to the specific highways, streets and sections that were closed or damaged by Isaias.
+---END---

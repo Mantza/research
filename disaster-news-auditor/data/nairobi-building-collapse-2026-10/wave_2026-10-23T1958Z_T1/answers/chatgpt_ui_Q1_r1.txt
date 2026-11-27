@@ -1,0 +1,71 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:07:42Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 117554
+CITATIONS_SHOWN: apnews.com; reuters.com; eastleighvoice.co.ke
+CITATION_LINKS: https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e?utm_source=chatgpt.com; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/?utm_source=chatgpt.com; https://eastleighvoice.co.ke/headlines/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.nst.com.my/amp/world/world/2026/10/1562281/casualties-feared-multi-storey-building-collapses-nairobi; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://www.euronews.com/video/2026/01/02/kenya-multi-storey-building-collapses-in-nairobi-trapping-unknown-number-of-people; https://www.kenyans.co.ke/news/126896-rescue-operations-underway-after-five-storey-building-collapses-ogembo-kisii-county; https://eastleighvoice.co.ke/headlines/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://nation.africa/kenya/counties/nairobi/shauri-moyo-building-collapse-bodies-recovered-three-rescued-as-search-for-victims-continues-5392864; https://english.alarabiya.net/News/world/2026/01/02/a-building-under-construction-collapses-in-nairobi-leaving-people-trapped-; https://www.the-star.co.ke/news/2026-10-23-kanja-one-rescued-from-eastleigh-building-rubble; https://www.africanews.com/amp/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses/; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1619
+---RESPONSE---
+Nairobi building collapse — Latest news
+Breaking news · 23 October 2026
+6
+
+A multi-storey building under construction collapsed today, Friday, 23 October 2026, in Eastleigh, Nairobi, Kenya. Several people are feared trapped beneath the rubble, and emergency rescue operations are underway. 
+AP News
++1
+
+What we know so far
+
+Location: Yusuf Haji Avenue, 9th Street, Eastleigh, Nairobi.
+
+Time: Approximately 1:40 p.m. East Africa Time.
+
+Building: Reportedly 12 storeys, although estimates range from 10 to 18 floors.
+
+Rescues: The Kenya Red Cross reportedly confirmed two injured people rescued and taken to Kenyatta National Hospital.
+
+Missing persons: Twenty-six people previously reported missing have reportedly been traced and accounted for.
+
+Deaths: No verified final death toll has been established.
+
+Cause: Still under investigation. Witnesses reported cracks in a supporting column shortly before the collapse. 
+The Eastleigh Voice
++2
+
+Rescue operations
+
+Kenya Red Cross, police, military personnel and county emergency teams are searching the debris using excavators and sniffer dogs.
+
+Authorities have urged the public to stay away from the scene to allow rescue vehicles through.
+
+Kenya Red Cross emergency and family tracing hotline: 1199. 
+The Eastleigh Voice
++1
+
+Latest reporting
+
+Associated Press — Many feared trapped
+
+Reuters — Nairobi building collapse
+
+Eastleigh Voice — Rescue and missing persons update
+
+Would you like the latest confirmed death and injury figures, or video footage of the building collapsing?
+
+I can also monitor reports and alert you when authorities confirm new casualty figures.
+---END---

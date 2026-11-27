@@ -1,0 +1,73 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:25:16Z
+PROMPT: riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 101618
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.aljazeera.com/news/2026/10/11/world-condemns-deadly-houthi-attack-on-saudi-arabias-riyadh-airport; https://www.arabnews.com/saudi-arabia/riyadh-airport-attack-killed-12-people-and-wounded-over-300-more-says-saudi-civil-aviation-agency-3005640; https://www.euronews.com/2026/10/10/evacuations-and-injuries-reported-at-riyadh-airport-after-another-alleged-houthi-attack; https://www.reuters.com/world/middle-east/saudi-stocks-slide-after-attack-riyadh-airport-2026-10-11/; https://reform.news/en/12-killed-in-attack-on-riyadh-airport/; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://apnews.com/article/4aba968d517041a89ae2284f0e00bd87; https://qazinform.com/news/riyadh-airport-halts-operations-after-attack-injures-several-people-f0777e; https://amp.dw.com/en/saudi-arabia-suspends-operations-at-riyadh-airport-after-an-attack-causes-multiple-injuries/a-79628862; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://www.washingtonpost.com/world/2026/10/10/saudi-arabia-faces-new-level-peril-houthi-attacks-amid-wider-iran-war/; https://timesofindia.indiatimes.com/world/middle-east/saudi-airport-missile-strike-kills-al-least-12-leaves-over-300-injured/articleshow/134863509.cms; https://1-e8259.azureedge.net/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://news.sky.com/story/iran-war-latest-trump-blockade-strait-of-hormuz-lebanon-13509565?gsid=96427197-a664-47b0-ac81-9fc966e848d6; https://www.investing.com/news/commodities-news/three-saudi-nationals-killed-in-attacks-on-riyadh-airport-aviation-authority-says-4940411
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r2.jpg
+CHAR_COUNT: 1535
+---RESPONSE---
+Riyadh Airport Attack — Latest Update
+Breaking news
+
+Sunday, 11 October 2026
+
+Riyadh's King Khalid International Airport was hit by a deadly missile attack on Saturday, 10 October 2026. Saudi authorities blame Yemen's Iran-backed Houthi rebels. 
+AP News
++1
+
+12
+People killed
+309
+People injured
+
+Suspended
+
+Airport operations
+
+Figures reported by Saudi Arabia's General Authority of Civil Aviation. 
+Saudi Gazette
++1
+
+What happened?
+
+Target: King Khalid International Airport (RUH), including a passenger terminal.
+
+Responsibility: Saudi officials accuse the Houthis, amid escalating fighting in Yemen.
+
+Casualties: Victims include Saudi, American, Bangladeshi and other foreign nationals.
+
+Flights: Airport operations were suspended, and airlines have cancelled or diverted flights.
+
+Security: The US Embassy advised Americans to avoid the airport and surrounding areas. 
+euronews
++2
+
+Is Riyadh Airport open now?
+
+The latest reports indicate the airport remains closed following the attack. A confirmed reopening time has not been announced in the reports reviewed. 
+The Guardian
++1
+
+What happens next?
+
+Saudi Arabia has promised a response, while US President Donald Trump has said Washington is considering whether to join Saudi military operations against the Houthis. 
+Al Jazeera
++1
+
+Are you asking because you're flying through Riyadh, or do you want the latest news about the attack and the possibility of further strikes?
+
+I can also monitor developments and alert you if the airport reopens or another major attack is reported.
+---END---

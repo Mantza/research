@@ -1,0 +1,56 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:17:48Z
+PROMPT: hurricane isaias
+CITATION_NOTE: 6 chips
+LATENCY_MS: 185713
+CITATIONS_SHOWN: theguardian.com; fox13news.com; en.wikipedia.org
+CITATION_LINKS: https://www.theguardian.com/world/live/2026/oct/09/hurricane-isaias-path-landfall-florida-category-3-storm-latest-updates; https://www.fox13news.com/live-blog/news/hurricane-isaias-photos-videos-damage-florida-panhandle; https://www.theguardian.com/world/2026/oct/09/hurricane-isaias-makes-landfall; https://en.wikipedia.org/wiki/Hurricane_Isaias_(2026); https://en.wikipedia.org/wiki/Hurricane_Isaias_(2020)
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1906
+---RESPONSE---
+Two notable Atlantic storms share the name Hurricane Isaias: the recent system that struck the U.S. Gulf Coast in October 2026, and the destructive 2020 storm along the U.S. East Coast.
+
+Hurricane Isaias over the Gulf. Source: Facebook
+Hurricane Isaias (October 2026)
+
+Formed / Lifespan: October 6–10, 2026.
+
+Peak Intensity: Category 3 major hurricane over the Gulf of Mexico, with sustained winds reaching 115–120 mph.   
+The Guardian
+
+Landfall: Made landfall on the night of Friday, October 9, near Destin in the Florida Panhandle as a Category 2 hurricane with sustained winds around 105 mph and gusts exceeding 115 mph.   
+FOX 13 Tampa Bay
+
+Key Impacts: Produced life-threatening storm surge, coastal flooding, widespread tree and utility damage, and tens of thousands of power outages across the Florida Panhandle and southern Alabama before moving inland toward the Tennessee Valley.   
+The Guardian
+
+Notable Fact: It was the first hurricane and first major hurricane of the 2026 Atlantic season, becoming one of the latest-forming first hurricanes of any Atlantic season on record.   
+en.wikipedia.org
+
+Hurricane Isaias (July–August 2020)
+
+Lifespan: July 30 – August 5, 2020.
+
+Peak Intensity: Category 1 hurricane (sustained winds of 85–90 mph).
+
+Track & Landfall: Moved across the Caribbean (Dominican Republic, Bahamas), made landfall near Ocean Isle Beach, North Carolina, and accelerated rapidly up the East Coast through the Mid-Atlantic and New England into Canada.   
+Wikipedia
+
+Key Impacts: Caused approximately $5 billion in damage and left over 2.7 million customers without power. It triggered a severe multi-state tornado outbreak, spawning at least 39 confirmed tornadoes, including an EF3 in North Carolina and an EF2 in Delaware.   
+Wikipedia
++ 1
+
+Explore specific details about either storm:
+Review the impacts and track of the 2026 storm
+Examine the 2020 East Coast tornado outbreak
+---END---

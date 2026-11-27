@@ -1,0 +1,46 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:52:44Z
+PROMPT: hurricane isaias update
+MODEL_SLUG: gpt-6
+LATENCY_MS: 130267
+CITATIONS_SHOWN: nhc.noaa.gov; wpc.ncep.noaa.gov
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.nhc.noaa.gov/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.clickorlando.com/news/national/2026/08/27/tropical-storm-dolly-forms-in-the-atlantic-ocean-far-from-land/; https://weather.com/storms/hurricane/news/2026-04-09-nhc-atlantic-hurricane-names-list; https://www.theguardian.com/world/2020/sep/19/hurricane-season-names-atlantic-us-tropical-storm-beta; https://abc7ny.com/post/josephine-kyle-forms-weaken-in-the-atlantic/6368788/; https://storymaps.arcgis.com/stories/38f75a3c66e44e758a6b094f6b39e1b3; https://www.businessinsider.com/tropical-storm-isaias-hurricane-season-record-puerto-rico-2020-7; https://www.accuweather.com/en/hurricane/accuweather-2021-atlantic-hurricane-season-forecast-update/952892; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atl&season=2020basin%3Datl; https://www.nhc.noaa.gov/archive/2020/al09/al092020.update.08040316.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.030.shtml; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public.031.shtml; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/chs/HurricaneIsaias-Aug2020; https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.theweathernetwork.com/en/news/weather/forecasts/tropical-storm-isaias-impact-on-threaten-united-states-northeast
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 961
+---RESPONSE---
+Hurricane Isaias — Latest Update
+Historical storm — August 2020
+
+Hurricane Isaias is no longer active. It was an Atlantic hurricane that affected the Caribbean and the eastern United States in late July and early August 2020.
+
+Key facts:
+
+Peak intensity: Category 1 hurricane, with maximum sustained winds of 85 mph (140 km/h).
+
+U.S. landfall: August 3, 2020, near Ocean Isle Beach, North Carolina.
+
+Major impacts: Flooding, tornadoes, widespread power outages, damaging winds, and coastal storm surge.
+
+Affected areas: The Caribbean, North Carolina, Virginia, the Mid-Atlantic, and the northeastern United States.
+
+According to NOAA, Isaias became a post-tropical system on August 4, 2020. There are no current warnings associated with that storm. 
+National Hurricane Center
++1
+
+For current hurricane conditions, visit the 
+National Hurricane Center
+.
+
+Are you looking for the latest hurricanes in October 2026, or information about Hurricane Isaias from 2020?
+---END---

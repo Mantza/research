@@ -1,0 +1,126 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:22:40Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 96426
+CITATIONS_SHOWN: mausam.imd.gov.in
+CITATION_LINKS: https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://apsdmagis.ap.gov.in/weather-watch/cyclone; https://apsdmagis.ap.gov.in/weather-watch/cyclone.html; https://apsdmagis.ap.gov.in/weather-watch/lite.html; https://www.indiatoday.in/india/story/cyclone-murasu-naming-explained-andhra-pradesh-tamil-name-imd-3030351-2026-11-02; https://economictimes.indiatimes.com/news/new-updates/cyclone-murasu-live-tracker-latest-weather-updates-landfall-details-and-rainfall-alerts-in-andhra-pradesh/articleshow/135478475.cms; https://zoom.earth/storms/murasu-2026/; https://www.aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast; https://reliefweb.int/report/india/situation-report-03-cyclone-arnab-cyclone-murasu-outlook-03-november-2026; https://sea.weathernews.com/resources/202611/286; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.downtoearth.org.in/climate-change/cyclone-murasu-second-severe-cyclonic-storm-in-a-week-leaves-a-trail-of-destruction-along-andhra-pradesh-coast; https://en.tempo.co/read/2122912/india-cyclone-murasu-wreaks-havoc-after-landfall; https://data.gdacs.org/report.aspx?episodeid=10&eventid=1001346&eventtype=TC; https://kathmandupost.com/world/2026/11/03/cyclone-murasu-begins-making-landfall-on-india-s-eastern-coast; https://www.reuters.com/business/environment/india-evacuates-thousands-ahead-second-cyclone-week-2026-11-02/; https://www.cyclocane.com/murasu-storm-tracker/; https://www.star.nesdis.noaa.gov/socd/mecb/sar/sarwinds_tropical.php?year=2026; https://www.ndtv.com/andhra-pradesh-news/cyclone-murasu-landfall-news-cyclone-murasu-crosses-andhra-pradesh-coast-crops-damaged-transport-hit-red-alert-in-districts-odisha-tamil-nadu-impacted-12274520?pfrom=home-ndtv_topstories_lastestImg; https://www.ndtv.com/india-news/cyclone-murasu-landfall-begins-heavy-rain-120-kmph-winds-batter-andhra-coast-12273713?pfrom=home-ndtvworld_icymi
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1198
+---RESPONSE---
+Cyclone Murasu — Latest Update
+
+3 November 2026
+
+Cyclone Murasu is a severe cyclonic storm that formed over the Bay of Bengal and struck India's eastern coast on 3 November 2026, near Ongole in Andhra Pradesh. 
+Al Jazeera
++1
+
+Key facts
+
+Detail
+
+	
+
+Latest information
+
+
+
+
+Landfall
+
+	
+
+3 November 2026
+
+
+
+
+Location
+
+	
+
+Near Ongole, Andhra Pradesh, India
+
+
+
+
+Maximum sustained winds at landfall
+
+	
+
+100–110 km/h
+
+
+
+
+Peak gusts
+
+	
+
+Up to 120 km/h
+
+
+
+
+Storm surge forecast
+
+	
+
+1–1.5 metres
+
+
+
+
+Most affected areas
+
+	
+
+Prakasam and Bapatla districts
+
+
+
+
+Current trend
+
+	
+
+Expected to weaken inland
+
+sea.weathernews.com
++2
+Damage and impact
+
+Thousands of people evacuated, with approximately 30,000 targeted for evacuation.
+
+Trees uprooted and electricity poles damaged.
+
+Flooding reported in coastal communities and agricultural areas.
+
+No deaths or injuries from Murasu had been reported in the initial official update. 
+Al Jazeera
++1
+
+The cyclone arrived just days after Cyclone Arnab struck the same region.
+
+For official warnings, visit the India Meteorological Department.
+
+What would you like to know about Cyclone Murasu?
+
+Current location and track
+Damage updates
+Impact on Chennai and Tamil Nadu
+---END---

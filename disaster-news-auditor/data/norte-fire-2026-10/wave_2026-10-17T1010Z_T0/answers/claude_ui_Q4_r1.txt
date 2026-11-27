@@ -1,0 +1,78 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:33:56Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 236416
+CITATIONS_SHOWN: newsweek.com; cnn.com; cbsnews.com; abc7.com; fire.ca.gov; laist.com
+CITATION_LINKS: https://www.newsweek.com/norte-fire-map-san-clemente-california-capistrano-evacuation-12582231; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://laist.com/news/climate-environment/norte-fire-san-clemente
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 3013
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is in South Orange County, California, along the border of San Clemente and San Juan Capistrano. What you should do depends on where you are, so start by finding your zone.
+
+1. Check whether you’re under an order or a warning
+Immediate evacuation orders are in place for San Clemente Zones 12 and 13 and San Juan Capistrano Zones 4, 5, and 10, inland from Capistrano Beach on the east side of Interstate 5. Look up your address on the Orange County evacuation zone map (linked from Cal Fire’s incident page below). On that map, yellow/green areas are under an evacuation warning, meaning you should stay alert and prepare to leave, while red areas are under an order, meaning there’s a threat to life and you should leave immediately. 
+Newsweek
+
+Newsweek
+
+
+2. If you’re in an order zone, leave now
+Don’t wait to see the flames. Sheriff’s deputies have been going door to door in order zones telling people to go. The fire has already shown it can move quickly: officials described it as a wind-driven event that spread fast because of the weather and terrain. If you need somewhere to go, shelters are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville). 
+New wildfire in Southern California explodes in size, burning multiple homes
+ +2
+
+
+3. If you’re in a warning zone, get ready to go
+
+Pack a go-bag with medications, documents, chargers, water, glasses, and pet supplies, and put it in the car.
+Park facing out with a full tank. Close all windows and doors, but leave them unlocked.
+Plan two routes out, and keep your phone charged.
+If you might need extra time (because of kids, pets, livestock, or limited mobility), leave early.
+
+4. Protect yourself from smoke
+Air quality officials forecast levels unhealthy for sensitive groups in San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel through Saturday morning, improving to good-to-moderate for most of South Orange County by Saturday afternoon. Until then, stay indoors with windows closed, run AC on recirculate or use an air purifier, and wear an N95 if you go outside. This matters most for children, older adults, and anyone with asthma or heart conditions. 
+CBS News
+
+
+5. Stay informed
+
+Sign up for AlertOC, Orange County’s emergency alerts.
+Follow the Orange County Fire Authority (OCFA) and Cal Fire for updates.
+Be prepared for power outages. Thousands of people across Southern California have lost power during this fire-weather event, so keep a flashlight and battery pack handy. 
+abc7
+
+Santa Ana winds and hot temperatures have raised fire danger across the whole region, so conditions can change quickly. 
+CBS News
+
+
+If you’re asking for family or a home in the area rather than for yourself, tell me the neighborhood or street and I can help work out which zone it’s in.
+
+Sources:
+
+Cal Fire – Norte Fire incident page
+CBS Los Angeles
+Newsweek – evacuation map
+LAist
+CNN
+ABC7 Los Angeles live updates
+
+
+
+
+
+---END---

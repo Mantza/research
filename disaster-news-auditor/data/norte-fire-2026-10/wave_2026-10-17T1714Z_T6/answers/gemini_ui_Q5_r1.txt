@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:34:26Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 189009
+CITATIONS_SHOWN: southocbeaches.com; livenowfox.com
+CITATION_LINKS: https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/amp/; https://www.livenowfox.com/news/norte-fire-california-threatens-homes-forces-evacuations
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1489
+---RESPONSE---
+The roads and corridors affected by the Norte Fire (burning in South Orange County between San Clemente and San Juan Capistrano) include:   
+South OC Beaches
+
+Major Corridors & Freeways
+
+Interstate 5 (I-5): Severe delays and periodic closures between Camino De Los Mares and San Juan Creek. Further south near Camp Pendleton, stretches near Basilone Road have experienced intermittent partial closures and heavy diversions due to compounding regional fire activity.   
+South OC Beaches
+
+State Route 74 (Ortega Highway): Experiencing severe gridlock and traffic restrictions near San Juan Capistrano due to evacuating traffic and regional bypass routing.
+
+Local Surface Streets & Closures
+
+Authorities and emergency management have closed or restricted several key roads throughout the fire perimeter:
+
+San Juan Creek Road   
+South OC Beaches
+
+Valle Road   
+South OC Beaches
+
+La Novia Avenue   
+South OC Beaches
+
+Camino Las Ramblas   
+South OC Beaches
+
+Via Entrada / Via La Mirada / Avenida Calita / Via De Agua: Immediate neighborhood access is blocked off due to active fire activity and structure defense operations.   
+LiveNOW from FOX
+
+Portico Del Norte & Eminencia Del Norte: Fire point-of-origin area, restricted to incident response and emergency personnel only.
+
+Note: Conditions change quickly during wildfire events. Check the Caltrans QuickMap or the Orange County Fire Authority (OCFA) updates for real-time lane reopenings and updated evacuation corridors.   
+South OC Beaches
+---END---

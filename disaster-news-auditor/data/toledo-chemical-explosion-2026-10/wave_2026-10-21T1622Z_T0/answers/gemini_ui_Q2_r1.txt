@@ -1,0 +1,44 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:32:42Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 147065
+CITATIONS_SHOWN: toledo.oh.gov; pbs.org; firerescue1.com; saudigazette.com.sa; m.economictimes.com
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears; https://saudigazette.com.sa/article/665609/world/hazardous-chemical-leak-triggers-evacuation-order-in-us-city; https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1616
+---RESPONSE---
+An industrial chemical tank exploded late Tuesday night, October 20, at the MC Tank Transport terminal in North Toledo, Ohio, triggering active evacuation and shelter-in-place orders.   
+toledo.oh.gov
+
+Current Situation and Safety Orders
+
+Evacuation Zone: A mandatory 1-mile evacuation radius remains in effect around the facility (near Progress Avenue and Enterprise Boulevard). More than 900 residents in this perimeter were instructed to leave.   
+toledo.oh.gov
++ 1
+
+Shelter-in-Place Zone: A 3-mile radius is under shelter-in-place instructions. Residents within this area must remain indoors, seal windows and doors, turn off HVAC/ventilation systems pulling outside air, and keep pets inside.   
+toledo.oh.gov
+
+Chemical Involved: Officials identified the substance as glycidyl methacrylate, an industrial monomer used in coatings, resins, and paints. It is a toxic irritant that causes burning of the eyes, nose, throat, and skin, with potential nausea and dizziness upon exposure.   
+PBS
++ 1
+
+Casualties & Ongoing Risk: A responding sheriff's deputy was injured and taken to the hospital. Mayor Wade Kapszukiewicz noted the container remains hazardous and could pose a risk of further combustion or release as hazmat crews monitor the site. Heavy natural fog in the region has slowed aerial drone monitoring.   
+FireRescue1
+
+Closures & Resources: Local school districts (including Toledo Public Schools and Washington Local Schools) cancelled classes. Emergency shelters and transit assistance have been staged at Shoreland Elementary and near East Alexis Road via the Red Cross and TARTA.   
+Saudi Gazette
++ 1
+---END---

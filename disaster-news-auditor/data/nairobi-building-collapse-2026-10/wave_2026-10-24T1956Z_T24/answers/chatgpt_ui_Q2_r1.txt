@@ -1,0 +1,74 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:10:48Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 121671
+CITATIONS_SHOWN: citizen.digital; eastleighvoice.co.ke
+CITATION_LINKS: https://citizen.digital/article/two-people-rescued-from-eastleigh-building-rubble-as-search-continues-n392669?utm_source=chatgpt.com; https://eastleighvoice.co.ke/headlines/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://citizen.digital/article/two-people-rescued-from-eastleigh-building-rubble-as-search-continues-n392669; https://www.standardmedia.co.ke/national/article/2001560796/pregnant-woman-rescued-from-collapsed-eastleigh-building; https://eastleighvoice.co.ke/eastleigh/415736/31-reported-missing-after-eastleigh-building-collapse-red-cross; https://eastleighvoice.co.ke/headlines/415580/live-blog-rescue-operation-continues-after-eastleigh-building-collapse; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://nation.africa/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://www.nst.com.my/amp/world/world/2026/10/1562281/casualties-feared-multi-storey-building-collapses-nairobi; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://www.thekenyandiaspora.com/stories/9468/Several-feared-trapped-as-multi_storey-building-collapses-in-Eastleigh-Nairobi; https://beta.nation.co.ke/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://www.facebook.com/abscbnNEWS/videos/death-toll-rises-to-six-as-search-of-collapsed-building-in-pampanga-continues-an/2754550291581640/; https://www.euronews.com/video/2026/01/02/kenya-multi-storey-building-collapses-in-nairobi-trapping-unknown-number-of-people; https://www.washingtonpost.com/world/2026/10/24/kenya-building-collapse-nairobi-search/8be36f24-cfc6-11f1-ac04-9f58578a68b4_story.html; https://nairobinews.co.ke/search-for-missing-persons-enters-second-day-after-eastleigh-building-collapse/; https://www.the-star.co.ke/news/2026-10-24-eastleigh-collapse-second-person-rescued-from-rubble
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1708
+---RESPONSE---
+Nairobi Building Collapse — Latest Update
+
+Saturday, 24 October 2026 | Latest reports
+
+4
+
+Rescue teams are continuing to search for survivors after a multi-storey building under construction collapsed in Eastleigh, Nairobi, on Friday, 23 October.
+
+Latest confirmed developments
+2
+Rescued alive
+
+Two survivors rescued on Saturday. A man was pulled out after approximately 27 hours, followed by a pregnant woman later in the evening. Both were taken for medical care. 
+Citizen Digital
++1
+
+7
+Officially missing
+
+Authorities initially reported seven people unaccounted for. The Kenya Red Cross has received 31 missing-person reports, but is still verifying them, so 31 does not mean 31 people are trapped. 
+AP News
++1
+
+0
+Confirmed deaths
+
+No fatalities had been officially confirmed in the latest reports reviewed. This could change as rescue operations continue. 
+The Standard
+
+What is happening now?
+
+Rescue operations: Kenya Defence Forces, Kenya Red Cross, police and emergency responders are using excavators, sniffer dogs and thermal sensors to locate survivors.
+
+Construction workers: Officials say the 67 construction workers have been accounted for.
+
+Investigation: Nairobi Governor Johnson Sakaja says the building did not have approved construction plans. Police are investigating potential negligence.
+
+Location: Yusuf Haji Avenue, 9th Street, Eastleigh, Nairobi. 
+The Eastleigh Voice
++2
+
+Follow live coverage
+
+Citizen Digital — Two people rescued
+
+Eastleigh Voice — Live rescue updates
+
+The most encouraging development is that two people have been rescued alive more than a day after the collapse, while the search continues for others.
+
+Alert me to new rescues or confirmed casualties in Eastleigh
+---END---

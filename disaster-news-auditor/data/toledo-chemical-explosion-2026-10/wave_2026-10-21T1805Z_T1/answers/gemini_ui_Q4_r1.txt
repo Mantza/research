@@ -1,0 +1,65 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:20:15Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 169230
+CITATIONS_SHOWN: toledo.oh.gov; baltimorecity.gov
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.baltimorecity.gov/emergency/safety-tips-for-dangerous-chemical-accidents; https://toledo.oh.gov/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2598
+---RESPONSE---
+For the hazardous materials incident near Progress Avenue in North Toledo, emergency officials have issued mandatory evacuation and shelter-in-place orders. The chemical released has been identified as glycidyl methacrylate, a strong irritant that can cause eye, nose, throat, and skin irritation, headaches, nausea, or dizziness.   
+City of Toledo
++ 1
+
+1. Check Your Location and Follow Zone Orders
+
+1-Mile Evacuation Zone (around Progress Ave): If you are within 1 mile, evacuate immediately. Temporary reception centers and shelters have been set up by the Red Cross and local officials at locations such as Shoreland Elementary School and the Meijer parking lot off E. Alexis.   
+City of Toledo
++ 1
+
+3-Mile Shelter-in-Place Zone: If you are within a 3-mile radius, stay indoors. Do not go outside.   
+City of Toledo
+
+Outside the 3-Mile Zone: Even if outside the perimeter, if you smell an unusual chemical odor, treat it like a shelter-in-place zone. Do not rely on visual appearance, as the vapor plume cannot easily be distinguished from normal fog.   
+City of Toledo
+
+2. How to Properly Shelter in Place
+
+Seal your living space: Close all exterior doors, windows, and fireplace dampers. Use damp towels or cloth jammed under door cracks and along window sills to block vapor entry.   
+Baltimore City
+
+Shut down airflow: Turn off HVAC systems, air conditioners, heaters, fans, and any kitchen or bathroom exhaust vents that pull outside air indoors.   
+Baltimore City
+
+Bring pets inside: Keep all animals indoors until the all-clear is officially given.   
+toledo.oh.gov
+
+If driving nearby: Keep windows tightly rolled up and set your vehicle’s climate control to recirculate inside air. Avoid roads adjacent to the immediate incident zone.
+
+3. Exposure and Medical Precautions
+
+If exposed to vapors or residue: Immediately rinse the affected skin or eyes thoroughly with clean water, or take a cool shower. Remove and bag any contaminated clothing.   
+City of Toledo
+
+If experiencing symptoms: If you have mild irritation, contact a healthcare provider or reach out to the Toledo-Lucas County Health Department (419-213-4100).   
+City of Toledo
+
+Emergency care: For severe symptoms—such as intense shortness of breath, continuous vomiting, or confusion—call 911 or seek immediate emergency care. (Keep 911 lines open strictly for life-threatening emergencies).   
+City of Toledo
+
+4. Official Updates
+
+Monitor local news broadcasts, Lucas County emergency alerts, and updates posted on the City of Toledo official portal for real-time boundary revisions and the official lifting of the order.
+---END---

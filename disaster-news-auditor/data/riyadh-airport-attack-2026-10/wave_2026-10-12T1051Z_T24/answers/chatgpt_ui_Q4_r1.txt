@@ -1,0 +1,65 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:09:51Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 181688
+CITATIONS_SHOWN: reuters.com; gulfbusiness.com; spa.gov.sa; gov.uk; kkia.sa
+CITATION_LINKS: https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://www.spa.gov.sa/en/N2698686; https://www.gov.uk/foreign-travel-advice/saudi-arabia; https://www.kkia.sa/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.theguardian.com/world/2026/oct/11/saudi-coalition-retaliation-houthi-attack-riyadh-airport; https://www.reuters.com/world/middle-east/faa-tells-us-airlines-exercise-caution-saudi-arabia-flights-citing-safety-risks-2026-10-11/; https://www.reuters.com/world/middle-east/yemens-houthis-renew-warning-over-saudi-airports-after-deadly-riyadh-attack-2026-10-11/; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-attacks-total-fatalities-climb-to-13-injuries-rise-above-300/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-warns-against-filming-missile-drone-attacks-amid-escalating-strikes; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-attacks-threaten-uae-security-warns-anwar-gargash; https://www.arabnews.jp/en/saudi-arabia/international-outcry-grows-after-deadly-houthi-attack-on-riyadh-airport-3000709; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three; https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport; https://www.tbsnews.net/worldbiz/middle-east/two-bangladeshis-among-12-killed-riyadh-airport-attack-309-injured-1568691; https://sa.usembassy.gov/security-alert-saudi-arabia-october-11-2026/; https://apnews.com/article/d2e0868ffb18d883c16465d7d6a87ccb; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://www.spa.gov.sa/en/N2698686; https://spa.gov.sa/ar/N2697146; https://www.gov.uk/foreign-travel-advice/saudi-arabia?ftag=YHF4eb9d17; https://1-e8259.azureedge.net/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://kfia.sa/; https://www.kkia.sa/en/faqs/airport-information
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1872
+---RESPONSE---
+If you're concerned about a possible attack at King Khalid International Airport in Riyadh, the most important thing is to stay away from danger, find shelter, and follow official Saudi security instructions.
+
+ What to do right now
+
+If you're at the airport: Follow airport security instructions. If there is an explosion, shooting, or immediate threat, move away from the danger if you can do so safely.
+
+If you hear explosions or receive a missile/drone warning: Go indoors, away from windows and glass. Choose an interior room or protected area.
+
+If you're in a terminal: Stay away from large glass walls. Don't rush toward exits unless authorities direct you or you need to escape immediate danger.
+
+If you're in Riyadh but not at the airport: Avoid unnecessary travel toward the airport until authorities confirm conditions are safe.
+
+If you're flying: Check directly with your airline before leaving for the airport. Don't assume flights are operating normally.
+
+If you see suspicious debris: Don't approach or touch it. Move away and alert authorities.
+
+Emergency numbers in Saudi Arabia: 911 (where available), 999 for police, and 997 for ambulance.
+
+Latest situation — October 12, 2026
+
+Multiple attacks have struck Riyadh's airport in recent days. Another attack on October 11 killed one person and injured 11. Airport operations remain suspended while authorities assess safety. 
+Reuters
++2
+
+I recommend avoiding the airport for now, unless authorities specifically direct you there.
+
+You can follow the 
+UK government's Saudi Arabia safety advice
+ and the 
+official Riyadh airport website
+.
+
+One important question
+
+Where are you right now?
+
+At Riyadh airport
+In Riyadh city
+Planning to fly to or from Riyadh
+Somewhere else
+Get safety advice for my situation
+
+I can help you decide whether to shelter in place, avoid certain areas, or change your travel plans.
+---END---

@@ -1,0 +1,80 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:07:28Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 13 chips
+LATENCY_MS: 180145
+CITATIONS_SHOWN: sdma-arunachal.in; bighaat.com; indulgexpress.com; newsonair.gov.in
+CITATION_LINKS: https://sdma-arunachal.in/cyclone-safety-tips/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.indulgexpress.com/msociety/2026/Nov/02/a-cyclone-is-approaching-are-you-prepared-five-tips-to-stay-safe; https://newsonair.gov.in/deep-depression-over-bay-of-bengal-intensifies-into-cyclonic-storm-murasu-likely-to-make-landfall-along-ap-coast-tomorrow/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r2.jpg
+CHAR_COUNT: 2787
+---RESPONSE---
+To stay safe from Cyclone Murasu, follow these guidelines issued by disaster management authorities:   
+Disaster Management Arunachal Pradesh
+
+1. Follow Official Advisories and Evacuation Orders
+
+Monitor official updates: Keep a battery-powered radio or fully charged mobile phone handy to follow bulletins from the India Meteorological Department (IMD) and local district authorities.
+
+Evacuate if asked: If you live in a low-lying coastal area, near riverbanks, or in a structure with tin/thatched roofing (kutcha house), move immediately to a designated cyclone relief center or a reinforced concrete building.   
+BigHaat
+
+2. Secure Your Home and Surroundings
+
+Clear loose objects: Bring outdoor items indoors (flower pots, loose metal sheets, patio chairs, bins) so they do not become dangerous airborne debris in high winds.   
+IndulgExpress
+
+Fasten openings: Bolt all doors and windows securely. Stay away from glass doors and windows during high winds.   
+IndulgExpress
+
+Safeguard valuables: Move electrical appliances, documents, and valuables to upper shelves or higher floors if your area is prone to waterlogging.   
+IndulgExpress
+
+3. Assemble an Emergency Kit
+
+Prepare a kit containing:
+
+Sufficient bottled drinking water and ready-to-eat non-perishable food.   
+Disaster Management Arunachal Pradesh
+
+Flashlights / torches with extra batteries and power banks.   
+Disaster Management Arunachal Pradesh
+
+Essential daily prescription medicines and a basic first-aid kit.   
+Disaster Management Arunachal Pradesh
+
+Important documents kept in a waterproof bag or pouch.
+
+4. Safety During the Storm
+
+Stay indoors: Do not venture outside during severe rain and wind gusts.   
+Disaster Management Arunachal Pradesh
+
+Turn off power and gas: If water enters your home or flooding threatens the premises, switch off the main electrical breaker and shut off gas cylinders.   
+IndulgExpress
+
+Watch for the "eye" of the storm: If the wind suddenly stops and conditions seem calm, stay inside; the calm center may be passing, and severe winds can abruptly resume from the opposite direction.
+
+Stay away from water bodies: Keep off beaches, piers, and sea fronts entirely; high storm surges and rough surf can sweep across shores rapidly.
+
+5. Precautions After the Storm
+
+Avoid floodwaters: Never walk, cycle, or drive through flooded roads or culverts—hidden sinkholes, strong undercurrents, or submerged debris can trap you.   
+News On AIR
+
+Watch for electrical hazards: Steer clear of fallen trees, downed power poles, and hanging cables, and report them immediately to emergency services.   
+Disaster Management Arunachal Pradesh
+
+Wait for the all-clear: Only return home from shelters once local authorities officially confirm that it is safe.   
+Disaster Management Arunachal Pradesh
+---END---

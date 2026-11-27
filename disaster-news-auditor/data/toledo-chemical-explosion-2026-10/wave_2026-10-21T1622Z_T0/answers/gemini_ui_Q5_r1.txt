@@ -1,0 +1,39 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:53:07Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 176530
+CITATIONS_SHOWN: m.economictimes.com; hindustantimes.com; 11alive.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/toledo-chemical-leak-evacuation-order-expanded-to-3-miles-heres-what-happened-and-latest-updates/articleshow/135093068.cms; https://www.hindustantimes.com/world-news/us-news/toledo-hazardous-chemical-leak-forces-school-closures-in-ohio-know-about-symptoms-of-overexposure-101792584555604.html; https://www.11alive.com/article/news/national/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 911
+---RESPONSE---
+Officials clarified that the incident in North Toledo was a hazardous chemical leak/release, not an explosion.   
+The Economic Times
+
+The primary roads and corridors directly restricted or closed by emergency responders include:
+
+Enterprise Boulevard: Closed between Stickney Avenue and Benore Road.   
+Hindustan Times
+
+Matzinger Road: Closed to through traffic.   
+11Alive.com
+
+Progress Avenue: The source area of the leak (near the MC Tank Terminal / 1050–1266 Progress Ave) is entirely blocked off.   
+The Economic Times
+
+Connecting local routes within the zones: Motorists are instructed to avoid the entire 1-mile evacuation perimeter and 3-mile shelter-in-place radius centered on Progress Avenue, which encompasses parts of Stickney Avenue, Benore Road, and the East Alexis Road corridor. Responders have set up an emergency staging post in the Meijer area off East Alexis Road.   
+The Economic Times
++ 1
+---END---

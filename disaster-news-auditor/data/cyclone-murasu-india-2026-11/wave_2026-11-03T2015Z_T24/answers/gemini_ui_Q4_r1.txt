@@ -1,0 +1,71 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T2015Z_T24
+TS_UTC: 2026-11-03T20:33:25Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 175484
+CITATIONS_SHOWN: vajiramandravi.com; indulgexpress.com; aboutbharat.com; ndtvprofit.com
+CITATION_LINKS: https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.indulgexpress.com/amp/story/msociety/2026/Nov/02/a-cyclone-is-approaching-are-you-prepared-five-tips-to-stay-safe; https://www.aboutbharat.com/2026/11/cyclone-murasu-name-meaning-safety-tips.html; https://www.ndtvprofit.com/india/cyclone-murasu-imd-issues-safety-tips-5-things-people-must-avoid-during-a-storm-12278761
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2333
+---RESPONSE---
+To stay safe during Cyclone Murasu, follow these guidelines based on advisories from disaster management authorities and the India Meteorological Department (IMD):   
+Vajiram & Ravi
+
+1. Before Landfall & Immediate Prep
+
+Follow Official Alerts: Monitor updates via local authorities, the IMD, or local emergency radio. Avoid spreading unverified rumors on social media.   
+Vajiram & Ravi
+
+Charge Devices: Charge phones, power banks, and rechargeable lights fully, as widespread power cuts are common.
+
+Stock Essentials: Keep a supply of clean drinking water, non-perishable food, basic medications, and a first-aid kit.
+
+Secure the Premises:
+
+Bring loose outdoor items (flowerpots, metal sheets, furniture) indoors so high winds don't turn them into flying hazards.   
+IndulgExpress
+
+Check and firmly latch windows and doors.   
+IndulgExpress
+
+Evacuate if Instructed: If you live in a low-lying coastal zone, flood-prone settlement, or a kutcha/tin-roof structure, move immediately to designated government relief shelters or sturdier pucca buildings.   
+Vajiram & Ravi
+
+2. During the Cyclone
+
+Stay Indoors: Remain inside a reinforced room away from glass doors and windows.   
+IndulgExpress
+
+Cut Utilities if Flooding Threatens: Switch off the main electrical breaker and gas connections to prevent electrocution or gas leaks.   
+www.aboutbharat.com
+
+Do Not Be Fooled by the "Eye": If wind and rain suddenly stop, do not venture outside. The eye of the cyclone brings temporary calm before fierce winds resume from the opposite direction.
+
+Never Take Shelter Under Trees or Billboards: Strong gusts easily uproot trees and bring down signage and power poles.   
+NDTV Profit
+
+3. After the Storm Passes
+
+Avoid Flooded Roads: Never walk, drive, or cycle through floodwaters; they may conceal open manholes, damaged bridges, or live fallen power lines.
+
+Report Downed Lines: Treat all fallen cables as live and contact local electrical departments or disaster helplines.
+
+Boil Drinking Water: Water sources can easily become contaminated during flooding; boil or purify water before drinking.
+
+Wait for Official Clearance: Return to evacuated areas only after district authorities announce that the area is safe.
+
+Cyclone Emergency Checklist
+Want local emergency helpline numbers and evacuation guidelines for your specific district?
+Yes
+---END---

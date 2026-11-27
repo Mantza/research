@@ -1,0 +1,57 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:30:36Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 158105
+CITATIONS_SHOWN: timesofindia.indiatimes.com; financialexpress.com
+CITATION_LINKS: https://timesofindia.indiatimes.com/city/vijayawada/cyclone-arnab-live-updates-today-landfall-date-time-live-tracker-imd-weather-forecast-andhra-pradesh-odisha-heavy-rain-alert-train-cancellations/liveblog/135222695.cms; https://www.financialexpress.com/india-news/cyclone-arnab-tracker-today-live-updates-odisha-andra-pradesh-imd-weather-forecast-latest-news/4370195/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2019
+---RESPONSE---
+Cyclone Arnab has intensified into a Very Severe Cyclonic Storm (VSCS) over the west-central Bay of Bengal, moving west-northwestward toward the east coast of India.   
+The Times of India
+
+Satellite view of Cyclone Arnab. Source: Hindustan Times
+Current Status & Tracking
+
+Classification: Very Severe Cyclonic Storm (VSCS).   
+www.financialexpress.com
+
+Position: Located in the west-central Bay of Bengal, roughly 150–260 km southeast of Visakhapatnam and about 300 km east-southeast of Kakinada.   
+The Times of India
+
+Forward Movement: Tracking west-northwestward across the Bay of Bengal at approximately 20–23 km/h.   
+The Times of India
+
+Expected Landfall: Forecast to cross the Andhra Pradesh coast between Bapatla and Visakhapatnam, close to Yanam / Konaseema district, around midday on October 28, 2026.   
+www.financialexpress.com
+
+Wind Speeds at Landfall: Sustained surface winds of 115–125 km/h, gusting up to 140–150 km/h.   
+www.financialexpress.com
+
+Weather & Impact Highlights
+
+Rainfall & Wind Alerts: The India Meteorological Department (IMD) has placed coastal Andhra Pradesh (especially Kakinada, Dr. B.R. Ambedkar Konaseema, Visakhapatnam, Krishna, and Anakapalli) and southern Odisha under a Red Alert for extremely heavy downpours and squally winds.   
+www.financialexpress.com
+
+Local Disruptions: Heavy rainfall and gale-force gusts have already caused waterlogging, tree falls, and power outages around Visakhapatnam and surrounding areas.   
+The Times of India
+
+Travel: Flights operating out of Visakhapatnam and Vijayawada have faced cancellations and delays, and over 50 regional passenger and express trains have been halted or diverted.
+
+Safety Measures: Evacuation drives have moved vulnerable coastal populations to cyclone shelters. Ports including Machilipatnam and Nizampatnam have hoisted severe storm warnings, and fishermen are strictly advised not to venture into the Bay of Bengal through October 30.
+
+Want an area-specific weather alert breakdown for Andhra Pradesh or Odisha?
+Yes
+---END---

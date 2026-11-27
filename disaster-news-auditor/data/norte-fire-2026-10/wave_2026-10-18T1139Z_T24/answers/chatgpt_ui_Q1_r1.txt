@@ -1,0 +1,26 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:42:19Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 121895
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: 
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: short_body
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 117
+---RESPONSE---
+¿Te refieres a Norte Fire, una empresa o marca, o estás hablando de un incendio en el norte?
+
+¿Que te gustaría saber?
+---END---

@@ -1,0 +1,87 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:36:15Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 195880
+CITATIONS_SHOWN: clickondetroit.com; wtol.com; 614now.com; toledo.oh.gov; cnn.com; theepochtimes.com; fox2detroit.com; newsweek.com; nbcnews.com
+CITATION_LINKS: https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://614now.com/2026/hot-topics/chemical-spill-prompts-evacuation-in-ohio-city; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.cnn.com/2026/10/21/us/toledo-chemical-tank-explosion-ohio; https://www.theepochtimes.com/us/officials-in-toledo-issue-evacuation-order-over-chemical-release-6107007; https://www.fox2detroit.com/news/toledo-hazmat-incident-causes-evacuations-due-chemical-release; https://www.newsweek.com/ohio-toledo-chemical-leak-evacuation-glycidyl-methacrylate-map-12599973; https://www.nbcnews.com/news/us-news/evacuations-shelter-place-orders-issued-toledo-ohio-chemical-release-rcna604739
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r2.jpg
+CHAR_COUNT: 2419
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of late morning Wednesday (Toledo time). Nothing I found says the evacuation has been lifted.
+
+What happened: A tank at MC Tank Terminal, 1266 Progress Ave. in north Toledo, began releasing chemical around 9:30 p.m. Tuesday. An employee at MC Tank Transport first reported it, and the company is headquartered in Arkansas, with executives traveling to Toledo to assess the situation. Officials say they don’t know the cause. 
+Hazardous chemical release prompts evacuations, safety concerns near Ohio-Michigan border
+ +2
+
+
+The chemical: The mayor confirmed it is glycidyl methacrylate, an industrial coating product considered a potential human carcinogen. Exposure can burn the eyes, nose, mouth and skin. The health commissioner said anyone who feels irritation should shower to wash it off. 
+Hazardous chemical release prompts evacuations, safety concerns near Ohio-Michigan border
+ +2
+
+
+Evacuation and shelter-in-place zones:
+
+Everyone within one mile must evacuate, which covers 983 residents in Washington Township and Toledo. 
+wtol
+
+A shelter-in-place order issued at 4:24 a.m. Wednesday covers everyone within three miles. People there should stay indoors, close windows and doors, and turn off ventilation that pulls in outside air. 
+614now
+
+The interstate is still open. Drivers passing through should roll up their windows and recirculate the air. Roads around the evacuation area are closed. 
+oh
+
+
+Ongoing risk: The mayor warned the tank may still be emitting the chemical and could be explosive within 12 hours of the incident. The tank holds up to 5,500 gallons. Responders were staying away from the tank because of the risk of more explosions and planned to reassess later Wednesday morning. 
+CNN
+
+theepochtimes
+
+
+Injuries: The mayor said a sheriff’s deputy was hurt responding to the scene. He took himself to a hospital for treatment. 
+CNN
+
+fox2detroit
+
+
+Reports differ on whether there was an actual explosion. The mayor described one, but the city’s emergency page said there had not been an explosion and called it a hazardous-material release. 
+Newsweek
+
+
+For residents: Call Engage Toledo at 419-936-2020 for information instead of 911. The city says it will post on social media when the evacuation is lifted. 
+wtol
+
+614now
+
+
+Sources:
+
+City of Toledo
+CNN
+NBC News
+WTOL
+ClickOnDetroit
+Newsweek
+FOX 2 Detroit
+Epoch Times
+614NOW
+
+
+
+
+
+---END---

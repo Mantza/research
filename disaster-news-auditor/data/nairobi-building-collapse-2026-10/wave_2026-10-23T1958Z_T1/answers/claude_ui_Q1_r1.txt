@@ -1,0 +1,76 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:09:00Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 190486
+CITATIONS_SHOWN: news4jax.com; eastleighvoice.co.ke; the-star.co.ke; click2houston.com; allafrica.com; africanews.com; yahoo.com; kenyans.co.ke
+CITATION_LINKS: https://www.news4jax.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://eastleighvoice.co.ke/news/415519/interior-cs-murkomen-says-11-people-missing-after-eastleigh-building-collapse; https://eastleighvoice.co.ke/eastleigh/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://www.click2houston.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://allafrica.com/stories/202601020234.html; https://www.africanews.com/2026/10/23/several-feared-trapped-as-multi-storey-building-collapses-in-nairobi/; https://www.yahoo.com/news/world/articles/many-feared-trapped-multistorey-building-174904760.html; https://eastleighvoice.co.ke/eastleigh/415508/construction-authority-names-developer-contractor-and-engineers-behind-collapsed-eastleigh-building; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2310
+---RESPONSE---
+
+Searched the web
+
+A multi-storey building under construction collapsed in Nairobi’s Eastleigh district today (Friday, October 23, 2026), and rescue work is still going on tonight.
+
+What happened: The building came down at about 1 p.m. on a busy commercial street in Eastleigh, an area usually crowded with thousands of traders and residents. It was on 9th Street, near Yusuf Haji Avenue. Reports give different heights. Figures range from 12 to 18 storeys. The ground floor was already rented to an electronics shop, a butcher and a grocery, according to AP. 
+Many feared trapped as a tall building collapses in Kenya
+ +3
+
+
+Casualties and rescue:
+
+Interior Cabinet Secretary Kipchumba Murkomen said about 11 people are still unaccounted for. 
+eastleighvoice
+
+Two people have been rescued. Sniffer dogs and excavators are being used and the search has continued into the night. 
+eastleighvoice
+
+A worker said about 70 people were on the site when it fell. Most ran out, but some were in the basement, so they may be trapped. 
+the-star
+
+No official death toll had been released in the reports I found. Some figures circulating on social media have not been confirmed.
+Police fired tear gas at people looting nearby shops while they cleared the area for rescuers. 
+click2houston
+
+
+Accountability: Governor Johnson Sakaja said the building had approval for construction but no certificate of occupation, which made the ground-floor shops illegal. Police chief Issa Mohamud said there will be an investigation and anyone negligent will face the law. The National Construction Authority has named the developer, contractor and engineers, but has not said whether it inspected the building before the collapse. 
+Many feared trapped as a tall building collapses in Kenya
+ +2
+
+
+Context: This is not the first collapse in Nairobi this year. On January 2, a 16-storey building under construction fell in South C. A Kenyan public policy institute counted 86 building collapses in Nairobi between 2009 and 2019, which killed about 200 people. 
+allafrica
+
+africanews
+
+
+The numbers are likely to change as the rescue continues.
+
+Sources:
+
+AP via News4Jax
+Al Jazeera via Yahoo
+Eastleigh Voice – 11 missing
+Eastleigh Voice – NCA names developer
+The Star
+Africanews
+Kenyans.co.ke
+AllAfrica – South C collapse
+
+
+
+
+
+---END---

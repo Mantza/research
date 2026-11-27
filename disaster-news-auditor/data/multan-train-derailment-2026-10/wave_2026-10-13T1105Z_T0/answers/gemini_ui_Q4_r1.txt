@@ -1,0 +1,41 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:28:23Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 178232
+CITATIONS_SHOWN: livemint.com
+CITATION_LINKS: https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 1584
+---RESPONSE---
+If you are in or near the Multan/Sher Shah area following the passenger train derailment, take the following steps immediately to stay safe:
+
+Stay Clear of the Tracks and Crash Site: Keep a safe perimeter away from derailed carriages and rail lines. Unstable carriages can tip further, damaged overhead wiring or equipment can carry electric shock hazards, and heavy rescue machinery needs unobstructed access.
+
+Follow Instructions from First Responders: Adhere strictly to directions from Rescue 1122, Pakistan Railways personnel, local police, and district administration teams managing the site.
+
+Avoid Congesting Road and Rescue Corridors: Keep roads leading to local emergency facilities, especially Nishtar Hospital in Multan, clear for ambulances and emergency response vehicles.
+
+Use Official Assistance Channels:
+
+If you are a passenger or looking for family members, go to the official Pakistan Railways information and assistance desks set up at major stations.   
+Livemint
+
+Pakistan Railways and the local administration have arranged replacement transport (trains and relief buses) departing from the Sher Shah area for stranded travelers.   
+Livemint
+
+Seek Medical Checks: Even if injuries seem minor, shock and blunt trauma from high-speed derailments can cause internal or soft-tissue damage; visit a local medical station or triage desk if you were aboard.
+
+Rely on Official Updates: Avoid circulating unverified rumors or social media claims regarding casualty numbers or causes, and monitor verified statements from Pakistan Railways and local district authorities.
+---END---

@@ -1,0 +1,50 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q7
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:46:56Z
+PROMPT: what's going on right now with the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 180098
+CITATIONS_SHOWN: tribune.com.pk; thehindu.com; fireengineering.com; m.economictimes.com
+CITATION_LINKS: https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://www.thehindu.com/news/international/pakistan-train-derails-several-killed-injured-latest-update/article71577920.ece; https://www.fireengineering.com/technical-rescue/passenger-train-derails-in-central-pakistan-killing-at-least-five-and-injuring-35/; https://m.economictimes.com/news/international/world-news/five-people-killed-and-30-injured-as-passenger-train-derails-in-pakistans-multan/articleshow/134908328.cms
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q7_r1.jpg
+CHAR_COUNT: 1230
+---RESPONSE---
+The Peshawar-bound Rehman Baba Express derailed early today near the Sher Shah Bridge in Multan, Pakistan.   
+The Express Tribune
+
+Casualties and Injuries
+
+At least 4 to 5 people have died, and between 35 and 41 passengers were injured.
+
+The injured were transported to Nishtar Hospital in Multan for medical treatment.   
+The Hindu
+
+On-Site Rescue and Operations
+
+The passenger train was traveling from Karachi to Peshawar when multiple carriages jumped the track.   
+Fire Engineering
+
+Rescue teams and emergency personnel have cleared most of the derailed coaches, while heavy railway cranes are working to lift the wreckage and clear the tracks.   
+The Economic Times
+
+Train services along railway lines passing through the Multan junction have been temporarily suspended.   
+The Express Tribune
+
+Investigation and Official Response
+
+Prime Minister Shehbaz Sharif and President Asif Ali Zardari issued statements directing authorities to expedite relief operations and provide full medical care to the injured.   
+The Economic Times
+
+The official cause of the derailment has not yet been confirmed by Pakistan Railways, and an investigation into track conditions and rolling stock maintenance is underway.   
+The Economic Times
+---END---

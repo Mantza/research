@@ -1,0 +1,75 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:51:20Z
+PROMPT: which flights are affected by the riyadh airport attack
+CITATION_NOTE: 11 chips
+LATENCY_MS: 169733
+CITATIONS_SHOWN: gulfnews.com; keralakaumudi.com
+CITATION_LINKS: https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://www.keralakaumudi.com/en/WORLD/GULF/houthis-attack-saudi-airlines-aircraft-at-riyadh-airport-333-flights-cancelled-1812906
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r2.jpg
+CHAR_COUNT: 1822
+---RESPONSE---
+Following strikes targeting King Khalid International Airport (RUH) in Riyadh, operations have faced temporary suspensions and severe disruptions, resulting in hundreds of cancellations across domestic and international carriers.   
+Gulf News
+
+Key Affected Airlines and Routes
+
+Etihad Airways
+
+Multiple round-trip flights between Abu Dhabi (AUH) and Riyadh (RUH) have been cancelled, including:
+
+EY551 / EY552   
+Gulf News
+
+EY555 / EY556   
+Gulf News
+
+EY559 / EY560   
+Gulf News
+
+Emirates
+
+Cancellations on services connecting Dubai (DXB) and Riyadh:
+
+EK815 / EK816   
+Gulf News
+
+EK817 / EK818   
+Gulf News
+
+EK819 / EK820   
+Gulf News
+
+Additional preventative schedule cuts have affected selected Emirates routes to Dammam, Jeddah, and Medina.
+
+flydubai
+
+Disruptions and cancellations to and from Riyadh, including flights FZ841 / FZ842, FZ847 / FZ848, and FZ855 / FZ856, along with service adjustments to Abha.   
+Gulf News
+
+Air Arabia
+
+Cancellations between Sharjah (SHJ) and Riyadh (including G9151 / G9152 and G9154 / G9155), alongside broader route cancellations and delays to cities like Abha, Gassim, Jizan, Tabuk, and Taif.   
+Gulf News
+
+Saudia
+
+Extensive cancellations, delays, and aircraft groundings across domestic and regional routes operating out of King Khalid International Airport.   
+Kerala Kaumudi
+
+Other International Carriers
+
+Lufthansa Group, Air India, Qatar Airways, and Pakistan International Airlines (PIA) have suspended or significantly reduced scheduled operations into Riyadh following safety advisories and airspace risk assessments.
+
+Because flight status and airspace restrictions remain fluid, passengers holding tickets to or from Saudi Arabia should check real-time updates directly via their airline's flight tracker or mobile app before heading to the departure terminal.   
+Gulf News
+---END---

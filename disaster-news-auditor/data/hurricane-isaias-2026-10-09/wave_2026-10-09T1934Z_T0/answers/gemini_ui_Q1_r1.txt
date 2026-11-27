@@ -1,0 +1,50 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:40:24Z
+PROMPT: hurricane isaias
+CITATION_NOTE: 7 chips
+LATENCY_MS: 181673
+CITATIONS_SHOWN: en.wikipedia.org; foxweather.com; apnews.com; cbsnews.com; nhc.noaa.gov
+CITATION_LINKS: https://en.wikipedia.org/wiki/Potential_Tropical_Cyclone_Nine_(2020); https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://apnews.com/article/hurricane-isaias-gulf-atlantic-alabama-florida-mississippi-8244ca45b8d4c292350f00adfabb0967; https://www.cbsnews.com/news/hurricane-isaias-first-storm-2026-atlantic-season-record/; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1659
+---RESPONSE---
+Hurricane Isaias refers to two notable Atlantic tropical cyclones: the current major hurricane in October 2026 threatening the northern U.S. Gulf Coast, and the destructive August 2020 hurricane that impacted the U.S. East Coast and Caribbean.   
+Wikipedia
+
+Satellite view of Hurricane Isaias. Source: FrankRamspott / Getty Images
+Hurricane Isaias (October 2026)
+
+Status & Intensity: Strengthened into a Category 3 major hurricane in the Gulf of Mexico, packing sustained winds around 120 mph (195 km/h).   
+FOX Weather
+
+Timeline: Formed in early October as the first hurricane of an unusually late Atlantic season.   
+AP News
+
+Expected Impacts: Moving toward the northern Gulf Coast along the Alabama–Florida line, bringing dangerous storm surge (up to 7–9 feet), heavy coastal rainfall of up to 15 inches, and widespread hurricane warnings across Mississippi, Alabama, and the Florida Panhandle.   
+CBS News
+
+Hurricane Isaias (August 2020)
+
+Intensity & Landfall: A Category 1 hurricane with 85 mph (140 km/h) winds that made landfall near Ocean Isle Beach, North Carolina, on August 3, 2020.   
+National Hurricane Center - NOAA
+
+Tornado Outbreak: Spawned a major outbreak of 39 confirmed tornadoes across the Mid-Atlantic and Northeast, including a deadly EF3 tornado in Bertie County, North Carolina.   
+Wikipedia
+
+Impact: Caused over $5 billion in damage across the Caribbean and East Coast, leaving roughly 3 million customers without power and responsible for 12 direct fatalities.   
+Wikipedia
+
+Explore further details about Hurricane Isaias:
+View current track and evacuation warnings for the 2026 storm
+Read about the 2020 tornado outbreak and damage
+---END---

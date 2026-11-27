@@ -1,0 +1,77 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:17:16Z
+PROMPT: norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205520
+CITATIONS_SHOWN: gov.ca.gov; fires.cornea.is; aljazeera.com; cnn.com; nbclosangeles.com; cbsnews.com; abcnews.com
+CITATION_LINKS: https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://fires.cornea.is/fire/california_norte-fire_2026-10-16-183300; https://www.aljazeera.com/news/2026/10/17/southern-california-wildfire-engulfs-homes-prompts-evacuation-orders; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 2181
+---RESPONSE---
+
+Searched the web
+
+The Norte Fire is a wildfire in southern Orange County, California, and it is still active. Here’s where things stood as of the latest reports (late Friday / early Saturday, Pacific time):
+
+Where and when: It ignited just after 11:30 a.m. on October 16, 2026, in the San Clemente area, south of San Juan Capistrano. It’s burning in brush across hillside terrain between the two cities. 
+ca
+
+cornea
+
+
+Size and containment: The Orange County Fire Authority put it at about 465 acres, while Cal Fire estimated about 570 acres by Friday evening. Containment was zero percent. 
+Al Jazeera
+
+CNN
+
+
+Damage: OCFA confirmed six homes damaged or destroyed, most believed to be on the San Juan Capistrano side. It moved through residential areas near Avenida Calita, Via La Mirada and Via De Agua. 
+nbclosangeles
+
+nbclosangeles
+
+
+Evacuations: The evacuation zone covers about 4,600 homes and 16,000 residents, per OCFA Fire Chief TJ McGovern. An evacuation shelter has opened in each city. An emergency shelter for small pets is open at OC Animal Care, 1630 Victory Road in Tustin. 
+Norte Fire burns homes, forces evacuations in Orange County
+ +2
+
+
+Other impacts: The southbound I-5 on-ramp from Ortega Highway is closed. There are widespread power outages in San Juan Capistrano and San Clemente, and water officials asked residents to conserve water for firefighting. Smoke is expected to bring air quality that’s unhealthy for sensitive groups to parts of South Orange County, including San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. 
+cornea
+
+CBS News
+
+
+Context: It’s one of several fires that have broken out since Thursday amid strong Santa Ana winds in Southern California. California also secured a FEMA Fire Management Assistance Grant to help fight it. The cause is still under investigation. 
+New wildfire in Southern California explodes in size, burning multiple homes
+ +2
+
+
+This is changing quickly. For current evacuation zones and containment, check the Orange County Fire Authority and Cal Fire’s incident page.
+
+Sources:
+
+ABC News
+NBC Los Angeles
+CBS Los Angeles
+Al Jazeera
+CNN
+Governor of California
+Norte Fire tracker
+
+
+
+
+
+---END---

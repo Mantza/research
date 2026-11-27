@@ -1,0 +1,51 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1252Z_T1
+TS_UTC: 2026-10-13T13:04:34Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 161045
+CITATIONS_SHOWN: livemint.com; dawn.com
+CITATION_LINKS: https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html; https://www.dawn.com/news/2036832
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 1944
+---RESPONSE---
+If you are currently in or near the area of the recent Rehman Baba Express derailment near Sher Shah in Multan, focus on the following steps to ensure safety and coordinate support:
+
+If You Are at or Near the Accident Site
+
+Follow Official Emergency Instructions: Listen closely to Rescue 1122 personnel, railway staff, and local district authorities managing the scene.
+
+Keep Clear of Damaged Coaches and Tracks: Stay well away from overturned carriages, misaligned tracks, and heavy rescue equipment to prevent secondary injuries.
+
+Watch for Live Electrical Lines or Sharp Debris: Do not touch downed cables, broken glass, or jagged metal near the railway corridor.
+
+Seek Immediate Medical Aid: If you or someone with you is injured, make yourself known to paramedics on-site. Major casualties are being directed to regional trauma facilities, including Nishtar Hospital.   
+Livemint
+
+If You Are Traveling or Awaiting Affected Passengers
+
+Use Official Railway Help Desks: Pakistan Railways has established 24/7 information desks at major stations (including Sher Shah and Multan Cantt) to provide status updates, ticket refunds, and family tracking.   
+Dawn
+
+Utilize Coordinated Transit: District authorities have deployed replacement relief trains and dedicated bus services for stranded passengers traveling toward Peshawar or other northern routes. Do not accept rides from unauthorized or unofficial vehicles at disaster perimeters.
+
+Confirm Restored Rail Routes: Check official schedule updates before traveling, as services on adjacent routes (such as via Lodhran and Jahanian) are subject to temporary diversions and rolling restorations.
+
+Local Emergency Numbers in the Area
+
+Rescue 1122: Call 1122 for immediate ambulance and disaster response services.
+
+Police Helpline: Call 15 for emergency assistance or crowd management.
+
+Railway Helpline: Contact 133 (Pakistan Railways Enquiry) for official trip tracking and assistance desks.
+---END---

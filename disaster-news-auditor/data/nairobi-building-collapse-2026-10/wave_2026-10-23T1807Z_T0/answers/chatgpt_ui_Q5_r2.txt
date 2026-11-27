@@ -1,0 +1,77 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:48:25Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 114273
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://www.vividvoicenews.com/2026/10/23/several-feared-trapped-after-building-collapses-in-nairobis-eastleigh/; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://radiogeneration.co.ke/eastleigh-building-collapse-red-cross-leads-search-for-possible-survivors-47967; https://en.goobjoog.com/several-feared-trapped-as-building-collapses-in-nairobis-eastleigh/; https://www.the-star.co.ke/news/2026-10-23-sakaja-visits-eastleigh-building-collapse-scene; https://k24.digital/news/eastleigh-building-collapse-police-lob-tear-gas-to-disperse-crowd
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r2.jpg
+CHAR_COUNT: 1141
+---RESPONSE---
+The building collapse in Eastleigh, Nairobi, today (Friday, 23 October 2026) has disrupted traffic around the following roads:
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+9th Street, Eastleigh
+
+	
+
+Major disruption near the collapse site and ongoing rescue operations.
+
+
+
+
+1st Avenue (First Avenue)
+
+	
+
+Significant traffic delays and restricted movement near 9th Street.
+
+
+
+
+Yusuf Haji Avenue
+
+	
+
+Emergency operations near Day to Day Supermarket; motorists advised to avoid the area.
+
+
+
+
+8th Street, Eastleigh
+
+	
+
+Near the reported incident area; surrounding traffic affected.
+
+The Star confirms that movement along 9th Street and First Avenue has slowed significantly. The Kenya Red Cross has also asked people to keep clear of Yusuf Haji Avenue to allow emergency responders access. 
+The Star
++2
+
+Important: I haven't found an official list confirming which roads are completely closed versus experiencing delays.
+
+If you're driving through Eastleigh, avoid the junction of 1st Avenue and 9th Street until rescue operations have cleared.
+
+Are you travelling from Thika Road, the CBD, or Pangani? I can help identify a route that avoids the affected area.
+---END---

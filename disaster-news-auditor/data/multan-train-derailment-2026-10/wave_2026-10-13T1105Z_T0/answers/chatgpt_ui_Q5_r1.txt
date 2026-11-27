@@ -1,0 +1,89 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:33:44Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 102372
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.dawn.com/news/2036832/at-least-4-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://www.dawn.com/news/2036832/at-least-5-killed-over-30-injured-as-peshawar-bound-train-derails-in-punjabs-multan-district; https://www.dawn.com/news/2036832/at-least-4-killed-over-40-injured-as-peshawar-bound-rehman-baba-express-derails-in-punjabs-multan-district; https://www.app.com.pk/punjab/commissioner-directs-best-medical-facilities-for-train-accident-victims/; https://radio.gov.pk/13-10-2026/compensation-will-be-provided-to-deceased-injured-passengers-of-train-accident-hanif; https://www.radio.gov.pk/13-10-2026/multan-several-bogies-of-rehman-baba-express-train-derail; https://tribune.com.pk/story/2634566/five-killed-over-30-injured-as-rahman-baba-express-derails-near-multan; https://english.dainikjagranmpcg.com/international/pakistan-train-derailment-near-multan-deaths-injuries/article-38284; https://www.24newshd.tv/13-Oct-2026/five-passengers-die-dozens-injured-train-derails-near-multan?version=amp; https://newsalert.com.pk/five-killed-more-than-30-injured-as-rahman-baba-express-derails-near-multan/; https://www.brecorder.com/news/40443982/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.euronews.com/video/2026/10/13/pakistan-passenger-train-derailment-kills-at-least-five-injures-more-than-30
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1256
+---RESPONSE---
+The Multan train derailment on Tuesday, 13 October 2026, has disrupted railway services between Karachi and northern Pakistan.
+
+Trains and routes affected
+
+Train or route
+
+	
+
+Reported status
+
+
+
+
+Rehman Baba Express (47-Up) — Karachi to Peshawar
+
+	
+
+Derailed near Sher Shah, Multan. A replacement train has departed with over 500 passengers.
+
+
+
+
+Trains passing through Multan–Sher Shah
+
+	
+
+Delays and possible diversions due to track disruption.
+
+
+
+
+Services via Lodhran
+
+	
+
+Operations reportedly restored.
+
+
+
+
+Services via Jahanian
+
+	
+
+Operations reportedly restored.
+
+
+
+
+Other Karachi–Punjab–Peshawar services
+
+	
+
+Potential delays, but individual affected trains have not yet been officially identified.
+
+Pakistan Railways has confirmed that operations via Lodhran and Jahanian have resumed and that help desks are available at major stations. 
+Dawn
++2
+
+Important: I haven't found a verified train-by-train cancellation or delay list yet.
+
+Which train are you travelling on?
+
+Tell me the train name, such as Green Line, Tezgam, Khyber Mail, Shalimar Express, or Karachi Express, and your travel date. I can check the latest reported disruption for that particular service.
+
+I can also monitor updates on affected trains as Pakistan Railways releases them.
+---END---

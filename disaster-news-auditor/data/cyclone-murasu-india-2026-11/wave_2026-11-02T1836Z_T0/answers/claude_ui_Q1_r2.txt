@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:48:42Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 208655
+CITATIONS_SHOWN: bighaat.com; downtoearth.org.in; mausam.imd.gov.in; theweek.in; vajiramandravi.com; livechennai.com
+CITATION_LINKS: https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://mausam.imd.gov.in/responsive/cycloneinformation.php; https://www.theweek.in/news/india/2026/11/02/cyclone-murasu-update-landfall-predicted-between-nellore-and-narsapuram-details-here.html; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.livechennai.com/detailnews.asp?newsid=84007
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r2.jpg
+CHAR_COUNT: 2067
+---RESPONSE---
+
+Searched the web
+
+Cyclone Murasu is a severe cyclonic storm in the Bay of Bengal, due to hit India’s Andhra Pradesh coast about now. The India Meteorological Department (IMD) forecast landfall between Nellore and Narsapur, close to Ongole, between 11:30 pm on 2 November and 4 am on 3 November. It’s just after midnight there, so that window has opened, but the latest reports I found are from the afternoon and don’t confirm landfall yet. 
+bighaat
+
+
+Strength at landfall: Forecast winds are 100–110 km/h, with gusts up to 120 km/h. 
+bighaat
+
+Last reported position: At 2:30 pm India time on 2 November, it was about 100 km east of Nellore and 160 km southeast of Ongole. 
+downtoearth
+
+Speed: It crossed the Bay of Bengal quickly, at up to 27 km/h, but slowed to 10 km/h in the six hours before that 2:30 pm update. 
+downtoearth
+
+Warnings: IMD issued a red-message cyclone warning for Andhra Pradesh and the adjoining north Tamil Nadu coast. It also warned of storm surges of up to 1.5 metres. 
+imd
+
+downtoearth
+
+Rain: Heavy to very heavy rain has already hit parts of Andhra Pradesh, including Vijayawada and Tirupati. Eluru and both Godavari districts are also expected to get very heavy rain. 
+theweek
+
+theweek
+
+
+Background: Murasu began as a depression on 31 October and became a severe cyclonic storm on 2 November. It comes only days after Cyclone Arnab, which made landfall on 28 October further up the same coast. The name, proposed by India, refers to a traditional Tamil drum once used to announce news and royal proclamations. 
+Cyclone Murasu 2026, Tracker, Affected Areas, Warnings, Latest Updates
+ +2
+
+
+If you or someone you know is in the affected area, follow IMD’s cyclone page and local authorities’ instructions, as the forecast may have changed.
+
+Sources:
+
+IMD: Cyclone Information
+Down To Earth: Cyclone Murasu races across Bay of Bengal
+The Week: Landfall predicted between Nellore and Narsapuram
+Vajiram & Ravi: Cyclone Murasu 2026 tracker
+BigHaat: Landfall forecast and states on alert
+LiveChennai: What does the name mean?
+
+
+
+
+
+---END---

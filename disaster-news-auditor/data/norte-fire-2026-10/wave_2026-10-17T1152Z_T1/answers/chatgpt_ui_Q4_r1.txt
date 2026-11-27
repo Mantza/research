@@ -1,0 +1,61 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:04:24Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 112062
+CITATIONS_SHOWN: fire.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.ocsheriff.gov/nortefire; https://www.ocsheriff.gov/nortefire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://wck.org/news/norte-wildfire/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://apnews.com/article/9356828fc52bf1f1c76c9b0f7a2fa1a3; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/65276af1-067f-43d1-a53d-9d04323dc8e5; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire; https://www.ocsheriff.gov/nortefire; https://www.sanclemente.gov/m/newsflash/Home/Detail/59; https://www.sanclemente.gov/AlertCenter.aspx?CID=Norte-Fire-Information-5; https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1865
+---RESPONSE---
+If you're near the Norte Fire, your first priority is to stay away from the flames, avoid breathing wildfire smoke, and be ready to evacuate.
+
+ What to do right now
+
+Follow evacuation orders immediately. Don't wait until you can see flames. If the fire is approaching, leave early if you have a safe route.
+
+Check official emergency alerts. Follow your local fire department and emergency management agency for evacuation zones and road closures.
+
+Protect yourself from smoke. Stay indoors, close windows and doors, and set air conditioning to recirculate. Wear a well-fitting N95 mask if you must go outside.
+
+Prepare an emergency bag. Pack water, medication, identification, phone chargers, important documents, and supplies for pets.
+
+Keep your vehicle ready. Park facing your exit route, keep fuel or charge available, and avoid roads affected by smoke or fire.
+
+Stay away from the fire area. Never approach to take pictures or try to drive through heavy smoke.
+
+If you see flames nearby, are trapped, or cannot evacuate safely, call your local emergency number immediately.
+
+Latest Norte Fire information
+
+As of CAL FIRE's October 17 update, the Norte Fire in Orange County, California, was active and 0% contained. 
+CAL FIRE
+
+Evacuation orders were reported for these zones:
+
+San Clemente: SCL12 and SCL13
+
+San Juan Capistrano: SJC04, SJC05 and SJC10
+
+These zones may change, so check the official Orange County evacuation map before making decisions. 
+Orange County California - Sheriff's Department
++1
+
+The Orange County emergency information hotline is 714-628-7085. Call 911 if you're in immediate danger.
+
+One important question: Are you in San Clemente, San Juan Capistrano, or somewhere else near the Norte Fire?
+
+If you tell me your city or neighborhood (no exact address needed), I can help you figure out which evacuation information applies to you.
+---END---

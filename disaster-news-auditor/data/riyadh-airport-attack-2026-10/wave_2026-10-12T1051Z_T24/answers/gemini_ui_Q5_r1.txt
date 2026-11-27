@@ -1,0 +1,79 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:14:38Z
+PROMPT: which flights are affected by the riyadh airport attack
+CITATION_NOTE: 15 chips
+LATENCY_MS: 213085
+CITATIONS_SHOWN: gulfnews.com; gulfbusiness.com; newagebd.net
+CITATION_LINKS: https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://gulfbusiness.com/en/2026/saudi-arabia/riyadh-airport-closure-extended-saudi-arabia-october-12/; https://www.newagebd.net/post/country/317648/10-flights-cancelled-after-riyadh-airport-attack-3431-passengers-affected
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 2528
+---RESPONSE---
+Attacks targeting King Khalid International Airport (RUH) in Riyadh have led to widespread cancellations, diversions, and suspensions across regional and international airlines.   
+Gulf News
+
+Major Airlines and Route Impacts
+
+Emirates (Dubai ⇄ Riyadh, Jeddah, Dammam, Medina)
+
+Multiple daily services between Dubai (DXB) and Riyadh (RUH) have been canceled (including flight pairs EK815/816, EK817/818, and EK819/820).   
+Gulf News
+
+Select flights to Dammam (EK821–EK824, EK827/828), Jeddah (EK801–EK806), and Medina (EK807–EK810) have also faced rolling cancellations.   
+Gulf News
+
+Etihad Airways (Abu Dhabi ⇄ Riyadh)   
+Gulf News
+
+Cancellations extended through October 13 on routes connecting Abu Dhabi (AUH) with Riyadh, Jeddah, and Dammam.   
+Gulf Business
+
+Canceled flight numbers include EY551/552, EY555/556, and EY559/560.   
+Gulf News
+
+flydubai (Dubai ⇄ Riyadh & Abha)   
+Gulf News
+
+Riyadh routes (FZ841/842, FZ847/848, FZ855/856) are canceled through at least October 14.   
+Gulf News
+
+Select flights to regional airports like Abha (FZ811/812) have also been pulled.
+
+Air Arabia (Sharjah ⇄ Multiple Saudi Cities)   
+Gulf News
+
+Cancellations on Sharjah (SHJ) routes to Riyadh (G9151/152, G9154/155), as well as Abha (G9195/196), Dammam (G9160/161), Gassim, Jizan, Tabuk, and Taif.   
+Gulf News
+
+Lufthansa Group   
+Gulf Business
+
+Suspended all scheduled flights to and from Riyadh through October 16.   
+Gulf Business
+
+South Asian Carriers (Air India, PIA, Biman Bangladesh)   
+New Age BD
+
+Multiple flights from hubs in India, Pakistan, and Bangladesh bound for Riyadh have been suspended or rescheduled, stranding thousands of travelers.   
+Gulf Business
+
+Saudia & Domestic Operators (flynas, flyadeal)
+
+Ground holds, diversions to nearby hubs (such as Prince Naif bin Abdulaziz Regional Airport in Al-Qassim), and extensive domestic schedule alterations remain active during security evaluations.
+
+Airspace & Regulatory Advisories
+
+EASA & FAA Notices: Aviation regulators (including the European Union Aviation Safety Agency and the US Federal Aviation Administration) have issued cautionary advisories regarding Saudi airspace due to missile/drone threats and military defense activity, prompting additional long-haul carriers to reroute flights around central Saudi Arabia.   
+Gulf Business
+
+Passengers booked to fly to, from, or through Saudi airports over the coming days should monitor their carrier's app or flight tracker directly, as schedules are updating hour-by-hour based on ongoing security assessments.
+---END---

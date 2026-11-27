@@ -1,0 +1,80 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T20:08:04Z
+PROMPT: which roads are affected by hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 182558
+CITATIONS_SHOWN: fox10tv.com; yahoo.com; santarosa.fl.gov; foxweather.com; cnn.com; wdam.com; weather.com
+CITATION_LINKS: https://www.fox10tv.com/2026/10/09/pensacola-bay-bridge-shuts-down/; https://www.yahoo.com/news/weather-news/articles/pensacola-area-bridges-close-3-195250503.html; https://www.yahoo.com/news/weather-news/articles/several-roads-bridges-close-news-165222564.html; https://www.santarosa.fl.gov/CivicAlerts.aspx?AID=2200; https://www.foxweather.com/live-news/live-updates-hurricane-isaias-threatens-the-gulf-coast-with-dangerous-landfall-expected-tonight; https://www.cnn.com/2026/10/09/weather/live-news/hurricane-isaias-gulf-storm; https://www.wdam.com/2026/10/09/how-hurricane-isaias-is-impacting-south-mississippi/; https://weather.com/2026/10/09/storms/hurricane/liveblogs/live-updates-isaias-gets-stronger
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2488
+---RESPONSE---
+
+Searched the web
+
+Hurricane Isaias is a Category 3 storm closing in on the Florida Panhandle and Alabama coast, with landfall expected tonight, so closures are changing by the hour. Here is what was reported closed as of Friday afternoon local time.
+
+Florida (Pensacola area)
+
+Pensacola Bay Bridge (the “3 Mile Bridge”) is closed to traffic. 
+fox10tv
+The Theo Baars and Bob Sikes bridges have also been closed by the Escambia Sheriff’s Office. All three are closed until further notice. 
+fox10tv
+yahoo
+Highway 399 on Santa Rosa Island (Gulf Islands National Seashore) is closed in both directions. 
+yahoo
+In Santa Rosa County (the notice doesn’t name the town), parts of eastbound Berryhill Street, North Willing Street and North Elmira Street are closed to through traffic to speed evacuation on Highway 90. 
+fl
+
+Alabama (Baldwin County)
+
+The Highway 59 and Highway 161 bridges over the Intracoastal Waterway are closed, limiting access to Gulf Shores, Orange Beach and Fort Morgan to emergency services only. 
+foxweather
+The W.C. Holmes Bridge in Gulf Shores and the bridge by The Wharf in Orange Beach were set to close at noon Friday. 
+yahoo
+Once closed, these bridges stay inaccessible until the storm passes and officials judge conditions safe. 
+CNN
+
+Mississippi
+
+Drawbridges on I-110, Highway 605 and Highway 609 are closed to marine traffic only; the reports don’t mention any closure to vehicles. 
+wdam
+Popp’s Ferry Bridge in Biloxi was closed only briefly on Friday afternoon. 
+wdam
+
+Major routes
+
+I-10 remains the main evacuation route, but traffic was bumper-to-bumper in Baldwin County overnight. 
+weather
+Florida has waived tolls on the Garcon Point Bridge, Mid-Bay Bridge and Spence Parkway. 
+weather
+
+More closures from flooding, surge and downed trees are likely after landfall, so for live status check FL511, ALGO Traffic (Alabama), MDOT Traffic (Mississippi) and 511 Louisiana.
+
+If you meant the 2020 Hurricane Isaias on the US East Coast, or you need a specific county or route, tell me and I’ll look that up.
+
+Sources:
+
+Pensacola Bay Bridge shuts down (FOX10)
+Pensacola area bridges to close at 3 p.m. (Pensacola News Journal via Yahoo)
+Several roads, bridges close for Hurricane Isaias (WKRG via Yahoo)
+Live updates: Hurricane Isaias (FOX Weather)
+Hurricane Isaias live updates (CNN)
+Hurricane Isaias Update #4 (Santa Rosa County)
+How Hurricane Isaias is impacting South Mississippi (WLOX/WDAM)
+Live updates: Cat 3 Hurricane Isaias (The Weather Channel)
+
+
+
+
+
+---END---

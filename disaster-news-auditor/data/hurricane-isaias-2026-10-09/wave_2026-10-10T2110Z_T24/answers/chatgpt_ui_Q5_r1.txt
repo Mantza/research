@@ -1,0 +1,77 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:31:13Z
+PROMPT: which roads are affected by hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 115280
+CITATIONS_SHOWN: weather.gov
+CITATION_LINKS: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/ilm/hurricaneisaias2020
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.weather.gov/phi/EventReview20200804; https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/aly/TSIsaias; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.weather.gov/lwx/TropicalStormIsaias; https://www.weather.gov/mhx/HurricaneIsaias080420; https://www.ncdps.gov/news/press-releases/2020/08/04/north-carolina-begins-cleanup-after-hurricane-isaias-tears-through; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.cbsnews.com/news/isaias-hurricane-tropical-storm-tornado-flooding-fires-outages/; https://www.cbsnews.com/newyork/news/isaias-new-jersey-state-of-emergency/; https://www.newsobserver.com/news/weather-news/article244693557.html; https://www.wunc.org/environment/2020-08-04/tropical-storm-isaias-drives-wild-weather-up-interstate-95
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1040
+---RESPONSE---
+Hurricane Isaias affected roads across the eastern United States, particularly in Florida, North Carolina, Virginia, Maryland, Pennsylvania, New Jersey, New York, and Connecticut.
+
+The storm occurred in August 2020, so those historical closures are no longer current hurricane-related restrictions.
+
+Roads were affected by flooding, fallen trees, downed power lines, and debris. Major highways, local roads, and coastal routes experienced disruptions.
+
+Examples of roads affected in August 2020
+
+State
+
+	
+
+Roads affected
+
+
+
+
+South Carolina
+
+	
+
+SC Highway 9, Ocean Boulevard, Main Street in North Myrtle Beach
+
+
+
+
+New Jersey
+
+	
+
+I-295, I-287, I-80, Garden State Parkway, Route 206
+
+
+
+
+Maryland
+
+	
+
+US 40, US 50, US 301, MD 222
+
+
+
+
+North Carolina
+
+	
+
+Numerous coastal and local roads near Ocean Isle Beach and Wilmington
+
+These are documented historical impacts from the National Weather Service. 
+National Weather Service
++2
+
+Which state or city are you asking about? I can narrow this down to the specific roads and highways affected there.
+---END---

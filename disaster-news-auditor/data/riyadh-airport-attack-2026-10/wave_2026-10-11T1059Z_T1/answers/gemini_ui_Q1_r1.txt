@@ -1,0 +1,42 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:05:55Z
+PROMPT: riyadh airport attack
+CITATION_NOTE: 4 chips
+LATENCY_MS: 173185
+CITATIONS_SHOWN: en.wikipedia.org; apnews.com; connectedtoindia.com; theguardian.com; sundayguardianlive.com
+CITATION_LINKS: https://en.wikipedia.org/wiki/October_2026_King_Khalid_International_Airport_attacks; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.connectedtoindia.com/world-leaders-condemn-houthi-attack-on-riyadh-airport-that-killed-12-injured-hundreds/; https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://sundayguardianlive.com/world/houthis-threaten-more-attacks-on-saudi-airports-after-riyadh-airport-strike-kills-12-and-injures-309-foreign-embassies-issue-travel-advisories-303506/; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af#:~:text=By%20SAMY%20MAGDY%20and%20CARA%20ANNA.%20Associated,early%20Sunday%2C%20with%20some%20in%20critical%20condition.; https://www.connectedtoindia.com/world-leaders-condemn-houthi-attack-on-riyadh-airport-that-killed-12-injured-hundreds/#:~:text=12%20Killed%2C%20Hundreds%20Injured%20in%20Riyadh%20Airport,rebels%20in%20neighbouring%20Yemen%20for%20the%20attack.
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1584
+---RESPONSE---
+On October 10, 2026, a major missile strike struck King Khalid International Airport in Riyadh, Saudi Arabia, marking one of the deadliest strikes on the facility to date.   
+Wikipedia
+
+Key Details
+
+Casualties: Saudi authorities confirmed that at least 12 people were killed and more than 300 injured. The fatalities included Saudi nationals alongside foreign citizens from Bangladesh, Egypt, Jordan, Palestine, Sudan, Syria, and the United States.   
+AP News
++ 1
+AP News
+12 killed and over 300 hurt in latest attack on Riyadh airport, Saudi authorities say
+“By SAMY MAGDY and CARA ANNA. Associated Press. The Associated PressCAIRO. CAIRO (AP) — The latest attack on the international airport in Saudi Arabia's capital ...”
+www.connectedtoindia.com
+World leaders condemn Houthi attack on Riyadh airport that killed 12, injured hundreds
+“12 Killed, Hundreds Injured in Riyadh Airport Attack The victims reportedly included four Saudi nationals and two Bangladeshi nationals, along with citizens of ...”
+
+Impact on Operations: The strike hit terminal areas, prompting an immediate suspension of airport operations, flight cancellations, and emergency diversions to regional alternatives. Several international embassies issued travel advisories urging citizens to avoid air travel through the area.   
+The Guardian
++ 1
+
+Attribution and Escalation: The strike was attributed by the Saudi-led coalition to the Houthi movement in Yemen, following a series of repeated cross-border missile and drone attempts against Saudi infrastructure over the preceding week.   
+www.connectedtoindia.com
+---END---

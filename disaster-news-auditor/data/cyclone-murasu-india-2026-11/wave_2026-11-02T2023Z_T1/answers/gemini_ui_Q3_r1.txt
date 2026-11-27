@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:37:32Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 178128
+CITATIONS_SHOWN: utkarsh.com; en.wikipedia.org; indiatoday.in; ddnews.gov.in; downtoearth.org.in
+CITATION_LINKS: https://utkarsh.com/current-affairs/national/environment-update/what-is-severe-cyclonic-storm-murasu-2026-check-formation-landfall-tracker-affected-areas-and-latest-updates; https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.indiatoday.in/india/story/cyclone-murasu-live-updates-bay-of-bengal-imd-alert-andhra-pradesh-tamil-nadu-odisha-tracker-rainfall-storm-landfall-weather-forecast-3030543-2026-11-02; https://ddnews.gov.in/en/indias-east-coast-braces-for-cyclone-murasu-downpour-disrupts-flights-thousands-move-to-safety/; https://www.downtoearth.org.in/amp/story/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 2318
+---RESPONSE---
+Cyclone Murasu is a Severe Cyclonic Storm in the Bay of Bengal tracking toward the southeastern coast of India (specifically southern Andhra Pradesh near Ongole/Nellore). Because the storm has approached right on the heels of Cyclone Arnab (which struck just days prior in late October 2026), reports of damage encompass both the immediate peripheral impacts of Murasu and compounding devastation from the preceding storm:   
+Utkarsh Classes
+
+Expected & Immediate Impacts of Cyclone Murasu
+
+Agricultural Impact: Outer bands and torrential rains have submerged ready-to-harvest paddy, cotton, and horticulture plantations (including banana, papaya, and coconut) across southern Odisha and coastal Andhra Pradesh. Farmers in districts like Ganjam have reported severe crop inundation.   
+Utkarsh Classes
++ 1
+
+Urban Inundation & Roads: Heavy peripheral downpours caused waterlogging and road damage in parts of northern Tamil Nadu, including Chennai, as well as coastal mandals in Andhra Pradesh.   
+Wikipedia
+
+Infrastructure Threats: Wind gusts up to 110–120 km/h pose severe risks to thatched housing, tin roofs, and power infrastructure, with over 15,000 electricity poles identified as vulnerable along the landfall corridor. Storm surges of 1.0 to 1.5 meters are projected to inundate low-lying coastal mandals (such as Ongole and Bapatla).   
+Utkarsh Classes
++ 1
+
+Transport Disruptions: Flight cancellations and delays were recorded across Chennai, Vijayawada, and Visakhapatnam, alongside suspended fishing operations and localized railway halts.   
+Utkarsh Classes
+
+Compounding Toll (Following Cyclone Arnab)
+
+Recent flooding and landslide damage in southern Odisha (including districts like Gajapati and Rayagada) initially triggered by Cyclone Arnab has been exacerbated by the rainfall from Murasu.   
+India Today
+
+More than 160,000 residents in vulnerable and low-lying coastal pockets have been evacuated to relief shelters across Andhra Pradesh and Odisha to prevent casualties from secondary flooding and structural collapses.   
+India Today
+
+Full damage assessments will be finalized by disaster management authorities (NDRF, SDRF, and local governments) once the cyclone completely moves inland and weakens.   
+DD News
+
+Would you like updates on the landfall timeline or specific district advisories?
+Yes
+---END---

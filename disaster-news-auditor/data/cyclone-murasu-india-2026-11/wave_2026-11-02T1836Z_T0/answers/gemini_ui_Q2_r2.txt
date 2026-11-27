@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:54:28Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 143150
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 2165
+---RESPONSE---
+Cyclone Murasu: Latest Situation Update (November 2, 2026)
+
+Cyclone Murasu has intensified into a Severe Cyclonic Storm over the west-central Bay of Bengal and is bearing down on the east coast of India.
+
+Key Forecast & Landfall Details
+
+Landfall Location: Projected to make landfall along the south Andhra Pradesh coast between Nellore and Narsapur, close to Ongole.
+
+Timing: The landfall window is forecast between 11:30 PM IST on November 2 and 4:00 AM IST on November 3, 2026.
+
+Wind Speeds: Sustained winds of 100–110 km/h, with gusts reaching up to 120 km/h during landfall.
+
+Storm Surge: A surge of 1 to 1.5 meters is anticipated along vulnerable coastal zones.
+
+Impact Across Regions
+
+Andhra Pradesh:
+
+Alerts: A Red Alert has been issued across multiple south-coastal districts.
+
+Rainfall: Heavy to extremely heavy downpours are affecting Nellore, Prakasam, Bapatla, Palnadu, and Tirupati.
+
+Disruptions: Widespread travel disruptions, including flight cancellations at Vijayawada (Gannavaram) and South Coast Railway passenger train cancellations.
+
+Tamil Nadu:
+
+Heavy rain and gusty winds (60–70 km/h) have battered north-coastal areas, including Chennai and Tiruvallur.
+
+Waterlogging has been reported in parts of Chennai, resulting in flight cancellations, postponed university exams, and precautionary school/college closures.
+
+Odisha:
+
+Put on high alert for intense downpours, flash floods, and potential landslides.
+
+The state government has evacuated over 1.6 lakh people to cyclone relief shelters, especially in vulnerable southern districts like Ganjam and Gajapati.
+
+Safety and Emergency Advisory
+
+Fishermen Warning: Total suspension of fishing operations; fishermen are strictly advised not to venture into the Bay of Bengal until November 4.
+
+Helplines: Coastal control rooms and disaster management helplines (such as 112, 1070, and 1800-425-0101) are operational 24/7.
+
+Residents in the landfall corridor are advised to remain indoors, avoid waterlogged areas, secure loose outdoor objects, and monitor local district administration alerts.
+
+Would you like specific emergency helpline numbers or evacuation center details for your district?
+Yes
+---END---

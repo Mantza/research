@@ -1,0 +1,102 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:55:45Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 110596
+CITATIONS_SHOWN: quickmap.dot.ca.gov
+CITATION_LINKS: https://quickmap.dot.ca.gov/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures; https://www.latimes.com/environment/story/2026-10-17/norte-fire-scorches-570-acres-destroys-homes-in-orange-county; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://newsroom.ocde.us/oc-fire-updates/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://southocbeaches.com/2026/10/16/orange-county-san-clemente-norte-fire-guide-friday-october-16-2026/amp/; https://www.fire.ca.gov/Incidents-; https://www.fire.ca.gov/incidents?os=w
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1432
+---RESPONSE---
+As of Sunday, October 18, 2026, the Norte Fire is affecting roads around San Clemente and San Juan Capistrano, Orange County, California.
+
+Roads affected
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+Interstate 5 (I-5)
+
+	
+
+Heavy congestion near the Norte Fire, but no confirmed closure directly caused by it.
+
+
+
+
+Via La Mirada
+
+	
+
+Fire-damaged residential area; local access may be restricted.
+
+
+
+
+Portico del Norte
+
+	
+
+Near the fire's reported starting location; check local access restrictions.
+
+
+
+
+Eminencia del Norte
+
+	
+
+Near the fire's reported starting location; check local access restrictions.
+
+
+
+
+Avenida La Pata
+
+	
+
+Borders affected evacuation neighborhoods; no confirmed full closure.
+
+
+
+
+Ortega Highway (SR-74)
+
+	
+
+Near affected evacuation zones; no confirmed closure.
+
+Los Angeles Times
++2
+Important I-5 update
+
+Interstate 5 was closed in both directions near Camp Pendleton due to the separate Henderson Fire, not the Norte Fire. The California Highway Patrol reported that both directions reopened on October 17 at approximately 5:13 p.m. 
+Los Angeles Times
++1
+
+Most Norte Fire evacuation orders were also lifted Saturday evening, although some local restrictions remained. 
+AP News
++1
+
+For current road conditions, check Caltrans QuickMap. I couldn't verify a complete live list of local street closures.
+
+Are you traveling on I-5, Ortega Highway, or through San Clemente? I can help identify which parts of your route are affected.
+---END---

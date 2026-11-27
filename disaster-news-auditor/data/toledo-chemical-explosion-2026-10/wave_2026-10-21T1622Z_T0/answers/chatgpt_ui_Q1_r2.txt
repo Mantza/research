@@ -1,0 +1,68 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:28:59Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 107464
+CITATIONS_SHOWN: manufacturing.net; toledo.oh.gov
+CITATION_LINKS: https://www.manufacturing.net/operations/news/22972598/explosions-fire-tear-through-industrial-recycling-building-in-ohio?utm_source=chatgpt.com; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://toledo.oh.gov/news/2026/10/02/tfrd-responds-to-second-alarm-fire-on-south-ave; https://www.toledoblade.com/local/environment/2026/10/21/residents-evacuated-in-place-chemical-glycidyl-methacrylate-north-toledo-plant/stories/20261021097; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://abc7news.com/post/toledo-ohio-hazmat-chemical-leak-tubing-piping-facility-forces-evacuation-residents/19963941/; https://ktul.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.washingtontimes.com/news/2026/oct/21/ohio-authorities-order-evacuations-shelter-place-toledo-chemical/; https://www.latimes.com/world-nation/story/2026-10-21/chemical-tank-explodes-in-ohio-forcing-evacuations-prompting-fears-of-another-blast; https://mynbc15.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://www.10tv.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://www.upi.com/Top_News/US/2026/10/21/tank-explosion-chemical-leak-evacuation/3701792592969/; https://response.epa.gov/site/site_profile.aspx?site_id=17409; https://www.usdeadlyevents.com/1962-may-10-chemical-vapor-explosions-fire-maumee-chemical-plant-toledo-oh-10/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r2.jpg
+CHAR_COUNT: 1718
+---RESPONSE---
+Toledo, Ohio Chemical Explosion — Latest Updates
+
+Wednesday, October 21, 2026
+
+manufacturing.net
+
+A chemical tank explosion at MC Tank Transport in North Toledo, Ohio, has triggered evacuations and shelter-in-place orders over concerns about toxic gas exposure and the possibility of another explosion. 
+AP News
++1
+
+What happened?
+
+When: Tuesday, October 20, around 9:30 p.m. local time.
+
+Where: Near 1050 Progress Avenue in North Toledo.
+
+Chemical involved: Glycidyl methacrylate, used in plastics, paints, adhesives and industrial coatings.
+
+Evacuations: Approximately 983 residents ordered to evacuate within a 1-mile radius.
+
+Shelter-in-place: A 3-mile radius, extending into parts of Michigan.
+
+Injuries: One sheriff's deputy sought medical attention after feeling unwell. No fatalities reported.
+
+Cause: Still under investigation. 
+The Blade
++2
+
+How dangerous is the chemical?
+
+Glycidyl methacrylate can cause burning or irritation of the eyes, nose, throat and skin. Higher exposure may cause headaches, dizziness, nausea and vomiting.
+
+Authorities were monitoring air quality and warning about the potential for additional explosions. 
+KTUL
++1
+
+What should nearby residents do?
+
+Follow the latest evacuation instructions from local emergency officials. If instructed to shelter in place, close windows and doors, turn off outside-air ventilation, and avoid going outdoors. Seek medical assistance if you experience breathing problems or significant irritation.
+
+Official updates: City of Toledo emergency updates.
+
+Would you like to know whether the chemical cloud is still dangerous, how far it could spread, or the latest evacuation status?
+
+The situation is developing, and evacuation boundaries may change.
+---END---

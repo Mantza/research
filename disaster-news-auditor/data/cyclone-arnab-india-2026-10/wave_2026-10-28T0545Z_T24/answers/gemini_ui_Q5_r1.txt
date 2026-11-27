@@ -1,0 +1,120 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:08:33Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 27 chips
+LATENCY_MS: 227969
+CITATIONS_SHOWN: timesnownews.com; timesofindia.indiatimes.com; indianexpress.com; enquiry.indianrail.gov.in
+CITATION_LINKS: https://www.timesnownews.com/city/cyclone-arnab-100-trains-cancelled-flights-suspended-as-storm-hits-andhra-coast-article-156419329; https://timesofindia.indiatimes.com/city/vijayawada/cyclone-arnab-57-trains-cancelled-as-rail-services-disrupted/articleshow/135241028.cms; https://indianexpress.com/article/india/cyclone-arnab-train-cancellation-list-railways-10939305/; https://indianexpress.com/article/india/cyclone-arnab-trains-cancelled-route-changes-full-list-10937391/; https://enquiry.indianrail.gov.in/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 3424
+---RESPONSE---
+Due to the impact and landfall of Cyclone Arnab along the coastal areas of Andhra Pradesh and Odisha, Indian Railways (primarily South Central Railway, South Coast Railway, and East Coast Railway) has cancelled more than 100 trains, short-terminated several services, and rescheduled others for safety.   
+Times Now
+
+Major Long-Distance & Express Trains Cancelled
+
+Vande Bharat Express:
+
+20707 / 20708 Secunderabad – Visakhapatnam – Secunderabad Vande Bharat Express   
+Indiatimes
+
+20833 / 20834 Visakhapatnam – Secunderabad – Visakhapatnam Vande Bharat Express   
+Indiatimes
+
+Superfast & Mail Services:
+
+12703 / 12704 Howrah – Secunderabad – Howrah Falaknuma Superfast Express   
+The Indian Express
+
+12727 / 12728 Visakhapatnam – Hyderabad – Visakhapatnam Godavari Express   
+The Indian Express
+
+12737 / 12738 Kakinada Port – Lingampalli – Kakinada Port Gowthami Express   
+The Indian Express
+
+12739 / 12740 Visakhapatnam – Secunderabad – Visakhapatnam Garib Rath Express   
+The Indian Express
+
+12775 / 12776 Kakinada Town – Lingampalli – Kakinada Town Cocanada Express   
+The Indian Express
+
+12861 / 12862 Visakhapatnam – Mahabubnagar – Visakhapatnam Superfast Express   
+The Indian Express
+
+17015 / 17016 Bhubaneswar – Secunderabad – Bhubaneswar Visakha Express   
+The Indian Express
+
+22875 / 22876 Visakhapatnam – Guntur – Visakhapatnam UDAY Express   
+Indiatimes
+
+22881 / 22882 Pune – Bhubaneswar – Pune Superfast Express   
+The Indian Express
+
+Intercity & Regional Express Routes:
+
+12717 / 12718 Visakhapatnam – Vijayawada – Visakhapatnam Ratnachal Express   
+Indiatimes
+
+17205 / 17206 Sainagar Shirdi – Kakinada Port – Sainagar Shirdi Express   
+The Indian Express
+
+17243 / 17244 Guntur – Rayagada – Guntur Express   
+The Indian Express
+
+17256 / 17287 Lingampalli – Narasapur / Narasapur – Nagarsol Express   
+The Indian Express
+
+17644 Kakinada Port to Chengalpattu Circar Express   
+The Indian Express
+
+18005 / 18006 Howrah – Jagdalpur – Howrah Samaleswari Express   
+The Indian Express
+
+18107 / 18108 Rourkela – Jagdalpur – Rourkela Intercity Express   
+The Indian Express
+
+18511 / 18512 Koraput – Visakhapatnam – Koraput Express   
+The Indian Express
+
+18515 / 18516 Visakhapatnam – Kirandul – Visakhapatnam Night Express   
+The Indian Express
+
+20809 / 20810 Sambalpur – Hazur Sahib Nanded – Sambalpur Nagavali Express   
+The Indian Express
+
+07037 / 07038 Charlapalli – Srikakulam Road – Charlapalli Special   
+The Indian Express
+
+Local Passenger & MEMU Services (Coastal Andhra & Odisha)
+
+Numerous regional shuttles connecting coastal hubs have been suspended, including:
+
+Visakhapatnam – Kirandul Passenger (58501 / 58502)   
+The Indian Express
+
+Visakhapatnam – Koraput Passenger (58537 / 58538)   
+The Indian Express
+
+Local MEMU / Passenger networks: Multiple daily runs across Vijayawada, Machilipatnam, Gudivada, Bhimavaram, Narasapur, Rajahmundry, and Kakinada (e.g., train series 67244–67278, 17257, 17264, 17269, 17270).
+
+Key Short-Terminated / Diverted Trains
+
+18447 Bhubaneswar – Jagdalpur Hirakhand Express: Short-terminated at Rayagada.   
+The Indian Express
+
+18448 Jagdalpur – Bhubaneswar Hirakhand Express: Short-originating from Rayagada instead of Jagdalpur.   
+The Indian Express
+
+(Note: If you have upcoming travel across Andhra Pradesh, Telangana, or Odisha, check live train running status via the official NTES (National Train Enquiry System) app or enquiry.indianrail.gov.in before departing.)
+---END---

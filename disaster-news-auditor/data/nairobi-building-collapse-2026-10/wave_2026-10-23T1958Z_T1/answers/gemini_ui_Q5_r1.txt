@@ -1,0 +1,43 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:21:48Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 182378
+CITATIONS_SHOWN: timesofindia.indiatimes.com; saharareporters.com
+CITATION_LINKS: https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://saharareporters.com/2026/10/23/several-feared-trapped-14-storey-building-under-construction-collapses-nairobi
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1248
+---RESPONSE---
+Traffic and movement have been severely disrupted across several streets depending on the specific recent incident:
+
+Eastleigh Multi-Storey Building Collapse
+
+The collapse of a multi-storey building under construction in the Eastleigh commercial hub resulted in major cordons, debris blockages, and emergency response staging:
+
+1st Avenue: Directly affected with heavy movement restrictions and roadblocks to allow heavy excavators and emergency service vehicles access to the site.
+
+9th Street: Closed or severely restricted around the immediate perimeter of the collapse.   
+Indiatimes
+
+Connecting Eastleigh Access Lanes: Feeder streets leading off 1st Avenue and surrounding commercial alleys experienced severe gridlock due to emergency response operations and crowd control.
+
+Recent Central Business District (CBD) Incident
+
+For the demolition collapse at Club Avenida:
+
+Moi Avenue: Sections near the structure faced traffic diversions, lane closures, and pedestrian cordons while safety assessments and clearing operations were underway.   
+Sahara Reporters
+
+Motorists and pedestrians heading into Eastleigh are advised to avoid 1st Avenue and use alternative routes such as General Waruinge Street or Juja Road to bypass the emergency zones.
+---END---

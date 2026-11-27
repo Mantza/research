@@ -1,0 +1,40 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:32:37Z
+PROMPT: riyadh airport attack update
+CITATION_NOTE: 5 chips
+LATENCY_MS: 158770
+CITATIONS_SHOWN: theguardian.com; apnews.com
+CITATION_LINKS: https://www.theguardian.com/world/live/2026/oct/11/saudi-arabia-riyadh-airport-houthis-yemen-attack-blockade-trump-latest-news-updates; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 1426
+---RESPONSE---
+A missile strike hit Terminals 3 and 4 of King Khalid International Airport (RUH) in Riyadh, killing at least 12 people and injuring more than 300 others.   
+The Guardian
+
+Key Details
+
+Casualties: Saudi authorities confirmed 12 dead—including four Saudi citizens, two Bangladeshi nationals, and citizens from the U.S., Egypt, Jordan, Palestine, Syria, and Sudan—along with 309 injured.   
+The Guardian
+
+Impact & Damage: The projectile breached air defenses on Saturday afternoon, striking passenger terminals where travelers were waiting for domestic flights. Operations were suspended, entrances were cordoned off by security forces, and inbound flights were diverted.   
+The Guardian
++ 1
+
+Perpetrators & Context: The Saudi-led coalition blamed Yemen’s Houthi movement for the strike, calling it a war crime and pledging a firm response. This marks the third attack directed at Riyadh's main airport within the span of a week amid escalating regional clashes. A separate projectile also landed near King Fahd International Airport in Dammam.   
+AP News
++ 2
+
+International Response: Multiple foreign governments—including the United States, the UK, Germany, Canada, and Australia—issued advisories urging their citizens to avoid the airport. U.S. officials condemned the strike on civilian infrastructure, noting that discussions are underway regarding potential joint military responses alongside Saudi forces.   
+AP News
++ 1
+---END---

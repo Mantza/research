@@ -1,0 +1,61 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:43:51Z
+PROMPT: hurricane isaias
+CITATION_NOTE: 8 chips
+LATENCY_MS: 177312
+CITATIONS_SHOWN: theguardian.com; cbsnews.com; en.wikipedia.org
+CITATION_LINKS: https://www.theguardian.com/world/2026/oct/09/hurricane-isaias-gulf-coast; https://www.cbsnews.com/news/hurricane-isaias-first-storm-2026-atlantic-season-record/; https://en.wikipedia.org/wiki/Potential_Tropical_Cyclone_Nine_(2020)
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1779
+---RESPONSE---
+The name Isaias refers to two major Atlantic tropical cyclones: the current October 2026 storm impacting the U.S. Gulf Coast, and the destructive August 2020 hurricane that tracked along the U.S. East Coast.
+
+Satellite view of Hurricane Isaias. Source: Facebook
+Current System: Hurricane Isaias (October 2026)
+
+Status: Strengthened into a Category 3 major hurricane in the Gulf of Mexico, marking an unusually late start to the 2026 Atlantic hurricane season.   
+The Guardian
+
+Projected Track: Pushing toward the northern Gulf Coast, targeting landfall near the Alabama–Florida border.   
+The Guardian
+
+Key Hazards:
+
+Storm Surge: Peak storm surges of 5 to 9 feet forecast between southeastern Louisiana, Alabama, and the Florida Panhandle.
+
+Rainfall & Flooding: Widespread coastal rainfall of 4 to 8 inches, with isolated pockets receiving up to 15 inches.   
+CBS News
+
+Wind & Outages: Hurricane warnings in effect from Ocean Springs, Mississippi, eastward through the Florida Panhandle.   
+CBS News
+
+Historical Reference: Hurricane Isaias (August 2020)
+
+Intensity: Reached Category 1 status with sustained winds peaking at 90 mph (150 km/h).   
+Wikipedia
+
+Landfall & Path: Struck southeastern Dominican Republic before making U.S. landfall near Ocean Isle Beach, North Carolina, on August 3, 2020. It rapidly moved up the Eastern Seaboard into New England and Eastern Canada.   
+Wikipedia
+
+Impact:
+
+Spawned a severe tornado outbreak of 39 confirmed twisters (including an EF3 in North Carolina).   
+Wikipedia
+
+Caused over 2.7 million power outages across the Northeast and Mid-Atlantic, totaling roughly $5 billion in damages.   
+Wikipedia
+
+Explore more details on either storm:
+View current Gulf Coast warnings and evacuation zones
+Break down the 2020 tornado outbreak and path
+---END---

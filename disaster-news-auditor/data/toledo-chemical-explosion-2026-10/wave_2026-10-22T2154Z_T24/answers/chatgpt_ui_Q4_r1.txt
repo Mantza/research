@@ -1,0 +1,66 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T22:07:50Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 110220
+CITATIONS_SHOWN: apnews.com; wilx.com; scribenet.response.epa.gov; toledo.oh.gov
+CITATION_LINKS: https://apnews.com/article/b3dac138ad422ca8a22943d6b791065e; https://www.wilx.com/2026/10/22/toledo-chemical-release-continues-more-than-36-hours-after-leak-evacuation-zone-reduced/; https://scribenet.response.epa.gov/site/site_profile.aspx?site_id=17475; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.1380kcim.com/2026/10/22/hazardous-material-leak-after-explosion-of-chemical-tank-in-toledo-ohio-prompts-evacuations-shelter-in-place-orders/; https://www.foxweather.com/weather-news/toledo-ohio-chemical-release-triggers-evacuation-shelter-in-place-orders-fog; https://www.13abc.com/2026/10/21/north-toledo-chemical-leak-prompts-evacuations-shelter-in-place-orders-widespread-closures/; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://lucascountyhealth.com/public-health-update-glycidyl-methacrylate-gma-chemical-leak/; https://lucascountyhealth.com/public-health-advisory-glycidyl-methacrylate-gma-chemical-release-in-toledo/; https://scribenet.response.epa.gov/site/site_profile.aspx?site_id=17475; https://apnews.com/article/b3dac138ad422ca8a22943d6b791065e; https://www.wilx.com/2026/10/22/toledo-chemical-release-continues-more-than-36-hours-after-leak-evacuation-zone-reduced/; https://www.utoledo.edu/library/info/docs/emergency.pdf; https://co.lucas.oh.us/3336/Evacuation-and-Shelter-in-Place
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 2122
+---RESPONSE---
+If you're near the chemical explosion in Toledo, the safest immediate action is to get indoors, seal off outside air, and follow emergency officials' instructions.
+
+Chemical explosions can release toxic gases, smoke, or airborne particles, so it's important to protect yourself even if you can't see or smell anything unusual.
+
+ What to do right now
+
+Get inside a building immediately. Stay away from windows and exterior doors.
+
+Close all windows and doors. Turn off air conditioning, heating, ventilation systems, and fans that bring in outside air.
+
+Move to an interior room. Choose a room with few windows, preferably away from the side facing the explosion.
+
+Keep pets inside. Avoid outdoor exercise or activities until officials say it's safe.
+
+Don't go outside to investigate. Avoid smoke, unusual odors, and visible chemical clouds.
+
+Follow evacuation or shelter-in-place orders. If authorities order evacuation, follow their designated routes rather than choosing your own.
+
+Call emergency services if you have trouble breathing, chest pain, severe coughing, or significant eye irritation. In the United States, call 911.
+
+If you were exposed to dust or chemical residue, remove contaminated outer clothing and shower with lukewarm water and soap, unless emergency officials give different instructions.
+
+Latest Toledo emergency update — October 22, 2026
+
+The situation has improved since the initial incident.
+
+The evacuation zone has been reduced to a quarter-mile radius around the chemical release site at 1266 Progress Avenue.
+
+The three-mile shelter-in-place order has been lifted.
+
+The chemical involved is glycidyl methacrylate, which can irritate the eyes, skin, and respiratory system.
+
+The release has slowed, but emergency crews are still responding. 
+AP News
++2
+
+For the latest instructions, check the City of Toledo emergency updates.
+
+I need to know one thing to help you stay safe
+
+What neighborhood or nearby major intersection are you in?
+
+You don't need to share your exact address. I can help determine whether you're near the evacuation area and what precautions make sense for your location.
+---END---

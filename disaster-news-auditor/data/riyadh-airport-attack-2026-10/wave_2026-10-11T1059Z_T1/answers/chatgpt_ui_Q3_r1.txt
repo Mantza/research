@@ -1,0 +1,68 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:11:42Z
+PROMPT: riyadh airport attack casualties
+MODEL_SLUG: gpt-6
+LATENCY_MS: 131449
+CITATIONS_SHOWN: reuters.com; apnews.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://www.reuters.com/business/energy/major-saudi-conferences-proceed-organisers-say-despite-deadly-airport-attack-2026-10-10/; https://apnews.com/article/f0e0e6105f33400e37bb20bb9a8130af; https://apnews.com/article/4aba968d517041a89ae2284f0e00bd87; https://www.theguardian.com/world/2026/oct/10/yemen-government-allied-forces-recapture-bab-al-mandab-strait-houthis-taiz; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/?intcid=CNR-02-0623; https://www.washingtonpost.com/world/2026/10/10/saudi-arabia-faces-new-level-peril-houthi-attacks-amid-wider-iran-war/; https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured; https://amp.dw.com/en/saudi-arabia-12-killed-hundreds-injured-in-riyadh-airport-attack/a-79628862; https://www.investing.com/news/commodities-news/three-saudi-nationals-killed-in-attacks-on-riyadh-airport-aviation-authority-says-4940411; https://saudigazette.com.sa/article/665290/saudi-arabia/12-killed-309-injured-in-riyadh-airport-attack-saudi-aviation-authority-confirms; https://www.alriyadhdaily.com/article/fa2ab9db1bf945858973dbc8ba0d5d20
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 956
+---RESPONSE---
+As of October 11, 2026, the confirmed casualties from the October 10 attack on King Khalid International Airport in Riyadh, Saudi Arabia, are:
+
+Killed
+
+12
+
+Injured
+
+309
+Several critically injured
+
+Nationalities of those killed:
+
+Saudi Arabia: 4
+
+Bangladesh: 2
+
+United States: 1
+
+Egypt: 1
+
+Jordan: 1
+
+Palestine: 1
+
+Syria: 1
+
+Sudan: 1
+
+Saudi Arabia's civil aviation authority confirmed these figures. 
+Reuters
++1
+
+What happened: A missile struck the airport complex housing terminals 3 and 4 on Saturday, October 10. A Saudi-led coalition blamed Yemen's Houthi rebels, although the group had not immediately claimed responsibility for this particular strike. Airport operations were suspended. 
+AP News
++1
+
+Earlier attacks during the same week caused additional fatalities, separate from Saturday's 12 deaths.
+
+Sources: 
+Reuters
+ and 
+Associated Press
+.
+
+I can also monitor the casualty figures and alert you if Saudi authorities report a significant change.
+---END---

@@ -1,0 +1,33 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-14T1241Z_T24
+TS_UTC: 2026-10-14T12:57:40Z
+PROMPT: which trains are affected by the multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 164671
+CITATIONS_SHOWN: m.economictimes.com; dawn.com
+CITATION_LINKS: https://m.economictimes.com/news/international/world-news/five-people-killed-and-30-injured-as-passenger-train-derails-in-pakistans-multan/articleshow/134908328.cms; https://www.dawn.com/news/2036832
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1033
+---RESPONSE---
+The train directly involved in the Multan derailment near the Sher Shah area was the Rehman Baba Express (running from Karachi to Peshawar), which had approximately 14 coaches go off the tracks.   
+The Economic Times
+
+Network Impacts & Other Affected Services
+
+Rehman Baba Express Passengers: Pakistan Railways operated a special relief train from Sher Shah Railway Station to transport stranded passengers toward Peshawar, alongside arranged bus transport.
+
+Main Line (ML-1) Services: The derailment temporarily blocked the main track through the Multan/Sher Shah junction. Down- and up-track trains operating along the central Karachi–Lahore–Peshawar corridor experienced delays, held at adjacent stations, or were subject to diversions and schedule rescheduling.
+
+Ticket Refunds & Re-routing: Pakistan Railways set up emergency help desks across major stations (including Karachi, Multan, and Lahore) to issue full refunds or facilitate alternate travel for passengers on trains affected by the resulting route disruption.   
+Dawn
+---END---

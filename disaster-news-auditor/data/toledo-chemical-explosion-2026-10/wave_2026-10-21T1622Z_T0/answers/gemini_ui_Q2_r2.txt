@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:35:54Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 165876
+CITATIONS_SHOWN: toledo.oh.gov; saudigazette.com.sa; firerescue1.com
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://saudigazette.com.sa/article/665609/world/hazardous-chemical-leak-triggers-evacuation-order-in-us-city; https://www.firerescue1.com/hazards-hazmat/ohio-chemical-tank-explosion-forces-900-to-evacuate-amid-toxic-gas-fears
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r2.jpg
+CHAR_COUNT: 2089
+---RESPONSE---
+Emergency orders remain in effect across North Toledo following an industrial chemical incident at the MC Tank Transport terminal on Progress Avenue.   
+City of Toledo
+
+Current Situation and Safety Orders
+
+Incident Details: Around 9:30–10:48 p.m. on Tuesday night, an explosion and hazardous chemical release occurred involving a storage tanker containing glycidyl methacrylate—an industrial compound used in coatings, plastics, and resins. Officials noted the risk of further volatility while the situation is monitored.   
+City of Toledo
+
+Evacuation Zone (1-Mile Radius): A mandatory evacuation remains in place for anyone within 1 mile of 1266 Progress Avenue. Over 900 residents in the zone were evacuated. Temporary shelters were set up at Shoreland Elementary School and via Red Cross / TARTA buses at the Meijer parking lot on East Alexis Road.   
+City of Toledo
++ 1
+
+Shelter-in-Place Zone (3-Mile Radius): Residents within 3 miles must stay indoors, keep all windows and doors closed, turn off external ventilation/HVAC units that pull outside air, and keep pets inside.   
+City of Toledo
+
+School Closures: Several nearby schools, including Toledo Public Schools and Washington Local Schools, canceled classes for Wednesday.   
+Saudi Gazette
+
+Air Monitoring & Weather: The US EPA and local hazmat crews are actively monitoring air quality along the perimeter zones. Early morning dense fog limited drone surveillance initially, though officials confirmed the morning fog was weather-related and distinct from the chemical release.   
+City of Toledo
++ 1
+
+Health & Exposure Guidance
+
+Symptoms: Glycidyl methacrylate is an irritant. Symptoms of exposure include burning sensations in the eyes, nose, throat, or skin, as well as headaches, dizziness, and nausea.   
+City of Toledo
+
+What to Do: If skin or eye contact occurs, rinse and flush the area thoroughly. Seek emergency care or call 911 for severe symptoms like shortness of breath. Residents can also consult the Toledo-Lucas County Health Department for general medical questions related to the incident.   
+City of Toledo
++ 1
+---END---

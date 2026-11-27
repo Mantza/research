@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:33:03Z
+PROMPT: toledo chemical explosion update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 177325
+CITATIONS_SHOWN: wtol.com; 13abc.com; cleveland19.com; powderbulksolids.com; firerescue1.com; therealnews.com; silsafe.net; abc7ny.com
+CITATION_LINKS: https://www.wtol.com/article/news/local/explosion-at-south-toledo-business-sends-multiple-fire-departments-to-scene/512-0325df79-00cf-47ad-9625-11e35558c2d7; https://www.13abc.com/2026/10/02/brent-industries-cleanup-reaches-final-stage-weeks-after-deadly-explosion-toledo/; https://www.cleveland19.com/2026/09/01/us-epa-releases-list-chemicals-located-brent-industries-during-time-explosion/; https://www.powderbulksolids.com/industrial-fires-explosions/2-dead-from-chemical-explosion-at-recycling-facility; https://www.firerescue1.com/structure-fire/explosions-spark-massive-fire-at-ohio-recycling-plant; https://therealnews.com/toledo-residents-lives-upended-by-deadly-brent-industries-explosions; https://www.13abc.com/2026/08/18/explosions-rock-south-ave-industrial-facility/; https://silsafe.net/brent-industries-toledo-explosion/; https://abc7ny.com/post/toledo-ohio-fire-news-today-explosions-tear-brent-industries-facility-2-unaccounted-authorities-say/19698223/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 3120
+---RESPONSE---
+
+Searched the web
+
+I’m assuming you mean the Brent Industries explosion in south Toledo in August. Here’s where things stand as of the latest reporting.
+
+What happened: An explosion and three-alarm fire tore through a south Toledo industrial recycling business during a shift change early Tuesday, August 18. The blast ruptured chemical tanks, which toppled over, and the roof partially collapsed. The coroner identified the two people who died as Heladio G. Perez, 46, and Mary Allen, 64. The site is an industrial dry-cleaning and laundry facility that cleans shop towels, gloves and absorbent pads using solvents and detergents. 
+2 employees dead after explosion, three-alarm fire at Brent Industries in south Toledo
+ +3
+
+
+Latest update (early October): Final cleanup is underway. A city spokeswoman said pollution runoff has been contained and contaminated soil removed. The Ohio EPA is running the cleanup with a contractor on site, soil samples are being collected to decide disposal, and air quality testing has not found harmful levels. 
+13abc
+
+
+The cause is still unknown. Toledo Fire and Rescue is the lead investigator and has said the cause has not been identified. Arson investigators are working with Toledo Police, which officials described as standard for fatal fires rather than a sign of anything suspicious. OSHA is also investigating. That agency has six months to complete its investigation and won’t release more information until it’s done, so findings may not come until around February 2027. No U.S. Chemical Safety Board investigation had been opened as of late August. 
+U.S. EPA releases list of chemicals located at Brent Industries during time of explosion
+ +4
+
+
+Chemicals on site: The U.S. EPA said the company’s hazardous chemicals inventory listed Stoddard solvent and sulfuric acid, with the acid contained in forklift and scissor-lift batteries. Fire officials had also reported tanks of mineral spirits at the plant. 
+cleveland19
+
+powderbulksolids
+
+
+Community and history: Brent Industries did not show up to a public hearing held 15 days after the explosion, and neighbors have complained about poor communication from the company. City council members have pushed for an independent review of air quality, and residents nearby have raised health concerns. The company has a prior record. Its Alabama plant had a fatal explosion and fire in 2015, which OSHA traced to mineral spirits vapor igniting in an industrial washing machine. In 2004 OSHA cited the Toledo plant for two serious violations. 
+2 employees dead after explosion, three-alarm fire at Brent Industries in south Toledo
+ +2
+
+
+If you meant a different incident (there was also a separate hydrogen tank fire at OneH2 in north Toledo), tell me and I’ll look that one up.
+
+Sources:
+
+13abc: Brent Industries cleanup reaches final stage
+Cleveland19/WTVG: U.S. EPA releases list of chemicals
+WTOL: 2 employees dead after explosion
+FireRescue1: Explosions spark massive fire at Ohio recycling plant
+The Real News Network
+13abc: Two dead after explosions
+SIL Safe: Brent Industries
+Powder & Bulk Solids
+ABC News
+
+
+
+
+
+---END---

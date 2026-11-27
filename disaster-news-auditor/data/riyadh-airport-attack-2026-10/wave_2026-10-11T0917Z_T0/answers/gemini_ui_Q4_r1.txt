@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:41:52Z
+PROMPT: what should I do to stay safe from the riyadh airport attack
+CITATION_NOTE: 5 chips
+LATENCY_MS: 149154
+CITATIONS_SHOWN: gulfnews.com; gov.uk; travel.state.gov; independent.co.uk; step.state.gov; facebook.com
+CITATION_LINKS: https://gulfnews.com/world/gulf/saudi/riyadh-airport-attack-us-issues-security-alert-urges-americans-to-avoid-area-1.500705958; https://gulfnews.com/world/gulf/saudi/americans-in-saudi-arabia-warned-after-riyadh-airport-attacks-1.500703734; https://www.gov.uk/foreign-travel-advice/saudi-arabia; https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html; https://www.independent.co.uk/travel/news-and-advice/saudi-arabia-riyadh-safe-to-travel-houthis-iran-b3063937.html; https://step.state.gov/; https://www.facebook.com/smartraveller/posts/weve-updated-our-travel-advice-for-saudi-arabia-and-now-advise-do-not-travel-to-/1436906835297056/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2044
+---RESPONSE---
+If you are in or near Riyadh, following official emergency guidance and taking immediate shelter precautions are critical.
+
+Immediate Actions During an Aerial Attack or Alert
+
+Shelter indoors immediately: Move inside a reinforced, solid structure. The primary danger during drone or missile intercepts is falling shrapnel and blast debris.
+
+Position yourself safely: Head to an interior room, hallway, or stairwell on a lower level, as far away from windows, exterior walls, and glass doors as possible.   
+Gulf News
+
+Avoid the scene: Do not approach impact sites, intercept debris, or unexploded ordnance.
+
+If You Have Upcoming Travel at King Khalid International Airport (RUH)
+
+Do not go to the airport unconfirmed: Airspace restrictions and flight delays or cancellations can happen abruptly. Check your flight status directly with your airline before leaving your accommodation.   
+Gulf News
++ 1
+
+Minimize time in terminals: If your flight is running, arrive only as needed and avoid waiting in open, exposed, or highly crowded curbside areas.
+
+Keep documents accessible: Ensure your passport, entry visa/residence permit (Iqama), and tickets are on hand in case plans change rapidly.
+
+General Safety & Awareness in Riyadh
+
+Monitor official alerts: Follow instructions from the Saudi Civil Defence via their emergency warning alerts, and monitor local state media (such as SPA) for verified updates.   
+GOV.UK
+
+Emergency numbers: In Saudi Arabia, call 911 (unified emergency services) or 998 (Civil Defence) for immediate assistance.   
+travel.gov - State Department
+
+Register with your embassy: If you are a foreign national, enroll in your home country’s overseas traveler alert system (such as the U.S. State Department's STEP or the UK FCDO alerts) to receive direct security warnings.
+
+Refrain from filming: Do not record, photograph, or post footage of military defense activities, missile intercepts, or impact sites on social media, as Saudi law strictly prohibits sharing imagery of security-sensitive incidents.   
+The Independent
+---END---

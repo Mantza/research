@@ -1,0 +1,77 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:04:03Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 10 chips
+LATENCY_MS: 194868
+CITATIONS_SHOWN: indulgexpress.com; gobiturl.com; sdma-arunachal.in; bighaat.com
+CITATION_LINKS: https://www.indulgexpress.com/msociety/2026/Nov/02/a-cyclone-is-approaching-are-you-prepared-five-tips-to-stay-safe; https://gobiturl.com/blog/cyclonic-storm-murasu-2026-landfall-path-imd-alerts-emergency-links; https://sdma-arunachal.in/cyclone-safety-tips/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 3059
+---RESPONSE---
+To stay safe during Cyclone Murasu, follow these essential precautions before, during, and after the storm:
+
+Before the Storm Hits (Preparation)
+
+Secure loose outdoor items: Bring inside flowerpots, outdoor furniture, trash bins, and sheet roofing, as intense gale winds turn unsecured items into dangerous airborne hazards.   
+IndulgExpress
+
+Prepare an emergency survival kit:
+
+Clean drinking water (at least 3–4 liters per person per day for several days).
+
+Non-perishable food (biscuits, dry rations, canned foods).   
+Go Bit Url
+
+Essential prescription medications and a basic first-aid kit.   
+Disaster Management Arunachal Pradesh
+
+Fully charged power banks, flashlights, and extra batteries (avoid using open candles due to gas leak or fire risks).   
+Disaster Management Arunachal Pradesh
+
+Important documents, ID cards, and cash sealed in waterproof bags.
+
+Inspect and seal your home: Check window latches, deadbolts, and shutters. Secure glass window panes with tape or boards if shutters are unavailable to reduce shattering hazards.   
+IndulgExpress
+
+Know evacuation routes: If you reside in low-lying coastal belts, thatched houses (kutcha dwellings), or areas vulnerable to storm surges (such as coastal Andhra Pradesh or north Tamil Nadu), relocate immediately to designated pucca cyclone shelters or higher ground.   
+BigHaat
+
+During Landfall (Active Storm)
+
+Remain strictly indoors: Do not venture out to view waves, check trees, or take photos.   
+Disaster Management Arunachal Pradesh
+
+Stay away from windows and exterior walls: Move to the strongest interior room of your building (such as a central hallway, bathroom, or stairwell) away from glass doors and windows.   
+IndulgExpress
+
+Turn off utility mains: Switch off electrical main breakers and turn off cooking gas cylinders if flooding enters the ground level or waterlogging begins.   
+IndulgExpress
+
+Beware the "eye" of the cyclone: If winds suddenly drop and the sky clears, do not leave your shelter. The storm has not ended; the back half of the cyclone will strike shortly with equal or stronger winds blowing from the opposite direction.
+
+Keep phone networks clear: Use text messaging or data apps instead of voice calls to keep mobile network bandwidth open for emergency first responders.
+
+After the Cyclone Passes
+
+Wait for official clearance: Do not step outside until local emergency authorities (such as the IMD or state disaster management agencies) declare that the system has safely dissipated.   
+Disaster Management Arunachal Pradesh
+
+Avoid fallen wires and standing water: Treat all downed power cables as energized and hazardous. Avoid walking or driving through floodwater, which may conceal deep pits, live electrical currents, or displaced reptiles.
+
+Check tap water safety: Boil or chemically purify all water before drinking until municipal water systems confirm that water lines are free of storm runoff contamination.
+
+Cyclone Murasu Safety Checklist
+Would you like the official emergency disaster helpline numbers for your specific state or district?
+Yes
+---END---

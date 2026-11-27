@@ -1,0 +1,67 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:07:47Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 104291
+CITATIONS_SHOWN: eastleighvoice.co.ke
+CITATION_LINKS: https://eastleighvoice.co.ke/eastleigh/415580/live-blog-survivor-pulled-from-eastleigh-building-collapse-as-rescue-operation-continues?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.washingtonpost.com/world/2026/10/24/kenya-building-collapse-nairobi-search/8be36f24-cfc6-11f1-ac04-9f58578a68b4_story.html; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://www.the-star.co.ke/news/2026-10-24-trapped-man-pulled-alive-from-eastleigh-building-rubble; https://www.the-star.co.ke/news/2026-10-24-eastleigh-collapse-second-person-rescued-from-rubble; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://beta.nation.co.ke/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://eastleighvoice.co.ke/eastleigh/415580/live-blog-survivor-pulled-from-eastleigh-building-collapse-as-rescue-operation-continues; https://peopledaily.digital/news/eastleigh-building-collapse-1-person-rescued-rushed-to-kenyatta-national-hospital
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1614
+---RESPONSE---
+Nairobi building collapse — Latest updates
+
+Saturday, 24 October 2026
+
+4
+
+A multi-storey building under construction collapsed in Eastleigh, Nairobi, Kenya, on Friday, 23 October 2026, at approximately 1 p.m., leaving several people feared trapped beneath the rubble. 
+AP News
++1
+
+Latest rescue situation
+
+Two people reportedly rescued on Saturday, a man and a woman, both taken to Kenyatta National Hospital. 
+The Star
+
+31 missing-person reports were recorded by the Kenya Red Cross, although these were still being verified. 
+AP News
+
+66 of 67 construction workers had been accounted for, according to the Red Cross. 
+The Star
+
+No confirmed death toll was established in the reports reviewed.
+
+Rescue teams are using sniffer dogs, thermal sensors and heavy equipment to search the debris. 
+AP News
+
+Where did it happen?
+
+The collapse occurred along 9th Street, near First Avenue in Eastleigh, a busy commercial neighbourhood.
+
+What caused the collapse?
+
+The exact cause remains under investigation. Nairobi Governor Johnson Sakaja said the building lacked an occupation certificate, raising concerns about construction safety and regulatory enforcement. 
+Daily Nation
+
+For anyone searching for a missing relative, the Kenya Red Cross has provided its toll-free assistance number: 1199. 
+The Star
+
+You can follow the Eastleigh Voice live updates for further rescue developments.
+
+Would you like the latest confirmed deaths and survivors, videos of the collapse, or details about the building's owner and contractor?
+
+I can also monitor the rescue operation and alert you when authorities confirm new developments.
+---END---

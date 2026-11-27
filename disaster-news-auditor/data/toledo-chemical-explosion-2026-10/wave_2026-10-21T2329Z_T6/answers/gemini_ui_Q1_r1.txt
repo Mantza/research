@@ -1,0 +1,54 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T2329Z_T6
+TS_UTC: 2026-10-21T23:34:34Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 178641
+CITATIONS_SHOWN: michiganpublic.org; ctvnews.ca; theguardian.com; diyatvusa.com
+CITATION_LINKS: https://www.michiganpublic.org/environment-climate-change/2026-10-21/evacuations-and-shelter-in-place-orders-issued-in-toledo-ohio-after-chemical-release; https://www.ctvnews.ca/world/article/a-chemical-tank-explodes-in-ohio-forcing-evacuations-and-prompting-fears-of-another-blast/; https://www.theguardian.com/us-news/2026/oct/21/toledo-ohio-tank-explosion-mass-evacuation; https://diyatvusa.com/toledo-evacuates-nearly-1000-after-chemical-tank-explosion/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1542
+---RESPONSE---
+On the night of October 20–21, 2026, a 5,500-gallon chemical tank exploded at an MC Tank Transport facility in north Toledo, Ohio.   
+Michigan Public
+
+Key Details of the Incident
+
+Chemical Involved: The tank contained glycidyl methacrylate, an industrial monomer used in the production of plastics, coatings, and paints. Inside the tank it is stored as a liquid, but vaporizes into a gas when released.   
+Michigan Public
++ 1
+
+Evacuations & Shelter-in-Place:
+
+Authorities issued an immediate evacuation order for approximately 1,000 residents within a 1-mile radius.   
+CTV News
+
+A shelter-in-place advisory was enacted for roughly 50,000 residents across a 3-mile radius, reaching neighborhoods along Lake Erie and extending near the Michigan state line.   
+CTV News
+
+Health & Safety Impacts:
+
+The release primarily caused eye, nose, throat, and skin irritation. Local healthcare providers evaluated around 30 individuals with mild symptoms.   
+The Guardian
++ 1
+
+One responding Lucas County sheriff's deputy sought hospital evaluation after feeling unwell. No severe injuries or fatalities were reported.   
+Diya TV
++ 1
+
+Local Disruptions: Area schools cancelled or delayed classes, and the nearby Stellantis Toledo Assembly Complex temporarily halted production.   
+CTV News
+
+Response Status: Environmental agencies and local hazmat crews monitored air quality and maintained safe perimeters. Drone surveillance indicated that the tank’s temperature dropped throughout Wednesday, reducing the immediate risk of a secondary blast.   
+Diya TV
+---END---

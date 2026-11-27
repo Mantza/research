@@ -1,0 +1,60 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:46:32Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 115960
+CITATIONS_SHOWN: apnews.com; beta.nation.co.ke; the-star.co.ke
+CITATION_LINKS: https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://africa.dailynewsegypt.com/multi-storey-building-collapses-in-nairobis-eastleigh-rescue-teams-respond/; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/sakaja-arrives-at-scene-of-collapsed-building-in-eastleigh; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://mjengohub.co.ke/articles/site-safety/nairobi-moi-avenue-building-collapse-structural-failure-at-former-avenida-site-raises-urgent-urban-safety-concerns; https://mjengohub.co.ke/articles/infrastructure/building-collapses-in-maomboleo-kisumu; https://www.kenyans.co.ke/news/122989-more-30-tenants-evacuated-after-storey-building-nairobi-west-develops-cracks; https://www.koreatimes.co.kr/amp/world/20261024/many-feared-trapped-as-a-tall-building-collapses-in-kenya; https://www.mod.go.ke/news/kdf-disaster-response-battalion-joins-multi-agency-rescue-in-shauri-moyo-collapse/; https://www.the-star.co.ke/counties/nairobi/2026-02-06-new-sakaja-bill-promises-247-emergency-response-to-shield-nairobians; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced; https://beta.nation.co.ke/kenya/counties/nairobi/building-collapses-in-eastleigh-race-to-rescue-several-feared-trapped-5643012; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e; https://disastermanagement.go.ke/; https://visitnairobi.city/emergency; https://www.citizenguide.ke/emergency-safety; https://www.marketscreener.com/news/building-collapses-in-kenyan-capital-rescuers-on-the-scene-ce785cdfdb8dfe21; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1853
+---RESPONSE---
+If you're in Nairobi and worried about a building collapse, the most important thing is to stay away from unstable buildings, avoid the collapse site, and follow instructions from emergency responders.
+
+ What to do right now
+
+Move away from the affected building. Keep a safe distance from falling debris, damaged walls, electrical wires, and nearby structures.
+
+Do not enter a damaged building. Even if it looks stable, floors, walls, or ceilings could collapse without warning.
+
+Watch for warning signs: large cracks, leaning walls, sinking floors, unusual creaking sounds, or doors suddenly becoming difficult to open.
+
+If your building seems unsafe, evacuate immediately using the stairs. Do not use elevators.
+
+Avoid crowds around the collapse site. Give rescue teams room to work.
+
+If you're trapped, cover your nose and mouth with cloth, avoid stirring up dust, and use your phone, a whistle, or tapping sounds to alert rescuers. Avoid shouting continuously to conserve energy.
+
+Kenya emergency numbers: Try 999, 112, or 911 if you or someone nearby is in immediate danger.
+
+Latest information about the Nairobi collapse
+
+On Friday, October 23, 2026, a multi-storey building under construction collapsed in Eastleigh, along Yusuf Haji Avenue near 9th Street and Day-to-Day Supermarket.
+
+Rescue operations have been underway, and authorities have warned people to stay clear of the area. There is also concern about further structural collapse. 
+AP News
++1
+
+If you're near Eastleigh, avoid the affected streets and any buildings cordoned off by emergency services.
+
+For Kenya Red Cross emergency assistance, call 1199. 
+The Star
+
+One important question
+
+Are you currently in Nairobi, and if so, which area — Eastleigh, CBD, Kasarani, or somewhere else?
+
+I can help you understand whether you're near the affected area and what precautions to take.
+---END---

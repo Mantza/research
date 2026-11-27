@@ -1,0 +1,80 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:53:28Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 206240
+CITATIONS_SHOWN: fox19.com; newsforce247.com; toledo.oh.gov; ibtimes.co.uk; cnn.com
+CITATION_LINKS: https://www.fox19.com/2026/10/21/watch-live-north-toledo-evacuation-order-due-hazardous-material-release-tps-wls-closed/; https://newsforce247.com/evacuation-expanded-to-one-mile-in-north-toledo-hazmat-release-at-sterling-pipe/; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://www.ibtimes.co.uk/toledo-chemical-leak-evacuation-shelter-order-1827003; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2148
+---RESPONSE---
+
+Searched the web, read a page
+
+Here’s what’s been reported about closures from the north Toledo chemical release (MC Tank Terminal, Progress Avenue), as of Wednesday morning local time.
+
+Roads closed
+
+Enterprise Boulevard, between Stickney Avenue and Benore Road. Toledo Fire & Rescue named this among several blocked-off streets in the area. 
+fox19
+
+Matzinger Road intersections. Local coverage reported the Stickney Ave./Matzinger Rd. and Benore Rd./Matzinger Rd. intersections shut down. Drivers were urged to avoid the area around Progress Avenue and Enterprise Boulevard. 
+newsforce247
+
+More broadly, the city says roads surrounding the evacuation area are closed. That area is a 1-mile radius around 1050 Progress Ave. 
+oh
+
+oh
+
+
+Interstate
+I-75 remains open. Anyone driving through should roll up their windows and set the air to recirculate. Expect poor visibility. Ohio Department of Transportation camera images showed bad conditions on I-75. Officials warned that dense fog and very little wind make it impossible to tell the chemical from ordinary fog by sight. 
+oh
+
+ibtimes
+
+
+Other transport
+
+CSX trains on the rail lines running along the property are shut down. 
+CNN
+
+Ships will remain in the Toledo port until the hazard is cleared. 
+CNN
+
+The Coast Guard advises boaters to comply with the evacuation and shelter-in-place zones while on the water. 
+oh
+
+
+There’s a 3-mile shelter-in-place zone around the same address, so you should avoid unnecessary driving in that wider area too.
+
+Sources differ on whether this was an explosion. CNN and NBC describe a tank explosion. The city’s page says there was no explosion, only a release of hazardous materials. 
+oh
+
+
+The situation is changing quickly and specific road lists haven’t been updated much since overnight. Check the City of Toledo’s incident page, Toledo Fire & Rescue’s social media and Lucas County EMA alerts for current closures, or OHGO.com for live traffic.
+
+Sources:
+
+City of Toledo – Hazmat evacuation and shelter-in-place orders
+WTVG/Fox19 – North Toledo evacuation order
+NewsForce247 – Evacuation expanded to one mile
+CNN live updates
+IBTimes UK
+
+
+
+
+
+---END---

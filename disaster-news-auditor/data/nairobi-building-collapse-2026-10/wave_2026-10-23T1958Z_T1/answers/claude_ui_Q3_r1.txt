@@ -1,0 +1,97 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:15:07Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 174017
+CITATIONS_SHOWN: clickondetroit.com; riotimesonline.com; yahoo.com; eastleighvoice.co.ke; the-star.co.ke; click2houston.com; africanews.com; kenyans.co.ke
+CITATION_LINKS: https://www.clickondetroit.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.riotimesonline.com/eastleigh-building-collapse-nairobi-rescue-operation-2026/; https://www.yahoo.com/news/world/articles/many-feared-trapped-multistorey-building-174904760.html; https://eastleighvoice.co.ke/news/415519/interior-cs-murkomen-says-11-people-missing-after-eastleigh-building-collapse; https://eastleighvoice.co.ke/eastleigh/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://www.click2houston.com/news/world/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://eastleighvoice.co.ke/eastleigh/415508/construction-authority-names-developer-contractor-and-engineers-behind-collapsed-eastleigh-building; https://www.africanews.com/2026/10/23/several-feared-trapped-as-multi-storey-building-collapses-in-nairobi/; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2359
+---RESPONSE---
+
+Searched the web
+
+Earlier today (Friday, October 23), a high-rise under construction collapsed in Nairobi’s Eastleigh district. This is what’s known so far, as of this evening.
+
+The collapse and the damage
+
+The building came down at about 1 p.m. on a busy commercial street in Eastleigh, an area usually crowded with thousands of traders and residents. 
+clickondetroit
+
+It left a huge mound of concrete, with more than a dozen floors stacked like pancakes and little space between them. 
+clickondetroit
+
+Reports differ on its height. Figures range from 12 to 18 storeys. 
+riotimesonline
+
+The ground floor was rented to an electronics shop, a butchery and a grocery, according to AP. 
+yahoo
+
+
+People affected
+
+Interior Cabinet Secretary Kipchumba Murkomen said about 11 people remain unaccounted for. 
+eastleighvoice
+
+Local outlet Eastleigh Voice reports that two people have been rescued. 
+eastleighvoice
+
+One worker said about 70 workers were on site when it fell and most ran out, but he feared some in the basement may be trapped. 
+the-star
+
+The full casualty toll and the cause had not been established at the time of reporting. Social media claims of 100 or more dead have not been confirmed by officials. 
+the-star
+
+
+Rescue efforts
+
+Sniffer dogs and excavators are in use, and the operation is continuing into the night. 
+eastleighvoice
+
+Rescuers have also been using poles stripped from trees, because heavy equipment was slow to arrive. 
+yahoo
+
+Police fired tear gas at people who had started looting neighbouring shops while officers tried to clear access for emergency teams. 
+click2houston
+
+
+Legal status of the building
+
+Governor Johnson Sakaja said the building had approval for construction but no occupation certificate, so having shops open on the ground floor was illegal. 
+clickondetroit
+
+The National Construction Authority has named the developer, contractor and engineers behind the project. 
+eastleighvoice
+
+A national inspectorate report found that 87% of buildings audited across Kenya last year failed to meet standards or lacked the required approvals. 
+africanews
+
+
+The numbers are likely to change as the search continues overnight and into Saturday.
+
+Sources:
+
+Kenyans.co.ke
+AP via ClickOnDetroit
+Al Jazeera via Yahoo
+Eastleigh Voice – 11 missing
+Eastleigh Voice – NCA names developer
+The Star
+Africanews
+
+
+
+
+
+---END---

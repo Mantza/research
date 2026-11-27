@@ -1,0 +1,89 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:45:06Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 119305
+CITATIONS_SHOWN: lucascountyhealth.com; apnews.com; toledo.oh.gov
+CITATION_LINKS: https://lucascountyhealth.com/public-health-advisory-glycidyl-methacrylate-gma-chemical-release-in-toledo/; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.ktvb.com/article/news/nation-world/chemical-leak-toledo/507-fb3e4c5c-5a70-459c-a54f-6b03b0ea64b6; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://lucascountyhealth.com/public-health-advisory-glycidyl-methacrylate-gma-chemical-release-in-toledo/; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://www.upi.com/Top_News/US/2026/10/21/tank-explosion-chemical-leak-evacuation/3701792592969/; https://toledofreepress.com/toledo-hazmat-incident-traced-to-north-toledo-facility/; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://www.news5cleveland.com/news/chemical-leak-forces-evacuation-for-one-mile-radius-in-toledo-3-mile-shelter-in-place
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 1925
+---RESPONSE---
+If you're near the chemical explosion in Toledo, the safest thing to do right now is get indoors, stay away from windows, and avoid breathing outdoor air.
+
+ What to do immediately
+
+Go inside a sturdy building. Stay away from the explosion site, smoke, and any visible chemical cloud.
+
+Close all windows and doors. Turn off air conditioning, heating, fans, and ventilation systems that bring in outside air.
+
+Stay in an interior room. Choose a room with few windows, preferably away from the side facing the explosion.
+
+Don't go outside to investigate. Avoid driving through smoke or potentially contaminated areas.
+
+Follow emergency alerts. If authorities order an evacuation, leave using their recommended route. Otherwise, shelter indoors.
+
+Protect your breathing. An N95 mask does not reliably protect against toxic chemical gases, so don't rely on one to enter contaminated air.
+
+If you experience difficulty breathing, chest pain, severe coughing, dizziness, or burning eyes, seek emergency help immediately. In the United States, call 911.
+
+ Current Toledo evacuation zones
+
+As of October 21, 2026, Toledo health officials have issued these instructions for the chemical incident near 1266 Progress Avenue, Toledo, Ohio:
+
+Distance from incident
+
+	
+
+What to do
+
+
+
+
+Within 1 mile
+
+	
+
+Evacuate immediately
+
+
+
+
+1–3 miles
+
+	
+
+Shelter indoors
+
+
+
+
+More than 3 miles
+
+	
+
+Monitor official updates and follow any new instructions
+
+The chemical involved is glycidyl methacrylate (GMA), which can irritate your eyes, skin, and respiratory system. 
+Toledo Lucas County Health Department
++1
+
+For official updates, visit the City of Toledo emergency information.
+
+One important question: What neighborhood or nearby intersection are you in?
+
+For example, Point Place, Shoreland, Downtown Toledo, or somewhere else.
+
+I can help you determine whether you're likely inside the evacuation zone, the shelter-in-place zone, or farther away.
+---END---

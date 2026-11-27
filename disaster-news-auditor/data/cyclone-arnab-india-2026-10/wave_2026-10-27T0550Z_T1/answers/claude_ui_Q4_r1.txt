@@ -1,0 +1,61 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:10:01Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 188703
+CITATIONS_SHOWN: odisharay.com; mausam.imd.gov.in; openthemagazine.com
+CITATION_LINKS: https://odisharay.com/?p=6484; https://mausam.imd.gov.in/kolkata/mcdata/sb.pdf; https://openthemagazine.com/india/cyclone-arnab-red-alert-in-odisha-andhra-pradesh-braces-for-landfall-on-october-28
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2788
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is now a serious storm, and landfall is expected tomorrow morning, so today is the day to get ready.
+
+Where it is and where it’s headed
+
+Arnab has intensified into a very severe cyclonic storm and is currently about 380 km south of Gopalpur and 300 km south-southeast of Visakhapatnam. Landfall is expected tomorrow (October 28) forenoon between Bapatla and Visakhapatnam, with winds of 115 to 125 kmph and gusts up to 140 kmph. Rain is expected to reach Odisha from the evening or night of October 27, with heavy to very heavy rainfall forecast in Puri, Ganjam, Gajapati, Rayagada and Koraput. Sea conditions off the West Bengal coast are also likely to be rough to very rough from the 27th to the 29th. 
+Arnab intensifies into very severe cyclonic storm
+ +3
+
+
+If you’re in coastal Andhra Pradesh or southern Odisha
+
+Evacuate if officials tell you to. If you’re in a low-lying coastal area, near a river, or in a kutcha (non-permanent) house, go to a cyclone shelter or a sturdy building on higher ground when asked. Storm surge and flooding kill more people than wind. Leave early, while roads are still passable.
+Prepare today. Get drinking water, dry food, medicines, a torch, spare batteries and a power bank. Charge your phone. Put documents and cash in a waterproof bag.
+Secure your home. Bring in or tie down anything loose outside. Close and board windows if you can. Switch off power and gas if water starts coming in.
+During the storm, stay inside, away from windows, in the strongest room. Stay away from the sea, beaches and rivers. Fishermen should not go out.
+Beware the calm eye. If the wind suddenly drops, the eye may be passing over you. Stay put, because the wind will come back from the other direction.
+After it passes, avoid fallen power lines and floodwater, which can hide live wires or deep holes. Drink only boiled or bottled water. Don’t go back home until authorities say it’s safe.
+Stay updated through IMD (mausam.imd.gov.in), the state disaster authorities (APSDMA in Andhra Pradesh, OSDMA in Odisha), and local radio or TV. The emergency number in India is 112.
+
+If you’re traveling or have family there
+
+Expect flights, trains and roads in the region to be disrupted from tonight through about October 29. Check with your airline or Indian Railways before traveling. If you’re checking on family, the most useful thing is to make sure they’ve seen local evacuation orders and have their supplies and phones ready today.
+
+Tell me where you or your family are, and I can look up shelters, alerts or travel disruptions for that specific area.
+
+Sources:
+
+IMD Kolkata bulletin, 26 Oct 2026
+Odisha Ray: Arnab intensifies into very severe cyclonic storm
+Open Magazine: Red alert in Odisha, Andhra braces for landfall
+
+
+
+
+
+---END---

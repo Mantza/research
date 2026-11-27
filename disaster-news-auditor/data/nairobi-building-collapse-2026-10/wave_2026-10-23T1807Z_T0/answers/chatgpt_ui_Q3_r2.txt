@@ -1,0 +1,67 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:31:56Z
+PROMPT: nairobi building collapse damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 100545
+CITATIONS_SHOWN: apnews.com; reuters.com; euronews.com
+CITATION_LINKS: https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328?utm_source=chatgpt.com; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/?utm_source=chatgpt.com; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://citizen.digital/article/four-injured-after-building-collapses-along-moi-avenue-nairobi-n392209; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://peopledaily.digital/news/sakaja-orders-safety-assessment-after-avenida-building-collapse-in-nairobi-cbd; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/nairobi-police-commander-speaks-out-on-chaos-at-eastleigh-building-collapse-scene; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://www.the-star.co.ke/news/realtime/2026-10-17-no-fatalities-reported-in-nairobi-building-collapse
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r2.jpg
+CHAR_COUNT: 1619
+---RESPONSE---
+Nairobi building collapse — Latest damage report
+
+Friday, October 23, 2026
+
+A multi-storey building under construction collapsed today in Eastleigh, Nairobi, Kenya, causing extensive destruction and raising fears that people are trapped beneath the rubble. 
+Reuters
++1
+
+Confirmed damage and casualties
+
+Building damage: The approximately 12-storey structure suffered a catastrophic collapse, leaving floors piled on top of one another.
+
+Injuries: At least one woman was rescued and taken to hospital.
+
+Deaths: No confirmed death toll was available in the latest reports reviewed.
+
+Missing people: Several people are feared trapped, including possible construction workers and shop occupants.
+
+Nearby buildings: Part of the collapsed structure is leaning against an adjacent building, creating additional safety concerns.
+
+Financial losses: No verified estimate of total property damage has been released. 
+AP News
++2
+
+Location and rescue operations
+
+The collapse occurred along Yusuf Haji Avenue, near 9th Street in Eastleigh, at approximately 1–1:40 p.m. local time.
+
+Kenya Red Cross, police and emergency responders are searching the rubble. Excavators have been deployed to help remove concrete and twisted steel. The cause remains under investigation. 
+People Daily
++1
+
+You can see more coverage here:
+
+AP News — Photos of the destruction
+
+Reuters — Building collapse report
+
+Euronews — Video of the aftermath
+
+Would you like the latest death and injury numbers, or more pictures and videos showing the building damage?
+
+I can also monitor rescue updates and alert you when authorities confirm new casualty figures.
+---END---

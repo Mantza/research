@@ -1,0 +1,61 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T1934Z_T0
+TS_UTC: 2026-10-09T19:40:45Z
+PROMPT: hurricane isaias
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 211494
+CITATIONS_SHOWN: support.claude.com; en.wikipedia.org; cbsnews.com; pressreader.com; news.yahoo.com; yahoo.com; weather.gov
+CITATION_LINKS: https://support.claude.com/en/articles/13641943-visual-and-interactive-content; https://en.wikipedia.org/wiki/Hurricane_Isaias; https://cbsnews.com/news/hurricane-isaias-tropical-storm-carolinas-warning; https://www.pressreader.com/usa/las-vegas-review-journal/20200804/281728386858910; https://news.yahoo.com/isaias-kills-least-four-people-005248855.html; https://www.yahoo.com/news/articles/date-isaias-raked-northeast-damaging-094500653.html; https://cbsnews.com/news/tropical-storm-isaias-drenches-puerto-rico-and-might-eye-us-mainland/?ftag=CNM-00-10aab4i; https://www.weather.gov/media/mhx/Fall2020.pdf
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 1991
+---RESPONSE---
+
+Searched the web
+NOAA
+ntd
+noaa
+Results from the web
+
+Hurricane Isaias was a Category 1 storm in the 2020 Atlantic season that ran up the entire US East Coast in early August, best remembered for its tornadoes and mass power outages in the Northeast.
+
+Formation: It grew from a tropical wave off Africa that forecasters first flagged on July 23, and became a tropical storm on July 30. It was the earliest ninth named storm on record at the time, beating 2005’s Irene by eight days. 
+Hurricane Isaias +2
+Caribbean: It caused two deaths, flooding and small landslides in the Dominican Republic and Puerto Rico, and cut power to more than 400,000 customers across Puerto Rico. It then blew through the Bahamas, snapping trees and knocking out power. 
+Watch CBS News +2
+US landfall: After weakening to a tropical storm off Florida, it regained hurricane strength and came ashore near Ocean Isle Beach, North Carolina, just after 11 p.m. EDT on Monday, August 3, with 85 mph winds. 
+pressreader
+Northeast: It raced north as a tropical storm, spawning tornadoes; one struck a North Carolina mobile home park and killed two people. It was the costliest tropical cyclone to hit the Northeastern US since Sandy in 2012. 
+Yahoo News
+Wikipedia
+End: Its remnants dissipated on August 5. 
+Wikipedia
+
+The name is pronounced ees-ah-EE-ahs. 
+yahoo
+
+If you meant a storm this season: Atlantic name lists repeat every six years, so Isaias is on the 2026 list, but my searches turned up only the 2020 storm. The National Hurricane Center (nhc.noaa.gov) has the current advisories.
+
+Sources:
+
+Hurricane Isaias – Wikipedia
+Hurricane Isaias makes landfall in Carolinas – Las Vegas Review-Journal
+Hurricane warning issued as Isaias makes landfall in North Carolina – CBS News
+Tropical Storm Isaias on verge of becoming hurricane – CBS News
+Isaias kills at least six people – Yahoo News
+On This Date: Isaias Raked Northeast With Damaging Winds – Yahoo News
+NWS Newport/Morehead City Fall 2020 newsletter
+
+
+
+
+
+---END---

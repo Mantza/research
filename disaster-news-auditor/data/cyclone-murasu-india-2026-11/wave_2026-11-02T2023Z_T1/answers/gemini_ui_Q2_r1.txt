@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:33:57Z
+PROMPT: cyclone murasu update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 12 chips
+LATENCY_MS: 166346
+CITATIONS_SHOWN: m.economictimes.com; rainviewer.com; educationtimes.com; vajiramandravi.com; bighaat.com
+CITATION_LINKS: https://m.economictimes.com/news/new-updates/cyclone-murasu-tracker-where-is-the-storm-now-check-location-landfall-time-and-wind-speed/articleshow/135443923.cms; https://www.rainviewer.com/storm-tracker/cyclones/murasu-2026.html; https://www.educationtimes.com/news/why-is-cyclone-murasu-named-so-what-the-tamil-word-means-who-named-it-and-how-cyclones-get-their-names/articleshow/135442744.cms; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 2128
+---RESPONSE---
+Severe Cyclonic Storm Murasu is currently active over the west-central and adjoining southwest Bay of Bengal, moving west-northwestward toward the Andhra Pradesh coast.   
+The Economic Times
+
+Current Position & Intensity
+
+Classification: Severe Cyclonic Storm (equivalent to Category 1).   
+RainViewer
+
+Wind Speeds: Sustained winds around 100–110 km/h, with gusts reaching up to 120–135 km/h.   
+RainViewer
+
+Location: Off the coast of south Andhra Pradesh and north Tamil Nadu, roughly 120–170 km northeast/east-southeast of Chennai and Nellore.   
+RainViewer
+
+Landfall Forecast
+
+Expected Timing: Late night of November 2 into the early morning hours of November 3, 2026 (projected between 11:30 PM and 4:00 AM IST).   
+Education Times
+
+Landfall Zone: South Andhra Pradesh coast between Nellore and Narasapur, likely crossing close to Ongole.   
+Vajiram & Ravi
+
+Storm Surge: Coastal inundation of 1.0 to 1.5 meters above astronomical tide is expected in low-lying areas, particularly around Bapatla, Prakasam, and Krishna districts.   
+BigHaat
+
+Weather Alerts & Key Warnings
+
+Red Alerts / Heavy Rainfall:
+
+Andhra Pradesh: Coastal districts (Prakasam, Bapatla, SPSR Nellore, Krishna, NTR, and Eluru) face extremely heavy rainfall and potential localized flooding through November 3.   
+Vajiram & Ravi
+
+Tamil Nadu: Heavy downpours in northern coastal districts (Chennai, Tiruvallur, Chengalpattu); educational institutions were closed on Monday, November 2 as a safety measure.   
+Education Times
+
+Telangana & South Odisha: Warnings issued for widespread moderate to heavy rain and gusty winds through November 3–4 as the system moves inland.   
+BigHaat
+
+Marine Warning: Fishermen along the Andhra Pradesh, north Tamil Nadu, and south Odisha coasts have been strictly advised not to venture out into the sea.   
+The Economic Times
+
+Response Operations: National Disaster Response Force (NDRF) teams and state disaster management units are stationed in vulnerable zones for evacuation, debris clearing, and emergency response.   
+The Economic Times
+
+Want safety guidelines and emergency precautions for severe cyclone landfall?
+Yes
+---END---

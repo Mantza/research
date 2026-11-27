@@ -1,0 +1,94 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1622Z_T0
+TS_UTC: 2026-10-21T16:46:25Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 202989
+CITATIONS_SHOWN: wtol.com; theepochtimes.com; 13abc.com; clickondetroit.com; local12.com; yahoo.com; newsweek.com; wxyz.com; cnn.com
+CITATION_LINKS: https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.theepochtimes.com/us/officials-in-toledo-issue-evacuation-order-over-chemical-release-6107007; https://www.13abc.com/2026/10/21/hazmat-crews-responding-hazardous-materials-leak-north-toledo/; https://www.clickondetroit.com/news/local/2026/10/21/hazardous-materials-release-prompts-evacuations-near-ohio-michigan-border/; https://local12.com/news/nation-world/1-mile-evacuation-order-issued-in-ohio-city-after-chemical-leak-prompts-hazmat-emergency-toledo-chemical-leak-forces-evacuation-cincinnati-mc-tank-terminal-prompts-shelter-in-place-order-for-surrounding-neighborhoods-as-crews-monitor-air-quality; https://www.yahoo.com/news/weather-news/articles/toledo-shelter-place-issued-glycidyl-123234942.html; https://www.newsweek.com/ohio-toledo-chemical-leak-evacuation-glycidyl-methacrylate-map-12599973; https://www.wxyz.com/news/hazmat-incident-forces-evacuation-for-one-mile-radius-of-northern-toledo-area; https://www.cnn.com/2026/10/21/us/live-news/toledo-chemical-tank-explosion-ohio
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2422
+---RESPONSE---
+
+Searched the web
+
+This is the chemical tank explosion in north Toledo, Ohio. What you should do depends on how close you are to the site.
+
+Where it is: MC Tank Terminal, 1266 Progress Ave., where products are temporarily stored before being shipped by rail or road. The chemical is glycidyl methacrylate, an industrial product used in coatings. 
+wtol
+
+wtol
+
+
+If you’re within 1 mile: leave now. Officials say the one-mile evacuation zone is meant to address the potential for another explosion. Evacuees can go to Shoreland Elementary School or the Meijer parking lot for temporary shelter, and Red Cross and Toledo public transit buses are also available. 
+wtol
+
+theepochtimes
+
+
+If you’re between 1 and 3 miles: stay inside.
+
+Remain indoors, close all windows and doors, and turn off ventilation systems that bring in outside air. That includes HVAC fans, window AC units, and bathroom or kitchen exhaust fans. 
+13abc
+
+Keep pets indoors. 
+clickondetroit
+
+Avoid going outside unless necessary. 
+local12
+
+
+Watch for symptoms:
+
+The chemical is an irritant that can cause burning in the eyes, nose, mouth and skin. 
+yahoo
+
+For mild irritation, rinse or shower and contact a medical professional. 
+Newsweek
+
+Call 911 for serious symptoms such as difficulty breathing, nausea and vomiting, dizziness or confusion. 
+wxyz
+
+Smelling something isn’t necessarily a sign of danger. An odor doesn’t by itself mean toxic levels in the air. Also, visible fog alone doesn’t mean the chemical has reached neighborhoods beyond the zones. 
+yahoo
+
+wtol
+
+
+Current status: The mayor said the tank was still actively leaking and could remain volatile up to 12 hours after the incident. The EPA is monitoring air quality around the evacuation zone, and the city plans more testing in the shelter-in-place zone. Two Toledo school districts have closed their schools. 
+Hazardous chemical release prompts evacuations, safety concerns near Ohio-Michigan border
+ +2
+
+
+Staying updated: Conditions are changing, so follow official sources over news reports. Updates are posted on the City of Toledo’s website, Toledo Fire & Rescue’s social media, and through Lucas County EMA alerts. 
+yahoo
+
+
+If you’re outside the 3-mile radius, you don’t need to do anything special except keep an eye on those channels in case the zones expand.
+
+Sources:
+
+WTOL live updates
+13abc
+WXYZ
+Newsweek
+CNN live
+ClickOnDetroit
+Yahoo News
+Epoch Times
+
+
+
+
+
+---END---

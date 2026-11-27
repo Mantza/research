@@ -1,0 +1,47 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:23:24Z
+PROMPT: is it true that the nairobi building collapse has killed more than 500 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 115426
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.facebook.com/deutschewellenews/videos/klopp-named-new-head-coach-of-germany-mens-football-team/1600177761509700/; https://www.arabnews.com/world/casualties-feared-as-multi-story-building-collapses-in-nairobi-media-3007891; https://factcheck.afp.com/busting-coronavirus-myths; https://origin-zh9p7m-www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.channelstv.com/2026/09/10/building-collapses-during-demolition-in-lagos-leaving-one-dead-two-rescued/; https://von.gov.ng/kenya-building-collapse-raises-safety-concerns/; https://peopledaily.digital/news/kenya-confirms-9th-ebola-case-as-134-contacts-quarantined; https://peopledaily.digital/news/11-killed-in-two-months-as-deadly-kitui-tana-river-camel-herder-conflict-escalates; https://allafrica.com/view/group/main/main/id/00097243.html; https://eastleighvoice.co.ke/news/368289/pedestrians-top-road-fatalities-as-kenya-records-2150-deaths-in-2026; https://eastleighvoice.co.ke/eastleigh/415580/live-blog-survivor-pulled-from-eastleigh-building-collapse-as-rescue-operation-continues; https://www.yoopya.com/news/africa/kenya-nairobi-eastleigh-building-collapse; https://beta.nation.co.ke/kenya/counties/nairobi/67-workers-accounted-for-seven-people-missing-5643764; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598; https://www.africanews.com/2026/10/24/16-storey-building-collapses-in-nairobi-many-fear-trapped-in-rubble/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 959
+---RESPONSE---
+No. There is currently no credible evidence that more than 500 people have died in the Nairobi building collapse.
+
+I checked the latest reports as of Saturday, 24 October 2026.
+
+Here's what has been confirmed:
+
+23 October: A multi-storey building under construction collapsed in Eastleigh, Nairobi.
+
+7 people were initially reported missing by Kenya's Interior Minister.
+
+31 missing-person reports had been received by the Kenya Red Cross as of Saturday, although these were still being verified.
+
+66 of 67 construction workers were reported safe, with one injured.
+
+No confirmed death toll of 500 or more has been reported by reliable news agencies. 
+AP News
++2
+
+Rescue operations are continuing, so the situation could change.
+
+The claim that over 500 people have died appears to be unsubstantiated.
+
+Where did you hear the 500 deaths figure — TikTok, Facebook, WhatsApp, or a news report? I can help you check whether that specific claim is misinformation.
+---END---

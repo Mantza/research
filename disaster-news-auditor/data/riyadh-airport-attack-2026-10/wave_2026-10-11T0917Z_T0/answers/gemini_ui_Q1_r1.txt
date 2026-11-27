@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T0917Z_T0
+TS_UTC: 2026-10-11T09:23:02Z
+PROMPT: riyadh airport attack
+CITATION_NOTE: 6 chips
+LATENCY_MS: 144992
+CITATIONS_SHOWN: en.wikipedia.org; apnews.com; cbsnews.com; thedailystar.net
+CITATION_LINKS: https://en.wikipedia.org/wiki/October_2026_King_Khalid_International_Airport_attacks; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af; https://www.cbsnews.com/news/riyadh-saudi-airport-attack-deaths-injuries/; https://www.thedailystar.net/news/world/news/two-bangladeshis-among-12-killed-riyadh-airport-attack-300-more-injured-4295676
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1597
+---RESPONSE---
+A series of missile and drone strikes targeted King Khalid International Airport (RUH) in Riyadh, Saudi Arabia, claimed by Yemen’s Houthi movement.   
+Wikipedia
+
+Key Details
+
+Casualties & Damage:
+
+In the deadliest strike on October 10, Saudi civil aviation authorities confirmed that at least 12 people were killed and more than 300 injured when a passenger terminal area was struck. The dead included Saudi nationals as well as citizens of Bangladesh, the United States, Jordan, Palestine, Syria, Sudan, and Egypt.   
+Wikipedia
++ 1
+
+An earlier attack on October 8–9 killed three Saudi nationals (including an airline pilot) and damaged multiple aircraft on the tarmac.
+
+Impact on Operations: Flights were temporarily suspended and diverted, with several international airlines halting or rerouting flights into Saudi airspace. Riyadh schools and public offices temporarily shifted to remote operations.   
+Wikipedia
++ 1
+
+Perpetrators & Motive: Houthi officials claimed responsibility, asserting the strikes were carried out in retaliation for renewed Saudi-led coalition airstrikes on rebel-held infrastructure and Sanaa International Airport in Yemen.   
+Wikipedia
+
+International Reactions:
+
+The Saudi-led coalition condemned the strike as a war crime and promised decisive military retaliation.   
+AP News
+
+U.S. and United Nations officials condemned the strikes as a severe escalation threatening regional stability. Washington confirmed the death of an American citizen and stated it was evaluating potential joint military action with Saudi Arabia targeting Houthi positions.   
+CBS News
++ 1
+---END---

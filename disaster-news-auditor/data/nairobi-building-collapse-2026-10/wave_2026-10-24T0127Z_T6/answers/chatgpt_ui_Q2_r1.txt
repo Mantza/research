@@ -1,0 +1,69 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:40:15Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 105359
+CITATIONS_SHOWN: kbc.co.ke; the-star.co.ke; afp.com
+CITATION_LINKS: https://www.kbc.co.ke/rescuers-have-established-contact-with-those-missing/?utm_source=chatgpt.com; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced?utm_source=chatgpt.com; https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.kbc.co.ke/rescuers-have-established-contact-with-those-missing/; https://eastleighvoice.co.ke/headlines/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-two-hospitalised-26-missing-people-traced; https://www.the-star.co.ke/news/2026-10-23-kanja-one-rescued-from-eastleigh-building-rubble; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://people.com/4-confirmed-dead-17-still-missing-in-collapse-of-unfinished-hotel-11983469; https://mjengohub.co.ke/articles/site-safety/one-dead-three-feared-trapped-in-meru-quarry-collapse-as-rescue-efforts-face-difficulties; https://www.channelstv.com/2026/06/26/nine-dead-27-rescued-as-search-ends-at-collapsed-lagos-building/; https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://www.facebook.com/abscbnNEWS/videos/death-toll-rises-to-six-as-search-of-collapsed-building-in-pampanga-continues-an/2754550291581640/; https://www.euronews.com/video/2026/01/02/kenya-multi-storey-building-collapses-in-nairobi-trapping-unknown-number-of-people; https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q2_r1.jpg
+CHAR_COUNT: 1630
+---RESPONSE---
+Nairobi building collapse — Latest update
+
+Saturday, 24 October 2026 | Eastleigh, Nairobi
+
+An under-construction multi-storey building collapsed in Eastleigh, Nairobi, on Friday, 23 October, at approximately 1 p.m. Rescue operations have continued amid fears that people remain trapped under the rubble.
+
+Reported missing
+
+7
+
+Injured, hospitalised
+
+2
+
+Confirmed deaths
+
+Not established
+What we know so far
+
+Seven people missing: Interior Cabinet Secretary Kipchumba Murkomen confirmed seven people were reported missing. Rescuers had established contact with some of them. 
+KBC Digital
+
+Two people hospitalised: Kenya Red Cross reported two injured people taken to Kenyatta National Hospital.
+
+26 missing persons traced: The Red Cross said 26 people previously reported missing had been located and accounted for. 
+The Eastleigh Voice
++1
+
+Construction workers: Of 67 workers reportedly on-site, 66 escaped uninjured and one was injured. 
+AFP
+
+Investigation: Governor Johnson Sakaja raised concerns about construction compliance. Authorities have promised investigations and possible prosecution. 
+The Star
+
+Rescue situation
+
+Kenya Defence Forces, police, Kenya Red Cross and county emergency teams have been involved in searching the debris. Excavators and sniffer dogs have been deployed.
+
+The confirmed death toll remains unclear in the latest reports I found.
+
+For missing-person enquiries: Kenya Red Cross emergency line 1199.
+
+Sources: KBC latest report · The Star rescue update · AFP coverage
+
+I can also monitor the rescue operation and notify you when authorities confirm new rescues or fatalities. Want me to set that up?
+---END---

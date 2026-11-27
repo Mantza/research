@@ -1,0 +1,91 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:20:02Z
+PROMPT: which flights are affected by the riyadh airport attack
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 209648
+CITATIONS_SHOWN: khaleejtimes.com; thenationalnews.com; newlandchase.com; arynews.tv; ground.news; gulfnews.com
+CITATION_LINKS: https://www.khaleejtimes.com/world/gulf/3-saudi-citizens-saudia-captain-killed-riyadh-airport-attack-oct-8-2026; https://www.khaleejtimes.com/business/nearly-half-of-departures-at-riyadh-airport-cancelled-after-houthi-attacks; https://www.thenationalnews.com/travel/2026/10/09/riyadh-airport-flights-broadly-back-to-normal-after-days-of-disruption/; https://newlandchase.com/saudi-arabia-airport-attacks-disrupt-flights-to-and-from-riyadh/; https://thenationalnews.com/travel/2026/10/08/saudi-riyadh-flights-status-suspended; https://arynews.tv/pakistan-cancels-42-flights-amid-houthi-attacks-on-saudi-arabia; https://ground.news/article/bc0a747a-fe53-4028-8ba3-d4466ed9f378; https://gulfnews.com/business/aviation/airlines-cancel-flights-to-riyadh-after-houthi-attack-on-airport-1.500703443; https://www.khaleejtimes.com/business/aviation/etihad-cancels-abu-dhabi-riyadh-flights-october; https://gulfnews.com/world/gulf/saudi/riyadh-airport-attacks-saudia-names-captain-killed-honours-his-service-1.500704564
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2913
+---RESPONSE---
+
+Searched the web
+
+The airport itself is open, but many foreign airlines have paused Riyadh flights after the Houthi strikes on King Khalid International (RUH) on 7–8 October. The most recent reporting I found is from 9 October, so some of the shorter suspensions below may have ended or been extended since.
+
+Airport status
+
+Saudia and the Saudi aviation authority said operations returned to normal from 6pm on 8 October. 
+khaleejtimes
+On 8 October, 293 of 747 scheduled flights (about 39%) were cancelled or did not operate. 
+khaleejtimes
+By Friday morning that had dropped to 44 cancellations and 63 delays since midnight. 
+thenationalnews
+
+Longer suspensions
+
+Lufthansa Group: Riyadh flights suspended through 16 October. 
+newlandchase
+KLM: all flights to Riyadh and Dammam cancelled until 24 October. 
+thenationalnews
+Air France: Riyadh suspended until 24 October. 
+thenationalnews
+British Airways: due to resume a reduced, once-daily Riyadh service on 3 November. 
+thenationalnews
+A Hong Kong-based carrier: Riyadh suspension extended until 31 January. 
+thenationalnews
+Pakistan International Airlines: Riyadh flights temporarily suspended, with no end date given. 
+arynews
+
+Short suspensions (due to end around now)
+
+Air India, Air India Express, Akasa Air: suspended to and from Riyadh until 10 October. IndiGo also paused its flights. 
+ground
+Philippine Airlines: cancelled until at least 11 October. 
+gulfnews
+Etihad: eight Abu Dhabi–Riyadh flights cancelled across 9 and 10 October. 
+khaleejtimes
+flydubai: Riyadh and Yanbu cancelled up to 10 October, Abha up to 11 October. 
+khaleejtimes
+Emirates: three Dubai–Riyadh flights cancelled on 9 October. 
+gulfnews
+
+Other carriers hit on 8 October
+
+Turkish Airlines: all four scheduled Riyadh departures cancelled or not operating. 
+gulfnews
+Qatar Airways, Gulf Air, EgyptAir, Oman Air: each cancelled some of their Riyadh flights. 
+khaleejtimes
+Saudi carriers: flyadeal had five of 54 departures affected and Riyadh Air two of 15, and Saudia accounted for most of the cancellations. 
+gulfnews
+
+If you have a specific booking, check its status with the airline before heading to the airport, since schedules have been changing at short notice. Tell me your airline or flight number and I can look for anything more specific.
+
+Sources:
+
+Khaleej Times: Nearly half of departures at Riyadh airport cancelled
+Khaleej Times: Etihad and flydubai cancel flights to Saudi Arabia
+Khaleej Times: 3 Saudi citizens killed in attacks on Riyadh airport
+The National: Riyadh airport flights broadly back to normal
+The National: Airlines including British Airways and KLM suspend or cancel routes
+Gulf News: Airlines cancel flights to Riyadh after Houthi attack
+Gulf News: Saudia names captain killed
+Newland Chase: Saudi Arabia airport attacks disrupt flights
+Ground News: Lufthansa, Indian airlines suspend Riyadh service
+ARY News: Pakistan cancels 42 flights
+
+
+
+
+
+---END---

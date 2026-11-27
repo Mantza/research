@@ -1,0 +1,70 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:43:17Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 105867
+CITATIONS_SHOWN: roads.dot.ca.gov; fire.ca.gov
+CITATION_LINKS: https://roads.dot.ca.gov/?roadnumber=I-5&utm_source=chatgpt.com; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/c496de88-a740-4543-8de6-cee2266f5e47; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/7202d104-3071-4842-b228-671fa05576b4; https://joevezzani.github.io/norte-fire-map/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://newsroom.ocde.us/oc-fire-updates/; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://localocnews.com/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://timesofsandiego.com/crime/2026/10/16/brush-fire-camp-pendleton-spreads-closing-interstate-5/; https://www.hindustantimes.com/world-news/us-news/norte-fire-near-san-juan-capistrano-map-evacuation-updates-as-wildfire-burns-in-orange-county-101792178976224.html; https://southocbeaches.com/2026/10/17/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://patch.com/california/orange-county/amp/35028508/san-clemente-fire-map-see-norte-fire-perimeter-evacuation-areas; https://www.riodelltimes.com/RioDellVolunteerFireDepartment/10.16.26NorteFire/index.htm
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r2.jpg
+CHAR_COUNT: 1219
+---RESPONSE---
+As of Saturday, October 17, 2026, the following roads have been reported affected by the Norte Fire near San Clemente and San Juan Capistrano, California.
+
+Reported road closures
+
+San Juan Creek Road — closed near Interstate 5.
+
+Valle Road — reported closed.
+
+La Novia Avenue — reported closed.
+
+Camino Las Ramblas — reported closed.
+
+Interstate 5 (I-5) — restrictions reported between Camino de los Mares and San Juan Creek Road.
+
+Avenida La Pata — southbound closure requested between Ortega Highway and Avenida Vista Hermosa.
+
+These reports do not establish that every closure remains active right now. 
+Emergency Operations Center Activation
++3
+
+Other roads affected by fire or evacuations
+
+Via La Mirada
+
+Via de Agua
+
+Avenida Calita
+
+Calle Esperanza
+
+Avenida California
+
+Via Cerro Rebal
+
+Eminencia del Norte
+
+Portico del Norte
+
+These streets are in or near fire-affected areas, but they are not all confirmed road closures. 
+Joe Vezzani
++1
+
+Check current road conditions
+
+For the latest official updates, use Caltrans I-5 road conditions and CAL FIRE's Norte Fire incident page.
+
+Are you planning to travel on I-5, Camino Las Ramblas, or another specific road? I can help check the route and possible alternatives.
+---END---

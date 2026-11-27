@@ -1,0 +1,44 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:24:48Z
+PROMPT: multan train derailment casualties
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 7 chips
+LATENCY_MS: 173971
+CITATIONS_SHOWN: aninews.in; pajhwok.com; geo.tv
+CITATION_LINKS: https://www.aninews.in/news/world/asia/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab20261013150137/; https://pajhwok.com/2026/10/13/6-killed-30-injured-as-passenger-train-derails-in-pakistan/; https://www.geo.tv/latest/686262-three-killed-as-rehman-baba-express-derails-near-multan-several-injured
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 811
+---RESPONSE---
+At least six people were killed and between 30 to 40 others injured after the Rehman Baba Express derailed near the Sher Shah Railway Station in Multan, Pakistan.   
+ANI News
+
+Incident Overview
+
+Train: Rehman Baba Express, en route from Karachi to Peshawar.   
+Pajhwok Afghan News
+
+Location: Near Sher Shah Bridge / Station, Multan district, Punjab province.   
+ANI News
+
+Time: Around 5:15 AM local time.   
+Pajhwok Afghan News
+
+Scope: All 14 coaches of the passenger train came off the tracks.   
+Geo News
+
+Medical Response: Rescue teams transferred the injured to Nishtar Hospital in Multan for treatment.   
+Pajhwok Afghan News
+
+Investigation: Pakistan's Ministry of Railways initiated an inquiry under the Federal Government Inspector of Railways (FGIR) to establish the cause of the derailment.   
+ANI News
+---END---

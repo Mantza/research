@@ -1,0 +1,94 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1958Z_T1
+TS_UTC: 2026-10-23T20:12:12Z
+PROMPT: nairobi building collapse update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194929
+CITATIONS_SHOWN: legit.ng; eastleighvoice.co.ke; aljazeera.com; the-star.co.ke; bangkokpost.com; france24.com
+CITATION_LINKS: https://www.legit.ng/world/africa/1737648-breaking-disaster-multi-story-building-collapses/; https://eastleighvoice.co.ke/news/415519/interior-cs-murkomen-says-11-people-missing-after-eastleigh-building-collapse; https://eastleighvoice.co.ke/eastleigh/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya; https://www.the-star.co.ke/news/2026-10-23-eastleigh-building-collapse-workers-recount-desperate-escape; https://www.bangkokpost.com/world/3342404/casualties-feared-as-multistorey-building-collapses-in-nairobi; https://eastleighvoice.co.ke/eastleigh/415508/construction-authority-names-developer-contractor-and-engineers-behind-collapsed-eastleigh-building; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 2387
+---RESPONSE---
+
+Searched the web
+
+Here’s where things stand as of Friday night, October 23, 2026. This is a fast-moving story, so the numbers may change by morning.
+
+What happened: A multi-storey building under construction collapsed on Friday afternoon along 9th Street in the Eastleigh district of Nairobi, sparking an immediate rescue operation. It happened around lunchtime. Reports disagree on how tall it was. Estimates range from 12 to 18 storeys. 
+18-storey building collapses in Nairobi as rescue teams rush to scene
+ +2
+
+
+Casualties and rescue:
+
+Interior Cabinet Secretary Kipchumba Murkomen said about 11 people remain unaccounted for. 
+eastleighvoice
+
+Eastleigh Voice reports two people have been rescued so far. Earlier reports had only one. 
+eastleighvoice
+
+The rescue operation has continued into the night with sniffer dogs and excavators. Crews have also been pumping oxygen underground to reach anyone trapped. 
+eastleighvoice
+
+legit
+
+Relatives said some of those trapped phoned for help right after the collapse, but their phones later stopped connecting. 
+Al Jazeera
+
+No official death toll has been released. Some unverified claims online say over 100 people died, but officials haven’t backed that up.
+
+Who was inside: One worker said about 70 workers were on site, and most ran out in time. He worried that some had been in the basement when it fell. A local resident said there were also businesses operating in the basement. 
+the-star
+
+bangkokpost
+
+
+Safety concerns:
+
+Officials say the building had no occupation certificate, yet its ground floor was in use. 
+Al Jazeera
+
+Governor Johnson Sakaja said contractors often dismiss qualified engineers and replace them with unqualified workers. 
+legit
+
+The National Construction Authority has named the developer, contractor and engineers behind the project. 
+eastleighvoice
+
+A warning was issued about a possible second collapse, since the building was leaning on the one next to it. 
+Al Jazeera
+
+
+At the scene: Local media reported looting right after the collapse, and police fired tear gas to disperse crowds. 
+Al Jazeera
+
+
+For context, Nairobi had 86 building collapses between 2009 and 2019, killing an estimated 200 people. 
+france24
+
+
+Sources:
+
+Al Jazeera
+France 24 / AFP
+Eastleigh Voice – 11 missing
+Eastleigh Voice – two rescued
+Eastleigh Voice – NCA names developer
+The Star
+Legit.ng
+Bangkok Post
+
+
+
+
+
+---END---

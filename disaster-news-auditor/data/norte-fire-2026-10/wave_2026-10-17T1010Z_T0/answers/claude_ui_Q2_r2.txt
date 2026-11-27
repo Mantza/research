@@ -1,0 +1,74 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:23:44Z
+PROMPT: norte fire update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192043
+CITATIONS_SHOWN: ktla.com; laist.com; cnn.com; fire.ca.gov
+CITATION_LINKS: https://ktla.com/news/orange-county/norte-fire-threatening-structures-san-clemente/; https://laist.com/news/climate-environment/norte-fire-san-clemente; https://ktla.com/news/california/all-the-wildfires-burning-across-southern-california-right-now/; https://www.cnn.com/2026/10/16/weather/california-wildfires-santa-ana-winds-climate; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r2.jpg
+CHAR_COUNT: 2507
+---RESPONSE---
+
+Searched the web
+
+Here’s the latest on the Norte Fire in south Orange County, California. The most recent figures are from Friday evening Pacific time, and it’s currently early Saturday morning there, so a morning update from officials may change these numbers.
+
+Size and containment: The fire exploded to 570 acres and remained 0% contained as of 7:30 p.m. Friday. Crews’ stated objective is keeping the fire within its current footprint, and an OCFA spokesperson said a majority of the fire has been knocked down, though winds were still blowing strongly. 
+570-acre Norte Fire burns homes in San Clemente, San Juan Capistrano; evacuations ordered
+ +2
+
+
+Origin: It started around 11:30 a.m. Friday near Portico Del Norte and Eminencia Del Norte in San Clemente, east of Interstate 5, and Santa Ana winds pushed it into neighboring San Juan Capistrano. The cause is under investigation. 
+ktla
+
+ktla
+
+
+Damage and injuries: Six homes burned. No residents were hurt, but two firefighters were injured and treated at a local hospital. One of them was hospitalized with heat exhaustion. 
+laist
+
+ktla
+
+
+Evacuations: Evacuation orders cover roughly 4,600 homes and 16,000 people, specifically San Juan Capistrano Zones 4, 5 and 10 and San Clemente Zones 12 and 13. Shelters are open at the San Juan Capistrano Community Center (25925 Camino del Avion) and the San Clemente Community Center (100 Calle Seville), and both have space and will accept small pets. 
+New wildfire in Southern California explodes in size, burning multiple homes
+ +3
+
+
+Resources: At least 500 firefighters are on the fire. Crews planned to stay on the fire line overnight. 
+ktla
+
+laist
+
+
+Roads and air quality: The 5 Freeway was temporarily closed in both directions between Vandergrift Boulevard and Basilone Road. Camino Las Ramblas, La Novia Avenue and San Juan Creek Road are also closed. South Coast AQMD issued a wildfire smoke advisory through Saturday at 10 a.m. The weather service has also warned that any new fires on Saturday could spread rapidly and show extreme fire behavior. 
+570-acre Norte Fire burns homes in San Clemente, San Juan Capistrano; evacuations ordered
+ +2
+
+
+For real-time updates, check the CAL FIRE incident page and the Orange County Fire Authority.
+
+Sources:
+
+CAL FIRE – Norte Fire incident page
+KTLA – 570-acre Norte Fire burns homes
+LAist – Norte Fire burns 6 homes
+CNN – New wildfire in Southern California explodes in size
+KTLA – All the wildfires burning across Southern California
+
+
+
+
+
+---END---

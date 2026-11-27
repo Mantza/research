@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:40:06Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 205340
+CITATIONS_SHOWN: newscentraltv.com; aljazeera.com; france24.com; kenyans.co.ke
+CITATION_LINKS: https://newscentraltv.com/multi-storey-building-collapses-in-nairobi/; https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya; https://www.france24.com/en/live-news/20261023-casualties-feared-as-multi-storey-building-collapses-in-nairobi; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 2434
+---RESPONSE---
+
+Searched the web
+
+A multi-storey building under construction collapsed today (Friday, October 23) in Nairobi’s Eastleigh area. The Kenya Red Cross said it came down at about 1:40 p.m., and many people are feared trapped as rescuers dig through the rubble. If you’re in Nairobi, or have someone there, this is what to do. 
+newscentraltv
+
+Al Jazeera
+
+
+Stay away from the site. This is the most important step. Officials warned that a second collapse is possible because the building is leaning on the one next to it. The crowds are also dangerous. Local media reported looting right after the collapse, and police fired tear gas to break up the crowds. Avoid the area around 9th Street and Yusuf Haji Avenue. Keeping clear also leaves room for rescue teams to work. 
+Al Jazeera
+
+Al Jazeera
+
+
+If you live or work in a building next to the site, leave if officials tell you to, or if you see new cracks, hear creaking, or notice doors or windows sticking. Don’t go back for belongings until the building has been declared safe.
+
+If someone you know may be missing, contact the Kenya Red Cross rather than going to the rubble. In past collapses they set up a tracing desk near the site for families. Their emergency line is 1199, and Kenya’s general emergency numbers are 999 and 112. Keep phone lines free, and send texts rather than calls where you can.
+
+If you’re trapped or helping someone who is, stay still and cover your mouth and nose with cloth because of the dust. Tap on pipes or walls so rescuers can hear you. Shout only as a last resort, since it uses up energy and makes you breathe in more dust. Save your phone battery.
+
+For the longer term, this collapse points to a wider problem. Nairobi’s governor said the building had no occupation certificate, which is the authority’s formal confirmation that a building is safe to use. Between 2009 and 2019 Nairobi had 86 building collapses, which killed about 200 people. Before you rent or work somewhere new, especially a recently built high-rise, ask to see the occupation certificate. Report structural cracks, sagging floors, or floors being added on top of a building people already live in to the National Construction Authority or the county. 
+france24
+
+france24
+
+
+Follow the Kenya Red Cross and Nairobi County official channels for updates, because the situation is still developing.
+
+Sources:
+
+Al Jazeera
+France 24 / AFP
+Kenyans.co.ke
+News Central TV
+
+
+
+
+
+---END---

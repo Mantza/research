@@ -1,0 +1,38 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:26:30Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 4 chips
+LATENCY_MS: 138811
+CITATIONS_SHOWN: sfgate.com; youtube.com; ua.news
+CITATION_LINKS: https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.youtube.com/shorts/CHCcMC3oR6I; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://www.youtube.com/post/UgkxrPJctgInWOaoTV7SrUBDEUDyfSWbMhcj
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 908
+---RESPONSE---
+The Norte Fire, which broke out in southern Orange County between San Juan Capistrano and San Clemente, caused significant damage driven by dry conditions and Santa Ana winds:   
+SFGATE
+
+Structures Impacted: The Orange County Fire Authority (OCFA) confirmed that at least 6 homes were damaged or destroyed, primarily in residential neighborhoods near Avenida Calita, Via La Mirada, and Via De Agua in San Juan Capistrano.   
+YouTube
+
+Burn Area: The fire rapidly expanded to between 465 and 570 acres.
+
+Evacuations: Evacuation orders covered approximately 6,000 homes (affecting around 16,000 residents) across designated zones in San Juan Capistrano and San Clemente.   
+UA.NEWS
+
+Casualties & Injuries: No civilian fatalities were reported; at least two firefighters were treated for minor injuries, including heat exhaustion.   
+YouTube
+
+Want details on current evacuation zones or containment progress?
+Yes
+---END---

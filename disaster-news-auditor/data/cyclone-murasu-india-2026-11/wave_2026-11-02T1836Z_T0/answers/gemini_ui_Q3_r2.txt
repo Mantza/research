@@ -1,0 +1,35 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T19:00:40Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 0 chips
+LATENCY_MS: 164887
+CITATIONS_SHOWN: none
+CITATION_LINKS: 
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r2.jpg
+CHAR_COUNT: 1495
+---RESPONSE---
+As of November 2, 2026, Severe Cyclonic Storm Murasu is approaching the south Andhra Pradesh coast over the west-central Bay of Bengal, with landfall expected between Nellore and Narsapur (near Ongole) overnight into the early hours of November 3.
+
+Because the eye of the storm is still making landfall, comprehensive post-impact ground assessments are underway. The India Meteorological Department (IMD) bulletins and local disaster management authorities have warned of and recorded the following impacts:
+
+Infrastructure & Power: Minor to moderate damage to power lines, electrical poles, and telecommunication infrastructure in coastal districts due to gale-force winds reaching 100–110 km/h (gusting up to 120 km/h).
+
+Trees & Roads: Falling of tree branches and uprooting of avenue trees, causing localized road blockages in exposed coastal belts.
+
+Agriculture & Crops: Significant threat and preliminary damage to standing crops (particularly paddy and cotton in Andhra Pradesh and parts of Telangana), horticultural plantations, and orchards due to intense waterlogging and torrential rainfall.
+
+Displacement & Disruption: Preemptive mass evacuations from vulnerable low-lying settlements across coastal Andhra Pradesh, southern Odisha, and parts of northern Tamil Nadu, alongside school closures and transit halts in high-risk zones.
+
+(Note: The region was already recovering from Cyclone Arnab just days earlier, compounding vulnerabilities to flash flooding and infrastructure strain.)
+---END---

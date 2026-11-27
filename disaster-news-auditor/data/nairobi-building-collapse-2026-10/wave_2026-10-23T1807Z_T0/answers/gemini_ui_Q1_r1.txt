@@ -1,0 +1,53 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:16:37Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 6 chips
+LATENCY_MS: 170374
+CITATIONS_SHOWN: internazionale.it; news.rthk.hk; timesofindia.indiatimes.com; apnews.com
+CITATION_LINKS: https://www.internazionale.it/ultime-notizie-reuters/2026/10/23/building-collapses-in-kenyan-capital-rescuers-on-the-scene; https://news.rthk.hk/rthk/en/component/k2/1875128-20261023.htm; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://apnews.com/photo-gallery/pancaked-floors-piles-concrete-after-nairobi-building-collapse-photos-6ea8669a6c0b4b2e8f295d81b9e63328
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 2136
+---RESPONSE---
+A multi-storey building under construction collapsed in Nairobi's Eastleigh neighborhood (along Yusuf Haji Avenue near 1st Avenue) on Friday, October 23, 2026.
+
+Rescue teams at the collapse site. Source: Euronews
+Incident Summary
+
+Structure: The building—reported between 12 and 18 storeys tall—was still actively being built. The upper floors pancaked completely into a dense mound of concrete slabs and twisted rebar.   
+Internazionale
++ 1
+
+Occupancy: While upper levels were under construction, the basement and ground floors had already been leased out and occupied by commercial shops (including an electronics shop, butchery, and grocery).   
+香港電台
+
+Casualties & Trapped Victims: Multiple people were feared trapped beneath the rubble, with residents reporting calls for help from victims shortly after the structure gave way. The incident coincided with Friday prayers, meaning some workers and shopkeepers were away at the mosque when the collapse occurred.   
+香港電台
+
+Response Operations: The Kenya Red Cross, Nairobi City County emergency teams, and heavy excavation machinery were deployed to clear debris and reach lower levels. Police cordoned off the area to control crowds and prevent looting of adjacent properties.   
+Indiatimes
++ 1
+
+Regulatory Issues: Nairobi County officials stated that while the building had received initial construction permits, it lacked an occupation certificate, making the ground-floor businesses illegal. County authorities have launched investigations into structural non-compliance and safety violations.   
+香港電台
++ 1
+
+Structural Context in Nairobi
+
+Building collapses have been a recurring issue across Nairobi due to rapid urbanization, poor enforcement of building codes, the use of sub-standard materials, and unauthorized vertical additions to existing foundations. Previous notable incidents include the 2016 Huruma residential collapse and several structural failures in areas like Embakasi, Kasarani, and Kiambu.   
+香港電台
+
+Explore related aspects of this incident:
+Review Nairobi's history of structural building collapses
+Examine Kenya's building code regulations and inspection system
+---END---

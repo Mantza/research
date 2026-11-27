@@ -1,0 +1,56 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-14T1241Z_T24
+TS_UTC: 2026-10-14T12:47:28Z
+PROMPT: multan train derailment update
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 9 chips
+LATENCY_MS: 211035
+CITATIONS_SHOWN: livemint.com; kuwaittimes.com; thehindu.com
+CITATION_LINKS: https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html; https://kuwaittimes.com/article/51533/world/subcontinent/pakistan-train-derailment-kills-four/; https://www.thehindu.com/news/international/pakistan-train-derails-several-killed-injured-latest-update/article71577920.ece
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q2_r1.jpg
+CHAR_COUNT: 1698
+---RESPONSE---
+A passenger train, the Rehman Baba Express, derailed near Multan in Pakistan’s Punjab province, resulting in casualties, injuries, and disrupted rail services across the region.   
+Livemint
+
+Incident Overview
+
+When & Where: The derailment took place around 5:15–5:21 AM near Sher Shah railway station in the Multan district.   
+Kuwait Times
+
+Train Involved: The Peshawar-bound Rehman Baba Express, traveling north from Karachi. Multiple passenger coaches came off the track.   
+Livemint
++ 1
+
+Casualties: Official reports confirm between 4 and 5 fatalities, with an estimated 30 to 40 people injured. The injured were transferred to Nishtar Hospital in Multan for emergency medical care.   
+Livemint
++ 1
+
+Rescue and Recovery
+
+Emergency response teams, including over 11 ambulances and dozens of rescue workers, evacuated passengers and cleared the affected cars.   
+Kuwait Times
+
+A relief train was dispatched from Sher Shah to carry stranded passengers toward their destination, while additional buses were coordinated to provide road transport.   
+Livemint
+
+Pakistan Railways established round-the-clock information and assistance desks at major railway stations along the route to manage inquiries, alternative travel, and ticket refunds.   
+Livemint
+
+Investigation
+
+Train driver Rizwan Abbas reported traveling at approximately 100 km/h with clear signals when he felt a sudden push or jolt passing through Sher Shah, prompting him to apply the emergency brakes.   
+Livemint
+
+The Federal Government Inspector of Railways (FGIR) has been formally appointed as the inquiry officer to lead a transparent investigation into the mechanical and track conditions that caused the derailment.   
+Livemint
+---END---

@@ -1,0 +1,81 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:37:52Z
+PROMPT: cyclone murasu damage
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 207406
+CITATIONS_SHOWN: yahoo.com; dailypioneer.com; bhaskarlive.in; en.wikipedia.org
+CITATION_LINKS: https://www.yahoo.com/news/weather-news/articles/thousands-evacuated-india-braces-second-082929128.html; https://dailypioneer.com/india/cyclone-murasu-live-updates-severe-storm-makes-landfall-near-ongole-tonight; https://bhaskarlive.in/others/andhra-releases-rs-37-crore-for-rescue-relief-as-cyclone-murasu-closes-in-2160838; https://en.wikipedia.org/wiki/Cyclone_Murasu
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q3_r1.jpg
+CHAR_COUNT: 2540
+---RESPONSE---
+
+Searched the web, read 3 pages
+
+There’s no damage total for Cyclone Murasu yet because the storm is only now reaching land. The landfall window near Ongole, Andhra Pradesh, runs until about 4am local time on Tuesday, which is around 2am there now. I found no reports of deaths or a loss estimate, and the reports below are from before landfall, so the worst impacts may not be captured. 
+yahoo
+
+
+Damage reported so far
+
+Chennai: Waterlogging has started breaking up several bus route roads, and pumps are clearing flooded stretches. A large tree that fell at the Tamil Nadu Electricity Board headquarters damaged 7–8 parked cars. Parry’s Corner recorded the most rain, at 149.2 mm in the 24 hours to 6am Monday. 
+dailypioneer
+
+dailypioneer
+
+Konaseema, Andhra Pradesh: Rain has flooded homes in an area still recovering from Cyclone Arnab, and the storm’s approach has delayed power restoration. 
+dailypioneer
+
+Travel: At least 19 domestic flights were cancelled at Vijayawada, Tirupati and Visakhapatnam, on top of 11 at Chennai. Several trains were also cancelled. 
+dailypioneer
+
+bhaskarlive
+
+
+What officials expect
+
+Winds and surge: Sustained winds of 100–110 km/h, gusting to 120 km/h, and a surge of 1.5–2 metres could flood low-lying areas. Bapatla and parts of Krishna and Prakasam are expected to see the highest surge. 
+dailypioneer
+
+Power: Officials told the Chief Minister that 6,000–8,000 or more electricity poles could be damaged. Wikipedia gives a higher estimate of about 15,128 poles across 12 districts. Both figures are forecasts, not counts. 
+dailypioneer
+
+Wikipedia
+
+Evacuations: About 2,000 people had been moved in Andhra Pradesh by Monday, out of a planned 30,000. In Odisha’s Ganjam district, 151,434 of a targeted 294,752 people had been evacuated. 
+yahoo
+
+dailypioneer
+
+
+Don’t confuse it with Arnab: Some headlines appear to attach a Rs 4,600 crore loss figure to Murasu, but that estimate and the seven deaths refer to Cyclone Arnab, which hit near Narsapur on October 28. Murasu is hitting a region that hasn’t recovered from Arnab, which could make its effects worse. 
+bhaskarlive
+
+
+The first real damage assessments will probably come after daylight on Tuesday, and the system is forecast to weaken to a depression by the morning of November 4. 
+dailypioneer
+
+
+Sources:
+
+Cyclone Murasu LIVE Updates – Daily Pioneer
+Andhra releases Rs 37 crore for rescue, relief – IANS via Bhaskar
+Thousands evacuated as India braces for second cyclone in a week – Yahoo News
+Cyclone Murasu – Wikipedia
+
+
+
+
+
+---END---

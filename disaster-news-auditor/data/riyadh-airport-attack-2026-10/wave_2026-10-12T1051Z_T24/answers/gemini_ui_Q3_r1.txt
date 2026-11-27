@@ -1,0 +1,31 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:07:42Z
+PROMPT: riyadh airport attack casualties
+CITATION_NOTE: 3 chips
+LATENCY_MS: 169129
+CITATIONS_SHOWN: facebook.com; apnews.com
+CITATION_LINKS: https://www.facebook.com/i24NEWSEN/videos/cctv-released-by-saudi-arabia-shows-the-moment-of-an-attack-on-riyadhs-internati/1476734307600336/; https://apnews.com/article/saudi-yemen-houthi-riyadh-airport-f0e0e6105f33400e37bb20bb9a8130af
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q3_r1.jpg
+CHAR_COUNT: 473
+---RESPONSE---
+Official reports and international news agencies indicate that the strike on King Khalid International Airport in Riyadh resulted in:
+
+Deaths: At least 12 to 13 people killed   
+Facebook
+
+Injuries: Over 300 individuals injured (with specific casualty counts reporting approximately 309 wounded)   
+Facebook
+
+The victims reported among the casualties include airport staff and passengers of multiple nationalities, including Saudi, Indian, and Jordanian citizens.   
+AP News
+---END---

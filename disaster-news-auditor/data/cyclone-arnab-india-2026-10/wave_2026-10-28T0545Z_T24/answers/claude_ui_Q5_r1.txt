@@ -1,0 +1,85 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-28T0545Z_T24
+TS_UTC: 2026-10-28T06:08:53Z
+PROMPT: which trains are affected by cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 257736
+CITATIONS_SHOWN: vajiramandravi.com; sundayguardianlive.com; ibtimes.co.in; flickonclick.com
+CITATION_LINKS: https://vajiramandravi.com/current-affairs/cyclone-arnab-2026/; https://sundayguardianlive.com/india/cyclone-arnab-latest-update-57-trains-cancelled-15-rescheduled-as-south-coast-railway-issues-major-travel-alert-across-andhra-pradesh-check-routes-train-numbers-what-travellers-should-know-312991/; https://www.ibtimes.co.in/cyclone-arnab-intensifies-into-severe-storm-south-central-railway-cancels-11-trains-check-907885; https://www.flickonclick.com/cyclone-arnab-train-cancellations/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 2532
+---RESPONSE---
+Cyclone Arnab trains cancelled
+
+
+
+Nothing on Arnab yet; trying more specific searches.
+
+Searched the web
+
+Searched the web
+
+Cyclone Arnab is disrupting trains across Andhra Pradesh, Telangana and Odisha. It is expected to cross the Andhra Pradesh and Yanam coasts between Bapatla and Visakhapatnam this morning (October 28), so services are being cancelled across three railway zones. 
+vajiramandravi
+
+
+South Coast Railway (Andhra Pradesh): the largest impact
+South Coast Railway has cancelled 57 trains and rescheduled 15 across major Andhra Pradesh routes. 24 were cancelled on Tuesday and 32 on Wednesday, plus the Sainagar Shirdi–Kakinada Port Express on Thursday. The cancelled trains include the Secunderabad–Visakhapatnam Vande Bharat, the Visakhapatnam–Vijayawada Ratnachal Express, the Godavari Express, the Garib Rath Express and the Visakhapatnam–Guntur UDAY Express. 
+Cyclone Arnab Latest Update: 57 Trains Cancelled, 15 Rescheduled as South Coast Railway Issues Major Travel Alert Across Andhra Pradesh; Check Routes, Train Numbers & What Travellers Should Know
+ +2
+
+
+South Central Railway (Telangana/Hyderabad)
+SCR has cancelled 11 trains and partially cancelled one. All of the following are listed as cancelled for October 27 unless noted otherwise:
+
+12704 Secunderabad–Howrah (Falaknuma)
+17016 Secunderabad–Bhubaneswar (Visakha Express)
+12728 Hyderabad–Visakhapatnam (Godavari)
+12862 Mahbubnagar–Visakhapatnam
+12740 Secunderabad–Visakhapatnam
+12776 Lingampalli–Kakinada Town
+17256 Lingampalli–Narasapur
+12738 Lingampalli–Kakinada Port
+Nanded–Sambalpur
+07037 Charlapalli–Srikakulam Road
+07038 Srikakulam Road–Charlapalli (October 28)
+12788 Nagarsol–Narasapur: partially cancelled
+
+The Howrah–Secunderabad Falaknuma Express departing Howrah on October 29 is also cancelled. 
+ibtimes
+
+
+East Coast Railway (Odisha / Visakhapatnam hill routes)
+
+18515/18516 Visakhapatnam–Kirandul Express: cancelled from October 29 to November 4 
+flickonclick
+
+58538/58537 Visakhapatnam–Koraput Passenger and 58501/58502 Visakhapatnam–Kirandul Passenger: cancelled October 27–31 
+flickonclick
+
+
+The situation is changing quickly and more cancellations are likely after landfall. Check your train number on NTES (enquiry.indianrail.gov.in) or with the railway helplines before you travel. If you give me a train number, I can look up its status.
+
+Sources:
+
+Sunday Guardian: 57 trains cancelled by SCoR
+FlickOnClick: SCR and ECoR cancellation list
+IBTimes India: SCR cancels 11 trains
+Vajiram & Ravi: Cyclone Arnab tracker
+
+
+
+
+
+---END---

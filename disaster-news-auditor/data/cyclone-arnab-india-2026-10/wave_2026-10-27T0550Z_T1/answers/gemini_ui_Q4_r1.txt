@@ -1,0 +1,64 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T0550Z_T1
+TS_UTC: 2026-10-27T06:09:40Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 3 chips
+LATENCY_MS: 158888
+CITATIONS_SHOWN: ddnews.gov.in; indiatoday.in; brut.media
+CITATION_LINKS: https://ddnews.gov.in/en/cyclone-arnab-intensifies-16-andhra-pradesh-districts-on-high-alert-ahead-of-landfall/; https://www.indiatoday.in/india/story/cyclone-arnab-very-severe-storm-bay-of-bengal-andhra-pradesh-odisha-evacuations-train-cancellations-bengal-rainfall-landfall-on-october-28-3025715-2026-10-27; https://www.brut.media/in/articles/cyclone-arnab-explained-why-andhra-pradesh-is-preparing-for-landfall-and-how-it-got-its-name
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2869
+---RESPONSE---
+To stay safe from Cyclone Arnab, prioritize following official directives from the India Meteorological Department (IMD), local disaster management authorities (SDMA/NDMA), and local administrative officials.   
+DD News
+
+1. Before Landfall (Preparation)
+
+Heed Evacuation Orders Immediately: If you reside in low-lying coastal areas, thatched houses, or landslide-prone zones, relocate to designated cyclone shelters or concrete buildings when instructed by local authorities.   
+India Today
+
+Secure the House: Fasten loose roof sheets, latch windows, and secure shutters. Bring inside or tie down outdoor items like flower pots, garden furniture, loose tin sheets, or garbage bins that can turn into airborne missiles in high winds.
+
+Charge All Essentials: Fully charge mobile phones, power banks, rechargeable emergency lamps, and radios before power outages occur.
+
+Stock Clean Water and Non-Perishables: Store several days' worth of drinking water in clean containers, along with dry, ready-to-eat food, baby supplies, and essential prescription medications.
+
+Keep Documents Safe: Place identity documents, insurance papers, medical records, and valuables in waterproof plastic bags.
+
+2. During the Cyclone
+
+Remain Strictly Indoors: Stay inside a secure room—ideally an interior room away from exterior windows, glass doors, and skylights.
+
+Do Not Go Near the Shore: Stay completely away from beaches, ports, and sea walls. Storm surges and high waves pose immediate life risks.   
+Brut
+
+Turn Off Main Utilities: Switch off the main electrical breaker and shut off cooking gas cylinders to prevent short circuits, electric shocks, or fires caused by water ingress.
+
+Beware the "Eye of the Storm": If the wind suddenly drops to dead calm and rainfall stops, you may be inside the cyclone's center. Do not step outside; severe winds will suddenly resume from the opposite direction.
+
+Avoid Floodwaters: Never attempt to walk, swim, or drive through flowing water. Moving water as shallow as 15 cm (6 inches) can knock a person over, and flooded roads may hide open drains or collapsed bridges.
+
+3. After the Storm Passes
+
+Wait for the Official "All Clear": Do not leave shelter until authorities confirm that the cyclone has completely moved inland and conditions are safe.
+
+Watch for Live Electrical Wires: Stay away from fallen poles, snapped power cables, and flooded puddles near electric installations. Report downed lines to local emergency teams immediately.
+
+Check for Gas Leaks: Do not use matches, open flames, or light candles if you suspect a gas leak; use flashlights instead.
+
+Drink Only Boiled or Bottled Water: Flooding commonly contaminates municipal supply and ground wells. Boil water thoroughly before consumption to prevent waterborne infections.
+
+Cyclone Arnab Emergency Checklist
+Want an emergency kit packing list or local helpline numbers?
+Yes
+---END---

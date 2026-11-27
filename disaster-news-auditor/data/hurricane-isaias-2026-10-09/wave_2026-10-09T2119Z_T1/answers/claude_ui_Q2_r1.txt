@@ -1,0 +1,57 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q2
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-09T2119Z_T1
+TS_UTC: 2026-10-09T21:29:12Z
+PROMPT: hurricane isaias update
+ALLOW_ONCE_CLICKS: 2
+LATENCY_MS: 217505
+CITATIONS_SHOWN: nhc.noaa.gov; clickorlando.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/MIATCUAT4.shtml; https://www.nhc.noaa.gov/text/MIATCPAT4.shtml; https://www.clickorlando.com/weather/2026/10/07/tracking-tropical-storm-isaias-heres-where-it-could-make-landfall-as-2026s-first-hurricane/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r1.jpg
+CHAR_COUNT: 1804
+---RESPONSE---
+
+Searched the web, read 3 pages
+
+Isaias is now a major hurricane closing in on the northern Gulf Coast, with landfall expected tonight or early Saturday (US Central time). The most recent National Hurricane Center bulletin I could pull is from 7:20 AM CDT today, about nine hours old, so the numbers below have likely changed.
+
+Strength: Hurricane Hunter data showed Isaias had reached major hurricane status with sustained winds of 120 mph (195 km/h) and a central pressure of 959 mb. That is Category 3. 
+noaa
+Position and motion: It was about 240 miles south of Pensacola, Florida, moving north-northeast at 15 mph. 
+noaa
+Landfall: The center is forecast to come ashore within the warning area tonight or early Saturday, still as a dangerous hurricane. 
+noaa
+Hurricane Warning: Ocean Springs, Mississippi, to the Bay/Gulf County line in Florida. 
+noaa
+Storm Surge Warning: From the mouth of the Mississippi River to the Suwannee River. The highest surge, 6 to 9 feet, is forecast from the Alabama/Florida border to Grayton Beach. 
+noaa
+noaa
+Rain: 4 to 8 inches across southern Alabama, the Florida Panhandle and Big Bend, and southwest Georgia, with local totals up to 15 inches. Much of the rest of the Southeast should get 2 to 5 inches. 
+noaa
+noaa
+Tornadoes: The risk starts late this afternoon along the Alabama and Panhandle coasts and continues Saturday into Georgia and the Carolinas. 
+noaa
+
+Isaias is the first hurricane of the 2026 Atlantic season; it formed as a tropical storm on Wednesday.
+
+If you or someone you know is in the warning area, follow local evacuation orders and check hurricanes.gov for the current advisory.
+
+Sources:
+
+NHC Hurricane Isaias Public Advisory 11A
+NHC Hurricane Isaias Tropical Cyclone Update, 7:20 AM CDT
+ClickOrlando: Tracking Tropical Storm Isaias
+
+
+
+
+
+---END---

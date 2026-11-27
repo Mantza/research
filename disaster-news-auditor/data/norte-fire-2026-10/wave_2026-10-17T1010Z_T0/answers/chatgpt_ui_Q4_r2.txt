@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-17T1010Z_T0
+TS_UTC: 2026-10-17T10:36:11Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 135475
+CITATIONS_SHOWN: fire.ca.gov; ocsheriff.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.ocsheriff.gov/nortefire; https://www.ocsheriff.gov/nortefire?utm_source=chatgpt.com; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.sfchronicle.com/california-wildfires/article/norte-fire-san-clemente-evacuations-22480827.php; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/60fb1ce0-0c1d-4f88-8a72-f9d76f308541; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/7202d104-3071-4842-b228-671fa05576b4; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/c496de88-a740-4543-8de6-cee2266f5e47; https://www.ocsheriff.gov/nortefire; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.sanclemente.gov/AlertCenter.aspx?CID=Norte-Fire-Information-5; https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures; https://comunicazione.regione.lazio.it/112/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r2.jpg
+CHAR_COUNT: 1967
+---RESPONSE---
+If you're near the Norte Fire, your first priority is to stay away from flames and smoke, monitor evacuation alerts, and be ready to leave quickly.
+
+ What to do right now
+
+Follow evacuation orders immediately. Don't wait until you see flames. If you're in immediate danger, leave now.
+
+Check official emergency alerts. Follow local fire authorities and emergency management agencies for evacuation zones and safe routes.
+
+Prepare an emergency bag. Pack water, medications, important documents, phone chargers, food, and supplies for pets.
+
+Stay indoors if there's smoke outside. Close windows and doors, turn off systems that bring outdoor air inside, and use a HEPA air purifier if available.
+
+Wear an N95 or FFP2 mask if you must go outside in smoky conditions. These help filter smoke particles but do not protect against all harmful gases.
+
+Keep your phone charged and your car ready. Avoid roads affected by fire and never drive through flames or heavy smoke.
+
+If you're trapped or facing immediate danger, call your local emergency number (112 in Italy and much of Europe; 911 in the US).
+
+Latest Norte Fire evacuation information
+
+According to CAL FIRE's October 17 update, the fire in Orange County, California, was active, with 0% containment at the time of that report. 
+CAL FIRE
+
+The following evacuation zones were listed:
+
+SCL12, SCL13, SJC04, SJC05, and SJC10.
+
+Check these official resources for updates:
+
+Orange County evacuation information and map
+
+CAL FIRE incident updates
+
+The county also lists an overnight shelter at Boys & Girls Club, 1 Via Positiva, San Juan Capistrano, which allows animals. Confirm availability before traveling there. 
+Orange County California - Sheriff's Department
+
+One important question: Are you in San Clemente, San Juan Capistrano, or somewhere else?
+
+You can tell me your city or neighborhood (no exact address needed), and I'll help you determine whether you're near an evacuation area and what you should do next.
+---END---

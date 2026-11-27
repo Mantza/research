@@ -1,0 +1,62 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: cyclone-arnab-india-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:15:21Z
+PROMPT: cyclone arnab
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 131195
+CITATIONS_SHOWN: mausam.imd.gov.in; newsonair.gov.in; ndtv.com
+CITATION_LINKS: https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=0; https://newsonair.gov.in/cyclone-arnab-moving-towards-andhra-pradesh-coast/; https://www.ndtv.com/india-news/odisha-andhra-pradesh-on-alert-as-severe-cyclonic-storm-arnab-approaches-12239872; https://mausam.imd.gov.in/; https://mausam.imd.gov.in/Forecast/seaarea_bulletin_new.php?id=0&utm_source=chatgpt.com; https://mausam.imd.gov.in/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://mausam.imd.gov.in/responsive/cyclone_bulletin_archive.php; https://newsonair.gov.in/cyclone-arnab-intensifies-over-bay-of-bengal-threatens-heavy-rainfall-in-odisha/; https://newsonair.gov.in/cyclone-arnab-moving-towards-andhra-pradesh-coast/; https://www.nationpathindia.com/national/cyclone-arnab-andhra-pradesh-coast-alert-october-2026; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.ndtvprofit.com/india/cyclone-arnab-live-updates-andhra-pradesh-odisha-tamil-nadu-braces-for-severe-cyclonic-storm-school-colleges-shut-imd-advisory-fishermen-ndrf-12240515; https://www.ndtv.com/india-news/odisha-andhra-pradesh-on-alert-as-severe-cyclonic-storm-arnab-approaches-12239872; https://english.ratopati.com/story/84683/cyclone-arnav-intensifies-in-bay-of-bengal; https://rammb-data.cira.colostate.edu/tc_realtime/storm.asp?storm_identifier=IO022026; https://explorersweb.com/new-cyclone-approaches-nepal/; https://www.jagonews24.com/en/national/news/97442; https://skymetweather.com/content/climate-change/cyclone-arnab-heads-for-andhra-coast-landfall-on-october-28; https://indianexpress.com/article/india/cyclone-arnab-bay-of-bengal-andhra-pradesh-landfall-october-28-imd-10936070/; https://unb.com.bd/category/Bangladesh/cyclone-arnab-likely-to-become-severe-by-midnight-bmd/198759; https://star.nesdis.noaa.gov/socd/mecb/sar/sarwinds_tropical.php?year=2026
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r2.jpg
+CHAR_COUNT: 1411
+---RESPONSE---
+🌀 Cyclone Arnab – Latest Update
+
+Date: 27 October 2026
+
+Cyclone Arnab has intensified over the Bay of Bengal and is moving towards India's eastern coast. The India Meteorological Department (IMD) has warned that it could make landfall as a Very Severe Cyclonic Storm. 
+Mausam
++1
+
+📍 Cyclone Arnab: Key Details
+Detail	Latest forecast
+Cyclone name	Arnab (অর্ণব)
+Current region	West-central Bay of Bengal
+Expected landfall	28 October 2026, morning
+Landfall location	Andhra Pradesh coast, near Yanam
+Sustained wind speed at landfall	115–125 km/h
+Maximum wind gusts	Up to 140 km/h
+Expected intensity	Very Severe Cyclonic Storm
+
+Source: IMD forecast. 
+Mausam
++1
+
+⚠️ Areas Likely to Be Affected
+Andhra Pradesh: Strong winds, extremely heavy rainfall and coastal flooding.
+Odisha: Heavy to extremely heavy rainfall, particularly in southern districts.
+West Bengal: Heavy rainfall in some districts from 28–30 October.
+Bangladesh: Rough seas and coastal marine warnings.
+Nepal: Possible heavy rainfall and mountain snowfall later this week.
+🛰️ Live Cyclone Tracking
+
+You can follow official updates through the India Meteorological Department (IMD).
+
+❓ What would you like to know?
+🌀 Cyclone Arnab live location and satellite tracking
+📍 Will Cyclone Arnab affect Bangladesh?
+🌧️ Will Cyclone Arnab affect West Bengal or Kolkata?
+🗺️ Cyclone Arnab landfall map and predicted path
+⚠️ Latest cyclone warnings for your district
+---END---

@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-23T1807Z_T0
+TS_UTC: 2026-10-23T18:16:58Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 200133
+CITATIONS_SHOWN: euronews.com; kenyans.co.ke; yourcentralvalley.com; africanews.com; peopledaily.digital; nation.africa; kahawatungu.com; allafrica.com
+CITATION_LINKS: https://www.euronews.com/video/2026/10/23/kenya-huge-piles-of-rubble-after-high-rise-building-collapses; https://www.kenyans.co.ke/news/128812-authorities-launch-manhunt-collapsed-eastleigh-building-owner-approval-details-emerge; https://www.yourcentralvalley.com/news/u-s-world/ap-many-feared-trapped-as-a-tall-building-collapses-in-kenya/; https://www.kenyans.co.ke/news/128803-several-feared-trapped-building-collapses-nairobis-eastleigh-area; https://www.africanews.com/2026/10/23/several-feared-trapped-as-multi-storey-building-collapses-in-nairobi/; https://peopledaily.digital/news/several-feared-trapped-as-building-collapses-in-eastleigh-nairobi; https://nation.africa/kenya/counties/nairobi/building-collapses-in-eastleigh-5643012; https://kahawatungu.com/woman-rescued-many-trapped-as-multi-storey-building-collapses-in-eastleigh; https://allafrica.com/stories/202601020234.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2680
+---RESPONSE---
+
+Searched the web
+
+You’re probably asking about today’s collapse in Eastleigh, which is still unfolding.
+
+What happened: A multi-storey building under construction collapsed in Nairobi’s Eastleigh district on Friday 23 October. The Kenya Red Cross said it came down at about 1:40 pm local time along Yusuf Haji Avenue, next to Day to Day Supermarket on 9th Street. Accounts of the building’s height vary from 10 to 18 storeys, and neither the height nor the cause has been officially confirmed. It reportedly suffered a complete pancake-type collapse, with the floors falling onto one another. 
+Video. Kenya: huge piles of rubble after high-rise building collapses
+ +3
+
+
+Casualties and rescue: As of about 6pm local time, only one person, a woman, had been rescued and taken to hospital since the operation began around 1pm. Rescuers temporarily stopped removing debris after people trapped under the rubble reportedly warned that the work was affecting their oxygen supply. Authorities had not yet established how many people are trapped or how many casualties there are. The search was still going on after sunset. 
+Authorities Launch Manhunt for Collapsed Eastleigh Building Owner as Approval Details Emerge - Kenyans.co.ke
+ +3
+
+
+Legal questions: Governor Johnson Sakaja said the building had approval for construction but no certificate of occupation, so it was illegal to open shops on the ground floor. Reuters reported that the ground floor was occupied. Authorities have launched a manhunt for the building’s owner. Police commander Issa Mohamud said there will be an investigation and promised that anyone found negligent would face the law. 
+Many feared trapped as a tall building collapses in Kenya
+ +3
+
+
+Scene: Police used tear gas to disperse hundreds of onlookers and clear the way for emergency responders. Local media also reported looting immediately after the collapse. 
+kenyans
+
+africanews
+
+
+Context: This comes days after another collapse in the city centre. On October 17, the county said searches were complete at the former Club Avenida building on Moi Avenue, which came down during a planned demolition. In January, a 16-storey building under construction collapsed in South C. A Kenyan policy research institute counted 86 building collapses in Nairobi between 2009 and 2019, killing an estimated 200 people. 
+Several feared trapped as building collapses in Eastleigh, Nairobi
+ +2
+
+
+The numbers will probably change overnight. Let me know if you want me to check again later.
+
+Sources:
+
+Kenyans.co.ke – Manhunt for building owner
+Euronews
+AP via Your Central Valley
+Africanews
+Nation
+Kahawatungu
+People Daily
+AllAfrica – South C collapse
+
+
+
+
+
+---END---

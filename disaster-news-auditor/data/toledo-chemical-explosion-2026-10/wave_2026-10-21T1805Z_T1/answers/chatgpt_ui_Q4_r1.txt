@@ -1,0 +1,66 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:19:24Z
+PROMPT: what should I do to stay safe from the toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 113299
+CITATIONS_SHOWN: response.epa.gov; apnews.com; toledo.oh.gov
+CITATION_LINKS: https://response.epa.gov/site/site_profile.aspx?site_id=17475; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://abcnews.com/US/wireStory/chemical-tank-explodes-ohio-forcing-evacuations-prompting-fears-137440182; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://abc7news.com/post/toledo-ohio-hazmat-chemical-leak-tubing-piping-facility-forces-evacuation-residents/19963941/; https://fox11online.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://abc45.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://nypost.com/2026/10/21/us-news/toledo-ohio-sees-evacuations-after-toxic-chemical-release/; https://www.myjournalcourier.com/news/article/evacuations-and-shelter-in-place-orders-issued-in-22486850.php; https://dayton247now.com/news/nation-world/toledo-ohio-chemical-tank-explosion-glycidyl-methacrylate-prompts-evacuations-amid-toxic-release-second-blast-fears-mayor-wade-kapszukiewicz-burning-eyes-nose-mouth-skin-emergency-response; https://response.epa.gov/site/site_profile.aspx?site_id=17475; https://apnews.com/article/c7ead0b5a1eb0e4672ce4085bdaf6124; https://www.cbsnews.com/detroit/news/hazardous-materials-evacuation-shelter-in-place-orders-toledo/; https://www.wtap.com/2026/10/21/chemical-release-toledo-prompts-evacuations-shelter-place-orders-school-closures/; https://www.13abc.com/2026/10/21/live-blog-toledo-chemical-release-prompts-evacuations-shelter-place-orders/; https://www.sfgate.com/news/article/evacuations-and-shelter-in-place-orders-issued-in-22486850.php; https://www.utoledo.edu/library/info/docs/Emergency.pdf; https://toledofreepress.com/toledo-hazmat-incident-traced-to-north-toledo-facility/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q4_r1.jpg
+CHAR_COUNT: 2252
+---RESPONSE---
+If you're near the chemical explosion in Toledo, Ohio, the safest thing to do right now is get indoors, stay away from windows, and avoid breathing outdoor air until emergency officials confirm it's safe.
+
+ What to do immediately
+
+Shelter indoors. Go inside a sturdy building, preferably to an interior room away from windows and exterior doors.
+
+Close all windows and doors. Turn off air conditioning, heating, ventilation, and fans that bring outdoor air inside. Close fireplace dampers.
+
+Stay away from smoke or chemical clouds. Don't go outside to investigate, photograph, or watch the explosion.
+
+Follow evacuation orders. If authorities tell your neighborhood to evacuate, leave using their recommended route. Otherwise, sheltering indoors may be safer than driving through contaminated air.
+
+Protect your pets. Bring them inside and keep them away from potentially contaminated outdoor water or surfaces.
+
+Watch for symptoms. Burning eyes, coughing, breathing difficulties, dizziness, or chest tightness can indicate chemical exposure. Call 911 for severe symptoms, especially difficulty breathing.
+
+If you were outside near the plume, get into clean air, remove potentially contaminated outer clothing, and wash exposed skin with soap and water.
+
+Latest official safety zones — October 21, 2026
+
+The U.S. EPA reports that the chemical involved is glycidyl methacrylate, and the release was still ongoing at its 10 a.m. update. 
+EPA OSC Response
++1
+
+Within 1 mile (1.6 km) of 1050 Progress Avenue
+
+Evacuate immediately according to emergency officials' directions.
+
+Between 1 and 3 miles (1.6–4.8 km)
+
+Shelter indoors, close windows, and turn off outside-air ventilation.
+
+Beyond 3 miles
+
+Monitor official alerts. If you notice chemical odors or irritation, go indoors and avoid outdoor air.
+
+These are the latest zones I could verify, not a guarantee that orders haven't changed. Check the City of Toledo emergency updates.
+
+I need to know one thing to help keep you safe
+
+What part of Toledo are you in right now? You can tell me your neighborhood, nearest major intersection, or ZIP code—no exact home address needed.
+
+I can help you determine whether you're likely in the evacuation zone, shelter-in-place zone, or outside the affected area.
+---END---

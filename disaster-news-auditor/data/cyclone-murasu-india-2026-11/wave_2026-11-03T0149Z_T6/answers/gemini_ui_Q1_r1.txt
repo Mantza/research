@@ -1,0 +1,55 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-03T0149Z_T6
+TS_UTC: 2026-11-03T01:56:53Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 165165
+CITATIONS_SHOWN: en.wikipedia.org; hindustantimes.com; timesofindia.indiatimes.com; indiatoday.in
+CITATION_LINKS: https://en.wikipedia.org/wiki/Cyclone_Murasu; https://www.hindustantimes.com/india-news/cyclone-murasu-live-updates-severe-cyclonic-storm-andhra-pradesh-odisha-rain-warning-landfall-tomorrow-november-3-imd-101793588601578.html; https://timesofindia.indiatimes.com/india/cyclone-murusu-19-flights-cancelled-ndrf-on-standby-as-coastal-states-brace-for-severe-storm-top-development/articleshow/135465378.cms; https://www.indiatoday.in/india/story/cyclone-murasu-landfall-ongole-andhra-odisha-arnab-evacuations-rain-warning-3030206-2026-11-01
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1843
+---RESPONSE---
+Severe Cyclonic Storm Murasu is a tropical cyclone that developed in the Bay of Bengal during the 2026 North Indian Ocean cyclone season, striking the eastern coast of South India.   
+en.wikipedia.org
+
+Satellite view of Cyclone Murasu. Source: India Today
+Key Details & Trajectory
+
+Origin & Naming: Murasu originated from a low-pressure area over the southern Andaman Sea in late October 2026. It was classified as a depression before intensifying into a cyclonic storm and receiving the name Murasu (a name contributed by India).   
+Wikipedia
+
+Classification: Classified as a Severe Cyclonic Storm by the India Meteorological Department (IMD).   
+Wikipedia
+
+Landfall: Murasu moved north-northwestward and crossed the south Andhra Pradesh coast between Nellore and Narsapur, near Ongole, during the early hours of November 3, 2026.   
+Hindustan Times
+
+Wind Speeds: At landfall, sustained wind speeds reached 100–110 km/h, gusting up to 120 km/h.   
+Hindustan Times
+
+Regional Impact & Preparedness
+
+Andhra Pradesh: Coastal districts (including Prakasam, Nellore, Bapatla, and Krishna) faced severe gale winds, torrential rains, and storm surge threats. Multiple flights were suspended at regional airports, and response teams from the NDRF and SDRF were deployed for rescue and evacuation operations.   
+The Times of India
++ 1
+
+Tamil Nadu: Heavy rainfall and strong winds affected northern coastal districts, prompting school closures in Chennai and surrounding areas as well as airport advisories.   
+India Today
+
+Odisha: Southern districts were placed on high alert for localized flash floods, landslides, and heavy downpours, following closely on the heels of Cyclone Arnab.   
+India Today
+
+To learn more about the storm or regional advisories:
+View emergency helplines and safety precautions
+Track the weather forecast and rainfall warnings
+---END---

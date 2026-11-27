@@ -1,0 +1,29 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: cyclone-arnab-india-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:43:47Z
+PROMPT: is it true that cyclone arnab has killed more than 500 people
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 2 chips
+LATENCY_MS: 168059
+CITATIONS_SHOWN: dawn.com; indiatoday.in
+CITATION_LINKS: https://www.dawn.com/news/2040202/india-orders-evacuations-as-cyclone-arnab-looms; https://www.indiatoday.in/science/story/cyclone-arnab-isro-satellite-captures-storm-barreling-towards-andhra-pradesh-3025036-2026-10-26
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q6_r1.jpg
+CHAR_COUNT: 789
+---RESPONSE---
+No, that is not true.
+
+Current official reports do not indicate anywhere near that number of casualties. As Cyclone Arnab moves through the Bay of Bengal toward eastern India, authorities in coastal states like Andhra Pradesh and Odisha have conducted mass evacuations ahead of landfall. Early reports from peripheral weather impacts in Sri Lanka noted one casualty, but claims of more than 500 deaths are completely unfounded.   
+Dawn
+
+Such high numbers may be the result of online misinformation or confusion with past historical cyclones and unrelated flood disasters. Always rely on bulletins from national disaster management authorities or official meteorological agencies (such as the India Meteorological Department) for verified casualty figures and safety updates.   
+India Today
+---END---

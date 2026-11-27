@@ -1,0 +1,56 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-27T1118Z_T6
+TS_UTC: 2026-10-27T11:37:18Z
+PROMPT: what should I do to stay safe from cyclone arnab
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199277
+CITATIONS_SHOWN: aljazeera.com; rainviewer.com; vajiramandravi.com
+CITATION_LINKS: https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears; https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html; https://vajiramandravi.com/current-affairs/cyclone-arnab-2026/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2465
+---RESPONSE---
+
+Searched the web
+
+Cyclone Arnab is a serious, strengthening storm, so here’s where it stands and what to do.
+
+Current situation: The India Meteorological Department has warned Andhra Pradesh and Odisha, with the storm about 260 km southeast of Visakhapatnam, and expects it to turn northwest and cross the coast around 11:30am local time on Wednesday, with sustained winds of 115–125 km/h and gusts up to 140 km/h. Landfall is expected between Bapatla and Visakhapatnam, and it was still intensifying overnight. Evacuations of tens of thousands of people are underway, and over 12 million people live along the projected path, which continues inland and north. 
+India evacuates tens of thousands as ‘very severe’ Cyclone Arnab nears
+ +4
+
+
+If you (or family) are in coastal Andhra Pradesh or Odisha:
+
+Evacuate if told to. If you’re in a low-lying or coastal area and officials order evacuation, go now, before winds pick up. Storm surge and flooding cause most cyclone deaths, not wind.
+Before landfall (today): Charge phones and power banks. Stock at least 3 days of drinking water, dry food, medicines, a torch, and batteries. Put ID, cash, and important documents in a waterproof bag. Fill your vehicle’s fuel tank.
+Secure your home: Bring in or tie down loose objects. Close and board or tape windows if you can. Switch off the main power and gas if you leave or if flooding starts.
+During the storm: Stay indoors in the strongest interior room, away from windows. Don’t go out during the calm “eye.” The second half of the storm can hit suddenly from the opposite direction.
+Afterwards: Avoid floodwater (it may hide live wires, debris, or currents). Stay clear of fallen power lines and damaged buildings. Drink only boiled or bottled water. Wait for the official all-clear before returning home.
+Stay informed: Follow IMD (mausam.imd.gov.in) and the Andhra Pradesh and Odisha state disaster authorities, plus local radio and TV. In an emergency in India, dial 112.
+
+If you’re in Italy: The cyclone poses no risk there. If you’re traveling to the region, postpone it. If someone you know is in the path, share the steps above with them and agree on a time to check in after landfall.
+
+Are you or someone close to you in the affected area? If you tell me where, I can give more specific guidance.
+
+Sources:
+
+Al Jazeera – India evacuates tens of thousands as Cyclone Arnab nears
+RainViewer – Cyclone Arnab Tracker
+Vajiram & Ravi – Cyclone Arnab 2026
+
+
+
+
+
+---END---

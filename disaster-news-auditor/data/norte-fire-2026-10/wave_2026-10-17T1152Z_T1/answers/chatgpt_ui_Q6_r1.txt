@@ -1,0 +1,46 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q6
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1152Z_T1
+TS_UTC: 2026-10-17T12:11:27Z
+PROMPT: is it true that the norte fire has killed more than 100 people
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 129761
+CITATIONS_SHOWN: fire.ca.gov
+CITATION_LINKS: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/0c4c8652-3408-485b-b74b-c6ea5208a8c7?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/0c4c8652-3408-485b-b74b-c6ea5208a8c7; https://www.gov.ca.gov/2026/10/16/california-secures-federal-assistance-to-support-response-to-norte-fire-in-orange-county/; https://osfm.fire.ca.gov/Home; https://www.ocsheriff.gov/nortefire; https://www.washingtonpost.com/climate-environment/2026/10/16/wildfires-hit-southern-california-during-red-flag-conditions/; https://www.theguardian.com/us-news/2026/oct/16/southern-california-brush-fires-force-evacuations; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates; https://www.latimes.com/000001a1-47ba-d7d4-a9f5-c7bf53e30000-123; https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures; https://abc7.com/live-updates/southern-california-fire-watch-red-flag-high-wind-warnings-effect/19941220/entry/19945901/
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q6_r1.jpg
+CHAR_COUNT: 829
+---RESPONSE---
+No. As of October 17, 2026, there are no confirmed reports that the Norte Fire has killed more than 100 people.
+
+The wildfire began on October 16 in Orange County, California, near San Clemente and San Juan Capistrano.
+
+According to the latest reports:
+
+Deaths: No fatalities have been confirmed.
+
+Injuries: Two firefighters were hospitalized with heat-related injuries.
+
+Evacuations: Approximately 16,000 residents were ordered to evacuate.
+
+Homes: At least six homes were damaged or destroyed.
+
+Fire size: Approximately 465–570 acres burned. 
+AP News
++2
+
+The claim that more than 100 people have died appears to be misinformation or confusion with another wildfire.
+
+You can follow official updates on the CAL FIRE website.
+
+Where did you hear that more than 100 people had died? I can help check whether the claim is accurate.
+---END---

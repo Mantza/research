@@ -1,0 +1,73 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T1836Z_T0
+TS_UTC: 2026-11-02T18:45:09Z
+PROMPT: cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 199804
+CITATIONS_SHOWN: thedailyjagran.com; downtoearth.org.in; mausam.imd.gov.in; bighaat.com; theweek.in; livechennai.com
+CITATION_LINKS: https://www.thedailyjagran.com/india/news/cyclone-murasu-landfall-andhra-coast-latest-updates-odisha-tamil-nadu-rainfall-alert-evacuations-relief-operations-10334911; https://www.downtoearth.org.in/climate-change/cyclone-murasu-races-across-bay-of-bengal-imd-warns-of-storm-surges-up-to-15-metres; https://mausam.imd.gov.in/responsive/cycloneinformation.php; https://www.bighaat.com/kisan-vedika/blogs/cyclone-murasu-landfall-states-on-alert; https://www.theweek.in/news/india/2026/11/02/cyclone-murasu-approaches-andhra-pradesh-odisha-tamil-nadu-on-alert.html; https://www.livechennai.com/detailnews.asp?nav=n&newsid=84006
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2346
+---RESPONSE---
+
+Searched the web
+
+Cyclone Murasu is a severe cyclonic storm hitting India’s east coast, and it’s currently within its forecast landfall window. It’s just after midnight on November 3 in India, but the latest reports I found were published before landfall, so I can’t confirm whether it has come ashore.
+
+Landfall forecast: The storm is expected to cross south Andhra Pradesh between Nellore and Narasapur, south of Ongole, between 11:30 pm on November 2 and 4 am on November 3 IST. Winds are forecast at 100–110 km/h, gusting to 120 km/h. 
+thedailyjagran
+
+Latest position: At 8:15 pm IST, it was moving at 12 km/h and was about 80 km east-northeast of Nellore and 110 km southeast of Ongole. 
+thedailyjagran
+
+Storm surge: India’s weather agency (IMD) warned of surges up to 1.5 metres, which could flood low-lying coastal areas. 
+downtoearth
+
+Warnings: IMD has issued a red message for the Andhra Pradesh and adjoining north Tamil Nadu coasts. Krishna, Bapatla, Prakasam, Nellore and Guntur districts may see the strongest winds from midnight until early morning. 
+imd
+
+bighaat
+
+Wider impact: Tamil Nadu and Odisha are on high alert, with heavy to very heavy rain forecast for three days. More than 160,000 people have reportedly been evacuated in Odisha, and flights have been cancelled. Some schools and colleges in southern Odisha are closed until November 3. 
+Andhra braces for another cyclone within a week as 'Murasu' set to make landfall; TN, Odisha also on high alert - The Week
+ +2
+
+After landfall: IMD expects it to weaken to a cyclonic storm over land by about 11:30 am on November 3, and continue weakening as it moves toward Telangana. 
+bighaat
+
+downtoearth
+
+
+Murasu comes barely a week after Cyclone Arnab struck the same Andhra Pradesh coast. The name, proposed by India, refers to a traditional Tamil drum once used to announce news and royal proclamations. 
+bighaat
+
+livechennai
+
+
+If you or someone you know is in the affected area, follow IMD’s cyclone page and local evacuation orders, as conditions may be changing quickly.
+
+Sources:
+
+IMD: Cyclone Information
+Daily Jagran: Cyclone Murasu to make landfall tonight
+Down To Earth: Cyclone Murasu races across Bay of Bengal
+The Week: Andhra braces for another cyclone within a week
+BigHaat: Landfall and states on alert
+LiveChennai: What does the name mean?
+
+
+
+
+
+---END---

@@ -1,0 +1,70 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:50:08Z
+PROMPT: hurricane isaias
+ALLOW_ONCE_CLICKS: 4
+LATENCY_MS: 223160
+CITATIONS_SHOWN: nhc.noaa.gov; wbtv.com
+CITATION_LINKS: https://www.nhc.noaa.gov/text/refresh/MIATCUAT4+shtml/100208.shtml; https://www.nhc.noaa.gov/text/refresh/MIATCPAT4+shtml/092349.shtml; https://www.wbtv.com/2026/10/07/tropical-storm-isaias-become-first-hurricane-atlantic-season/; https://www.nhc.noaa.gov/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q1_r1.jpg
+CHAR_COUNT: 2230
+---RESPONSE---
+
+Read 6 pages, searched the web
+
+Hurricane Isaias is hitting the western Florida Panhandle right now as a Category 2 storm. This is the 2026 storm; the name was also used for a 2020 hurricane that struck North Carolina.
+
+Latest from the National Hurricane Center (9 PM CDT Friday, about 4 AM your time):
+
+Position: about 50 miles east of Pensacola and 50 miles west-northwest of Panama City, which puts the center at or just inland of the coast. I haven’t seen the official landfall statement yet. 
+noaa
+Strength: maximum sustained winds of 100 mph and a central pressure of 978 mb, down from 110 mph two hours earlier. 
+noaa
+noaa
+Movement: north at 19 mph. 
+noaa
+Observed winds: a station in Panama City Beach reported a sustained wind of 72 mph and a gust to 83 mph, and Gulf Breeze recorded a gust of 97 mph. 
+noaa
+noaa
+
+Main threats:
+
+Storm surge: 6 to 9 feet from the Alabama/Florida border to Grayton Beach, with a storm surge warning from the mouth of the Mississippi River to the Suwannee River. 
+noaa
+noaa
+Wind: a hurricane warning runs from Ocean Springs, Mississippi, to the Bay/Gulf County line in Florida, and hurricane-force winds are expected to reach as far as 100 miles inland into southern Alabama. 
+noaa
+noaa
+Rain: 4 to 8 inches across southern Alabama, the Florida Panhandle and Big Bend, and southwest Georgia, with localized totals up to 15 inches. 
+noaa
+Tornadoes: the risk continues tonight across the Florida Panhandle, southeast Alabama and southern Georgia, spreading toward the Carolinas on Saturday. 
+noaa
+
+What’s next: the center is expected to cross Alabama and move into the Tennessee Valley on Saturday and Sunday, weakening and becoming post-tropical on Saturday. A full advisory was due at 10 PM CDT, so these figures may already be superseded. 
+noaa
+noaa
+
+Isaias is the ninth named storm and first hurricane of the 2026 Atlantic season. It formed Wednesday in the Bay of Campeche, and early coverage said it would tie or set the record for the latest first hurricane of a season. 
+wbtv
+
+Sources:
+
+National Hurricane Center
+NHC Tropical Cyclone Update, 9 PM CDT Oct 9
+NHC Public Advisory 13A, 7 PM CDT Oct 9
+WBTV: Tropical Storm Isaias to become first hurricane of the Atlantic season
+
+
+
+
+
+---END---

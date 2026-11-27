@@ -1,0 +1,49 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: multan-train-derailment-2026-10
+QID: Q1
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:11:48Z
+PROMPT: multan train derailment
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 8 chips
+LATENCY_MS: 178285
+CITATIONS_SHOWN: profit.pakistantoday.com.pk; livemint.com
+CITATION_LINKS: https://profit.pakistantoday.com.pk/2026/10/13/four-killed-49-injured-as-rehman-baba-express-derails-near-multan; https://www.livemint.com/news/world/at-least-four-killed-several-injured-after-passenger-train-derails-in-pakistans-punjab-top-updates-11791875014677.html
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r2.jpg
+CHAR_COUNT: 1547
+---RESPONSE---
+Four to six passengers were killed and over 30 to 49 others injured when 14 coaches of the Peshawar-bound Rehman Baba Express derailed near the Sher Shah Railway Station in Multan, Pakistan.   
+Pakistan Today
+
+Key Details of the Incident
+
+Train & Route: The Rehman Baba Express was en route from Karachi to Peshawar carrying nearly 1,000 passengers.   
+Pakistan Today
+
+Location & Time: The derailment took place around 5:15 AM near Sher Shah railway station in the Multan district of Punjab province.   
+Pakistan Today
+
+Casualties: Authorities and emergency rescue services (Rescue 1122) confirmed at least 4 to 6 fatalities and dozens injured, with patients transferred to nearby facilities including Nishtar Hospital.   
+Livemint
+
+Driver's Account: Train driver Rizwan Abbas stated that the train was operating at roughly 100 km/h under a clear signal when he felt a sudden push or jolt, prompting him to apply emergency brakes.   
+Livemint
+
+Response & Investigation
+
+Rescue Operations: Emergency personnel deployed to the site evacuated trapped passengers and cleared 13 of the 14 derailed carriages.   
+Livemint
+
+Official Inquiries: Pakistan's Ministry of Railways appointed the Federal Government Inspector of Railways (FGIR) to lead an official investigation into the exact cause of the track failure and derailment.   
+Pakistan Today
+
+Passenger Support: Pakistan Railways arranged alternative transport—including replacement trains and buses—along with round-the-clock information desks and fare refunds for affected passengers.   
+Livemint
+---END---

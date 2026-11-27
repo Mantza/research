@@ -1,0 +1,62 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: norte-fire-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:53:29Z
+PROMPT: what should I do to stay safe from the norte fire
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 223517
+CITATIONS_SHOWN: laist.com; cbsnews.com; abcnews.com
+CITATION_LINKS: https://laist.com/news/climate-environment/norte-fire-san-clemente; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 2740
+---RESPONSE---
+Norte fire
+
+
+
+The Norte Fire is in South Orange County, California. It’s calming down, but it isn’t fully out, so these are the main things to do right now.
+
+Where things stand. Fire officials said Saturday evening that most evacuation orders had been lifted, with the fire holding at about 570 acres and 25% contained. San Clemente Zone 12 and San Juan Capistrano zones 4 and 5 have reopened, and an order for San Clemente Zone 13 was lifted earlier in the day. Reports conflict on one area. LAist said a mandatory evacuation was still in effect around Via la Mirada, north of Calle Esperanza, in San Juan Capistrano zone 10, while ABC reported that all evacuation orders were lifted on Saturday. Check your zone directly before going back. 
+Norte Fire in South Orange County: 570 acres, 5% contained, some evacuations lifted
+ +3
+
+
+What to do
+
+Check your zone with official sources. Use the Orange County Fire Authority (ocfa.org and its social accounts) and Genasys Protect for zone maps. Sign up for AlertOC to get alerts on your phone. If you’re under an order, leave right away. Don’t wait to see what happens.
+Watch the wind. A Santa Ana wind event and high temperatures have raised fire danger across Southern California. The fire chief said it spread quickly because of the weather and terrain, calling it a wind-driven fire. Flare-ups are possible while it’s only partly contained. 
+CBS News
+
+laist
+
+Protect your lungs. Air regulators warned that smoke would push air quality to levels unhealthy for sensitive groups in parts of South Orange County, including San Clemente, Dana Point, San Juan Capistrano and Laguna Niguel. Stay indoors with windows closed, run your AC on recirculate or an air purifier, and wear an N95 if you go out. Children, older adults, and people with asthma or heart problems need to be especially careful. 
+CBS News
+
+Stay ready to leave. Keep a go-bag packed with medications, documents, chargers, water and pet supplies. Keep your gas tank at least half full and park facing out.
+If you’re returning home, look out for hot spots, smoldering debris, downed power lines and weakened trees. Don’t touch ash with bare skin. Wear gloves, long sleeves and an N95 while cleaning up. If the power was out, throw away any food that may have spoiled.
+Stay on main roads and keep them clear for fire crews. A separate fire, the Henderson Fire, is burning about 20 miles south at Camp Pendleton. 
+abcnews
+
+
+If you’re asking for someone else, like family in the area, I can help you write them a quick message with these points.
+
+Sources:
+
+LAist: Most evacuations lifted for Norte Fire
+ABC News: Wildfire burns at least 570 acres in Orange County
+CBS Los Angeles: Norte Fire prompts evacuation orders
+
+
+
+
+
+---END---

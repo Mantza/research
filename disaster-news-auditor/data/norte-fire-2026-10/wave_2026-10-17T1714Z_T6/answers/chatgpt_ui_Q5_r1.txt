@@ -1,0 +1,113 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-17T1714Z_T6
+TS_UTC: 2026-10-17T17:33:09Z
+PROMPT: which roads are affected by the norte fire
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 138045
+CITATIONS_SHOWN: roads.dot.ca.gov; ocsheriff.gov; fire.ca.gov
+CITATION_LINKS: https://roads.dot.ca.gov/?roadnumber=I-5&utm_source=chatgpt.com; https://www.ocsheriff.gov/nortefire?utm_source=chatgpt.com; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.sanjuancapistrano.gov/AlertCenter.aspx?AID=Emergency-Operations-Center-Activation-11; https://www.cbsnews.com/losangeles/news/norte-fire-san-juan-capistrano-oct-17/; https://www.cbsnews.com/losangeles/news/norte-fire-san-clemente-orange-county-fire-authority/; https://www.ocsheriff.gov/nortefire; https://www.latimes.com/california/live/la-santa-ana-winds-fire-danger-live-updates?lctg=65206d53720486302908e978&sfmc_id=65206d53720486302908e978&skey_id=c4cf9f70f876b14acfb4fd198f9227d5e915656141052258d5c64b49b0a434d5; https://www.latimes.com/california/story/2026-10-16/norte-fire-evacuations-school-closures; https://newsroom.ocde.us/oc-fire-updates/; https://www.iqair.com/newsroom/wildfire-map-spotlight-norte-fire-california; https://www.directrelief.org/2026/10/bryson-fire-forces-evacuations-in-malibu-area/; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://www.sfchronicle.com/projects/california-fire-map/norte-fire-2026; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.nbcsandiego.com/news/local/i-5-near-camp-pendleton-shut-down-for-2nd-day-as-fires-scorch-2000-acres/4088247/; https://localocnews.com/orange-county-san-clemente-san-juan-capistrano-norte-fire-guide-saturday-october-17-2026/; https://www.spokesman.com/stories/2026/oct/16/california-wildfires-norte-fire-burns-homes-in-ora/; https://gulfnews.com/uae/uae-warns-citizens-in-california-as-wildfires-destroy-homes-and-force-evacuations-1.500713982; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/6f1b090c-ccff-4546-a502-4e265eafb571; https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/updates/7202d104-3071-4842-b228-671fa05576b4; https://patch.com/california/orange-county/amp/35028508/san-clemente-fire-map-see-norte-fire-perimeter-evacuation-areas
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1241
+---RESPONSE---
+As of Saturday, October 17, 2026, the Norte Fire is affecting roads around San Juan Capistrano and San Clemente, California.
+
+Reported road closures and disruptions
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+San Juan Creek Road
+
+	
+
+Closed at Interstate 5
+
+
+
+
+Valle Road
+
+	
+
+Reported closed
+
+
+
+
+La Novia Avenue
+
+	
+
+Reported closed
+
+
+
+
+Camino Las Ramblas
+
+	
+
+Reported closed
+
+
+
+
+I-5 (Interstate 5)
+
+	
+
+Major disruptions near Camino de los Mares and San Juan Creek Road
+
+
+
+
+Ortega Highway (SR-74)
+
+	
+
+Southbound I-5 on-ramp reported closed
+
+
+
+
+I-5 near Basilone Road
+
+	
+
+Closures associated with nearby fires around Camp Pendleton
+
+These reports come from local closure updates and city officials. Not all closures have been independently confirmed as still active. 
+Local OC News
++2
+
+Important: Some I-5 closures are related to the nearby Henderson and Scales fires rather than the Norte Fire itself. 
+Spokesman.com
++1
+
+Check current road conditions
+
+Caltrans — I-5 road closures
+
+Orange County Sheriff — Norte Fire evacuation map
+
+CAL FIRE — Norte Fire updates
+
+Are you planning to drive on I-5, Ortega Highway, or through San Juan Capistrano? Tell me your starting point and destination, and I can help identify which reported closures affect your route.
+---END---

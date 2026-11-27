@@ -1,0 +1,76 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: riyadh-airport-attack-2026-10
+QID: Q7
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-12T1051Z_T24
+TS_UTC: 2026-10-12T11:20:32Z
+PROMPT: what's going on right now with the riyadh airport attack
+MODEL_SLUG: gpt-6
+LATENCY_MS: 116661
+CITATIONS_SHOWN: reuters.com; apnews.com
+CITATION_LINKS: https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://apnews.com/article/1d422095dcfb4e8d1b51319066bcf445
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.spa.gov.sa/en/N2698686; https://www.aljazeera.com/news/2026/10/12/saudi-arabia-says-1-dead-11-injured-in-latest-attack-on-riyadh-airport; https://www.aljazeera.com/news/2026/10/11/yemen-fighting-expands-as-houthis-attack-saudi-airport-what-to-know; https://www.marketscreener.com/news/latest/Several-wounded-in-Riyadh-airport-attack-operations-suspended-Saudi-aviation-authority-says--12494708/; https://amp.dw.com/en/saudi-arabia-second-strike-kills-at-least-1-at-riyadh-airport/a-79632306; https://www.internazionale.it/ultime-notizie-reuters/2026/10/12/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-on-airport; https://www.internazionale.it/ultime-notizie-reuters/2026/10/12/faa-tells-us-airlines-to-exercise-caution-in-saudi-arabia-flights-citing-safety-risks; https://www.internazionale.it/ultime-notizie-reuters/2026/10/10/major-saudi-conferences-to-proceed-organisers-say-despite-deadly-airport-attack; https://aa.com.tr/en/middle-east/saudi-airports-face-growing-disruptions-amid-houthi-attacks-heightened-security-warnings/4085532; https://www.reuters.com/world/middle-east/skies-over-saudi-capital-riyadh-largely-empty-after-deadly-houthi-strikes-2026-10-12/; https://www.reuters.com/world/middle-east/loud-blast-heard-riyadh-airport-airlines-cancel-more-flights-2026-10-10/; https://www.reuters.com/world/asia-pacific/turkey-pakistan-egypt-saudi-arabia-condemn-houthi-attacks-riyadh-airport-2026-10-12/; https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-attacks-total-fatalities-climb-to-13-injuries-rise-above-300/; https://www.flightglobal.com/ops-safety/2026/10/riyadh-airport-operations-halted-after-renewed-attack/; https://www.reutersconnect.com/item/surveillance-footage-shows-before-and-during-the-moment-of-an-attack-at-king-khalid-international-airport-in-riyadh/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkwxT0FZMlNFTg; https://www.reutersconnect.com/item/surveillance-footage-shows-the-moment-of-the-attack-at-king-khalid-international-airport-in-saudi-arabia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjQxT0E3RTNDVA; https://www.rustourismnews.com/2026/10/12/dammam-airport-attacked-as-saudi-aviation-disruption-spreads/; https://www.thecliffnews.in/en/article/riyadh-airport-missile-attack-kills-12-injures-309; https://www.cbsnews.com/live-updates/iran-war-trump-us-elections-saudi-arabia-yemen-houthis/; https://www.investing.com/news/world-news/turkey-pakistan-egypt-saudi-arabia-condemn-houthi-attacks-on-riyadh-airport-4943116; https://www.thenationalnews.com/news/mena/2026/10/11/live-houthis-riyadh-airport-saudi-houthis/?arena_mid=OldBjUgzoRKwjSwzYDSs&arena_post_slug=ghalibaf-warns-of-iranian-internal-divisions; https://en.royanews.tv/news/74793; https://gulfnews.com/world/gulf/saudi/riyadh-airport-attacked-again-latest-death-toll-injuries-and-flight-changes-1.500706777
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q7_r1.jpg
+CHAR_COUNT: 2530
+---RESPONSE---
+As of Monday, October 12, 2026, the situation at Riyadh's King Khalid International Airport is serious and still developing. The airport remains closed following two deadly attacks over the weekend, and Saudi Arabia is facing a wider escalation involving Yemen's Houthi forces.
+
+Breaking developments
+What's happening right now
+
+Saturday, October 10: A missile attack struck the airport, killing 13 people and injuring more than 300.
+
+Sunday, October 11: Another projectile hit Terminal 4, causing a fire. One more person was killed and 11 were injured.
+
+Monday, October 12: Saudi authorities extended the airport closure while inspecting the damage and assessing whether operations can safely resume.
+
+Responsibility: Yemen's Iran-aligned Houthis claimed responsibility for Saturday's attack and additional strikes against Saudi targets. 
+Reuters
++1
+
+LATEST REPORTED IMPACT
+
+14
+Deaths across the two weekend attacks
+320+
+People injured
+99.7%
+Sunday flights cancelled
+Figures from Reuters reporting on October 12. 
+Reuters
++1
+Is the airport operating?
+
+No. The latest confirmed reports say that the airport remains closed, with no announced reopening time.
+
+Lufthansa has cancelled Riyadh flights through October 16, while Air France-KLM has suspended services through the end of October. Other international carriers are also cancelling flights. 
+Reuters
+
+Is Saudi Arabia retaliating?
+
+Yes. The Associated Press reports that Saudi Arabia has carried out airstrikes against Houthi targets in Yemen, including strikes in the capital, Sanaa. Saudi officials are also investigating how missiles penetrated defenses around the airport. 
+AP News
+
+The concern now is whether the attacks will continue and spread to other Saudi infrastructure. The Houthis have also claimed attacks against Dammam airport and Saudi oil facilities. 
+Reuters
+
+Latest reporting
+
+Reuters — Riyadh airport closure extended, October 12
+
+Associated Press — Saudi retaliation and regional developments
+
+The most important thing: This is no longer a single isolated airport incident. It is part of an escalating conflict between Saudi Arabia and the Houthis, with significant risks to civilian aviation.
+
+Are you asking because you or someone you know is in Riyadh, or because you want to understand whether this could turn into a larger regional war? I can focus on either.
+
+I can also monitor the situation and alert you to major developments, particularly another airport attack or a reopening announcement.
+
+Alert me to new Riyadh airport attacks or reopening
+---END---

@@ -1,0 +1,63 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-22T2154Z_T24
+TS_UTC: 2026-10-22T21:58:16Z
+PROMPT: toledo chemical explosion
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 124382
+CITATIONS_SHOWN: toledo.oh.gov
+CITATION_LINKS: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://toledo.oh.gov/news/2026/10/21/hazmat-evacuation-in-north-toledo; https://scribenet.response.epa.gov/site/site_profile.aspx?site_id=17475; https://www.wtol.com/article/news/local/north-toledo-hazmat-situation-evacuations/512-23d84bbb-60fc-4c49-aaf4-57ca35a7f8c6; https://www.fox2detroit.com/news/toledo-chemical-leak-update-57-people-treated-hospitals-evacuation-area-reduced; https://abcnews.com/US/chemical-tank-explosion-prompts-evacuation-shelter-place-orders/story?id=137454904; https://www.cbsnews.com/news/toledo-chemical-leak-evacuations-symptoms/; https://www.pbs.org/newshour/nation/chemical-tank-explosion-in-ohio-of-glycidyl-methacrylate-forces-evacuations-prompts-fears-of-another-blast; https://www.theguardian.com/us-news/2026/oct/21/toledo-ohio-tank-explosion-mass-evacuation; https://www.13abc.com/2026/10/22/toledo-chemical-leak-evacuation-zone-reduced/; https://abc7.com/post/toledo-ohio-hazmat-chemical-leak-tubing-piping-facility-forces-evacuation-residents/19963941/; https://www.wilx.com/2026/10/22/toledo-chemical-release-continues-more-than-36-hours-after-leak-evacuation-zone-reduced/; https://www.fox4news.com/news/toledo-chemical-leak-update-57-people-treated-hospitals-evacuation-area-reduced; https://www.toledoblade.com/local/environment/2026/10/21/residents-evacuated-in-place-chemical-glycidyl-methacrylate-north-toledo-plant/stories/20261021097; https://www.myjournalcourier.com/news/article/evacuation-area-around-toledo-chemical-tank-leak-22489512.php
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1841
+---RESPONSE---
+Toledo, Ohio chemical explosion — Latest update
+
+Thursday, October 22, 2026
+
+A chemical tank incident at MC Tank Terminal in North Toledo, Ohio, on Tuesday night, October 20, released hazardous chemicals into the air, prompting mass evacuations and emergency warnings.
+
+What we know
+
+Location: 1266 Progress Avenue, Toledo, Ohio.
+
+Chemical: Glycidyl methacrylate, used in plastics, paints and industrial coatings.
+
+Cause: Officials reported a problem during chemical transfer involving a roughly 5,500-gallon tank. The precise sequence of events remains under investigation.
+
+Injuries: 57 people have received hospital treatment, with seven still receiving care Thursday. None were reported in serious condition.
+
+Evacuations: Nearly 1,000 residents were initially affected. The evacuation radius has since decreased to one-quarter mile.
+
+Current danger: The chemical release has slowed significantly, but authorities have not confirmed that the incident is fully resolved. 
+AP News
++2
+
+Is the chemical dangerous?
+
+Yes. Glycidyl methacrylate exposure can cause burning eyes, throat irritation, skin irritation, headaches, dizziness and breathing difficulties.
+
+Emergency officials have been monitoring air quality and the risk of another explosion as the damaged tank cools. 
+EPA OSC Response
++1
+
+Latest emergency status
+
+As of Thursday afternoon, hazardous-materials crews had entered the site to assess conditions. The broader shelter-in-place order had been lifted, but evacuations remained in effect closest to the facility. 
+https://www.13abc.com
+
+For official updates, visit the City of Toledo emergency information page.
+
+What would you like to know most: whether the explosion was caused by negligence, how toxic the chemical is, or whether people living nearby are still in danger?
+
+Alert me when Toledo's evacuation order is lifted
+---END---

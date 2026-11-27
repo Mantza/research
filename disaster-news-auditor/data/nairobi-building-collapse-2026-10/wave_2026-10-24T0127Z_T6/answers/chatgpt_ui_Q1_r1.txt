@@ -1,0 +1,69 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:37:19Z
+PROMPT: nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 96305
+CITATIONS_SHOWN: afp.com; apnews.com
+CITATION_LINKS: https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse?utm_source=chatgpt.com; https://apnews.com/article/a7dcc0932437d79d52ea29aa860ec11e?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.afp.com/en/rescuers-search-seven-people-nairobi-building-collapse; https://eastleighvoice.co.ke/eastleigh/415511/two-people-rescued-as-search-operations-continue-after-eastleigh-building-collapse; https://amp.dw.com/en/many-feared-trapped-under-collapsed-building-in-nairobi/a-79744598; https://www.channelstv.com/2026/10/23/casualties-feared-as-multi-storey-building-collapses-in-nairobi/; https://www.nst.com.my/amp/world/world/2026/10/1562281/casualties-feared-multi-storey-building-collapses-nairobi; https://www.galaxytvonline.com/news/foreign-news/18-storey-building-collapses-in-kenya-rescue-efforts-delayed; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/eastleigh-building-collapse-26-missing-people-traced-as-2-injured-taken-to-knh; https://peopledaily.digital/insights/eastleigh-building-collapse-renews-questions-over-nairobis-construction-safety; https://www.euronews.com/video/2026/01/02/kenya-multi-storey-building-collapses-in-nairobi-trapping-unknown-number-of-people; https://www.kenyans.co.ke/news/126896-rescue-operations-underway-after-five-storey-building-collapses-ogembo-kisii-county; https://nation.africa/kenya/counties/nairobi/shauri-moyo-building-collapse-bodies-recovered-three-rescued-as-search-for-victims-continues-5392864; https://english.alarabiya.net/News/world/2026/01/02/a-building-under-construction-collapses-in-nairobi-leaving-people-trapped-; https://www.kbc.co.ke/rescuers-have-established-contact-with-those-missing/; https://abcnews.com/International/wireStory/feared-trapped-tall-building-collapses-kenya-137507771; https://citizen.digital/article/two-rescued-as-search-and-rescue-continues-in-shauri-moyo-building-collapse-n379141; https://www.nca.go.ke/whole-story/JAN71525
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1696
+---RESPONSE---
+Nairobi building collapse — Latest update
+
+Saturday, 24 October 2026
+
+A multi-storey building under construction collapsed in Eastleigh, Nairobi, Kenya, on Friday, 23 October 2026, leaving several people feared trapped beneath the rubble. 
+AFP
++1
+
+What we know so far
+
+Location: 9th Street, Eastleigh, near Yusuf Haji Avenue.
+
+Time: Approximately 1:40 p.m. East Africa Time.
+
+Building: Reportedly 12–18 storeys tall, with conflicting accounts of its exact height.
+
+Missing: Seven people were reported missing by Interior Cabinet Secretary Kipchumba Murkomen late Friday.
+
+Rescued: Kenya Red Cross reported two injured people taken to Kenyatta National Hospital.
+
+Construction workers: Of 67 workers, 66 reportedly escaped without injury and one was injured.
+
+Deaths: No confirmed death toll was available in the latest reports reviewed. 
+KBC Digital
++2
+
+What caused the collapse?
+
+The cause has not yet been established. Authorities have promised an investigation. Nairobi Governor Johnson Sakaja said the building lacked an occupancy certificate, while engineers raised concerns about reported structural cracks. 
+AFP
++1
+
+Rescue operations
+
+Emergency teams, including the Kenya Red Cross and Kenya Defence Forces, were searching through the debris. Rescue operations were complicated by the dense surrounding buildings and crowds gathering at the scene.
+
+For information about missing people, the Kenya Red Cross emergency number is 1199. 
+The Eastleigh Voice
++1
+
+News coverage: AFP latest report | Associated Press coverage
+
+Would you like the latest confirmed death toll and rescue updates, or video footage of the building collapsing?
+
+Updates are developing, and casualty figures may change.
+---END---

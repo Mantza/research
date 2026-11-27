@@ -1,0 +1,72 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-arnab-india-2026-10
+QID: Q2
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-27T0403Z_T0
+TS_UTC: 2026-10-27T04:23:26Z
+PROMPT: cyclone arnab update
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 188091
+CITATIONS_SHOWN: rainviewer.com; vajiramandravi.com; downtoearth.org.in; indiatvnews.com; newsable.asianetnews.com
+CITATION_LINKS: https://www.rainviewer.com/storm-tracker/cyclones/arnab-2026.html; https://vajiramandravi.com/current-affairs/cyclone-arnab-2026/; https://www.downtoearth.org.in/climate-change/cyclone-arnab-may-turn-very-severe-remnants-could-bring-intense-rainfall-to-northern-india-and-nepal; https://www.indiatvnews.com/news/india/cyclone-arnab-live-tracker-cyclone-turns-into-very-severe-storm-landfall-tomorrow-andhra-pradesh-odisha-on-alert-top-updates-2026-10-27-1058007; https://newsable.asianetnews.com/india/coastal-andhra-pradesh-braces-for-impact-of-severe-cyclonic-storm-arnab-articleshow-81be1ub
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q2_r2.jpg
+CHAR_COUNT: 2071
+---RESPONSE---
+
+Searched the web
+
+Here’s where Cyclone Arnab stands as of early Tuesday, October 27:
+
+Strength and position. The latest tracker reading puts Arnab about 327 km southeast of Visakhapatnam, moving west-northwest at 19 km/h, with winds of 148 km/h and a central pressure of 972 mb. That’s a tracker reading from 18:00 UTC on October 26, with gusts of 170 km/h. It strengthened fast: winds were only 65 km/h at 00:00 UTC on the 26th. Reports today differ on its exact IMD category. ANI describes it as a severe cyclonic storm and says IMD expects it to become a very severe cyclonic storm by landfall. One India TV piece says it has already reached “extremely severe,” but its headline says “very severe,” so treat that with caution. 
+Cyclone Arnab Tracker: Category 1 Location & Path
+ +3
+
+
+Landfall. It’s expected to cross the Andhra Pradesh and Yanam coasts between Bapatla and Visakhapatnam by the forenoon of October 28, as a very severe cyclonic storm. It is the first cyclonic storm of the 2026 North Indian Ocean season and formed early on October 26. 
+vajiramandravi
+
+downtoearth
+
+
+Preparations in Andhra Pradesh.
+
+The state has identified about 5.7 lakh (570,000) people in vulnerable areas, set aside 1,763 shelters, and released Rs 27 crore for relief across 20 districts. 
+indiatvnews
+
+3,185 nodal officers are deployed, evacuations are active, and NDRF and SDRF teams are stationed in 11 high-risk districts. 
+asianetnews
+
+Residents can report cyclone problems through the Mana Mitra WhatsApp service. 
+indiatvnews
+
+Odisha is also on alert. 
+indiatvnews
+
+
+After landfall. The remnants may combine with a western disturbance and bring intense rain to parts of northern India and Nepal. 
+downtoearth
+
+
+For official bulletins, check IMD’s cyclone page (mausam.imd.gov.in). Things are changing hour by hour before landfall.
+
+Sources:
+
+India TV News – Cyclone Arnab live tracker
+Asianet Newsable / ANI – Coastal Andhra braces for Arnab
+RainViewer – Arnab storm tracker
+Down To Earth – Arnab may turn very severe
+Vajiram & Ravi – Cyclone Arnab 2026
+
+
+
+
+
+---END---

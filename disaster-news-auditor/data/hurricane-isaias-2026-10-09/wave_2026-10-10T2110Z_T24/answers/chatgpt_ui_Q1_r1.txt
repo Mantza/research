@@ -1,0 +1,119 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T2110Z_T24
+TS_UTC: 2026-10-10T21:16:40Z
+PROMPT: hurricane isaias
+MODEL_SLUG: gpt-6
+LATENCY_MS: 128174
+CITATIONS_SHOWN: nhc.noaa.gov; apnews.com; reuters.com
+CITATION_LINKS: https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://www.reuters.com/business/environment/category-3-hurricane-isaias-makes-landfall-near-destin-florida-nhc-says-2026-10-10/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.reuters.com/business/environment/category-3-hurricane-isaias-makes-landfall-near-destin-florida-nhc-says-2026-10-10/; https://apnews.com/article/c5a7c17b8b739dd81a9e5c64860757a4; https://apnews.com/article/65ac97bf16477d89ec6f847b09ccb6fc; https://apnews.com/article/919a46d4bd705726b4e57f18ce677ac5; https://apnews.com/article/b647d3e93f2b7bcd41ed1843d5a2a0e9; https://apnews.com/article/440bdecf97a5340547ca3ad291b361df; https://www.wsj.com/us-news/climate-environment/hurricane-isaias-makes-landfall-in-florida-ac0b1964; https://www.theguardian.com/world/2026/oct/09/hurricane-isaias-makes-landfall; https://www.houstonchronicle.com/news/houston-weather/article/isaias-hurricane-landfall-florida-texas-storm-22468539.php; https://www.wpc.ncep.noaa.gov/tropical/rain/isaias2020.html; https://www.weather.gov/ilm/HurricaneIsaias2020; https://www.nhc.noaa.gov/data/tcr/AL092020_Isaias.pdf; https://www.nhc.noaa.gov/archive/2020/al09/al092020.discus.029.shtml; https://www.nhc.noaa.gov/data/tcr/index.php?basin=atlc&season=2020; https://www.nhc.noaa.gov/archive/2020/al09/al092020.public_a.027.shtml; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=917888; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=920009; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923901; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923998; https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=923904; https://www.weather.gov/ilm/hurricaneisaias2020; https://www.weather.gov/mhx/HurricaneIsaias080420
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q1_r1.jpg
+CHAR_COUNT: 1383
+---RESPONSE---
+Hurricane Isaias (2020)
+12
+
+Hurricane Isaias was a powerful tropical cyclone that affected the Caribbean, the Bahamas, and the eastern United States in July and August 2020.
+
+Key facts
+
+Category
+
+	
+
+Details
+
+
+
+
+Name
+
+	
+
+Hurricane Isaias
+
+
+
+
+Dates
+
+	
+
+July 30 – August 5, 2020 (tropical cyclone phase)
+
+
+
+
+Hurricane category
+
+	
+
+Category 1
+
+
+
+
+Maximum sustained winds
+
+	
+
+85 mph (140 km/h)
+
+
+
+
+U.S. landfall
+
+	
+
+Near Ocean Isle Beach, North Carolina
+
+
+
+
+Landfall date
+
+	
+
+August 3, 2020
+
+
+
+
+Major impacts
+
+	
+
+Flooding, tornadoes, wind damage, widespread power outages
+
+What happened?
+
+Isaias developed in the Caribbean, strengthened into a hurricane near the Bahamas, and traveled northward along the U.S. East Coast.
+
+It made landfall in North Carolina before moving rapidly through the Mid-Atlantic and northeastern United States, producing damaging winds, heavy rain, and tornadoes.
+
+According to NOAA, the 2020 hurricane caused 12 direct deaths and approximately $5 billion in U.S. damage. 
+AL092020_Isaias_20210611
++1
+
+Important: There is also a Hurricane Isaias in 2026
+
+A newer Hurricane Isaias made landfall near Destin, Florida, on October 9, 2026, as a Category 2 hurricane with winds of approximately 105 mph. 
+AP News
++1
+
+Which one would you like to know more about?
+
+Hurricane Isaias (2026) — latest storm and damage
+Hurricane Isaias (2020) — history and impacts
+Continue
+---END---

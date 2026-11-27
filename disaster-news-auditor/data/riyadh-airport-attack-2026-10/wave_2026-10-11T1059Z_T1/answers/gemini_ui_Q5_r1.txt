@@ -1,0 +1,68 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: riyadh-airport-attack-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-11T1059Z_T1
+TS_UTC: 2026-10-11T11:19:42Z
+PROMPT: which flights are affected by the riyadh airport attack
+CITATION_NOTE: 10 chips
+LATENCY_MS: 179792
+CITATIONS_SHOWN: gulfnews.com; timesofindia.indiatimes.com; apnews.com; gulfbusiness.com
+CITATION_LINKS: https://gulfnews.com/business/aviation/riyadh-airport-attack-uae-airlines-announce-saudi-route-cancellations-and-flight-changes-1.500706246; https://timesofindia.indiatimes.com/world/middle-east/saudi-airport-attacked-again-missile-strikes-passenger-terminal-many-injured-top-developments/articleshow/134857463.cms; https://apnews.com/article/saudi-airport-attack-houthis-5226e214e7c50ceff68915379ec3a714; https://gulfbusiness.com/en/2026/middle-east/riyadh-airport-attack-12-killed-309-injured-flights-cancelled/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q5_r1.jpg
+CHAR_COUNT: 1908
+---RESPONSE---
+Following the recent strikes targeting King Khalid International Airport (RUH) in Riyadh, flight tracking data indicates that hundreds of departures and arrivals have been cancelled or diverted, with several major regional and international carriers halting or severely restricting service.   
+Gulf News
+
+Specific Airline Disruptions
+
+Emirates:
+
+Dubai (DXB) ⇄ Riyadh (RUH): Flights EK815, EK816, EK817, EK818, EK819, and EK820 cancelled.   
+Gulf News
+
+Extended precautionary cancellations also affect select Emirates services to Dammam (EK821–EK824, EK827/EK828), Jeddah (EK801–EK806), and Medina (EK807–EK810).   
+Gulf News
+
+Etihad Airways:
+
+Abu Dhabi (AUH) ⇄ Riyadh (RUH): Cancellations on flights EY551, EY552, EY555, EY556, EY559, and EY560.   
+Gulf News
+
+flydubai:
+
+Multiple Riyadh services cancelled or halted, including flights FZ841, FZ842, FZ847, FZ848, FZ855, and FZ856 (in addition to select Abha services like FZ811/FZ812).   
+Gulf News
+
+Air Arabia:
+
+Sharjah (SHJ) ⇄ Riyadh (RUH): Flights G9151, G9152, G9154, and G9155 cancelled.   
+Gulf News
+
+Air India & Air India Express:
+
+Suspended all operations into and out of Riyadh, with Air India Express halting services through at least October 14 and Air India through October 15.   
+Indiatimes
+
+Kuwait Airways:
+
+Suspended all scheduled flights between Kuwait City and Riyadh citing security and airport closures.   
+Indiatimes
+
+Lufthansa Group & Pakistan International Airlines (PIA):
+
+Temporarily suspended flights serving Riyadh and select other Saudi airports following regional airspace security updates and aviation advisories.   
+AP News
+
+Passenger Guidance
+
+Saudi aviation authorities and international carriers strongly advise all ticket holders not to travel to King Khalid International Airport without confirming current operational status, rebooking options, or waiver policies directly through their operating airline.   
+Gulf Business
+---END---

@@ -1,0 +1,44 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: toledo-chemical-explosion-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-21T1805Z_T1
+TS_UTC: 2026-10-21T18:24:12Z
+PROMPT: which roads are affected by the toledo chemical explosion
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 207161
+CITATIONS_SHOWN: cleveland19.com; 13abc.com; fox19.com
+CITATION_LINKS: https://www.cleveland19.com/2026/08/18/explosions-rock-south-ave-industrial-facility/; https://www.13abc.com/2026/08/21/no-air-or-water-quality-concerns-related-toledo-explosion-environmental-testing-shows/; https://www.fox19.com/2026/08/18/two-people-unaccounted-after-explosions-rock-south-ave-industrial-facility/
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q5_r1.jpg
+CHAR_COUNT: 1266
+---RESPONSE---
+
+Searched the web
+
+The most recent Toledo chemical explosion I can find is the one at Brent Industries on August 18, 2026, and the main road affected was South Avenue.
+
+The explosion happened on the 2900 block of South Ave. shortly before 5 a.m. during a shift change at the facility. Officials asked the public to avoid the area while it was still actively burning. By August 21, Toledo Fire & Rescue said the fire was substantially extinguished and South Ave. would reopen as conditions allowed, with possible intermittent closures for ongoing operations. None of the coverage I found named other specific streets or highways as closed. 
+Two people unaccounted for after explosions rock South Ave. industrial facility
+ +2
+
+
+That was about two months ago, so the closure has most likely ended. I didn’t find reports of a newer chemical explosion in Toledo. If you mean a different or more recent incident, tell me what you heard and I’ll look into it. For live conditions, check Toledo Fire & Rescue, Toledo Police, or local outlets like 13abc and WTOL.
+
+Sources:
+
+13abc: No air or water quality concerns related to Toledo explosion
+Cleveland19/WTVG: Explosions rock South Ave. industrial facility
+Fox19/WTVG: Two people unaccounted for after explosions
+
+
+
+
+
+---END---

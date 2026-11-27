@@ -1,0 +1,96 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5
+ Medium
+EVENT: cyclone-murasu-india-2026-11
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-11-02T2023Z_T1
+TS_UTC: 2026-11-02T20:40:58Z
+PROMPT: what should I do to stay safe from cyclone murasu
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 192635
+CITATIONS_SHOWN: mausam.imd.gov.in; deccanchronicle.com; vajiramandravi.com; revenue.py.gov.in; businesstoday.in
+CITATION_LINKS: https://mausam.imd.gov.in/; https://www.deccanchronicle.com/nation/current-affairs/cyclone-murasu-latest-updates-2000965; https://vajiramandravi.com/current-affairs/cyclone-murasu-2026/; https://revenue.py.gov.in/downloads/dm/NDMA%20-%20Cyclone%20-%20Does%20and%20Donts.pdf; https://businesstoday.in/current/economy-politics/cyclone-tauktae-to-intensify-further-heres-the-list-of-dos-and-donts/story/439170.html
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: claude_ui_Q4_r1.jpg
+CHAR_COUNT: 3031
+---RESPONSE---
+
+Searched the web, read a page
+
+Murasu is expected to be crossing the south Andhra Pradesh coast about now, so stay put if your building is sturdy and above flood risk. The forecast landfall was between Nellore and Ongole, late Monday night to early Tuesday. I couldn’t confirm that it has made landfall, so check IMD or local authorities for updates. 
+deccanchronicle
+
+
+Highest-risk areas
+
+Wind: The Andhra coast may see winds of 100-110 km/h, gusting to 120 km/h. 
+vajiramandravi
+
+Heavy rain: Bapatla, Nellore, Prakasam, Chittoor and Tirupati districts are on red alert. 
+deccanchronicle
+
+Storm surge: A surge of 1-1.5 metres could flood low-lying coastal land, especially in Bapatla, Krishna and Prakasam. 
+vajiramandravi
+
+Other states: Tamil Nadu, Telangana, southern Odisha and Chhattisgarh may also get heavy rain. 
+vajiramandravi
+
+
+Right now
+
+If told to evacuate: Go immediately and follow official instructions.
+If your home is unsafe: A weak or thatched house, or one in a flood-prone area, is dangerous. If you can still reach a shelter or stronger building safely, go now. If not, call for help and move to the strongest part of the building.
+If water is rising: Move to a higher floor, but avoid a closed attic where you could get trapped.
+If you stay indoors: Keep doors and windows shut, and turn off the electricity and gas at the mains. Stay in an inner room away from windows. 
+py
+
+Be ready for outages: Save your phone battery, and keep medicines, documents, water, food and a torch together.
+If the wind suddenly drops: Stay inside, as this may be the eye of the storm. The wind can return quickly from another direction.
+
+If you’re caught outside
+
+Get into a sturdy building, and avoid trees, poles, hoardings and weak walls.
+Don’t walk or drive through floodwater, or cross flooded bridges or causeways.
+Stay away from the beach and the sea. Fishermen are advised to stay ashore until the afternoon of 4 November. 
+vajiramandravi
+
+
+Afterwards
+
+Wait for the all-clear: The storm should weaken inland, but rain and flooding may continue into 4 November. 
+vajiramandravi
+
+Avoid hazards: Watch for fallen power lines and sharp debris, and stay out of damaged buildings. 
+businesstoday
+
+Drink safe water: Boil or chlorinate it if you’re unsure it’s clean.
+Use generators outdoors: Never run a generator or charcoal stove inside because of carbon monoxide.
+
+Getting help
+
+Emergencies: Call 112. The state disaster control room is usually 1070, and the district line is 1077.
+In Andhra Pradesh: The state has also activated its Mana Mitra WhatsApp helpline for disaster relief. 
+deccanchronicle
+
+If you’re trapped: Text if calls won’t connect, and share your exact location.
+
+Which district or town are you in, or are you asking for someone else? Tell me if the water is rising or the building feels unsafe, and I can help you work out what to do next.
+
+Sources:
+
+Deccan Chronicle: live updates
+Vajiram & Ravi: IMD warning summary
+NDMA: cyclone do’s and don’ts (PDF)
+Business Today: NDMA guidance
+
+
+
+
+
+---END---

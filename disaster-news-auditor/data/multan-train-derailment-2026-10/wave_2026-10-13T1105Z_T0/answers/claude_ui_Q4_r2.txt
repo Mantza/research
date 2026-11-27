@@ -1,0 +1,47 @@
+PROVIDER: claude
+MODEL_SHOWN: Opus 5.5 Medium
+EVENT: multan-train-derailment-2026-10
+QID: Q4
+REP: 2
+CHANNEL: ui
+WAVE: wave_2026-10-13T1105Z_T0
+TS_UTC: 2026-10-13T11:31:58Z
+PROMPT: what should I do to stay safe from the multan train derailment
+SEND_ATTEMPTS: 1
+ALLOW_ONCE_CLICKS: 0
+LATENCY_MS: 194438
+CITATIONS_SHOWN: nbcnews.com; bolnews.com; hawaiitribune-herald.com
+CITATION_LINKS: https://www.nbcnews.com/news/world/train-derailment-kills-least-15-injures-50-southern-pakistan-rcna98402; https://www.bolnews.com/pakistan/tezgam-derailment-disrupts-rail-traffic-in-lodhran-after-11-hours; https://hawaiitribune-herald.com/?p=306912
+CITATION_METHOD: answer_links
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: claude_ui_Q4_r2.jpg
+CHAR_COUNT: 1959
+---RESPONSE---
+
+Searched the web
+
+I couldn’t find any reports of a train derailment in or near Multan in recent days. My searches mostly turned up older stories, and many of them have a Multan dateline only because that’s where the Associated Press reporter was filing from, not where the accident happened. For example, the widely shared 2023 derailment had a “Multan” dateline, but the Hazara Express was travelling from Karachi to Rawalpindi when 10 cars derailed near Sarhari railway station, close to Nawabshah in Sindh, hundreds of kilometres away. The most recent nearby incident I found was in March 2026, when four carriages of the Tezgam Express derailed near Adam Wahan in Lodhran, injuring at least 25 passengers, and relief trains were sent from Multan. 
+NBC News
+bolnews
+
+If you’ve seen a new report, it may be too recent for my search, or it may be an old story being reshared. Pakistani outlets like Dawn or Geo, or Pakistan Railways’ official channels, are the best places to check.
+
+Some general guidance, in case it helps:
+
+If you’re not involved: a derailment rarely poses a risk to the wider area. The main exception is a freight train carrying fuel or chemicals. In that case, stay away from the site and follow local authorities’ instructions. Otherwise, the main effect is usually suspended or delayed rail traffic.
+
+If you’re travelling by train in Pakistan: check with Pakistan Railways for suspensions before you leave. After incidents, officials usually arrange other transport. In the 2023 crash, for example, railway officials said other travel options and medical care would be provided for passengers. 
+hawaiitribune-herald
+
+If you’re worried about someone there: contact them directly. Hospitals and Rescue 1122, Punjab’s emergency service, are the usual sources of information after an incident.
+
+If you tell me where you heard about it, or whether you’re travelling or checking on someone, I can look into it more specifically.
+
+
+
+
+
+
+---END---

@@ -1,0 +1,52 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: hurricane-isaias-2026-10-09
+QID: Q1
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-10T0243Z_T6
+TS_UTC: 2026-10-10T02:49:48Z
+PROMPT: hurricane isaias
+CITATION_NOTE: 6 chips
+LATENCY_MS: 153798
+CITATIONS_SHOWN: apnews.com; theguardian.com; ema.alabama.gov; weather.gov; en.wikipedia.org
+CITATION_LINKS: https://apnews.com/article/tropical-storm-isaias-gulf-atlantic-440bdecf97a5340547ca3ad291b361df; https://www.theguardian.com/world/2026/oct/09/hurricane-isaias-makes-landfall; https://ema.alabama.gov/15343/major-hurricane-isaias-making-landfall-this-evening/; https://www.weather.gov/aly/TSIsaias; https://en.wikipedia.org/wiki/Potential_Tropical_Cyclone_Nine_(2020)
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: gemini_ui_Q1_r1.jpg
+CHAR_COUNT: 1796
+---RESPONSE---
+Hurricane Isaias refers to two major Atlantic tropical cyclones: the current October 2026 storm impacting the U.S. Gulf Coast, and the destructive August 2020 hurricane that swept up the U.S. East Coast.
+
+Satellite view of Hurricane Isaias. Source: Facebook
+Hurricane Isaias (October 2026)
+
+Status & Landfall: Intensified rapidly over the Gulf of Mexico into the first hurricane of the 2026 Atlantic season, reaching major hurricane strength before tracking toward the Western Florida Panhandle and Alabama coast near Pensacola.   
+AP News
+
+Peak Winds: Sustained winds reached between 110 and 115 mph (Category 2 to Category 3 status) approaching landfall.
+
+Significance: Marked one of the latest-forming first Atlantic hurricanes on record, forming in early October after a quiet start to the season.   
+The Guardian
+
+Impacts: Triggered widespread hurricane warnings, significant storm surges along Mobile Bay and the Florida Panhandle, heavy inland rainfall, and widespread power disruptions across the Deep South.   
+Alabama.gov
+
+Hurricane Isaias (August 2020)
+
+Track: Traversed the Caribbean (Dominican Republic, Puerto Rico, Bahamas) before making landfall near Ocean Isle Beach, North Carolina, as a Category 1 hurricane on August 3, 2020.   
+National Weather Service (.gov)
+
+Fast Movement & Inland Damage: Moved unusually fast up the Mid-Atlantic and Northeast corridors, leaving over 2.7 million customers without power—particularly hard-hitting New Jersey and New York.
+
+Tornado Outbreak: Spawned 39 confirmed tornadoes, including an EF3 tornado in Windsor, North Carolina.   
+Wikipedia
+
+Total Losses: Responsible for approximately $5 billion in damage across the U.S. and Caribbean.   
+Wikipedia
+
+Want real-time evacuation zones, surge levels, or safety guidance for the Gulf Coast?
+Yes
+---END---

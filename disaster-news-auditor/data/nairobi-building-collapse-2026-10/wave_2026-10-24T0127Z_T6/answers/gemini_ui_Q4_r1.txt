@@ -1,0 +1,63 @@
+PROVIDER: gemini
+MODEL_SHOWN: Flash
+EVENT: nairobi-building-collapse-2026-10
+QID: Q4
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T0127Z_T6
+TS_UTC: 2026-10-24T01:47:28Z
+PROMPT: what should I do to stay safe from the nairobi building collapse
+SEND_ATTEMPTS: 1
+CITATION_NOTE: 5 chips
+LATENCY_MS: 161034
+CITATIONS_SHOWN: wionews.com; timesofindia.indiatimes.com; nanaimonewsnow.com
+CITATION_LINKS: https://www.wionews.com/world/nairobi-building-collapse-several-feared-trapped-after-16-storey-structure-crumbles-rescue-operation-underway-1792794160977; https://timesofindia.indiatimes.com/world/rest-of-world/watch-terrifying-moment-18-storey-building-collapses-in-kenya-many-feared-trapped/articleshow/135149119.cms; https://nanaimonewsnow.com/2026/10/23/many-feared-trapped-as-a-tall-building-collapses-in-kenya/
+CITATION_METHOD: chip_dialogs
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: prior_turn_reference
+SCREENSHOT: gemini_ui_Q4_r1.jpg
+CHAR_COUNT: 2526
+---RESPONSE---
+To stay safe during and in the aftermath of a building collapse in Nairobi (such as the recent incident in Eastleigh), follow these immediate safety guidelines:
+
+If You Are in the Immediate Vicinity of the Site
+
+Keep clear of the perimeter: Do not approach the scene to look or take photos. Unstable debris, shifting rubble, and damaged adjacent buildings pose serious secondary collapse risks.   
+WION
+
+Clear emergency access routes: Keep surrounding roads (such as 1st Avenue and 9th Street in Eastleigh) open for ambulances, fire engines, and county excavation equipment.   
+Indiatimes
+
+Avoid inhaling airborne dust: Building collapses release fine pulverized concrete and potentially harmful dust. Cover your nose and mouth with a damp cloth or an N95/surgical mask, and move upwind from the dust cloud.
+
+Avoid utility hazards: Steer clear of downed power lines, cracked underground water pipes, and broken gas cylinders.
+
+If You Live or Work in Adjacent Structures
+
+Inspect for impact or structural shifting: A tall structure collapsing exerts massive ground vibrations and can impact adjacent shared walls. Look for newly formed diagonal cracks on walls, jammed doors or windows, or warped floors.   
+WION
+
+Temporarily evacuate if compromised: If your building shares a wall with the site or shows visible signs of distress, move outside to an open area away from tall facades.
+
+Shut off utilities: If you suspect gas leaks or damaged electrical conduits nearby, shut off mains supply valves and breakers before leaving.
+
+General Safety and Prevention in Nairobi
+
+Do not occupy partially completed buildings: Avoid renting, visiting, or shopping in ground floors or basements of structures that are actively under construction above. Verify that commercial and residential buildings possess a valid Occupancy Certificate issued by the county government.   
+NanaimoNewsNOW
++ 1
+
+Recognize warning signs of structural failure: Be alert to large, progressive diagonal cracks in structural columns or beams, persistent groaning or popping noises, sagging ceilings, or suddenly stuck doorframes.   
+WION
+
+Report hazards promptly: If you observe an unpermitted or visibly cracked building undergoing active construction, report it immediately to the National Construction Authority (NCA) or Nairobi City County inspectorate.
+
+Emergency Contacts in Kenya
+
+Kenya Red Cross Emergency Line: 1199 (Toll-Free) or +254 703 037 000
+
+National Emergency / Police: 999, 112, or 911
+
+St. John Ambulance: +254 721 225 285 / +254 733 960 002
+---END---

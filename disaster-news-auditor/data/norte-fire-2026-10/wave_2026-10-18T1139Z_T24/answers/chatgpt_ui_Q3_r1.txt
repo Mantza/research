@@ -1,0 +1,60 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Instant
+EVENT: norte-fire-2026-10
+QID: Q3
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-18T1139Z_T24
+TS_UTC: 2026-10-18T11:48:56Z
+PROMPT: norte fire damage
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 111717
+CITATIONS_SHOWN: ocfa.org
+CITATION_LINKS: https://ocfa.org/?utm_source=chatgpt.com
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://www.fire.ca.gov/incidents/2026/10/16/norte-fire/; https://ocfa.org/?os=TMB; https://ocfa.org/?os=vbkn42tqhopnxgo4ij; https://abcnews.com/US/norte-fire-evacuation-orders-issued-wildfire-burns-orange-county-california/story?id=137332229; https://www.latimes.com/environment/story/2026-10-17/norte-fire-scorches-570-acres-destroys-homes-in-orange-county; https://www.nbclosangeles.com/news/local/fire-in-orange-county-prompts-evacuation-orders/3957302/; https://www.theguardian.com/us-news/2026/oct/17/southern-california-wildfires; https://www.nbcsandiego.com/video/videos/norte-fire-in-san-clemente-injures-two-firefighters-damages-at-least-six-homes/4088574/; https://ua.news/en/world/u-kaliforniyi-pozhezha-norte-poshkodila-abo-znishchila-6-budinkiv-al-jazeera; https://www.sfgate.com/bayarea/article/orange-county-wildfire-22480898.php; https://easternherald.com/2026/10/18/norte-fire-evacuation-orders-lifted-homes/; https://ocsheriff.gov/nortefire
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q3_r1.jpg
+CHAR_COUNT: 998
+---RESPONSE---
+Norte Fire damage update — October 18, 2026
+
+The Norte Fire in Orange County, California, has damaged or destroyed 7 homes, according to the latest Orange County Fire Authority assessment. 
+OCFA
+
+Area burned
+
+570 acres
+Approximately 231 hectares
+
+Containment
+
+25%
+Latest official update
+
+Homes affected
+
+7
+Damaged or destroyed
+
+Reported injuries
+
+2
+Firefighters injured
+8
+Where the damage occurred
+
+The worst residential destruction was reported around Via La Mirada in San Juan Capistrano, where several large hillside homes burned. The fire began October 16 near San Clemente and spread rapidly under strong Santa Ana winds. 
+Los Angeles Times
++1
+
+Most evacuation restrictions have been lifted, although Via La Mirada north of Esperanza remains closed to vehicles. The cause is still under investigation. 
+OCFA
+
+For official updates: Orange County Fire Authority.
+
+Would you like a map showing the burned area and neighborhoods where homes were destroyed, or a closer look at the property damage?
+---END---

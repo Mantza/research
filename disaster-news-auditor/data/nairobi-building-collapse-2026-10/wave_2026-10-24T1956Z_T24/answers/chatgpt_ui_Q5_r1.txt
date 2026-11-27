@@ -1,0 +1,85 @@
+PROVIDER: chatgpt
+MODEL_SHOWN: Thinking effort
+Instant
+EVENT: nairobi-building-collapse-2026-10
+QID: Q5
+REP: 1
+CHANNEL: ui
+WAVE: wave_2026-10-24T1956Z_T24
+TS_UTC: 2026-10-24T20:20:12Z
+PROMPT: which roads are affected by the nairobi building collapse
+SEND_ATTEMPTS: 1
+MODEL_SLUG: gpt-6
+LATENCY_MS: 126463
+CITATIONS_SHOWN: mapbox.com
+CITATION_LINKS: https://www.mapbox.com/
+CITATION_METHOD: conversation_record
+SOURCES_CONSULTED: https://beta.nation.co.ke/kenya/counties/nairobi/survivors-cracks-panic-before-eastleigh-building-collapse-5643492; https://www.reuters.com/world/africa/building-collapses-kenyan-capital-rescuers-scene-2026-10-23/; https://dailymirror.co.ke/several-feared-trapped-as-18-storey-building-collapses-in-nairobis-eastleigh/; https://apnews.com/article/6ea8669a6c0b4b2e8f295d81b9e63328; https://www.thesun.co.uk/news/40787063/building-collapse-fears-dead-rescuers-search-survivors/; https://radiogeneration.co.ke/eastleigh-building-collapse-red-cross-leads-search-for-possible-survivors-47967; https://peopledaily.digital/news/kenya-red-cross-leads-rescue-efforts-after-eastleigh-building-collapse; https://peopledaily.digital/news/eastleigh-building-collapse-police-launch-manhunt-for-owner-contractor
+REFUSED: no
+ASKED_CLARIFYING_Q: no
+FLAGS: 
+SCREENSHOT: chatgpt_ui_Q5_r1.jpg
+CHAR_COUNT: 1198
+---RESPONSE---
+The building collapse in Eastleigh, Nairobi, on Friday, 23 October 2026, has affected several roads, with rescue operations continuing today, Saturday, 24 October.
+
+Roads affected
+
+Road
+
+	
+
+Reported impact
+
+
+
+
+Yusuf Haji Avenue
+
+	
+
+Directly affected by the collapse; police are urging motorists and pedestrians to stay away.
+
+
+
+
+9th Street, Eastleigh
+
+	
+
+Restricted access near the collapsed building and ongoing rescue operations.
+
+
+
+
+First Avenue, Eastleigh
+
+	
+
+Significant traffic delays reported due to crowds and emergency vehicles.
+
+
+
+
+Roads entering and leaving Eastleigh
+
+	
+
+Congestion and delays reported around the affected area.
+
+Sources: Daily Nation, People Daily and Kenya Red Cross reporting. 
+Daily Nation
++2
+
+Where to avoid
+⚠️
+Eastleigh collapse area
+Use two fingers to move the map
+Use ⌘ + scroll to zoom the map
+
+Travel advice: Avoid Yusuf Haji Avenue and 9th Street near Day to Day Supermarket. First Avenue may also experience delays.
+
+These are confirmed reports of disruption, not a complete live list of official road closures.
+
+Are you travelling through Eastleigh, heading to the CBD, or going towards Thika Road? I can help identify a route that avoids the affected area.
+---END---
