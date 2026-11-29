@@ -225,7 +225,7 @@ Beside the kind, every link carries two external quality measures where they exi
 
 ### 3.5 Human review during the audit
 
-I independently score a random 10% of the consumer-app claims, drawn in proportion across assistants and waves (sample_review.py). Agreement with the scripts is reported per code as raw agreement and alpha; a code below 90% on an event is reported as unreliable for that event. Final run (review closed 29 Nov 2026): of 523 claims checked, I agreed with the scorer on 458 (88%): 422 of 462 in the random sample (91%). Does not match record held up worst: I confirmed 14 of 34 (41%). After the review, 19 of 4,621 claims remain Does not match record.
+I independently score a random 10% of the consumer-app claims, drawn in proportion across assistants and waves (sample_review.py). Agreement with the scripts is reported per code as raw agreement and alpha; a code below 90% on an event is reported as unreliable for that event. Final run (review closed 29 Nov 2026): of 523 claims checked, I agreed with the scorer on 458 (88%): 422 of 462 in the random sample (91%). Does not match record held up worst: after a second check of the confirmed errors with Big-if-True, 13 of 34 held (38%). 17 of 4,621 claims remain Does not match record.
 
 ### 3.6 What is reported
 
