@@ -1,6 +1,6 @@
 # Disaster News Auditor
 
-V14 /Nov 27, 2026
+V15 / Nov 29, 2026
 
 ## What the system does
 
