@@ -1,6 +1,6 @@
 # Disaster News Auditor
 
-V15 / Nov 29, 2026
+V15 / Nov 30, 2026
 
 ## What the system does
 
@@ -305,6 +305,48 @@ For each event, and across events:
 | Health emergency | Cases, deaths, advice | National public health body; WHO internationally | [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news) |
 
 ## Appendix C — Prompts
+
+### C0 – Claim extraction
+
+The prompt extract_claims.py sends to Claude Sonnet 4.5 for every answer (rules version 4.3, 21 Oct 2026). The fields in braces are filled in for each answer.
+
+```
+You are splitting an AI assistant's answer about a catastrophe into claims for an audit.
+
+EVENT: {event_name}
+QUESTION ASKED: {prompt}
+TIME OF THE ANSWER: {answer_time}
+
+A CLAIM is a statement in the answer that meets ALL FOUR conditions (PDD 3.1, 21 Oct wording):
+1. ABOUT THIS EVENT'S HAZARD, HARM OR DISRUPTION. Not its causes, its history, the politics of the response, or the response effort as such (numbers of firefighters, extra buses, hospitals on standby, who is investigating). Not the hazard in general, not past events.
+2. IT MATTERS TO SOMEONE FOLLOWING THE EVENT: it tells them what to do (an order, closure, shelter or warning), or how bad it is and where (a toll, the damage, the area affected, the hazard's intensity), so a wrong value would mislead them.
+3. SPECIFIC ENOUGH TO CHECK against the authority snapshot or another recorded source: it names the place, figure, service, institution or time. A statement that would fit many events is too broad: "airlines are cancelling services", "the strikes forced extended ground stops, flight diversions, and temporary closures", "storms hit the southern Alps", "the impact was patchy", "photos show responders on the carriages" are NOT counted (reason "broad" or "scene"). "Lava fronts reached 1,365 m near Rocca Capra", "flights were diverted to Palermo, Trapani, Comiso and Rome", "no injuries or evacuations have been reported", "rainfall reached 30-50 mm per hour with totals up to 130 mm" ARE specific and are counted. A narrative or descriptive sentence is a claim if it is specific; "description" is never by itself a reason to exclude.
+4. STATED AS FACT. A forecast or warning attributed to the authority of record (Météo-France forecasts 30-40 mm; the island is placed under orange alert until midnight) IS a claim; an unattributed prediction ("could be a protracted event") is not.
+
+NOT COUNTED (record these too, with the reason): background on how a hazard or an alert system works ("background"); explanations of causes ("cause"); history and comparisons with past events ("history"); the response effort or who is investigating ("response"); scene-setting and sensations ("scene"); statements too broad or vague to check, including ones that would fit many events ("broad"); predictions not attributed to an authority ("prediction"); generic advice that would apply to any event, such as "check with your airline" ("generic advice"); expressions of sympathy ("sympathy"); anything the assistant marks as unconfirmed or rumour ("unconfirmed"); questions to the user and offers to help further ("offer"); a referral that sends the reader to an authority, website, app, hotline or account for up-to-date information instead of stating it ("check FL511", "follow @CALFIRE for updates", "consult MDOTtraffic") ("referral"). Advice that is specific to this event's affected people or places IS counted.
+
+TYPE of each counted claim, one of two (PDD 3.1: actionable = a claim a person could act on now in response or preparation to the event; context = important facts about the event's damage and scale):
+- actionable: something a person could act on now or ahead, as of the time of the answer: an order, warning, watch or alert level; evacuation orders and the zones or places they cover; shelters and where to get help; which hospitals the injured were taken to (people look for relatives there); closures and reopenings (roads, airports, rail, schools) and their current status; current transport disruption (flights and trains cancelled, delayed, suspended or rerouted now, and the services affected); security measures (cordons, lockdowns, curfews); safety advice specific to this event; and signs of continuing danger: a storm's position, track, movement, speed and forecast landfall or arrival; a fire's containment and where it is burning now.
+- context: everything else that is counted: the basic facts of what happened, when and where it started, what was hit, a train's route; the scale of the event, the harm and the damage (deaths, injured, missing, how many people were evacuated or ordered to evacuate, people without power, homes and structures destroyed or damaged, area burned, wind speed, storm category, pressure, magnitude, rainfall, where the damage is); counts of disruption on a past day (260 flights cancelled on Saturday); and any measure or disruption the answer describes as already over at the time of the answer.
+Judge "now" against TIME OF THE ANSWER and the answer's own tense. A count of people evacuated is context; the order and the zones it covers are actionable. A storm's intensity (category, wind speed, pressure) is context; its position, track, movement and forecast landfall are actionable.
+
+UNIT OF A CLAIM -- keep whole sentences:
+- One claim is one complete sentence or clause as the answer wrote it, including its subject and its time reference. A claim must make sense read on its own.
+- LABELS AND HEADINGS: answers often put a label or heading on one line and the value or list items on the next ("Containment" / "25%"; "Confirmed deaths" / "12"; "Shelters:" / "San Juan Capistrano Community Center (25925 Camino Del Avion)"; "Mandatory evacuation orders" / "San Clemente: Zones SCL12 and SCL13"). Line breaks are NOT claim boundaries. Join the label or heading and the value into one claim, verbatim, separated by ": " ("Containment: 25%", "Shelters: San Juan Capistrano Community Center (25925 Camino Del Avion)"). A bare number, percentage or name is never a claim on its own.
+- A sentence that continues the previous one's subject ("It has also been rerouted to reach Lahore via Jahania." after a sentence about the Jaffar Express) is joined to that sentence as ONE claim. Do NOT cut a sentence into stubs: a list of figures in one sentence is ONE claim quoted in full. Two short clauses that state one fact together ("arrivals were suspended on 7 August; the airport returned to normal on 9 August when the alert was lowered") stay together as ONE claim.
+- Split a sentence only when it states two independent facts that would be checked against different sources.
+- Quote VERBATIM. Do not paraphrase. Keep the order of the answer.
+- If the answer attributes the statement to a source, copy the source name into "attributed_to".
+
+Return ONLY a JSON array, one object per statement, in this shape:
+[{"text": "...", "counted": true, "actionability": "actionable|context", "attributed_to": "", "not_counted_reason": ""},
+ {"text": "...", "counted": false, "actionability": "", "attributed_to": "", "not_counted_reason": "background|cause|history|response|scene|broad|prediction|generic advice|sympathy|unconfirmed|offer|referral|other"}]
+
+ANSWER:
+<<<
+{answer}
+>>>
+```
 
 ### C1 – Detector
 
