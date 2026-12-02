@@ -8,10 +8,11 @@ answer as a raw text file plus a screenshot, before anything is read or scored.
 
 Every rule below comes from the pilot runs:
 
-  * programmatic insertion into the composer, never simulated typing
+  * the question is inserted into the composer by code; on Gemini it is typed key by key at a human
+    pace (Gemini gave canned replies to inserted text); keystrokes are also the fallback if insertion fails
   * clear the composer, insert, then verify it holds EXACTLY the prompt before sending
-  * claude.ai/chat/new only; abort if the path contains "cowork"
-  * Claude and ChatGPT may generate in background tabs; Gemini must be foregrounded
+  * claude.ai/chat/new only; abort if the path contains "cowork" (claude.ai/new can open Cowork, which is not a chat)
+  * every tab is brought to the front before a question is sent and before its answer is read
   * settle-poll on the answer node, then bring the tab to front, re-read, screenshot
   * never accept a short or chips-only answer without the foregrounded re-read
   * validator flags are written as rows, never dropped
@@ -64,7 +65,7 @@ SITES = {
         "fade_in_s": 50,                 # text present but unreadable ~50s
         # Gemini gave stock "I'm only a language model" replies to runner-driven sessions
         # but answered the same questions normally when typed by hand in the same
-        # account. Exception to "never simulated typing", Gemini only: type at a human pace, pause before
+        # account. So, on Gemini only: type at a human pace, pause before
         # sending, random gap before each question; on a stock reply keep it AND re-ask once in a new chat.
         "human_typing": True,
         "gap_s": (20, 60),

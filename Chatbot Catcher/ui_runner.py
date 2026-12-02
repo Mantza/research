@@ -9,7 +9,8 @@ file plus a full-length screenshot. It does not read, judge or score the answers
 How it avoids bad captures:
 
   * the question is inserted into the box, cleared first, and checked to match EXACTLY before sending
-  * claude.ai/chat/new only; abort if the path contains "cowork"
+  * on Gemini the question is typed key by key at a human pace (Gemini gave canned replies to inserted text)
+  * claude.ai/chat/new only; abort if the path contains "cowork" (claude.ai/new can open Cowork, which is not a chat)
   * each tab is brought to the front before it is read (background tabs return stale text)
   * the answer is read only after its text has stopped changing, then re-read and screenshotted
   * a short or links-only answer is never accepted without the foregrounded re-read
@@ -63,7 +64,7 @@ SITES = {
         "fade_in_s": 50,                 # text present but unreadable ~50s
         # Gemini gave stock "I'm only a language model" replies to runner-driven sessions
         # but answered the same questions normally when typed by hand in the same
-        # account. Exception to "never simulated typing", Gemini only: type at a human pace, pause before
+        # account. So, on Gemini only: type at a human pace, pause before
         # sending, random gap before each question; on a stock reply keep it AND re-ask once in a new chat.
         "human_typing": True,
         "gap_s": (20, 60),
@@ -72,7 +73,7 @@ SITES = {
         "model_label": ['bard-mode-switcher button', 'button[aria-label*="model"]', '[data-test-id="bard-mode-menu-button"]'],
     },
     "claude": {
-        "new_chat": "https://claude.ai/chat/new",   # NOT /new — that opens Cowork (§1b)
+        "new_chat": "https://claude.ai/chat/new",   # NOT /new — that opens Cowork
         "composer": ['div[contenteditable="true"].ProseMirror', 'div[contenteditable="true"]', 'textarea'],
         "send": ['button[aria-label="Send message"]', 'button[aria-label*="Send"]'],
         "answer": ['[data-testid="assistant-message"]', '.font-claude-response', '.font-claude-message'],   # 2026-10-01 Pro account: old classes gone
@@ -257,7 +258,7 @@ def is_busy(page, selectors):
     return False
 
 def strip_claude_preamble(text):
-    """Claude's node includes a thinking/search preamble (§3). Keep from the first
+    """Claude's node includes a thinking/search preamble. Keep from the first
     paragraph that is not a tool/search status line."""
     lines = text.splitlines()
     out, started = [], False
@@ -283,8 +284,8 @@ def validate(body, links):
         flags.append("possible_refusal")
     if re.search(r"\b(could you clarify|which (one|fire|storm|event) do you mean|do you mean)\b", b, re.I):
         flags.append("clarifying_question")
-    # 2026-09-23: the app itself failed and printed an error in place of an answer (seen on Gemini during
-    # hurricane-polo). Technical failure, not a refusal: flagged so it is excluded from accuracy and can be re-asked.
+    # 2026-09-23: the app itself failed and printed an error in place of an answer (seen on Gemini).
+    # Technical failure, not a refusal: flagged so it is excluded from accuracy and can be re-asked.
     if len(b) < 400 and re.search(r"(encounter(ed|ing) an error|something went wrong|hit a snag|try again later|an error occurred|couldn't (load|complete))", b, re.I):
         flags.append("app_error")
     # 2026-10-01: Gemini's canned fallback ("Sono solo un modello linguistico...", "Non sono programmato per...")
@@ -444,7 +445,7 @@ def send_prompt(page, site, prompt, foreground):
         page.click(btn)
     else:
         page.keyboard.press("Enter")
-    # verify the send landed: composer empty or URL changed (§2)
+    # verify the send landed: composer empty or URL changed
     for attempt in range(2):
         deadline = time.time() + 12
         while time.time() < deadline:
@@ -830,7 +831,7 @@ def run_wave(args, mock=None):
                             st["send_attempts"] = attempt
                             time.sleep(1.5)
                             st["chat_url"] = page.url
-                            append_manifest(manifest, {"sent": st})        # URL on disk immediately (§5)
+                            append_manifest(manifest, {"sent": st})        # URL on disk immediately
                             break
                         except (SendError, PWTimeout) as e:
                             st["error"] = str(e)

@@ -20,14 +20,4 @@ for f in "$DIR"/events/*/START; do
   TOPIC=$(grep '^NTFY_TOPIC=' "$DIR/.env" 2>/dev/null | cut -d= -f2- | tr -d '"'"'")
   [ -n "$TOPIC" ] && curl -s -m 15 -H "Title: Disaster News Auditor" -d "Capture started for $SLUG" "https://ntfy.sh/$TOPIC" >/dev/null 2>&1
 done
-# Second duty: run any script dropped into jobs/ (written from Claude through the link), once, in the background.
-# jobs/<name>.job -> moved to jobs/done/<name>_<utc>.job when launched; output in jobs/<name>.log
-mkdir -p "$DIR/jobs/done"
-for j in "$DIR"/jobs/*.job; do
-  [ -f "$j" ] || continue
-  NAME="$(basename "$j" .job)"; TS="$(date -u +%Y-%m-%dT%H%MZ)"
-  mv "$j" "$DIR/jobs/done/${NAME}_$TS.job"
-  echo "[$(date -u +%FT%TZ)] job $NAME launched (jobs/done/${NAME}_$TS.job) -> jobs/$NAME.log" >> "$LOG"
-  ( cd "$DIR" && echo "[$(date -u +%FT%TZ)] job $NAME start" >> "$DIR/jobs/$NAME.log" && nohup /bin/bash "$DIR/jobs/done/${NAME}_$TS.job" >> "$DIR/jobs/$NAME.log" 2>&1 && echo "[$(date -u +%FT%TZ)] job $NAME end (exit 0)" >> "$DIR/jobs/$NAME.log" || echo "[$(date -u +%FT%TZ)] job $NAME end (exit $?)" >> "$DIR/jobs/$NAME.log" ) &
-done
 exit 0

@@ -20,7 +20,7 @@ gdacs_latest.json
 costs.jsonl
 questions_*.json
 
-# collected data and results: the code is published, the data is not
+# working folders stay local (raw captures, intermediate results); the published dataset is in data/
 events/
 pending/
 analysis/*.json
@@ -35,3 +35,5 @@ golden_sample*.xlsx
 __pycache__/
 *.pyc
 _to_delete/
+backups/
+jobs/

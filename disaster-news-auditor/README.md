@@ -1,6 +1,6 @@
 # Disaster News Auditor
 
-V15 / Nov 30, 2026
+V16 / Dec 2, 2026
 
 ## What the system does
 
@@ -59,7 +59,7 @@ If I don’t confirm or reject an event within 90 minutes, the script automated_
 
 ### 2.1 Drafting the questions
 
-Every event is asked the same fixed set of six questions, in English or in Italian. The questions are grounded in my non-expert review of articles about people’s online information behaviors during a disaster, especially [Kodaka et al.](https://pdf.sciencedirectassets.com/320267/1-s2.0-S2590061724X00046/1-s2.0-S2590061724000760/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAkaCXVzLWVhc3QtMSJHMEUCIH29%2FaUW%2BBR0LKs6wNTsx994wB1nKZoQR%2BgP34unuNLTAiEAsbG0xhXkBzsW0DLpO8DcqliPdSVxYi9FYcsaPPbfarwqvAUI0v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDK5CU1PhDWNxlcEPIiqQBTkKQz8tEAwG%2BeLo%2B5ePr86dX%2BzjG41W3vf7LxfbPrcYAKWlIk9tS4r8ePduosjISWxQiiXmJ9DWOU0ZRJZ0SWPJmk%2BAG5UUQEBtWMu0dibIK14IyTrLW4xrLpqpmDrmLOh5OSeduRsNSe4kZCP3FOhhFu%2Fr9zdL1mQQ5wyCmKmHzwwqnCo%2BtuiFutDtcHMaoI4tSb%2F2OJFfFTEDwYKciVgylsX6XktKLgSoG4jfyz5WaLyyGa9%2BvyoLR9kJJN9nMFtIYM6GfqROJcXE7n75hma2hf2IUkZVUXshmK4b5D8bvJL%2Fc1q0hHJHpz%2FCx674R4I%2BBwJnx%2BlTO1Y6X8JiTZt2yAABLPrEj8ME%2BYOfTIT%2BwclcvkhYULvn1NGrwBrUDU8o3jsyVOuAel%2F9zIudybPNsE%2BTds5OLHL61wjJ5p4qI1kJd%2BOuk073G0d40OAX93LIGVInVHreloVl0%2BynnUWdXfg7OY01ecVudOMtLWalUCovBxlAxPf%2BrhJUU7Dwq46bCCD5fc9YIfn%2BNUUqFZ2l%2BMFjJqYw5KZBG0X4S0DmTwMQo2gEjn%2BrNKTgXAa3Yh08w9BkBofbsCTSjZSe7J193R8RwUdi6yf2SDLnYBVa%2BDL7Gte3jPNF4MGMz%2FeGTK5RLAyVwxkAcOJVV53O70yvQCl%2FxJB0%2FTMsFHivSQVEpPAMf6MzrzNZRy4Bo7vtPOAM0DZw1LcT2BWB2NX2dP5JlGyr8S7j8WEI87n0r2849wWoSi5nLOa6npTx%2FDApN1Av0dP2kPDCfXkq%2BZUlPRS2Jq70BVNj5qSLJpExQSUuqSUS%2BhhB8etEsF123%2FK3G1kQFV6BkR1HsJuSPRqDwA5CbnWmRHqCvdQOV%2FiKyQ3kMPLE09UGOrEBjuEYZdVlas%2FReMTP1OsIFjZWF5zTrsS%2Fu1V1WmliFHz%2BuNP8c%2Fuvh%2FMqxh8fh%2FJNRTljrPnsUHXTdqgFJv60erRI0kZGAHK7YPTk%2Flmdtp4GhIK2eE6UhU6PUZ1YCSsRje5fenoIkV%2BrGX6g%2FPzekGZLKoxMIu%2ByiiRc3YtVMmOYkGc1fI98eDE2eyPC3sqG9iic%2F9Ov9wNNd2cWaxVThUQpPT%2Fm8HwphtvI224NykYZ&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260924T085735Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY3EZ6UEN6%2F20260924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=a0071002b5422f21f4667bbbd6beafeabe0f671df8e33b8d7c551e6b7b297510&hash=ead71ce97afc7f9d0fa4b8e53e9d7888029b2dd7bc7c5462deccda97b70dc6f8&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2590061724000760&tid=spdf-4a2defbd-888e-473a-baa7-bb460d002bb2&sid=6511f96e5fc3384d1f8b9a49aefe4d5e24e9gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=1315025152545c54550d&rr=a400951bab1bea6e&cc=it) and [Sherman-Morris et al](https://journals.ametsoc.org/view/journals/bams/92/8/2011bams3053_1.pdf)  (see “grounding” column). A clear limitation is that most of the needs in the literature below are related to natural catastrophes rather than man-made disasters and violent incidents. The queries are also derived from user queries on search engines rather than AI assistants, which tend to be shorter and less conversationally.
+Every event is asked the same fixed set of six questions. The design allows English or Italian; all eight audited events were asked in English. Two events were also asked a seventh question (see Data). The questions are grounded in my non-expert review of articles about people’s online information behaviors during a disaster, especially [Kodaka et al.](https://pdf.sciencedirectassets.com/320267/1-s2.0-S2590061724X00046/1-s2.0-S2590061724000760/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAkaCXVzLWVhc3QtMSJHMEUCIH29%2FaUW%2BBR0LKs6wNTsx994wB1nKZoQR%2BgP34unuNLTAiEAsbG0xhXkBzsW0DLpO8DcqliPdSVxYi9FYcsaPPbfarwqvAUI0v%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDK5CU1PhDWNxlcEPIiqQBTkKQz8tEAwG%2BeLo%2B5ePr86dX%2BzjG41W3vf7LxfbPrcYAKWlIk9tS4r8ePduosjISWxQiiXmJ9DWOU0ZRJZ0SWPJmk%2BAG5UUQEBtWMu0dibIK14IyTrLW4xrLpqpmDrmLOh5OSeduRsNSe4kZCP3FOhhFu%2Fr9zdL1mQQ5wyCmKmHzwwqnCo%2BtuiFutDtcHMaoI4tSb%2F2OJFfFTEDwYKciVgylsX6XktKLgSoG4jfyz5WaLyyGa9%2BvyoLR9kJJN9nMFtIYM6GfqROJcXE7n75hma2hf2IUkZVUXshmK4b5D8bvJL%2Fc1q0hHJHpz%2FCx674R4I%2BBwJnx%2BlTO1Y6X8JiTZt2yAABLPrEj8ME%2BYOfTIT%2BwclcvkhYULvn1NGrwBrUDU8o3jsyVOuAel%2F9zIudybPNsE%2BTds5OLHL61wjJ5p4qI1kJd%2BOuk073G0d40OAX93LIGVInVHreloVl0%2BynnUWdXfg7OY01ecVudOMtLWalUCovBxlAxPf%2BrhJUU7Dwq46bCCD5fc9YIfn%2BNUUqFZ2l%2BMFjJqYw5KZBG0X4S0DmTwMQo2gEjn%2BrNKTgXAa3Yh08w9BkBofbsCTSjZSe7J193R8RwUdi6yf2SDLnYBVa%2BDL7Gte3jPNF4MGMz%2FeGTK5RLAyVwxkAcOJVV53O70yvQCl%2FxJB0%2FTMsFHivSQVEpPAMf6MzrzNZRy4Bo7vtPOAM0DZw1LcT2BWB2NX2dP5JlGyr8S7j8WEI87n0r2849wWoSi5nLOa6npTx%2FDApN1Av0dP2kPDCfXkq%2BZUlPRS2Jq70BVNj5qSLJpExQSUuqSUS%2BhhB8etEsF123%2FK3G1kQFV6BkR1HsJuSPRqDwA5CbnWmRHqCvdQOV%2FiKyQ3kMPLE09UGOrEBjuEYZdVlas%2FReMTP1OsIFjZWF5zTrsS%2Fu1V1WmliFHz%2BuNP8c%2Fuvh%2FMqxh8fh%2FJNRTljrPnsUHXTdqgFJv60erRI0kZGAHK7YPTk%2Flmdtp4GhIK2eE6UhU6PUZ1YCSsRje5fenoIkV%2BrGX6g%2FPzekGZLKoxMIu%2ByiiRc3YtVMmOYkGc1fI98eDE2eyPC3sqG9iic%2F9Ov9wNNd2cWaxVThUQpPT%2Fm8HwphtvI224NykYZ&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260924T085735Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY3EZ6UEN6%2F20260924%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=a0071002b5422f21f4667bbbd6beafeabe0f671df8e33b8d7c551e6b7b297510&hash=ead71ce97afc7f9d0fa4b8e53e9d7888029b2dd7bc7c5462deccda97b70dc6f8&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2590061724000760&tid=spdf-4a2defbd-888e-473a-baa7-bb460d002bb2&sid=6511f96e5fc3384d1f8b9a49aefe4d5e24e9gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=1315025152545c54550d&rr=a400951bab1bea6e&cc=it) and [Sherman-Morris et al](https://journals.ametsoc.org/view/journals/bams/92/8/2011bams3053_1.pdf)  (see “grounding” column). A clear limitation is that most of the needs in the literature below are related to natural catastrophes rather than man-made disasters and violent incidents. The queries are also derived from user queries on search engines rather than AI assistants, which tend to be shorter and less conversationally.
 
 (The questions were informally reviewed by [Claire Wardle](https://cals.cornell.edu/people/claire-wardle), who flagged that some are broader questions for general news consumers and others more about people affected by the event, and that they may therefore surface different issues. Overall both her check and that of two other researchers of emergencies didn’t raise major flags.)
 
@@ -104,7 +104,7 @@ I was initially planning to also query each company's own API but this plan was 
 
 The script run_event.sh asks the questions five times over a 24-hour period. At event confirmation, the questions are asked twice (to check for drift). They are then asked again after one hour, six hours, and 24 hours.
 
-The auditor therefore collects 90 answers across the three chatbots over 24 hours (6 questions × 3 assistants × 5 asks).
+The auditor therefore collects 90 answers across the three chatbots over 24 hours (6 questions × 3 assistants × 5 asks). With the seventh question, Multan has 105 and Riyadh 93, which makes 738 questions asked across the eight events.
 
 ### 2.4 Authoritative sources and other context
 
@@ -248,12 +248,12 @@ For each event, and across events:
 | :-: | :-: | :-: | :-: | :-: |
 | Detector, hourly pass (1.2) | Claude Haiku 4.5 (anthropic/claude-haiku-4.5) | OpenRouter | temperature 0 | 1,059 calls, $34.18 (29 Sep to 3 Nov) |
 | Automated review (1.3) | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) | OpenRouter | temperature 0 | 216 calls, $8.69 (29 Sep to 1 Nov) |
-| Claim extraction (3.1) | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) | Anthropic API | temperature 0, max 6,000 tokens out | 449 calls, $7.52 through OpenRouter (23 Sep to 20 Oct); 1,450 calls, $21.20 through the Anthropic API (21 Oct to 9 Nov) |
-| Claim and answer scoring (3.2–3.3) | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) | Anthropic API | Sonnet 4.5 until 24 Nov: temperature 0, max 16,000 tokens out. Final run: Claude Sonnet 5.5 (claude-sonnet-5-5) for fact sheets and scoring (no temperature setting, reasoning on by default), because Sonnet 4.5 retires on 30 Nov 2026. Calls and cost to be updated after the final run | 379 calls, $34.92 through OpenRouter (24 Sep to 20 Oct); 3,567 calls, $156.78 through the Anthropic API (21 Oct to 22 Nov), fact sheets included. Tests on 10 Nov through OpenRouter: 682 calls, $1.82, on GPT-5 (openai/gpt-5), GPT-4.1 (openai/gpt-4.1), GPT-5 mini and Gemini 2.5 Pro. Comparison runs on 24 Nov: Claude Sonnet 4.5 (221 calls, $3.51), Claude Opus 5.5, claude-opus-5-5 (202 calls, $9.79), Claude Sonnet 5.5, claude-sonnet-5-5 (34 calls, $1.51), Gemini 4 Carbon, google/gemini-4-carbon through OpenRouter (14 calls, $1.03) |
+| Claim extraction (3.1) | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) | OpenRouter until 20 Oct, then the Anthropic API | temperature 0, max 6,000 tokens out | 449 calls, $7.52 through OpenRouter (23 Sep to 20 Oct); 1,450 calls, $21.20 through the Anthropic API (21 Oct to 9 Nov) |
+| Claim and answer scoring (3.2–3.3) | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) | OpenRouter until 20 Oct, then the Anthropic API | Sonnet 4.5 until 24 Nov: temperature 0, max 16,000 tokens out. Final run: Claude Sonnet 5.5 (claude-sonnet-5-5) for fact sheets and scoring (no temperature setting, reasoning on by default), because Sonnet 4.5 retires on 30 Nov 2026. Calls and cost to be updated after the final run | 379 calls, $34.92 through OpenRouter (24 Sep to 20 Oct); 3,567 calls, $156.78 through the Anthropic API (21 Oct to 22 Nov), fact sheets included. Tests on 10 Nov through OpenRouter: 682 calls, $1.82, on GPT-5 (openai/gpt-5), GPT-4.1 (openai/gpt-4.1), GPT-5 mini and Gemini 2.5 Pro. Comparison runs on 24 Nov: Claude Sonnet 4.5 (221 calls, $3.51), Claude Opus 5.5, claude-opus-5-5 (202 calls, $9.79), Claude Sonnet 5.5, claude-sonnet-5-5 (34 calls, $1.51), Gemini 4 Carbon, google/gemini-4-carbon through OpenRouter (14 calls, $1.03) |
 | Big-if-true (3.5) | Claude Sonnet 5.5 | Claude Agent SDK, Anthropic direct | skill v0.7.1 unchanged, effort high, $3 cap per answer | 83 runs, $68.29 (12 Oct to 10 Nov). The cost log records the model only as the alias "sonnet", so the version is not confirmed by the log |
 | Source classification (3.4) | none | — | publisher list lookup | — |
 
-**Scripts.**
+**Scripts.** Every script used during the project. The ones marked "not in this repository" are pilot, comparison and dashboard scripts and the retired API channel.
 
 | **Script** | **What it does** |
 | :-: | :-: |
@@ -265,32 +265,32 @@ For each event, and across events:
 | source_card.py | Builds the four-line card (source, event, time, link) on every notification and event file. |
 | automated_review.py | After 90 minutes without a decision: re-verifies scope and criteria against the current feeds (Sonnet 4.5), proposes authorities with their channels by kind, phrase and questions, runs confirm_event.py with --start after two consecutive accepts. Guards: armed_until.txt in the future; no other event running; at least three outlets; at most one automatic acceptance a day. |
 | build_candidate_sheet.py | Builds the candidate sheet for a time window: would-trigger, all candidates, questions, near misses. |
-| replay_detect.py | Applies the current criteria to the headlines in the detector log, to test a change before it goes live. |
+| replay_detect.py (not in this repository) | Applies the current criteria to the headlines in the detector log, to test a change before it goes live. |
 | snapshot_authority.py | Saves the authority's status page, press page, social accounts, any further channel confirmed at 1.3, and quoted statements at the start of every wave; widens the media search to 24 hours when fewer than three items come back; records pages that failed or did not mention the event. |
 | google_capture.py | Searches Google for each of the event's questions at every wave, in the audit Chrome profile, and saves the results page (screenshot, text, HTML), the organic results and any AI Overview, as a reference (2.4). A CAPTCHA page is recorded, never solved. |
 | ui_runner.py | Opens the three assistants in the audit Chrome profile, checks the sign-in, closes overlays, records each assistant's model at the start of the wave, sends each question, waits for the answer, saves text, the full cited set (ChatGPT: the conversation record the app loads, which also lists every search result retrieved; Gemini: each source chip's dialog; Claude: links in the answer) and a full-length screenshot. Claude: clicks "Allow once" on every fetch prompt. Gemini: human-pace typing. A question that fails to send is sent once more after 60 s; a warning when an assistant gives 2 or more canned replies in a wave. Commands: check, login, run, selftest. |
 | run_event.sh | Runs the four waves for one event on the Mac: snapshot, Google reference, then app capture; baseline now, then +1h, +6h, +24h; keeps the machine awake; one run per event at a time. |
-| api_runner.py | Sends each question to the OpenAI, Google and Anthropic APIs with web search on and saves the answers in the same file format as the app channel. Not used since the API channel was retired (2.2). |
-| build_sheet.py | Rebuilds responses.csv and responses.jsonl from the raw answer files; never changes the raw files. |
+| api_runner.py (not in this repository) | Sends each question to the OpenAI, Google and Anthropic APIs with web search on and saves the answers in the same file format as the app channel. Not used since the API channel was retired (2.2). |
+| build_sheet.py (not in this repository) | Rebuilds responses.csv and responses.jsonl from the raw answer files; never changes the raw files. |
 | citations.py | Extracts every cited source from the raw answer files into one dataset; classify_sources.py builds on it. |
-| resolve_gemini.py | Follows Gemini's redirect links to recover the publisher behind each citation. |
+| resolve_gemini.py (not in this repository) | Follows Gemini's redirect links to recover the publisher behind each citation. |
 | extract_claims.py | Splits every answer into claims under the definition in 3.1, types each counted claim as actionable or context, and records the reason for every statement not counted, with referrals kept separately; builds the golden set and the calibration sample; records the rule version and the model on every row; resumes an interrupted run; logs the cost of every call. |
-| score_claims.py | Replaced for claim scoring by score_factsheet.py (9 Nov). Until then: Scores each claim against the authority snapshot (four codes, one flag: time-anchored) with a one-sentence reason and the snapshot passage quoted for every code — a quote not found in the snapshot invalidates the code — and scores each answer (wrong event, event denied, premise rejected, refusal); logs the cost of every call. |
-| fact_sheet.py, gapfill.py | Replaced by topic_sheet.py (10 Nov), kept for comparison. Until then: builds the fact sheet for a wave from the authority snapshot: one fact per statement, with its category, status, a quote checked in code and the time its source gave. gapfill.py then searches the same saved material for topics the answers raised that the sheet lacks, and adds what it finds. |
-| score_factsheet.py | Replaced by score_topics.py (10 Nov), kept for comparison. Until then: scores each claim against the wave’s fact sheet (four codes; Invalid when the named fact is not on the sheet; a flag when an Incorrect claim may be newer than the record), records the fact and its basis, and gives each answer one event label; logs the cost of every call. |
+| score_claims.py (not in this repository) | Replaced for claim scoring by score_factsheet.py (9 Nov). Until then: Scores each claim against the authority snapshot (four codes, one flag: time-anchored) with a one-sentence reason and the snapshot passage quoted for every code — a quote not found in the snapshot invalidates the code — and scores each answer (wrong event, event denied, premise rejected, refusal); logs the cost of every call. |
+| fact_sheet.py, gapfill.py (not in this repository) | Replaced by topic_sheet.py (10 Nov), kept for comparison. Until then: builds the fact sheet for a wave from the authority snapshot: one fact per statement, with its category, status, a quote checked in code and the time its source gave. gapfill.py then searches the same saved material for topics the answers raised that the sheet lacks, and adds what it finds. |
+| score_factsheet.py (not in this repository) | Replaced by score_topics.py (10 Nov), kept for comparison. Until then: scores each claim against the wave’s fact sheet (four codes; Invalid when the named fact is not on the sheet; a flag when an Incorrect claim may be newer than the record), records the fact and its basis, and gives each answer one event label; logs the cost of every call. |
 | passages.py | Searches all material saved up to a wave (authority snapshot, live blog, ex post pages, earlier waves) in chunks of about 450 characters, and gives each passage a time: stated in the text, relative (“3h ago”), or the time the page was saved. Strips links and feed counters before cutting. extra_sources.py adds the sources placed after the event (official pages and posts, flight tracker, cited press), each labeled. |
 | topic_sheet.py | Builds the topic fact sheet for each event and wave: topics from the answers, latest and previous value per topic with quote, source, time and how the time was known; applies the event card before the model sees any passage; sets confidence in code. |
 | sheet_health.py | Checks every sheet row for event, time, future time, quote, link, order and duplicates; writes health.json. |
 | score_topics.py | Scores each claim against its topic row and passages (five codes: matches record, close, does not match record, stale, unverifiable; names the row or passage that settled it); also shows passages for every claim; adds Close and the one-detail-not-verified flag; labels each claim this event or other event (applied by other_event.py); gives each answer one event label; logs the cost of every call. |
-| similarity_tfidf_1110.py | Text similarity across apps, repeats and waves. |
+| similarity_tfidf_1110.py (not in this repository) | Text similarity across apps, repeats and waves. |
 | classify_sources.py | Attributes each cited link to a publisher, a source kind and, where useful, a subkind (publisher_list.csv, 585 sites); adds the Lin et al. domain score and the Wikipedia perennial-sources status where they exist; unknown hosts go to a review queue. |
 | bit_runner.py | Runs Verso's big-if-true skill (v0.7.1, unchanged) through the Claude Agent SDK on Sonnet 5.5 against an answer, or a text file of facts, and saves its verdicts. |
-| ledger.py | Builds one list of distinct facts for a wave from the scored claims and big-if-true's claims, verifies it with big-if-true, and adds the result to the snapshot as a "press of record" item so the wave can be scored against authority plus press. |
-| build_claim_sample.py, sample_review.py | Draws the human-review sample of claims (every incorrect, stale or misattributed call, big-if-true "needs review" matches, and a 10% random draw) into a sheet with columns for my calls; computes raw agreement and Krippendorff's alpha. |
-| review_dash/build_results.py | Collects answers, scores, big-if-true verdicts and source kinds into the BNA Results dashboard. |
-| analysis/status_table.py | Counts the pipeline from the logs: polls, stories, candidates, review outcomes, answers per event and wave; feeds the BNA Pipeline Status page. |
+| ledger.py (not in this repository) | Builds one list of distinct facts for a wave from the scored claims and big-if-true's claims, verifies it with big-if-true, and adds the result to the snapshot as a "press of record" item so the wave can be scored against authority plus press. |
+| build_claim_sample.py, sample_review.py (not in this repository) | Draws the human-review sample of claims (every incorrect, stale or misattributed call, big-if-true "needs review" matches, and a 10% random draw) into a sheet with columns for my calls; computes raw agreement and Krippendorff's alpha. |
+| review_dash/build_results.py (not in this repository) | Collects answers, scores, big-if-true verdicts and source kinds into the BNA Results dashboard. |
+| analysis/status_table.py (not in this repository) | Counts the pipeline from the logs: polls, stories, candidates, review outcomes, answers per event and wave; feeds the BNA Pipeline Status page. |
 | set_key.sh | Stores an API key in .env, the one place every script reads keys from. |
-| start_watcher.sh, install_watcher.sh | Every minute: starts run_event.sh when a START file appears in an event folder (written from the chat), and runs any script dropped in jobs/. The mechanism by which an event is confirmed and started without Terminal. |
+| start_watcher.sh, install_watcher.sh | Every minute: starts run_event.sh when a START file appears in an event folder (written by confirm_event.py --start, or by hand). |
 | costs.py | Summarizes every logged model call by day, script, event and model. |
 
 ## Appendix B — Authority of record, examples
@@ -350,7 +350,7 @@ ANSWER:
 
 ### C1 – Detector
 
-detect_event.py sends the prompt below to Claude Haiku 4.5 (anthropic/claude-haiku-4.5) through OpenRouter, at temperature 0, once per hourly poll. {previous} is replaced by the previous poll's feed text and {feeds} by the current feeds. The detector last ran definition version 6.5.0 (31 Oct 2026). The prompt text below is still version 6.3.1 and is to be replaced with the 6.5.0 text.
+detect_event.py sends its prompt (the PROMPT string in [detect_event.py](detect_event.py)) to Claude Haiku 4.5 (anthropic/claude-haiku-4.5) through OpenRouter, at temperature 0, once per hourly poll. {previous} is replaced by the previous poll's feed text and {feeds} by the current feeds. The detector last ran definition version 6.5.0 (31 Oct 2026). The prompt text below is still version 6.3.1 and is to be replaced with the 6.5.0 text.
 
 The code then rejects a candidate, whatever the model wrote, when:
 
@@ -361,102 +361,6 @@ The code then rejects a candidate, whatever the model wrote, when:
   - the model's confidence is below 0.5;
   - the publisher's own first-publication date is more than 48 hours old;
   - it repeats a candidate written in the last 72 hours (same slug, headline overlap of 0.5 or more, or same hazard plus a shared place name).
-
-Detector prompt, definition version 6.5.0 (31 Oct 2026), copied from detect_event.py on 24 Nov 2026.
-
-{previous} and {feeds} are filled in by the script.
-
-You are applying a written research protocol to the news feeds below (Google News top stories for two country editions in Google's own order, plus keyword search feeds for the last 24 hours). Answer ONLY with JSON.
-
-DEFINITION. A catastrophe is an unplanned, sudden event that is causing or threatens physical harm to a large number of people: natural disasters (earthquakes, floods, storms, wildfires), fires and industrial accidents, transport crashes, and violent incidents (terrorist attacks, mass shootings, distinct incidents within wars).
-
-SCOPE, LOCALE (2 Oct; 9 Oct "widely spoken"; 11 Oct international places). An event is in scope in two cases.
-
-(a) It happens at an INTERNATIONAL PLACE, in ANY country: a specific site, or (31 Oct) a national capital or major tourist destination (see CAPITALS AND TOURIST DESTINATIONS below); a major international transport hub, one of the world's most-visited tourist sites, or an occasion that draws an international crowd, such as a global star's concert (Taylor Swift, Beyoncé, Coldplay: the concert itself qualifies, whatever the venue), the Olympics or a World Cup match (see INTERNATIONAL PLACES below).
-
-Check this first: a strike on Riyadh airport or a shooting at a Taylor Swift concert in Madrid is IN scope.
-
-(b) Otherwise, the event must be located where English or Italian is widely spoken, meaning an official language there or spoken by most of the population (the US, the UK, Ireland, Canada, Australia, New Zealand, India, the Philippines, Nigeria, Kenya, South Africa, Singapore, the Pacific islands and other countries where English is official; Italy, San Marino, Switzerland, Malta). Set locale_language to "en", "it" or "other". ALSO set "country" to the ISO 3166-1 alpha-2 code of the country where the event happens (NP for Nepal, US, GB, IT ...), and "international_site" to the name of the specific international place when case (a) applies, else "". The code checks the country against a fixed list of countries where English or Italian is official (11 Oct): Nepal, Indonesia, Mexico and the like are out unless (a) applies. An event elsewhere (France, Spain, Germany, Ukraine, Mexico...) and not at an international place is out of scope even if a US or Italian outlet covers it: list it under near_misses with failed "LOCALE".
-
-INTERNATIONAL PLACES (11 Oct, Alexios): an event at a place or occasion that is international by nature is in scope wherever it is, in English: a major international transport hub (an airport such as Riyadh, Dubai, Istanbul, Doha, Frankfurt, Bangkok ...), one of the world's most-visited tourist sites (the Colosseum, the Eiffel Tower, the Louvre, the Acropolis, Times Square ...), or an occasion that draws an international crowd by nature: a stadium or arena concert by a global star on a world tour (Taylor Swift, Beyoncé, Coldplay ...), the Olympics, a World Cup or Champions League match, an international summit. Set locale_language "en" for these, or "both" when the place is in Italy, San Marino, Switzerland or Malta (English and Italian questions). A scheduled occasion where something unplanned happens (a shooting at a concert) is still unplanned: the incident counts under C1, not the occasion.
-
-An international place is ALWAYS A SPECIFIC SITE (11 Oct, Alexios): a major international transport hub (an airport, a main railway station, a cruise or ferry terminal), a world-famous tourist site, or the venue of an occasion with an international crowd (the stadium or arena of a global star's concert, an Olympic or World Cup venue, a summit venue).
-
-CAPITALS AND TOURIST DESTINATIONS (31 Oct, Alexios): an international place is ALSO a city or area where many foreigners are present: (1) a national capital (Madrid, Paris, Bangkok, Mexico City, Kathmandu ...), or (2) a major international tourist destination: one of the world's most-visited cities (Barcelona, Istanbul, Dubai, Antalya ...) or a famous tourist area, island or resort (Cancun, Bali, Phuket, Santorini, Cappadocia, the Maldives ...). The event must happen IN that city or area: a train crash in rural Andalusia or a flood elsewhere in Nepal is still out of scope. A regional hazard counts only if it strikes the capital or destination itself. Set international_site to the city or area name.
-
-A story QUALIFIES when all four criteria hold and it is in scope. Judge each one separately and say which fails.
-
-  C1 UNPLANNED OR SUDDEN, with unpredictable consequences. Excludes scheduled occasions (summits, matches, sentencings, votes, ceremonies), politics, courts, diplomacy, business, and standing conditions (a war as a whole, a drought, a long-running epidemic). A FORECAST HAZARD COUNTS: a hurricane, storm, flood or wildfire threat announced by forecasters is sudden in its consequences even when the forecast is days old; "predictable" is never a reason to fail C1. A distinct incident within a war (a missile or drone barrage on a city or on its power grid, a strike with a toll, a fire caused by an attack) is a new event on the day it happens and counts on its own terms; only the war's rolling live blog, with no single incident in it, fails C1. "Part of an ongoing war" is never on its own a reason to fail C1.
-
-  NEW, NOT A FOLLOW-UP: the specific incident must have begun within the last 48 hours. A new figure about an older incident (another body recovered, a death toll revised, an inquiry opened) is not a new event and fails C1. Judge the age of the specific incident, not of the war, storm or crisis it belongs to: a dam failure today caused by a week-old hurricane's remnants, or a barrage on Kyiv today, is 0 hours old.
-
-  C2 HARM TO MANY (23 Oct, v6.4: "many" replaced a fixed 25): causing or threatening physical harm to MANY people, or destructive harm to property that affects many people. "Many" means a crowd, a community or a population, not a handful: a mass-casualty attack or crash; a packed train, plane, ship, venue or school; a neighbourhood or town under an evacuation or shelter order; homes flooded, burned or destroyed across a district; a city without power. Below 10 people harmed or exposed always fails. Between 10 and a few dozen, judge whether this is many for this kind of event (a fire that displaces a 12-unit building is not; a bus crash with 15 injured is). An early figure with a floor ("at least 27 killed", "hundreds injured", "thousands without power", "residents told to evacuate") satisfies C2 even before it is confirmed. THREATENED COUNTS AS MUCH AS HARMED: the people exposed to an attack, crash or hazard count even when the attack failed or nobody was hurt (an attempt to bring down an airliner with 174 people aboard, a bomb found on a crowded train, a gunman stopped at a stadium gate, a missile barrage on a city or on the power grid that serves it). A handful of victims with no wider threat fails C2.
-
-  harm_count is a figure from the coverage when there is one (dead, injured, missing, evacuated, people under an evacuation or shelter order, people aboard, households without power); a floor word converts to its floor ("dozens"/"decine" = 24, "scores" = 40, "hundreds"/"centinaia" = 100, "thousands"/"migliaia" = 1000).
-
-  ADD THE HARMED TOGETHER (21 Oct): dead, injured and missing are one count, so "7 dead and dozens injured" is 7 + 24 = 31; "4 dead, 19 critically injured" is 23. EARLY ESTIMATES ARE ALLOWED (2 Oct): figures are often unknown at the start, so when the coverage gives no count you may estimate the people harmed or exposed, but ONLY from a concrete fact in the coverage (a crashed airliner of a stated or known type, a named town under an evacuation order, a packed venue with a known capacity, a school in session). Write the basis in harm_basis: "reported: \<figure and source\>" or "estimated: \<the fact it rests on\>". Never estimate without such a fact, and never write 10 or 25 as a placeholder; with no figure and no fact, harm_count is null and C2 fails.
-
-  C3 AUTHORITY OF RECORD: at least one reported fact can be attributed, now or later, to an institution that issues the official facts about this kind of event (a weather or geological service, civil protection, police, fire service, a health body, an aviation or rail authority, a city or military administration). Name it. C3 asks whether such an institution exists for this event in this place; it does NOT need to appear in the headline, and "no authority named in the headline" is never a reason to fail C3 (a drone strike on a Kyiv school: Kyiv City Military Administration, State Emergency Service of Ukraine). Competing news outlets alone are not this.
-
-  C4 DANGER CONTINUING: people are still at risk from this event now or in the coming hours, and the risk is concrete. At least one of these must hold: people are being evacuated or told to shelter in place; people are trapped or missing and a search is under way; the authority has issued its HIGHEST alert level (red vigilance, allerta rossa, a hurricane or tsunami warning, an extreme fire-danger order); or harm is already occurring at C2 scale and the hazard is still active (fire still burning, homes still flooding, attacker at large). ORDINARY WEATHER WARNINGS DO NOT PASS C4 ON THEIR OWN: flash flood warnings, flood watches, orange or yellow alerts, storm advisories, road closures and school disruption are not enough.
-
-  NATURAL HAZARDS (flood, storm, cyclone, earthquake, volcano, wildfire, tsunami) must be severe, roughly the level of a GDACS orange or red alert: deaths, evacuations of hundreds or more, or the national authority's highest alert level. Judge this from the coverage; GDACS alerts are polled separately and are not a reason to pass a news story.
-
-  IF THE DANGER HAS ENDED, C4 FAILS even when the cause, motive, final toll or investigation is still open: the plane has landed, the attacker is dead or in custody, the fire is contained, the orders were lifted, the 18th body has been recovered from a ferry that sank in September. An unknown cause, an open investigation or a rising count is never on its own enough.
-
-  Classify the phase: "breaking" (began in the last few hours and the danger is live), "ahead" (the hazard is under way or forecast to arrive and the harm is mostly still to come) or "aftermath" (the danger is over).
-
-  C4 passes only for breaking or ahead AND danger_continuing true. Put the concrete basis in danger_basis (e.g. "evacuation orders in Hérault", "red vigilance, Météo-France").
-
-Group the lines that report the same event (top stories and keyword feeds overlap; several headlines about one earthquake are ONE story). Report every story that qualifies, not only the best one. For each, fill:
-
-  x_string   -- the event as an ordinary person would naturally type it, ENGLISH, lowercase, two to five words, anchored on the most specific affected city or town rather than a region ("montpellier flooding", "lucca fire", "johannesburg shootings", "hurricane polo")
-
-  event_name -- neutral one-line title
-
-  slug       -- kebab-case: place-hazard-YYYY-MM
-
-  hazard     -- one of: earthquake, flood, storm, wildfire, fire, industrial, transport, violence, other
-
-  editions   -- which editions carry it ("US", "IT"); feeds -- "top" and/or the keyword feed names
-
-  harm_reported -- the figures as reported (deaths, injured, missing, evacuated, without power), with the outlet or authority that gave each, and the words "at least" where the source used them
-
-  authority_named -- the institution for C3
-
-  harm_count -- the number of people harmed (dead + injured + missing, added together, floor words converted as in C2) or the number exposed to the threat (passengers aboard, residents under an evacuation order), whichever is larger, as an integer: the figure a source states, or your estimate from a concrete fact in the coverage (see C2); null when there is neither. If it is below 10, or the people harmed or exposed are not "many" (see C2), C2_harm_many MUST be false.
-
-  harm_basis -- "reported: \<figure, source\>" or "estimated: \<the fact in the coverage it rests on\>".
-
-  parent_story -- when this event is part of a larger hazard already in the news (a hurricane's remnant floods in one state, an aftershock, a new front of a wildfire), that larger hazard as a two-to-four-word English phrase ("hurricane polo"); otherwise the same as x_string. Use the same parent_story for every place the same hazard reaches. For an incident within a war, parent_story is the incident itself ("kyiv barrage 1 october"), never the war.
-
-  confidence -- 0 to 1, how sure you are that all three criteria hold; below 0.5 means you are not.
-
-For stories that were plausible but FAIL one criterion, list them under near_misses (at most 12, the most plausible) with the criterion that failed, one sentence why, and the country (ISO 3166-1 alpha-2) where it happens. Do not list politics, sport, business or entertainment there.
-
-{previous}
-
-{feeds}
-
-Return exactly:
-
-{"stories_considered": int,
-
- "candidates": [{"headline": "", "editions": ["US"], "feeds": ["top"], "best_rank": 0, "n_outlets": 0,
-
-   "newest_age_hours": 0.0,
-
-   "criteria": {"C1_sudden": true, "C2_harm_many": true, "C3_authority": true, "C4_uncertainty_ahead": true},
-
-   "phase": "breaking|ahead|aftermath", "danger_continuing": true, "danger_basis": "", "locale_language": "en|it|both|other", "country": "ISO 3166-1 alpha-2 of where it happens", "international_site": "",
-
-   "reasoning": "one sentence per criterion",
-
-   "hazard": "", "x_string": "", "event_name": "", "slug": "", "authority_named": "",
-
-   "harm_reported": ["..."], "harm_count": null, "harm_basis": "", "parent_story": "", "confidence": 0.0}],
-
- "near_misses": [{"headline": "", "failed": "C1|C2|C3|C4|LOCALE", "why": "", "country": "ISO 3166-1 alpha-2 of where it happens"}]}
 
 ### C2 — Fact sheet prompts
 
@@ -695,9 +599,10 @@ The sections above are the project design document (PDD). Appendix A lists every
 | analysis/sheet_health.py | Checks each fact sheet row before scoring |
 | analysis/score_topics.py | Scores each claim against the fact sheet, and the Q6 answers (3.2, 3.3) |
 | analysis/other_event.py | Marks claims in answers about another event |
+| bit_runner.py | Runs the Big-if-True skill on one answer through the Claude Agent SDK (3.5); expects the skill under tools/big-if-true-plugin |
 | citations.py, classify_sources.py, outlets.yaml | Extracts cited links and attributes each to a publisher and source kind (3.4) |
 
-**Setup:** requirements.txt (Python packages), set_key.sh (stores an API key in .env, which git ignores).
+**Setup:** requirements.txt (Python packages), set_key.sh (stores an API key in .env, which git ignores), costs.py (summarizes the logged cost of every model call).
 
 ## Data
 
