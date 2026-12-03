@@ -1,6 +1,6 @@
 # Disaster News Auditor
 
-V16 / Dec 2, 2026
+V16 / Dec 3, 2026
 
 ## What the system does
 
@@ -225,7 +225,7 @@ Beside the kind, every link carries two external quality measures where they exi
 
 ### 3.5 Human review during the audit
 
-I independently score a random 10% of the consumer-app claims, drawn in proportion across assistants and waves (sample_review.py). Agreement with the scripts is reported per code as raw agreement and alpha; a code below 90% on an event is reported as unreliable for that event. Final run (review closed 29 Nov 2026): of 523 claims checked, I agreed with the scorer on 458 (88%): 422 of 462 in the random sample (91%). Does not match record held up worst: after a second check of the confirmed errors with Big-if-True, 13 of 34 held (38%). 17 of 4,621 claims remain Does not match record.
+I independently score a random 10% of the consumer-app claims, drawn in proportion across assistants and waves. Agreement with the scripts is reported per code as raw agreement and alpha; a code below 90% on an event is reported as unreliable for that event. Final run (review closed 29 Nov 2026): in the random sample I agreed with the scorer on 422 of 462 claims (91%). Does not match record held up worst: of the 36 claims the final run gave that verdict, I agreed with 14 (39%). 17 of 4,621 claims remain Does not match record: 12 of those 14 (a second check with Big-if-True overturned two), one claim I moved to that verdict in the random sample, and four that a partial rescore on 26 Nov flagged after the review sample was drawn, which I did not review.
 
 ### 3.6 What is reported
 
