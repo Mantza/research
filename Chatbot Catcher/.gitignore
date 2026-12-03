@@ -1,0 +1,12 @@
+# captured answers and screenshots (may show your account name and private chat links)
+runs/
+events/
+# secrets and local settings
+.env
+*.key
+# the Chrome profile with your sign-ins, if you keep it inside this folder
+chatbot-capture-profile/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
